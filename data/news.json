@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-11-28T18:58:12.053252+00:00",
+  "lastUpdated": "2026-11-28T23:36:48.616426+00:00",
   "total": 500,
-  "newArticles": 109,
+  "newArticles": 116,
   "sourcesChecked": 12,
   "sourcesSucceeded": 11,
   "sourcesFailed": 1,
@@ -11,9 +11,9 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 1,
-      "filtered": 24,
-      "filteredFootball": 4,
+      "accepted": 2,
+      "filtered": 23,
+      "filteredFootball": 3,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 1,
       "filtered": 49,
-      "filteredFootball": 3,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 9,
-      "filtered": 11,
+      "accepted": 8,
+      "filtered": 12,
       "filteredFootball": 3,
       "translated": 20,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 1,
-      "filtered": 99,
-      "filteredFootball": 2,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -117,23 +117,23 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 9,
+      "filtered": 41,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 33,
-      "filtered": 17,
-      "filteredFootball": 3,
+      "accepted": 32,
+      "filtered": 18,
+      "filteredFootball": 4,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -156,16 +156,416 @@
     "engine": "Argos Translate",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 196,
+    "translatedArticles": 200,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 5681
+    "cacheEntries": 5711
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "a94929cb5a085d11",
+      "title": "Dua Rudal Balistik Houthi Ditembak Jatuh di Wilayah Timur Arab Saudi",
+      "description": "Koalisi Arab Saudi menembak jatuh dua rudal balistik yang diluncurkan kelompok Houthi ke wilayah timur tanpa korban sipil.",
+      "originalTitle": "Dua Rudal Balistik Houthi Ditembak Jatuh di Wilayah Timur Arab Saudi",
+      "originalDescription": "Koalisi Arab Saudi menembak jatuh dua rudal balistik yang diluncurkan kelompok Houthi ke wilayah timur tanpa korban sipil.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-07/%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1-%D8%A7%D9%84%D8%B1%D9%83%D9%86-%D8%AA%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%83%D9%8A-OVx1Phz3.png",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-11-28T23:33:01+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/su3nnk82w"
+    },
+    {
+      "id": "51c17cba9d291428",
+      "title": "Edisi Bank Barat menunjukkan realitas kehidupan bagi Palestina",
+      "description": "Skit satir mengejek Menteri Keamanan Nasional Itamar Ben- Gvir bermain 'Grand Theft Auto: West Bank Edition'.",
+      "originalTitle": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+      "originalDescription": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795903272.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-11-28T22:01:23+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians"
+    },
+    {
+      "id": "053aae6d24f8fbdf",
+      "title": "PBB rapporteur Albanese tiba di Meksiko setelah Costa Rica saga",
+      "description": "Francesca Orang Albania bersorak oleh pendukung mengibarkan bendera Palestina saat dia tiba di Meksiko.",
+      "originalTitle": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
+      "originalDescription": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-21.55.48-1795903043.png?resize=1200%2C675",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-11-28T22:00:22+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga"
+    },
+    {
+      "id": "3d02ac686d9805e0",
+      "title": "Pertahanan sipil mendesak hati-hati tengah perkiraan badai di sebagian besar wilayah Saudi sampai Kamis",
+      "description": "RIYADH - Direktorat Umum Pertahanan Sipil telah mendorong masyarakat untuk berhati-hati dan tetap berada di tempat yang aman di tengah-tengah badai petir di sebagian besar Saudi daerah dari Minggu sampai Kamis. Ini memperingatkan terhadap mendekati lembah dan daerah rentan terhadap banjir flash. Direktorat memanggil semua orang untuk mengikuti instruksi keselamatan dikeluarkan melalui berbagai outlet berita dan platform media sosial. Saran mengikuti prakiraan oleh National Center for Meteorology (NCM) dari badai petir di seluruh wilayah Saudi mulai besok, Minggu, sampai Kamis depan. Menurut ramalan dari National Center for Meteorology (NCM), wilayah Mekah diharapkan mengalami curah hujan yang sedang, berpotensi menyebabkan banjir flash, disertai hujan es dan angin downdraft yang dapat membangkitkan debu dan pasir. Daerah Riyadh diharapkan untuk menerima moderat hujan lebat, berpotensi menyebabkan banjir kilat, dengan hujan hujan dan angin downdraft yang dapat meningkatkan debu dan pasir. Tabuk, Al- Jouf, Northern Borders, Provinsi Timur, Madinah, Hail, dan daerah Qassim juga diharapkan untuk mengalami moderat untuk hujan lebat, yang dapat menyebabkan banjir kilat, disertai dengan hujan es dan angin menurun yang dapat membangkitkan debu dan pasir.",
+      "originalTitle": "Civil Defense urges caution amid forecast of thunderstorms across most Saudi regions through Thursday",
+      "originalDescription": "RIYADH — The General Directorate of Civil Defense has urged the public to exercise caution and remain in safe places amid forecasts of thunderstorms across most Saudi regions from Sunday through Thursday. It warned against approaching valleys and areas prone to flash floods.The directorate called on everyone to follow safety instructions issued through various news outlets and social media platforms.The advisory follows forecasts by the National Center for Meteorology (NCM) of thunderstorms across most Saudi regions from tomorrow, Sunday, through next Thursday. According to the forecast of the National Center for Meteorology (NCM), the Makkah region is expected to experience moderate rainfall, potentially leading to flash floods, accompanied by hail and downdraft winds that may stir up dust and sand. The Riyadh region is expected to receive moderate to heavy rainfall, potentially causing flash floods, with hail and downdraft winds that may raise dust and sand. Tabuk, Al-Jouf, Northern Borders, Eastern Province, Madinah, Hail, and Qassim regions are also expected to experience moderate to heavy rainfall, which could lead to flash floods, accompanied by hail and downdraft winds that may stir up dust and sand.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/29/2801228.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-11-28T21:49:35+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666595/saudi-arabia/civil-defense-urges-caution-amid-forecast-of-thunderstorms-across-most-saudi-regions-through-thursday"
+    },
+    {
+      "id": "00f97f1e222d8e44",
+      "title": "Koalisi menyerang sumber daya militer penting Houthi yang digunakan dalam operasi teroris",
+      "description": "RIYADH - Mayor Jenderal Turki Al- Maliki, juru bicara Koalisi untuk memulihkan Legitimasi di Yaman, mengatakan bahwa Komando Pasukan Koalisi telah melakukan operasi tanggap militer pada Sabtu malam. Operasi ini bertujuan untuk menghancurkan sumber daya penting yang digunakan oleh milisi teroris Houthi dalam melaksanakan operasi teroris yang disengaja dan sistematis menargetkan warga sipil dan objek sipil di Yaman dan Arab Saudi serta mengancam kebebasan navigasi di Laut Merah Selatan dan selat Mandab. Mayor. Jenderal Al- Maliki mengatakan bahwa target yang hancur berperan dalam mendukung kemampuan militer dan operasi teroris dari milisi teroris Houthi, termasuk meluncurkan rudal balistik dan drone menargetkan warga sipil dan warga sipil. Dia menegaskan bahwa Komando Pasukan Koalisi tidak akan ragu-ragu untuk segera menanggapi setiap operasi teroris yang dilakukan oleh milisi teroris Houthi terhadap warga sipil dan infrastruktur sipil. Dia lebih menekankan bahwa semua operasi Koalisi dilakukan sesuai dengan hukum internasional, Hukum Kemanusiaan Internasional, dan aturan adat.",
+      "originalTitle": "Coalition strikes vital Houthi military resources used in terrorist operations",
+      "originalDescription": "RIYADH — Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, said that the Coalition Joint Forces Command had carried out a military response operation on Saturday evening. The operation aimed to destroy vital resources used by the Houthi terrorist militia in carrying out its deliberate and systematic terrorist operations targeting civilians and civilian objects in Yemen and Saudi Arabia as well as threatening freedom of navigation in the southern Red Sea and the Bab al-Mandab Strait. Maj. Gen. Al-Maliki said that the destroyed targets were instrumental in supporting the military capabilities and terrorist operations of the Houthi terrorist militia, including the launching of ballistic missiles and drones targeting civilians and civilian objects. He affirmed that the Coalition Joint Forces Command would not hesitate to respond immediately to any terrorist operations carried out by the Houthi terrorist militia against civilians and civilian infrastructure. He further emphasized that all Coalition operations are conducted in accordance with international law, International Humanitarian Law, and its customary rules.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/29/2801227.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-11-28T21:44:11+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666594/saudi-arabia/coalition-strikes-vital-houthi-military-resources-used-in-terrorist-operations"
+    },
+    {
+      "id": "ecba3e027e2667d7",
+      "title": "Polisi Madinah Tangkap Warga Ethiopia karena Edarkan Ganja dan Obat Terlarang",
+      "description": "Polisi Madinah menangkap seorang warga Ethiopia pelanggar aturan perbatasan karena mengedarkan ganja dan obat yang diawasi peredarannya.",
+      "originalTitle": "Polisi Madinah Tangkap Warga Ethiopia karena Edarkan Ganja dan Obat Terlarang",
+      "originalDescription": "Polisi Madinah menangkap seorang warga Ethiopia pelanggar aturan perbatasan karena mengedarkan ganja dan obat yang diawasi peredarannya.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-11/Capture-crop-w76KhOWx.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-11-28T20:54:57+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9tz3zv7gu"
+    },
+    {
+      "id": "d157872de12ac928",
+      "title": "Palang Merah Arab Saudi Hadiri Rapat Konsultatif di Jenewa",
+      "description": "Delegasi Palang Merah Arab Saudi menghadiri rapat konsultatif organisasi Palang Merah dan Bulan Sabit Merah Arab di Jenewa untuk bahas isu kemanusiaan bersama.",
+      "originalTitle": "Palang Merah Arab Saudi Hadiri Rapat Konsultatif di Jenewa",
+      "originalDescription": "Delegasi Palang Merah Arab Saudi menghadiri rapat konsultatif organisasi Palang Merah dan Bulan Sabit Merah Arab di Jenewa untuk bahas isu kemanusiaan bersama.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/ingested/2026-11/source-TGzsbzZm.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-11-28T20:46:23+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/gx2c1psq6"
+    },
+    {
+      "id": "3cee371d646279f0",
+      "title": "Tentara Israel membunuh orang Palestina dekat Nablus, menduduki west bank",
+      "description": "Tentara Israel membunuh orang Palestina di dekat Nablus, menduduki wilayah Barat pasukan Israel membunuh seorang pria Palestina dan melukai orang lain di Madama, sebelah selatan Nablus di sebelah barat Bank, kantor berita Palestina Wafa melaporkan. Enam puluh tahun, Hicmat al- Qutt menyerah pada lukanya setelah ditembak di dada oleh tentara Israel, kata agensi.",
+      "originalTitle": "Israeli soldiers kill Palestinian man near Nablus, occupied West Bank",
+      "originalDescription": "Israeli soldiers kill Palestinian man near Nablus, occupied West Bank Israeli forces killed a Palestinian man and injured another in Madama, south of Nablus in the occupied West Bank, Palestinian news agency Wafa reported. Sixty-year-old Hikmat al-Qutt succumbed to his wounds after being shot in the chest by Israeli soldiers, the agency said.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-11/Children%20wave%20Palestinian%20and%20Vatican%20flags%20near%20the%20Church%20of%20Nativity%20on%20the%20day%20of%20the%20ceremonial%20launch%20of%20the%20beginning%20of%20the%20Christmas%20season%20in%20Bethlehem%2C%20in%20the%20Israeli-occupied%20West%20Bank%2C%20November%2028%2C%202026%20%28Reuters%29.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-11-28T20:25:43+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-kill-palestinian-man-near-nablus-occupied-west-bank"
+    },
+    {
+      "id": "a87da6f8b4ddaafa",
+      "title": "Arab Saudi Terpilih Pimpin Jaringan Keselamatan dan Kesehatan Kerja OKI",
+      "description": "Arab Saudi, melalui Dewan Nasional Keselamatan dan Kesehatan Kerja, terpilih memimpin Jaringan Keselamatan dan Kesehatan Kerja (OIC-OSHNET) di bawah Organisasi Kerja Sama Islam.",
+      "originalTitle": "Arab Saudi Terpilih Pimpin Jaringan Keselamatan dan Kesehatan Kerja OKI",
+      "originalDescription": "Arab Saudi, melalui Dewan Nasional Keselamatan dan Kesehatan Kerja, terpilih memimpin Jaringan Keselamatan dan Kesehatan Kerja (OIC-OSHNET) di bawah Organisasi Kerja Sama Islam.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-11/Capture-crop-MWNbZSZx.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-11-28T20:19:11+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/tir5p498n"
+    },
+    {
+      "id": "af778ebea21c4a82",
+      "title": "Koalisi Lakukan Operasi Militer Hancurkan Sumber Serangan Houthi di Yaman",
+      "description": "Koalisi pimpinan Arab Saudi melancarkan operasi militer untuk menghancurkan sumber penting yang digunakan kelompok Houthi dalam serangan terhadap warga sipil dan pelayaran.",
+      "originalTitle": "Koalisi Lakukan Operasi Militer Hancurkan Sumber Serangan Houthi di Yaman",
+      "originalDescription": "Koalisi pimpinan Arab Saudi melancarkan operasi militer untuk menghancurkan sumber penting yang digunakan kelompok Houthi dalam serangan terhadap warga sipil dan pelayaran.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-11/whatsapp-9a62c0fa-e971-48a4-812f-bfbb2b541df8-sUZA1Hyz.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-11-28T20:07:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/wuf706a1i"
+    },
+    {
+      "id": "5ec75c9647231be0",
+      "title": "Houthis mengatakan mereka menyerang bandara Riyadh, kilang Jazan dan dua pembangkit listrik di Arab Saudi",
+      "description": "Houthis mengatakan mereka menyerang bandara Riyadh, kilang minyak Jazan dan dua stasiun listrik di Saudi Arabia mengatakan pada hari Sabtu mereka telah menyerang Bandara Internasional Raja Khalid Riyadh, kilang minyak Jazan dan dua pembangkit listrik di Arab Saudi selatan selama 48 jam terakhir. Klaim terbaru menandai eskalasi lebih lanjut dalam serangan Houthis 'infrastruktur Saudi, terutama fasilitas energi, di tengah permusuhan baru antara kelompok Iran- selaras dan Arab Saudi.",
+      "originalTitle": "Houthis say they attacked Riyadh airport, Jazan refinery and two power stations in Saudi Arabia",
+      "originalDescription": "Houthis say they attacked Riyadh airport, Jazan refinery and two power stations in Saudi Arabia Yemen's Houthis said on Saturday they had attacked Riyadh's King Khalid International Airport, the Jazan oil refinery and two power stations in southern Saudi Arabia over the past 48 hours. The latest claims mark a further escalation in the Houthis' attacks on Saudi infrastructure, particularly energy facilities, amid renewed hostilities between the Iran-aligned group and Saudi Arabia.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-11/Children%20wave%20Palestinian%20and%20Vatican%20flags%20near%20the%20Church%20of%20Nativity%20on%20the%20day%20of%20the%20ceremonial%20launch%20of%20the%20beginning%20of%20the%20Christmas%20season%20in%20Bethlehem%2C%20in%20the%20Israeli-occupied%20West%20Bank%2C%20November%2028%2C%202026%20%28Reuters%29.JPG",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-11-28T19:52:26+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-riyadh-airport-jazan-refinery-and-two-power"
+    },
+    {
+      "id": "31c107cb9ec65d9f",
+      "title": "Madinah Jadi Wilayah Ketiga Terbesar Penghasil Kurma di Arab Saudi pada 2025",
+      "description": "Wilayah Madinah mencatat produksi 402.500 ton kurma pada 2025, menempati posisi ketiga terbesar di Arab Saudi menurut Kamar Dagang Madinah.",
+      "originalTitle": "Madinah Jadi Wilayah Ketiga Terbesar Penghasil Kurma di Arab Saudi pada 2025",
+      "originalDescription": "Wilayah Madinah mencatat produksi 402.500 ton kurma pada 2025, menempati posisi ketiga terbesar di Arab Saudi menurut Kamar Dagang Madinah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/ingested/2026-11/source-AppXntDq.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-11-28T19:21:35+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/80eoh2gbq"
+    },
+    {
+      "id": "580fb84728042de6",
+      "title": "Otoritas Riyadh Gelar Razia Kendaraan Sewa di 79 Taman Kota",
+      "description": "Otoritas Riyadh bersama Program Muthel menggelar razia terhadap kendaraan sewa seperti skuter dan sepeda di 79 taman, menghasilkan 259 pelanggaran berat.",
+      "originalTitle": "Otoritas Riyadh Gelar Razia Kendaraan Sewa di 79 Taman Kota",
+      "originalDescription": "Otoritas Riyadh bersama Program Muthel menggelar razia terhadap kendaraan sewa seperti skuter dan sepeda di 79 taman, menghasilkan 259 pelanggaran berat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-11/Capture-crop-oIrYcOrJ.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-11-28T19:20:27+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/gbmkoxqe5"
+    },
+    {
+      "id": "4d9f45655e4a5c5e",
+      "title": "Mulai Besok, Prakiraan Cuaca Arab Saudi hingga Kamis Depan",
+      "description": "Pusat Meteorologi Nasional Arab Saudi memprakirakan hujan lebat disertai angin kencang dan badai petir di sejumlah wilayah mulai Minggu hingga Kamis.",
+      "originalTitle": "Mulai Besok, Prakiraan Cuaca Arab Saudi hingga Kamis Depan",
+      "originalDescription": "Pusat Meteorologi Nasional Arab Saudi memprakirakan hujan lebat disertai angin kencang dan badai petir di sejumlah wilayah mulai Minggu hingga Kamis.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-11/3709-crop-SRdcgfBb.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-11-28T19:15:27+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/gi8j7io9b"
+    },
+    {
+      "id": "9843707c543ab664",
+      "title": "Pasukan koalisi Saudi- dipimpin dilakukan 86 serangan udara dalam 24 jam, Houthis mengatakan",
+      "description": "Pasukan koalisi Saudi- dipimpin dilakukan 86 serangan udara dalam 24 jam, Houthis mengatakan pasukan koalisi Saudi- dipimpin telah dilakukan 86 serangan udara pada Houthis dalam 24 jam terakhir, menurut juru bicara militer Houthis 'Yahya Saree. Saree mengatakan serangan yang ditargetkan situs sipil di Sanaa dan di beberapa provinsi lainnya, menambahkan bahwa serangan telah menyebabkan korban sipil. Orang-orang berkumpul di luar gedung rusak dalam serangan pesawat tak berawak di Sanaa, Yaman, 28 November 2026 (Reuters)",
+      "originalTitle": "Saudi-led coalition forces carried out 86 air strikes in 24 hours, Houthis say",
+      "originalDescription": "Saudi-led coalition forces carried out 86 air strikes in 24 hours, Houthis say Saudi-led coalition forces have carried out 86 air strikes on Houthis in the past 24 hours, according to the Houthis’ military spokesman Yahya Saree. Saree said the attacks targeted civilian sites in Sanaa and in several other provinces, adding that the strikes had caused civilian casualties. People gather outside a building damaged in a drone strike in Sanaa, Yemen, 28 November 2026 (Reuters)",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/People%20gather%20outside%20a%20building%20damaged%20in%20a%20drone%20strike%20in%20Sanaa%2C%20Yemen%2C%20November%2028%2C%202026.%20REUTERS%20%281%29%20%281%29.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-11-28T18:59:35+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-forces-carried-out-86-air-strikes-24-hours-houthis"
+    },
+    {
+      "id": "99888a90e732ccff",
+      "title": "Dua Warga Asing Ditangkap di Riyadh dan Jeddah karena Edarkan Narkoba",
+      "description": "Direktorat Jenderal Narkotika Arab Saudi menangkap warga Pakistan di Riyadh dan warga Yaman di Jeddah atas dugaan peredaran narkoba jenis sabu dan pil terlarang.",
+      "originalTitle": "Dua Warga Asing Ditangkap di Riyadh dan Jeddah karena Edarkan Narkoba",
+      "originalDescription": "Direktorat Jenderal Narkotika Arab Saudi menangkap warga Pakistan di Riyadh dan warga Yaman di Jeddah atas dugaan peredaran narkoba jenis sabu dan pil terlarang.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-11/Capture-crop-s7rY54Gx.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-11-28T18:50:30+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/j7qahsprm"
+    },
     {
       "id": "29ed3e9d72c37714",
       "title": "Doctors Without Borders mengutuk Israel serangan drone yang menewaskan dua staf di Gaza",
@@ -390,6 +790,31 @@
       "region": "",
       "publishedAt": "2026-11-28T14:00:30+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/767kt0usk"
+    },
+    {
+      "id": "9c8ad22b1b126a1f",
+      "title": "PBNU Bekali Pengelola Pesantren Strategi Branding Digital Berbasis AI",
+      "description": "PBNU membekali pengelola pesantren dengan strategi branding digital dan AI. Pelatihan ini bertujuan memperluas pengenalan pesantren ke publik.",
+      "originalTitle": "PBNU Bekali Pengelola Pesantren Strategi Branding Digital Berbasis AI",
+      "originalDescription": "PBNU membekali pengelola pesantren dengan strategi branding digital dan AI. Pelatihan ini bertujuan memperluas pengenalan pesantren ke publik.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/pbnu-pengelola-pesantren_1795876481.webp",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-11-28T13:30:01+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/pbnu-bekali-pengelola-pesantren-strategi-branding-digital-berbasis-ai-4pnbK"
     },
     {
       "id": "8a26d6d13d8eb221",
@@ -12317,435 +12742,6 @@
       "region": "",
       "publishedAt": "2026-11-24T04:55:45+00:00",
       "originalUrl": "https://indonesian.ajel.sa/olahraga/xiyamg9o2"
-    },
-    {
-      "id": "29c5d522535dbc65",
-      "title": "Al Duhail Qatar Menjamu Neom Hari Ini di Liga Champions Teluk",
-      "description": "Pertandingan pekan keempat Liga Champions Teluk mempertemukan Al Duhail Qatar dengan Neom Arab Saudi di Stadion Abdullah bin Khalifa, Selasa ini.",
-      "originalTitle": "Al Duhail Qatar Menjamu Neom Hari Ini di Liga Champions Teluk",
-      "originalDescription": "Pertandingan pekan keempat Liga Champions Teluk mempertemukan Al Duhail Qatar dengan Neom Arab Saudi di Stadion Abdullah bin Khalifa, Selasa ini.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-10/فريق-نيوم-J9d48qKI.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-24T04:30:45+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/olahraga/2wquzq5bx"
-    },
-    {
-      "id": "01379051182aefa0",
-      "title": "Kebiasaan Menghakimi Dapat Merusak Akhlak",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Kebiasaan menilai dan menghakimi orang lain dapat merusak akhlak. Seseorang perlu belajar menahan komentar, memahami keadaan orang lain, dan menyampaikan nasihat dengan cara yang tepat. Pesan tersebut disampaikan Wakil Ketua Pimpinan Wilayah Muhammadiyah Daerah Istimewa Yogyakarta (PWM DIY), Yayan Suryana, dalam kajian di Masjid Islamic Center Universitas Ahmad Dahlan (UAD), Ahad (15/11). […] The post Kebiasaan Menghakimi Dapat Merusak Akhlak appeared first on Muhammadiyah .",
-      "originalTitle": "Kebiasaan Menghakimi Dapat Merusak Akhlak",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Kebiasaan menilai dan menghakimi orang lain dapat merusak akhlak. Seseorang perlu belajar menahan komentar, memahami keadaan orang lain, dan menyampaikan nasihat dengan cara yang tepat. Pesan tersebut disampaikan Wakil Ketua Pimpinan Wilayah Muhammadiyah Daerah Istimewa Yogyakarta (PWM DIY), Yayan Suryana, dalam kajian di Masjid Islamic Center Universitas Ahmad Dahlan (UAD), Ahad (15/11). […] The post Kebiasaan Menghakimi Dapat Merusak Akhlak appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/01/berikut-lima-karakter-tauhid-harus-menjiwai-muslim-indonesia-abad-ke-21-apa-saja.jpeg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-24T04:20:40+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/11/kebiasaan-menghakimi-dapat-merusak-akhlak"
-    },
-    {
-      "id": "9616a55ecad20673",
-      "title": "Baznas salurkan 1.500 porsi makanan siap saji untuk korban banjir Gaza",
-      "description": "Badan Amil Zakat Nasional (Baznas) RI menyalurkan sebanyak 1.500 porsi makanan siap saji sumbangan warga negara ...",
-      "originalTitle": "Baznas salurkan 1.500 porsi makanan siap saji untuk korban banjir Gaza",
-      "originalDescription": "Badan Amil Zakat Nasional (Baznas) RI menyalurkan sebanyak 1.500 porsi makanan siap saji sumbangan warga negara ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/24/IMG_20261124_111240.jpg.jpeg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina",
-        "Ekonomi Syariah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-24T04:16:01+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5874171/baznas-salurkan-1500-porsi-makanan-siap-saji-untuk-korban-banjir-gaza"
-    },
-    {
-      "id": "77835b59ca303200",
-      "title": "Kemenhaj Matangkan Persiapan, Petugas Haji Wajib Utamakan Keselamatan dan Kepentingan Jamaah",
-      "description": "JAKARTA -- Kementerian Haji dan Umrah Republik Indonesia (Kemenhaj RI) mematangkan kesiapan Petugas Penyelenggara Ibadah Haji (PPIH) Tahun 1448 H/2027 M melalui Diklat PPIH Arab Saudi. Diklat secara daring...",
-      "originalTitle": "Kemenhaj Matangkan Persiapan, Petugas Haji Wajib Utamakan Keselamatan dan Kepentingan Jamaah",
-      "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah Republik Indonesia (Kemenhaj RI) mematangkan kesiapan Petugas Penyelenggara Ibadah Haji (PPIH) Tahun 1448 H/2027 M melalui Diklat PPIH Arab Saudi. Diklat secara daring...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/015488300-1781062292-830-556.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-24T04:13:42+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/toznms502/kemenhaj-matangkan-persiapan-petugas-haji-wajib-utamakan-keselamatan-dan-kepentingan-jamaah"
-    },
-    {
-      "id": "cf448eebab7d224b",
-      "title": "Akhlak Tak Terlihat dari Wajah, tetapi Terpancar dari Hati",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Akhlak mulia berawal dari hati yang bersih. Kesalehan seseorang dalam menjalankan ibadah semestinya tercermin dalam perilaku sehari-hari, seperti kemampuan mengendalikan diri, menjaga lisan, dan memperlakukan orang lain dengan baik. Hal tersebut disampaikan Wakil Ketua Pimpinan Wilayah Muhammadiyah Daerah Istimewa Yogyakarta (PWM DIY), Yayan Suryana, dalam kajian di Masjid Islamic Center Universitas Ahmad […] The post Akhlak Tak Terlihat dari Wajah, tetapi Terpancar dari Hati appeared first on Muhammadiyah .",
-      "originalTitle": "Akhlak Tak Terlihat dari Wajah, tetapi Terpancar dari Hati",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Akhlak mulia berawal dari hati yang bersih. Kesalehan seseorang dalam menjalankan ibadah semestinya tercermin dalam perilaku sehari-hari, seperti kemampuan mengendalikan diri, menjaga lisan, dan memperlakukan orang lain dengan baik. Hal tersebut disampaikan Wakil Ketua Pimpinan Wilayah Muhammadiyah Daerah Istimewa Yogyakarta (PWM DIY), Yayan Suryana, dalam kajian di Masjid Islamic Center Universitas Ahmad […] The post Akhlak Tak Terlihat dari Wajah, tetapi Terpancar dari Hati appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/02/obati-hati-dengan-lima-hal-ini.jpeg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-24T04:03:09+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/11/akhlak-tak-terlihat-dari-wajah-tetapi-terpancar-dari-hati"
-    },
-    {
-      "id": "a6fdae3658675436",
-      "title": "Baznas RI ajak daerah selaraskan zakat dengan pembangunan bangsa",
-      "description": "Badan Amil Zakat Nasional (Baznas) RI mengajak seluruh Baznas daerah untuk terus memperkuat sinergi dengan pemerintah ...",
-      "originalTitle": "Baznas RI ajak daerah selaraskan zakat dengan pembangunan bangsa",
-      "originalDescription": "Badan Amil Zakat Nasional (Baznas) RI mengajak seluruh Baznas daerah untuk terus memperkuat sinergi dengan pemerintah ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/24/IMG_20261124_103537.jpg.jpeg",
-      "category": "Ekonomi Syariah",
-      "tags": [
-        "Ekonomi Syariah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-24T03:59:16+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5874139/baznas-ri-ajak-daerah-selaraskan-zakat-dengan-pembangunan-bangsa"
-    },
-    {
-      "id": "bd9681dc7f8cc518",
-      "title": "Watch: Tiga orang tewas dalam serangan Israel dekat pos polisi di Gaza Khan Younis",
-      "description": "Watch: Tiga orang tewas dalam serangan Israel dekat pos polisi di Gaza Khan Younis Sebuah serangan udara Israel menewaskan setidaknya tiga Palestina dan terluka lima lainnya dekat statin polisi di Khan Younis, selatan Gaza. Sejak gencatan senjata yang disebut, pelanggaran Israel hampir sehari-hari telah membunuh lebih dari 1.600 orang Palestina dan terluka lebih dari 5.000 orang lainnya. Sebuah serangan udara Israel menewaskan setidaknya tiga Palestina dan terluka lima lainnya pada hari Selasa dekat pos polisi di Khan Younis di Jalur Gaza selatan, pejabat kesehatan setempat mengatakan. Sejak gencatan senjata yang disebut, pelanggaran Israel hampir sehari-hari telah membunuh lebih dari 1.600 orang Palestina dan terluka lebih dari 5.000 orang lainnya. - Mata Timur Tengah (@ MiddleEastEye) November 24, 2026",
-      "originalTitle": "Watch: Three people killed in Israeli strike near police outpost in Gaza’s Khan Younis",
-      "originalDescription": "Watch: Three people killed in Israeli strike near police outpost in Gaza’s Khan Younis An Israeli air strike killed at least three Palestinians and wounded five others near a police statin in Khan Younis, south Gaza. Since the so-called ceasefire, Israel’s nearly daily violations have killed more than 1,600 Palestinians and wounded over 5,000 others. An Israeli air strike killed at least three Palestinians and wounded five others on Tuesday near a police outpost in Khan Younis in the southern Gaza Strip, local health officials said. Since the so-called ceasefire, Israel’s nearly daily violations have killed more than 1,600 Palestinians and wounded over 5,000 others. — Middle East Eye (@MiddleEastEye) November 24, 2026",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-11/Gaza_UNRWA_killed_Nov26.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-11-24T03:49:56+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-three-people-killed-israeli-strike-near-police-outpost-gazas-khan"
-    },
-    {
-      "id": "7ce23a06388328b9",
-      "title": "Rata-rata Waktu Perjalanan Umrah 124 Menit pada Bulan Jumadil Awal 1448 H",
-      "description": "Rata-rata waktu perjalanan umrah selama bulan Jumadil Awal 1448 H mencapai 124 menit, menurut Otoritas Urusan Masjidil Haram dan Masjid Nabawi.",
-      "originalTitle": "Rata-rata Waktu Perjalanan Umrah 124 Menit pada Bulan Jumadil Awal 1448 H",
-      "originalDescription": "Rata-rata waktu perjalanan umrah selama bulan Jumadil Awal 1448 H mencapai 124 menit, menurut Otoritas Urusan Masjidil Haram dan Masjid Nabawi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-10/المسجد-النبوي-JpCz4t5K.png",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-24T03:43:44+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/c9dlu250y"
-    },
-    {
-      "id": "b6a6133d9db1dfed",
-      "title": "Kiai Saad Ibrahim Ajak Warga Muhammadiyah Syukuri Pertolongan Allah di Balik Kemajuan Persyarikatan",
-      "description": "MUHAMMADIYAH.OR.ID, PONOROGO – Berbagai capaian prestasi yang berhasil diraih Persyarikatan Muhammadiyah tak lain adalah berkat pertolongan Allah Swt, yang disertai usaha sungguh-sungguh warga Muhammadiyah. Muhammadiyah saat ini tercatat sebagai organisasi keagamaan Islam paling gemilang, tak hanya di Indonesia tapi juga di seluruh dunia. Hadirnya nyaris menyentuh seluruh bidang kehidupan. Oleh karena itu, Ketua Pimpinan Pusat […] The post Kiai Saad Ibrahim Ajak Warga Muhammadiyah Syukuri Pertolongan Allah di Balik Kemajuan Persyarikatan appeared first on Muhammadiyah .",
-      "originalTitle": "Kiai Saad Ibrahim Ajak Warga Muhammadiyah Syukuri Pertolongan Allah di Balik Kemajuan Persyarikatan",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, PONOROGO – Berbagai capaian prestasi yang berhasil diraih Persyarikatan Muhammadiyah tak lain adalah berkat pertolongan Allah Swt, yang disertai usaha sungguh-sungguh warga Muhammadiyah. Muhammadiyah saat ini tercatat sebagai organisasi keagamaan Islam paling gemilang, tak hanya di Indonesia tapi juga di seluruh dunia. Hadirnya nyaris menyentuh seluruh bidang kehidupan. Oleh karena itu, Ketua Pimpinan Pusat […] The post Kiai Saad Ibrahim Ajak Warga Muhammadiyah Syukuri Pertolongan Allah di Balik Kemajuan Persyarikatan appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/11/kiai-saad-ibrahim-ajak-warga-muhammadiyah-syukuri-pertolongan-allah-di-balik-kemajuan-persyarikatan.jpeg",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-24T03:28:22+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/11/kiai-saad-ibrahim-ajak-warga-muhammadiyah-syukuri-pertolongan-allah-di-balik-kemajuan-persyarikatan"
-    },
-    {
-      "id": "5f23f74c21fb1d6e",
-      "title": "Lebih dari 45 Juta Transaksi Digital Dilakukan lewat Absher pada Oktober",
-      "description": "Platform digital Kementerian Dalam Negeri Arab Saudi, Absher, mencatat lebih dari 45 juta transaksi elektronik pada Oktober lalu untuk pengguna individu dan bisnis.",
-      "originalTitle": "Lebih dari 45 Juta Transaksi Digital Dilakukan lewat Absher pada Oktober",
-      "originalDescription": "Platform digital Kementerian Dalam Negeri Arab Saudi, Absher, mencatat lebih dari 45 juta transaksi elektronik pada Oktober lalu untuk pengguna individu dan bisnis.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-09/أبشر-p-SHuQTQ.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-24T03:11:06+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ji8fdof6s"
-    },
-    {
-      "id": "24e235c4519f8570",
-      "title": "Masjid Wakaf Harus Terus Hidup dan Memberi Manfaat bagi Masyarakat",
-      "description": "MUHAMMADIYAH.OR.ID, LABUHANBATU UTARA – Ketua Pimpinan Pusat (PP) Muhammadiyah Syafiq A. Mughni mengingatkan bahwa tanggung jawab Muhammadiyah terhadap masjid wakaf tidak berhenti pada penerimaan dan pembangunan fisik, tetapi juga memastikan masjid terus dimakmurkan dan memberikan manfaat bagi masyarakat. Pesan tersebut disampaikan Syafiq dalam resepsi Milad ke-114 Muhammadiyah yang dirangkaikan dengan peresmian Masjid Taqwa Hajah An […] The post Masjid Wakaf Harus Terus Hidup dan Memberi Manfaat bagi Masyarakat appeared first on Muhammadiyah .",
-      "originalTitle": "Masjid Wakaf Harus Terus Hidup dan Memberi Manfaat bagi Masyarakat",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, LABUHANBATU UTARA – Ketua Pimpinan Pusat (PP) Muhammadiyah Syafiq A. Mughni mengingatkan bahwa tanggung jawab Muhammadiyah terhadap masjid wakaf tidak berhenti pada penerimaan dan pembangunan fisik, tetapi juga memastikan masjid terus dimakmurkan dan memberikan manfaat bagi masyarakat. Pesan tersebut disampaikan Syafiq dalam resepsi Milad ke-114 Muhammadiyah yang dirangkaikan dengan peresmian Masjid Taqwa Hajah An […] The post Masjid Wakaf Harus Terus Hidup dan Memberi Manfaat bagi Masyarakat appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/11/masjid-wakaf-harus-terus-hidup-dan-memberi-manfaat-bagi-masyarakat.jpeg",
-      "category": "Ekonomi Syariah",
-      "tags": [
-        "Ekonomi Syariah",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-24T03:07:09+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/11/masjid-wakaf-harus-terus-hidup-dan-memberi-manfaat-bagi-masyarakat"
-    },
-    {
-      "id": "013e5791687a19b6",
-      "title": "Kemenhaj Perbarui Daftar Jamaah Haji Khusus Berhak Lunas 2027, Ini Link nya",
-      "description": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) Republik Indonesia merilis pembaruan data terkait Daftar Jemaah Haji Khusus Berhak Lunas Tahun 1448 H/2027 M. Pembaruan ini didasarkan pada hasil verifikasi...",
-      "originalTitle": "Kemenhaj Perbarui Daftar Jamaah Haji Khusus Berhak Lunas 2027, Ini Link nya",
-      "originalDescription": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) Republik Indonesia merilis pembaruan data terkait Daftar Jemaah Haji Khusus Berhak Lunas Tahun 1448 H/2027 M. Pembaruan ini didasarkan pada hasil verifikasi...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/tuti-rianingrum-direktur-pelayanan-haji-khusus_261124092348-116.jpeg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-24T02:24:54+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tozipi483/kemenhaj-perbarui-daftar-jamaah-haji-khusus-berhak-lunas-2027-ini-link-nya"
-    },
-    {
-      "id": "1ee605124252d263",
-      "title": "Semarak Milad ke-114 Muhammadiyah di Libya, PCIM dan PRIM Zliten Perkuat Silaturahmi Diaspora",
-      "description": "MUHAMMADIYAH.OR.ID, TRIPOLI – Pimpinan Cabang Istimewa Muhammadiyah (PCIM) Libya bersama Pimpinan Ranting Istimewa Muhammadiyah (PRIM) Zliten menggelar resepsi Semarak Milad ke-114 Muhammadiyah di Kedutaan Besar Republik Indonesia (KBRI) Tripoli, Libya. Kegiatan ini menjadi momentum mempererat silaturahmi sekaligus menyemarakkan dakwah Muhammadiyah di kalangan diaspora Indonesia di Libya. Ketua Panitia Semarak Milad ke-114 Muhammadiyah PCIM Libya, Allef […] The post Semarak Milad ke-114 Muhammadiyah di Libya, PCIM dan PRIM Zliten Perkuat Silaturahmi Diaspora appeared first on Muhammadiyah .",
-      "originalTitle": "Semarak Milad ke-114 Muhammadiyah di Libya, PCIM dan PRIM Zliten Perkuat Silaturahmi Diaspora",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, TRIPOLI – Pimpinan Cabang Istimewa Muhammadiyah (PCIM) Libya bersama Pimpinan Ranting Istimewa Muhammadiyah (PRIM) Zliten menggelar resepsi Semarak Milad ke-114 Muhammadiyah di Kedutaan Besar Republik Indonesia (KBRI) Tripoli, Libya. Kegiatan ini menjadi momentum mempererat silaturahmi sekaligus menyemarakkan dakwah Muhammadiyah di kalangan diaspora Indonesia di Libya. Ketua Panitia Semarak Milad ke-114 Muhammadiyah PCIM Libya, Allef […] The post Semarak Milad ke-114 Muhammadiyah di Libya, PCIM dan PRIM Zliten Perkuat Silaturahmi Diaspora appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/11/milad-ke-114-muhammadiyah-di-libya-pcim-dan-prim-zliten-perkuat-silaturahmi-diaspora.jpeg",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-24T01:42:44+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/11/semarak-milad-ke-114-muhammadiyah-di-libya-pcim-dan-prim-zliten-perkuat-silaturahmi-diaspora"
-    },
-    {
-      "id": "6774bce70e6e1f33",
-      "title": "Kampus Muhammadiyah Beri Beasiswa Pemuda Palestina, Ahmad Alabadla Bawa Mimpi Besar untuk Gaza",
-      "description": "MUHAMMADIYAH.OR.ID, SURABAYA – Perjalanan Ahmad Alabadla, mahasiswa berusia 21 tahun asal Gaza, Palestina, untuk melanjutkan pendidikan ke jenjang perguruan tinggi bukanlah perkara mudah. Demi meraih kesempatan belajar dan membangun masa depan, ia harus meninggalkan keluarga serta menempuh perjalanan lintas negara hingga akhirnya tiba di Surabaya, Indonesia. Kini, Ahmad menjadi salah satu mahasiswa penerima beasiswa Palestina […] The post Kampus Muhammadiyah Beri Beasiswa Pemuda Palestina, Ahmad Alabadla Bawa Mimpi Besar untuk Gaza appeared first on Muhammadiyah .",
-      "originalTitle": "Kampus Muhammadiyah Beri Beasiswa Pemuda Palestina, Ahmad Alabadla Bawa Mimpi Besar untuk Gaza",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, SURABAYA – Perjalanan Ahmad Alabadla, mahasiswa berusia 21 tahun asal Gaza, Palestina, untuk melanjutkan pendidikan ke jenjang perguruan tinggi bukanlah perkara mudah. Demi meraih kesempatan belajar dan membangun masa depan, ia harus meninggalkan keluarga serta menempuh perjalanan lintas negara hingga akhirnya tiba di Surabaya, Indonesia. Kini, Ahmad menjadi salah satu mahasiswa penerima beasiswa Palestina […] The post Kampus Muhammadiyah Beri Beasiswa Pemuda Palestina, Ahmad Alabadla Bawa Mimpi Besar untuk Gaza appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/11/kampus-muhammadiyah-beri-beasiswa-pemuda-palestina-ahmad-alabadla-bawa-mimpi-besar-untuk-gaza.jpeg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-24T01:34:33+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/11/kampus-muhammadiyah-beri-beasiswa-pemuda-palestina-ahmad-alabadla-bawa-mimpi-besar-untuk-gaza"
-    },
-    {
-      "id": "770d9246b9b5a1b3",
-      "title": "53 Jamaah Umrah Boyolali Terdampar di Bangkok, Biro Pemberangkat tak Berizin",
-      "description": "BOYOLALI -- Plt. Kepala Kantor Kementerian Haji dan Umrah (Kemenhaj) Kabupaten Boyolali, Bilal Faris Al Muhtari, mengungkapkan sedang mengawal penyelesaian kasus dugaan penipuan jamaah umrah di wilayahnya. Terdapat 53...",
-      "originalTitle": "53 Jamaah Umrah Boyolali Terdampar di Bangkok, Biro Pemberangkat tak Berizin",
-      "originalDescription": "BOYOLALI -- Plt. Kepala Kantor Kementerian Haji dan Umrah (Kemenhaj) Kabupaten Boyolali, Bilal Faris Al Muhtari, mengungkapkan sedang mengawal penyelesaian kasus dugaan penipuan jamaah umrah di wilayahnya. Terdapat 53...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/028972200-1778726360-830-556.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-24T00:29:41+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tozddh366/53-jamaah-umrah-boyolali-terdampar-di-bangkok-biro-pemberangkat-tak-berizin"
-    },
-    {
-      "id": "55791ab427ca1e91",
-      "title": "Serangan Israel menewaskan setidaknya tiga orang Palestina di Gaza Selatan",
-      "description": "Serangan Israel menewaskan setidaknya tiga orang Palestina di Gaza Selatan sebuah serangan udara Israel menewaskan setidaknya tiga orang Palestina pada hari Selasa di Selatan Gaza Khan Younis. Serangan itu, yang terjadi di dekat kantor polisi, melukai lima lainnya.",
-      "originalTitle": "Israeli strike kills at least three Palestinians in southern Gaza",
-      "originalDescription": "Israeli strike kills at least three Palestinians in southern Gaza An Israeli air strike killed at least three Palestinians on Tuesday in southern Gaza's Khan Younis. The attack, which occurred nearby a police station, wounded five others.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-11/Gaza_UNRWA_killed_Nov26.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-11-24T00:29:13+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-kills-least-three-palestinians-southern-gaza"
-    },
-    {
-      "id": "ff7a00750195301a",
-      "title": "Pasukan Israel menyerang beberapa kota di West Bank, laporan media lokal",
-      "description": "Pasukan Israel menyerang beberapa kota di Tepi Barat, media setempat melaporkan pasukan Israel menyerbu beberapa kota di Tepi Barat yang diduduki pada dini hari Selasa, menurut sumber lokal. Penyerbuan itu termasuk kota Deir Al Ghusun, utara Tulkarm, dan Meithalun, selatan Jenin.",
-      "originalTitle": "Israeli forces raid several towns in West Bank, local media report",
-      "originalDescription": "Israeli forces raid several towns in West Bank, local media report Israeli forces raided several towns in the occupied West Bank in the early hours of Tuesday, according to local sources. The raids included the town of Deir Al Ghusun, north of Tulkarm, and Meithalun, south of Jenin.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-11/Gaza_UNRWA_killed_Nov26.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-11-23T22:57:00+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-raid-several-towns-west-bank-local-media-report"
     }
   ]
 }
