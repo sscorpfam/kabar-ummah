@@ -1,18 +1,18 @@
 {
-  "status": "success",
-  "lastUpdated": "2026-12-03T09:42:42.690340+00:00",
+  "status": "partial",
+  "lastUpdated": "2026-12-03T11:34:57.352684+00:00",
   "total": 500,
-  "newArticles": 126,
+  "newArticles": 125,
   "sourcesChecked": 12,
-  "sourcesSucceeded": 12,
-  "sourcesFailed": 0,
+  "sourcesSucceeded": 11,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
+      "accepted": 1,
+      "filtered": 24,
       "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 31,
+      "raw": 33,
       "accepted": 0,
-      "filtered": 31,
-      "filteredFootball": 1,
-      "translated": 31,
+      "filtered": 33,
+      "filteredFootball": 0,
+      "translated": 33,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 1,
+      "accepted": 1,
+      "filtered": 49,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,9 +83,9 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 9,
-      "filtered": 11,
-      "filteredFootball": 1,
+      "accepted": 11,
+      "filtered": 9,
+      "filteredFootball": 2,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 1,
-      "filtered": 99,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,8 +118,8 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 49,
-      "accepted": 14,
+      "raw": 50,
+      "accepted": 15,
       "filtered": 35,
       "filteredFootball": 0,
       "translated": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 34,
-      "filtered": 16,
-      "filteredFootball": 6,
+      "accepted": 33,
+      "filtered": 17,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -156,16 +156,241 @@
     "engine": "Argos Translate",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 172,
+    "translatedArticles": 169,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 6776
+    "cacheEntries": 6806
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "4f0c238c9c1ba2f1",
+      "title": "Arab Saudi tawarkan investasi properti di Makkah dan Madinah",
+      "description": "Pemerintah Arab Saudi menawarkan peluang investasi sektor properti kepada investor Indonesia melalui pengembangan ...",
+      "originalTitle": "Arab Saudi tawarkan investasi properti di Makkah dan Madinah",
+      "originalDescription": "Pemerintah Arab Saudi menawarkan peluang investasi sektor properti kepada investor Indonesia melalui pengembangan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/03/1001799983.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-03T11:31:21+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5896827/arab-saudi-tawarkan-investasi-properti-di-makkah-dan-madinah"
+    },
+    {
+      "id": "ce0daee1fdf9bd92",
+      "title": "Raja Salman Setujui Inisiatif Putra Mahkota Terbitkan Koin Emas Ungu dan Uang Kertas 300 Riyal",
+      "description": "Raja Salman menyetujui inisiatif Putra Mahkota Mohammed bin Salman untuk menerbitkan koin emas ungu dan uang kertas 300 riyal dalam rangka 300 tahun berdirinya Arab Saudi.",
+      "originalTitle": "Raja Salman Setujui Inisiatif Putra Mahkota Terbitkan Koin Emas Ungu dan Uang Kertas 300 Riyal",
+      "originalDescription": "Raja Salman menyetujui inisiatif Putra Mahkota Mohammed bin Salman untuk menerbitkan koin emas ungu dan uang kertas 300 riyal dalam rangka 300 tahun berdirinya Arab Saudi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-07/EkJ3wRSTGPirAlhC.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-03T11:21:54+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/nc681o9gw"
+    },
+    {
+      "id": "872a6a242f977b4b",
+      "title": "Kementerian Pertahanan: Perwira Suriah Gugur dan Terluka Saat Latihan Laut Bersama",
+      "description": "Kementerian Pertahanan Arab Saudi menyampaikan belasungkawa atas gugurnya dan luka-lukanya perwira Suriah dalam latihan laut bersama dengan Angkatan Laut Saudi.",
+      "originalTitle": "Kementerian Pertahanan: Perwira Suriah Gugur dan Terluka Saat Latihan Laut Bersama",
+      "originalDescription": "Kementerian Pertahanan Arab Saudi menyampaikan belasungkawa atas gugurnya dan luka-lukanya perwira Suriah dalam latihan laut bersama dengan Angkatan Laut Saudi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-07/zORQLUS82xJ9cDgD.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-03T11:19:58+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/0qthc2pfg"
+    },
+    {
+      "id": "71003e52ffd13da3",
+      "title": "Perketat Istithaah dan Tekan Kasus Kritis, Kemenhaj Siapkan Kebijakan Kesehatan Haji 1448 H",
+      "description": "JAKARTA -- Kementerian Haji dan Umrah (Kemenhaj) RI memperkuat kebijakan penyelenggaraan kesehatan haji untuk musim 1448 H/2027 menyusul tingginya angka kasus gawat dan koma serta beban biaya perawatan jemaah...",
+      "originalTitle": "Perketat Istithaah dan Tekan Kasus Kritis, Kemenhaj Siapkan Kebijakan Kesehatan Haji 1448 H",
+      "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah (Kemenhaj) RI memperkuat kebijakan penyelenggaraan kesehatan haji untuk musim 1448 H/2027 menyusul tingginya angka kasus gawat dan koma serta beban biaya perawatan jemaah...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261203175454-788.png",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-03T11:01:51+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpgu5i502/perketat-istithaah-dan-tekan-kasus-kritis-kemenhaj-siapkan-kebijakan-kesehatan-haji-1448-h"
+    },
+    {
+      "id": "439044a4b24f1a79",
+      "title": "Pengalaman Jamaah Perempuan Jadi Evaluasi Layanan Haji 2027",
+      "description": "Survei Kemen PPPA mengungkap persoalan toilet, privasi, dan minimnya petugas perempuan sebagai bahan evaluasi pelayanan haji 2027.",
+      "originalTitle": "Pengalaman Jamaah Perempuan Jadi Evaluasi Layanan Haji 2027",
+      "originalDescription": "Survei Kemen PPPA mengungkap persoalan toilet, privasi, dan minimnya petugas perempuan sebagai bahan evaluasi pelayanan haji 2027.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002776469_1796293858.webp",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-03T11:00:42+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/pengalaman-jamaah-perempuan-jadi-evaluasi-layanan-haji-2027-fe4n8"
+    },
+    {
+      "id": "b350dffdde3b75b6",
+      "title": "Gadi Eisenkot mungkin akan meminta Presiden Israel untuk membentuk pemerintahan baru.",
+      "description": "Gadi Eisenkot dapat meminta presiden Israel untuk lebih banyak waktu untuk membentuk pemerintahan baru yang diserahkan oleh staf MEE pada Thu, 12 / 03 / 2026 - 09: 54 Naftali Bennett koalisi pemotongan, mengatakan ia tidak akan bergabung dengan pemerintah bergantung pada partai-partai yang dipimpin oleh kepala militer Israel, Gadi Eisenkot (R), pemimpin partai Yafali Bennett, berbicara kepada mantan Perdana Menteri Nafi Bennett di selatan Israel pada tanggal 18 Oktober 2026 Dari pemimpin oposisi Israel, Gadi Eisenkot sedang mempertimbangkan meminta Presiden Isaac Herzog untuk membentuk pemerintahan baru, karena gedung koalisi telah terhambat oleh sengketa terhadap pendukung partai yang dipimpin oleh Palestina dengan kewarganegaraan Israel. Perintah Eisenkot ditetapkan berakhir pada hari Minggu, yang akan membuat Perdana Menteri Benjamin Netanyahu bebas untuk mencoba membentuk pemerintahnya sendiri jika Eisenkot gagal melakukannya. Herzog dapat memberikan tambahan 14 hari untuk Eisenkot, meskipun yang terakhir telah sebelumnya menunjukkan ia tidak akan meminta ekstensi. Pembicaraan pembentukan pemerintah telah terhenti selama ketidaksukaan sejumlah sekutu Eisenkot untuk membentuk koalisi yang akan bergantung pada suara dari partai Daftar Sayap Kiri, yang dipimpin oleh Palestina. Naftali Bennett, pemimpin sayap kanan B 'Yachad partai, mengatakan pada hari Rabu dia tidak akan menjadi bagian dari pemerintah yang mengandalkan dukungan Daftar Gabungan, mengatakan partai \"mengidentifikasi dengan musuh-musuh kita\". Dalam sebuah pernyataan video, mantan perdana menteri mengatakan partai \"tidak dapat melayani sebagai dasar untuk pemerintah yang memutuskan masa depan negara. Bukan karena mereka orang Arab, tetapi karena ada orang di partai ini yang menempatkan kepentingan musuh sebelum kita sendiri,\" katanya. Dia juga mengatakan dia menolak segala upaya untuk membawa partai-partai politik USG Ortodoks ke dalam pemerintah kecuali mereka bersedia berkompromi pada pembebasan dari",
+      "originalTitle": "Gadi Eisenkot may ask Israeli president for more time to form new government",
+      "originalDescription": "Gadi Eisenkot may ask Israeli president for more time to form new government Submitted by MEE staff on Thu, 12/03/2026 - 09:54 Naftali Bennett scuppers coalition talks, saying he would not join a government reliant on parties led by Palestinians Former Israeli military chief Gadi Eisenkot (R), leader of the Yashar party, speaks to former Prime Minister Naftali Bennett in southern Israel on 18 October 2026 (Reuters/Amir Cohen/File photo) Off Israeli opposition leader Gadi Eisenkot is considering asking President Isaac Herzog for more time to form a new government, as coalition building has been hampered by disputes over backing from parties led by Palestinians with Israeli citizenship. Eisenkot's mandate is set to expire on Sunday, which would leave incumbent Prime Minister Benjamin Netanyahu free to attempt to form his own government if Eisenkot has failed to do so. Herzog can grant an additional 14 days to Eisenkot, even though the latter had previously indicated he would not ask for an extension. Government formation talks have stalled over the unwillingness of a number of Eisenkot's allies to form a coalition that would be reliant on votes from the left-wing Joint List party, which is led by Palestinians. Naftali Bennett, leader of the right-wing B'Yachad party, said on Wednesday he would not be part of a government that relied on Joint List support, saying the party \"identifies with our enemies\". In a video statement, the former prime minister said the party \"cannot serve as the foundation for a government that decides the country’s future. Not because they are Arab, but because there are people in this party who put the interests of the enemy before our own,\" he said. He also said he rejected any attempts to bring ultra-Orthodox political parties into government unless they were willing to compromise on the exemption from military service. Coalition fractures Eisenkot’s Yashar party had announced on Tuesday that it had signed a deal with Bennett and Yair Lapid’",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/2026-12-02T213450Z_499792864_RC2L5OA72IM7_RTRMADP_3_ISRAEL-POLITICS.JPG.jpg?itok=2l2E9TiC",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-03T10:56:54+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/gadi-eisenkot-may-ask-israeli-president-more-time-forming-new-government"
+    },
+    {
+      "id": "4cb822e17873f8bf",
+      "title": "Maha Arab Keluar dari Daftar Satwa Terancam Punah",
+      "description": "IUCN mengumumkan maha Arab kini berstatus 'hampir terancam', menandai keberhasilan upaya konservasi Arab Saudi selama empat dekade.",
+      "originalTitle": "Maha Arab Keluar dari Daftar Satwa Terancam Punah",
+      "originalDescription": "IUCN mengumumkan maha Arab kini berstatus 'hampir terancam', menandai keberhasilan upaya konservasi Arab Saudi selama empat dekade.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796293132797-VTVroaRT.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-03T10:36:52+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/i8ekmyl8m"
+    },
+    {
+      "id": "9471f94a0e626f79",
+      "title": "Ka’ak Al-Quds, Roti Wijen Khas Palestina Diakui UNESCO sebagai Warisan Budaya Takbenda",
+      "description": "UNESCO akui Ka’ak Al-Quds, roti wijen khas Palestina, sebagai warisan budaya takbenda yang mencerminkan identitas dan tradisi masyarakat Yerusalem.",
+      "originalTitle": "Ka’ak Al-Quds, Roti Wijen Khas Palestina Diakui UNESCO sebagai Warisan Budaya Takbenda",
+      "originalDescription": "UNESCO akui Ka’ak Al-Quds, roti wijen khas Palestina, sebagai warisan budaya takbenda yang mencerminkan identitas dan tradisi masyarakat Yerusalem.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002776228_1796288618.webp",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-03T10:00:51+00:00",
+      "originalUrl": "https://www.nu.or.id/internasional/ka-ak-al-quds-roti-wijen-khas-palestina-diakui-unesco-sebagai-warisan-budaya-takbenda-rdSqD"
+    },
+    {
+      "id": "82afe8ccfa566ac3",
+      "title": "Ekslusif: Jurf Irak al- Sakhar pengambilalihan adalah 'illusyy', dokumen tampaknya menunjukkan",
+      "description": "Secara ekslusif: Jurf Allf Sakhar pengambilalihan dokumen tersebut adalah 'illusyy', dokumen-dokumen yang tampaknya tidak berubah meskipun Pasukan Mobilisasi Populer di Mon, 11 / 30 / 2026. Dokumen-dokumen yang diperoleh oleh MEE dari sumber yang akrab dengan pengaturan keamanan daerah, menunjukkan bahwa penyebaran keamanan yang terjadi pada 20 November gagal untuk membongkar Iran- selaras Kataeb Hezbollah kelompok bersenjata dari daerah tersebut, meskipun Pasukan Irak dan Populer Mobilisasi Angkatan (PMF), sebuah kelompok payung nominal menjawab ke Baghdad, bergerak masuk Pasukan Irak turun di Jurf Al- Sakhar, yang duduk beberapa 60km selatan Baghdad, akhir bulan lalu, 12 tahun setelah daerah menjadi salah satu Irak yang paling sensitif zona keamanan. Terletak di provinsi Babil, daerah itu sebentar diatur oleh kelompok Islam (IS) pada tahun 2014 sebelum diambil kembali oleh pasukan Irak dan faksi bersenjata dalam serangan militer besar-besaran. Kataeb Hezbollah, yang terlibat dalam pembersihan IS dari Jurf al- Sakhar dan bagian besar dari Irak barat, kemudian didirikan sendiri sebagai kehadiran bersenjata dominan di daerah tersebut, membatasi akses ke situs-situs kunci dan mencegah kembalinya sebagian besar warga sebelumnya. Keputusan untuk masuk Jurf al- Sakhar datang hari setelah kebocoran laporan departemen intelijen interiornya diduga bahwa minyak sedang tersedot dari pipa di daerah tersebut. Menurut laporan, yang diperoleh oleh US-didanai oleh penyiar Alhurra, minyak diduga tersedot dari jaringan pipa negara dan pindah melalui kilang kecil dan situs penyimpanan darurat sebelum diangkut oleh truk tanker sepanjang tiga rute menuju Baghdad dan jalan internasional. Pada hari laporan kementerian dalam negeri bocor, Perdana Menteri Ali-Zaidi memecat sembilan petugas keamanan dan administrasi, dan memberikan Kataeb Hezbollah tenggat waktu 20 November untuk menyerahkan kendali daerah tersebut. Namun, menurut dokumen, pada hari operasi dilakukan, Kataeb Hezbollah tidak",
+      "originalTitle": "Exclusive: Iraq's Jurf al-Sakhar takeover was 'illusory', documents appear to show",
+      "originalDescription": "Exclusive: Iraq's Jurf al-Sakhar takeover was 'illusory', documents appear to show Submitted by Reem Aouir on Mon, 11/30/2026 - 08:57 Kataeb Hezbollah's positions remain largely unchanged despite Iraqi forces - backed by the Popular Mobilisation Forces - entering the oil smuggling hotspot, documents suggest Iraqi police take part in a security deployment on the outskirts of Jurf al-Sakhar on 20 November 2026 (Alaa al-Marjani/Reuters) Off Iraq 's Kataeb Hezbollah continues to control key positions in the oil smuggling hotspot of Jurf al-Sakhar, despite the Iraqi government announcing it had taken over the area, official documents seen by Middle East Eye purport to show. The documents, obtained by MEE from a source familiar with the area's security arrangements, indicate that a security deployment which took place on 20 November failed to dislodge the Iran-aligned Kataeb Hezbollah armed group from the area, despite Iraqi forces and the Popular Mobilisation Forces (PMF), an umbrella group nominally answerable to Baghdad, moving in. Iraqi forces descended on Jurf al-Sakhar, which sits some 60km south of Baghdad, late last month, 12 years after the area became one of Iraq's most sensitive security zones. Located in Babil province, the area was briefly governed by the Islamic State (IS) group in 2014 before it was retaken by Iraqi forces and armed factions in a massive military offensive. Kataeb Hezbollah, which was involved in purging IS from Jurf al-Sakhar and large parts of western Iraq, subsequently established itself as the dominant armed presence in the area, restricting access to key sites and preventing the return of most of its former residents. The decision to enter Jurf al-Sakhar came days after a leaked interior ministry intelligence report alleged that oil was being siphoned from pipelines in the area. According to the report, which was obtained by the US-funded broadcaster Alhurra, oil was allegedly siphoned from state pipelines and moved through small refin",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/iraq-police-outskirt-jurf-al-sakhar-20-nov-2026-reuters.jpg.jpg?itok=z6fYKbcH",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-03T10:00:48+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/iraq-jurf-al-sakhar-takeover-kataeb-hezbollah-illusory-documents-appear-show"
+    },
     {
       "id": "9676406506646b56",
       "title": "Kemenag pacu hilirisasi riset PTKIN lewat pembibitan peneliti muda",
@@ -241,6 +466,31 @@
       "region": "",
       "publishedAt": "2026-12-03T09:22:47+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5896383/244-madrasah-terima-penghargaan-adiwiyata-dukung-program-asri"
+    },
+    {
+      "id": "058c22a4ba77609e",
+      "title": "Lima tahun - anak laki-laki tua tenggelam di Gaza sebagai badai musim dingin banjir memburuk",
+      "description": "Ribuan tenda telah banjir, memaksa keluarga untuk melarikan diri dari tempat penampungan mereka sebagai cuaca keras terus.",
+      "originalTitle": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+      "originalDescription": "Thousands of tents have been flooded, forcing families to flee their shelters as harsh weather continues.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26336530761134-1796270427.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-03T09:21:16+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen"
     },
     {
       "id": "797fc0283fc2017d",
@@ -12468,259 +12718,6 @@
       "region": "",
       "publishedAt": "2026-11-28T00:24:08+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-says-danger-has-passed-eastern-province-al-kharj"
-    },
-    {
-      "id": "df25878eca541cb3",
-      "title": "Khalid bin Salman Pimpin Diplomasi Pertahanan Koalisi Mekkah di Islamabad",
-      "description": "Menteri Pertahanan Arab Saudi, Pangeran Khalid bin Salman, bertemu Perdana Menteri Pakistan, Panglima Angkatan Darat Pakistan, dan Menteri Pertahanan Turki di Islamabad untuk memperkuat kerja sama Koalisi Pertahanan Mekkah.",
-      "originalTitle": "Khalid bin Salman Pimpin Diplomasi Pertahanan Koalisi Mekkah di Islamabad",
-      "originalDescription": "Menteri Pertahanan Arab Saudi, Pangeran Khalid bin Salman, bertemu Perdana Menteri Pakistan, Panglima Angkatan Darat Pakistan, dan Menteri Pertahanan Turki di Islamabad untuk memperkuat kerja sama Koalisi Pertahanan Mekkah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-11/whatsapp-2eb6f242-adeb-4cd7-8c8d-af10e607c58d-A1xlJqnm.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-27T23:56:23+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ix133sg2c"
-    },
-    {
-      "id": "23329a957e58eba4",
-      "title": "Drone yang menewaskan dua orang Italia di Kuwait adalah Iran-dibuat, kata menteri asing Italia",
-      "description": "Drone yang menewaskan dua orang Italia di Kuwait adalah Iran-dibuat, kata menteri asing Italia Drone yang digunakan dalam serangan terhadap Kuwait yang menewaskan dua orang Italia diproduksi di Iran, Menteri Luar Negeri Italia Antonio Tajan mengatakan pada hari Jumat. Dalam sebuah wawancara dengan pers Italia, Tajan berkata: \"Menurut penyelidikan yang dilakukan oleh orang Kuwait, pesawat tak berawak itu diproduksi di Iran\". Serangan pada hari Kamis juga melukai dua orang lainnya. Hal ini menarik kutukan dari banyak negara, dan beberapa, termasuk Suriah dan Arab Saudi, menyalahkan Iran untuk itu. Sementara itu, Iran menolak meluncurkan pesawat tak berawak itu, dengan Menteri Luar Negeri Iran Abbas Araghchi menyebut insiden itu \"mencurigakan\". \"Orang Iran mengatakan itu tidak diluncurkan dari wilayah Iran, tapi, seperti yang Anda tahu, proksi Iran, semua sekutu Iran, memiliki robot buatan Iran\", menurut Tajan pers. \"Akan ada penyelidikan, dan Iran telah mengatakan mereka siap untuk berpartisipasi dalam komisi penyelidikan bersama Italia dan Kuwait\", tambahnya. Menteri Luar Negeri Italia Antonio Tajan: menurut penyelidikan yang dilakukan oleh Kuwait, pesawat tak berawak itu diproduksi di Iran. Iran mengatakan itu tidak diluncurkan dari wilayah Iran, tapi, seperti yang Anda tahu, proksi Iran, semua sekutu Iran, memiliki drone buatan Iran. Akan ada penyelidikan, dan Iran mengatakan mereka siap untuk berpartisipasi dalam komisi penyelidikan bersama Italia dan Kuwait. Kita akan lihat. / Laporan Clash (@ clashreport) November 27, 2026",
-      "originalTitle": "Drone that killed two Italians in Kuwait was Iranian-made, says Italy's foreign minister",
-      "originalDescription": "Drone that killed two Italians in Kuwait was Iranian-made, says Italy's foreign minister The drone used in the attack on Kuwait that killed two Italians was manufactured in Iran , Italian Foreign Minister Antonio Tajani said on Friday. In an interview with the Italian press, Tajani said: \"According to the investigations carried out by the Kuwaitis, the drone was manufactured in Iran.\" The attack on Thursday also injured two other people. It drew condemnation from many countries, and some, including Syria and Saudi Arabia , blamed Iran for it. Meanwhile, Iran has denied launching the drone, with Iranian Foreign Minister Abbas Araghchi calling the incident \"suspicious\". \"The Iranians say it was not launched from Iranian territory, but, as you know, Iran's proxies, all of Iran's allies, have Iranian-made drones,\" Tajani told press. \"There will be investigations, and the Iranians have said they are ready to participate in a commission of inquiry alongside the Italians and Kuwaitis,\" he added. Italian Foreign Minister Antonio Tajani: According to the investigations carried out by the Kuwaitis, the drone was manufactured in Iran. The Iranians say it was not launched from Iranian territory, but, as you know, Iran’s proxies, all of Iran’s allies, have Iranian-made drones. There will be investigations, and the Iranians have said they are ready to participate in a commission of inquiry alongside the Italians and Kuwaitis. We will see. — Clash Report (@clashreport) November 27, 2026",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-11/Untitled_4.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-11-27T23:47:40+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-killed-two-italians-kuwait-was-iranian-made-says-italys-foreign"
-    },
-    {
-      "id": "a23086084130a2c7",
-      "title": "Dokter Tanpa Batas mengatakan dua staf tewas di 'hit langsung' Israel di klinik Gaza",
-      "description": "Doctors Without Borders mengatakan dua staf tewas di klinik langsung Israel Dua karyawan Dokter Tanpa Batas (MSF) tewas dalam serangan Israel pada salah satu klinik organisasi di Jalur Gaza pada hari Jumat. Pemogokan itu \"langsung hit\" di klinik, organisasi mengatakan. \"Kami hancur dan marah dengan pembunuhan dua rekan kami, kedua penjaga, dalam serangan Israel pada salah satu klinik Gaza kami malam ini\", kata MSF di pos X \"Tempat kami jelas ditandai dengan logo MSF, dan lokasi mereka telah dikomunikasikan dan dikenal oleh militer Israel\", tambah. Organisasi mengatakan pembunuhan ini membawa jumlah staf MSF dibunuh oleh Israel di Gaza sampai 17. Serangan terhadap klinik MSF, dekat dengan Rumah Sakit Al- Shifa, membawa korban jiwa dari serangan Israel di seberang lapangan pada hari Jumat sampai delapan. Pada awal Jumat malam, orang Palestina lainnya ditembak mati oleh pasukan Israel di daerah Al- Mawasi, barat daya Rafah di Jalur Gaza Selatan, kantor berita Wafa dilaporkan. Kami hancur dan marah dengan pembunuhan dua rekan kami, kedua penjaga, dalam serangan Israel pada salah satu klinik Gaza kami malam ini. Ini adalah hit langsung di MSF, membawa total rekan MSF tewas di Gaza sampai 17. Tempat kami jelas ditandai dengan logo MSF, dan lokasi mereka telah dikomunikasikan dan dikenal oleh militer Israel. Kami berdiri dalam solidaritas dengan keluarga dan orang-orang yang dicintai rekan-rekan kami. Kami meminta pertanggungjawaban. - MSF International (@ MSF) November 27, 2026",
-      "originalTitle": "Doctors Without Borders says two staff killed in Israeli 'direct hit' on Gaza clinic",
-      "originalDescription": "Doctors Without Borders says two staff killed in Israeli 'direct hit' on Gaza clinic Two employees of Doctors Without Borders (MSF) were killed in an Israeli strike on one of the organisation's clinics in the Gaza Strip on Friday. The strike was a \"direct hit\" on the clinic, the organisation said. \"We are devastated and outraged by the killing of two of our colleagues, both watchmen, in an Israeli strike on one of our Gaza clinics tonight,\" MSF said in a post on X. \"Our premises were clearly marked with MSF logos, and their location had been communicated to and was known by the Israeli military,\" it added. The organisation says these killings bring the number of MSF staff killed by Israel in Gaza to 17. The attack on the MSF clinic, close to al-Shifa Hospital, brought the death toll from Israeli attacks across the strip on Friday to eight. Earlier on Friday evening, another Palestinian was shot dead by Israeli forces in the al-Mawasi area, southwest of Rafah in the southern Gaza Strip, Wafa news agency reported. 🔴 BREAKING - We are devastated and outraged by the killing of two of our colleagues, both watchmen, in an Israeli strike on one of our Gaza clinics tonight. This is a direct hit on MSF, bringing the total number of MSF colleagues killed in Gaza to 17. Our premises were clearly marked with MSF logos, and their location had been communicated to and was known by the Israeli military. We stand in solidarity with the families and loved ones of our colleagues. We call for accountability. — MSF International (@MSF) November 27, 2026",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-11/Untitled_4.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-11-27T22:48:15+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/doctors-without-borders-says-two-staff-killed-israeli-direct-hit-gaza"
-    },
-    {
-      "id": "ee17d1498ed1584b",
-      "title": "Beberapa orang Palestina dipukuli dan ditahan dalam penggerebekan Israel di West Bank",
-      "description": "Beberapa orang Palestina dipukuli dan ditahan dalam serangan Israel di sekitar Raid Bank Barat yang diduduki dan serangan oleh tentara Israel dan pemukim di seluruh Tepi Barat pada hari Jumat kiri setidaknya tiga Palestina terluka dan beberapa ditahan. Tiga orang Palestina terluka dan lainnya, diidentifikasi sebagai Muhammad Daifallah Arara, ditahan pada Jumat malam setelah pasukan Israel menyerbu rumahnya di utara dari menduduki Yerusalem dan menyerang orang-orang di dalam. Ketiga orang itu menderita luka-luka pada bahu mereka, anggota badan dan anggota badan mereka setelah dipukuli oleh tentara Israel, sesuai dengan perintah pemerintah Yerusalem. Sebelumnya, sekelompok pemukim Israel menyerang rumah keluarga, mencoba untuk mendobrak pintu masuk dan badai halamannya, sebelum pasukan Israel campur tangan dan menyerbu rumah. Pasukan Israel menyerbu sebuah gua perumahan di desa Khirbet Khallat al- Daba 'a di Masafe Yatta, selatan Hebron, pada Jumat malam, menyerang pemiliknya, menahan anggota keluarganya dan merusak properti di dalam, Kantor Berita Wafa melaporkan. Gua itu milik aktivis Jaber Al- Dababseh, yang dipukuli oleh tentara Israel saat keluarganya ditahan. Pada Jumat malam, pasukan Israel menembakkan gas air mata ke warga Palestina di kota Beit Ummar, utara Hebron, selama serangan. Tentara Israel memaksa pemilik toko untuk menutup toko mereka. Di desa Jayyus, sebelah timur Qalqilya, pasukan Israel ditahan tujuh Palestina setelah merampok rumah mereka dan merampok properti mereka. Penduduk Israel juga melanjutkan serangan mereka di seluruh Tepi Barat yang diduduki sepanjang hari. Mereka menyerang kendaraan Palestina di Wadi daerah Shaer di pemerintahan Salfit, setidaknya merusak dua mobil, penduduk setempat memberitahu Wafa. Di kota Za' tara, timur Betlehem, pemukim mendirikan tenda, meningkatkan ketakutan antara penduduk Palestina bahwa mereka bisa membuka jalan untuk sebuah pos Israel baru di sana. Terpisah, sekelompok pemukim Israel dibuang limbah dekat rum",
-      "originalTitle": "Several Palestinians beaten and detained in Israeli raids across occupied West Bank",
-      "originalDescription": "Several Palestinians beaten and detained in Israeli raids across occupied West Bank Raids and attacks by Israeli forces and settlers across the occupied West Bank on Friday left at least three Palestinians injured and several detained. Three Palestinians were injured and another, identified as Muhammad Daifallah Arara, was detained on Friday night after Israeli occupation forces raided his home north of occupied Jerusalem and assaulted those inside. The three sustained injuries to their shoulders, limbs and abdomens after being beaten by Israeli soldiers, according to the Jerusalem Governorate. Earlier, a group of Israeli settlers attacked the family's home, attempting to break down its entrance and storm its courtyard, before Israeli forces intervened and raided the house. Israeli forces raided a residential cave in the village of Khirbet Khallat al-Daba'a in Masafer Yatta, south of Hebron, on Friday evening, assaulting its owner, detaining his family members and vandalising property inside, Wafa news agency reported. The cave belongs to activist Jaber al-Dababseh, who was beaten by Israeli soldiers while his family members were detained. On Friday evening, Israeli forces fired tear gas at Palestinian residents in the town of Beit Ummar, north of Hebron, during a raid. Israeli soldiers forced shop owners to close their stores. In the village of Jayyus, east of Qalqilya, Israeli forces detained seven Palestinians after raiding their homes and ransacking their property. Israeli settlers also continued their attacks across the occupied West Bank throughout the day. They attacked Palestinian vehicles in the Wadi al-Shaer area in the Salfit governorate, damaging at least two, locals told Wafa. In the town of Za'tara, east of Bethlehem, settlers set up tents, raising fears among Palestinian residents that they could pave the way for a new Israeli outpost there. Separately, a group of Israeli settlers dumped waste near a Palestinian home in the Turmus Ayya Plain, north of",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/west-bank-tear-gas-israel-palestine.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-11-27T22:10:15+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/several-palestinians-beaten-and-detained-israeli-raids-across-occupied"
-    },
-    {
-      "id": "afe5953b955f4178",
-      "title": "Pasar saham Oman pada jalur untuk mengalahkan semua negara Teluk di 2026",
-      "description": "Pasar saham Oman pada jalur untuk mengalahkan semua negara Teluk pada 2026 Disampaikan oleh Sean Mathews pada Fri, 11 / 27 / 2026 - 21: 00 Ekonomi Oman telah muncul sebagai pemenang relatif di tengah perang di Iran berkat geografi dan diplomasi, para ahli mengatakan Seorang pria melihat Rasool al Adham Masjid dari Corniche di Port Sultan Qabos di ibukota Oman, Muscat, pada 5 Februari 2026 (Loic Venance / AFP) dari pasar saham Oman akan menjadi pemain terbaik di daerah Teluk pada 2026, dengan pertumbuhan ekonomi yang menarik depan tetangga, dalam tanda-tanda bagaimana perang itu berasal dari Iran berasal dari perang tersebut. Indeks MSX30, yang melacak kinerja dari perdagangan saham Oman, telah melambung 22 persen tahun-tanggal. Pasar saham Dubai, Indeks Pasar Keuangan Dubai, pemain kedua terbaik di wilayah ini, meningkat 8.7% dari sekarang. Pasar Tadaul Arab Saudi menurun 3 persen tahun ke-date. Sebagai perbandingan, di AS, indeks SP500 naik 6,4 persen tahun -to-date setelah pelarangan tajam dalam AI dan teknologi. Pasar saham Saudi dan Dubai telah mencakar kembali kerugian curam awal tahun ini setelah AS dan Israel meluncurkan perang terhadap Iran. Namun kesuksesan Oman lebih menarik ketika orang menganggap kemarahan Presiden AS Donald Trump ditujukan pada hal itu selama negosiasi dengan Iran untuk mengelola lalu lintas di Selat Hormuz, yang terdiri dari perairan teritorial Iran dan Oman. Trump mengancam untuk \"meledakkan\" Oman, dimana bisnis real estate keluarganya telah melisensikan namanya untuk digunakan di sebuah resor golf. Dari luar hingga ketegangan pada trailblazer masih antara AS dan Iran. Amerika telah meluncurkan serangan ke Iran dan kapal-kapalnya, sementara Iran telah menyerang kapal-kapal di Selat Hormuz dan negara-negara Teluk. Kuwait menyalahkan Iran atas serangan pada hari Kamis yang menewaskan dua tentara Italia di sebuah situs militer. Iran menolak tanggung jawab, tapi dalam beberapa minggu terakhir ini telah meluncurkan serangan di Kuwait dan B",
-      "originalTitle": "Oman's stock market on track to beat all Gulf states in 2026",
-      "originalDescription": "Oman's stock market on track to beat all Gulf states in 2026 Submitted by Sean Mathews on Fri, 11/27/2026 - 21:00 Oman's economy has emerged as a relative winner amid the Iran war thanks to its geography and diplomacy, experts say A man views Rasool al-Adham Mosque from the corniche at Port Sultan Qaboos in Oman's capital, Muscat, on 5 February 2026 (Loic Venance/AFP) Off Oman’s stock market is on track to be the best performer in the Gulf region in 2026, with its economic growth pulling ahead of neighbours, in a sign of how it is reaping gains from distancing itself from the US-Israeli war on Iran. The MSX30 Index, which tracks the performance of Oman’s stock exchange, has soared 22 percent year-to-date. Dubai's stock market, the Dubai Financial Market General Index, the region’s second-best performer, is up 8.7 percent year-to-date. Saudi Arabia’s Tadawul market is down 3 percent year-to-date. For comparison, in the US, the SP500 index is up 6.4 percent year-to-date after a sharp selloff in AI and technology. Both the Saudi and Dubai stock markets have clawed back the steep losses of earlier this year after the US and Israel launched a war on Iran. But Oman's success is more interesting when one considers the anger US President Donald Trump directed at it during negotiations with Iran over the way to manage traffic in the Strait of Hormuz, which is comprised of Iran and Oman's territorial waters. Trump threatened to “blow up” Oman, where his family real estate business has licensed its name for use on a golf resort. Oman: From outlier to trailblazer Tensions are still simmering between the US and Iran. The US has launched strikes on Iran and its vessels, while Iran has attacked ships in the Strait of Hormuz and Gulf countries. Kuwait blamed Iran for a strike on Thursday that killed two Italian soldiers at a military site. Iran denied responsibility, but in recent weeks has launched strikes on Kuwait and Bahrain, both of which host US military bases. 'From outlier ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/000_96AZ3KE.jpg.jpg?itok=n80CmZqT",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-11-27T21:53:04+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/omans-stock-market-track-beat-all-gulf-states-double-digit-gains-2026"
-    },
-    {
-      "id": "af853c4fbe6a524d",
-      "title": "SDAIA Ajak Publik Beri Masukan atas Revisi Kebijakan Klasifikasi Data",
-      "description": "SDAIA mengundang masyarakat dan pihak terkait untuk memberikan masukan terhadap revisi kebijakan klasifikasi data guna mendukung pengembangan tata kelola data di Arab Saudi.",
-      "originalTitle": "SDAIA Ajak Publik Beri Masukan atas Revisi Kebijakan Klasifikasi Data",
-      "originalDescription": "SDAIA mengundang masyarakat dan pihak terkait untuk memberikan masukan terhadap revisi kebijakan klasifikasi data guna mendukung pengembangan tata kelola data di Arab Saudi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-11/template-person-1-1795814170889-20ubeBCb.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-27T21:15:00+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/2sfgnf2wq"
-    },
-    {
-      "id": "c5550a0607ddd6b8",
-      "title": "Universitas Islam Madinah Raih 5 Medali di Pameran dan Kompetisi 'SAFE' 2026",
-      "description": "Universitas Islam Madinah meraih lima medali—tiga emas dan dua perak—di Pameran dan Kompetisi Keamanan dan Inovasi Dunia 'SAFE' 2026 setelah seluruh proyeknya menang.",
-      "originalTitle": "Universitas Islam Madinah Raih 5 Medali di Pameran dan Kompetisi 'SAFE' 2026",
-      "originalDescription": "Universitas Islam Madinah meraih lima medali—tiga emas dan dua perak—di Pameran dan Kompetisi Keamanan dan Inovasi Dunia 'SAFE' 2026 setelah seluruh proyeknya menang.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-11/Capture-crop-atG1wRZg.jpg",
-      "category": "Pendidikan Islam",
-      "tags": [
-        "Pendidikan Islam",
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-27T20:37:06+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/e9z62c1vc"
-    },
-    {
-      "id": "43f0cda5685e84f5",
-      "title": "UBN Curiga Barbuk Kaus Tulisan Arab Sengaja untuk Memabrikasi Musuh dari Islam",
-      "description": "JAKARTA – Ustaz Bachtiar Nasir (UBN) menyoroti temuan barang bukti berupa rancangan kaus bertulisan Arab dan bergambar senjata dalam pengungkapan kasus dugaan makar yang berkembang dari perkara penyadapan ilegal...",
-      "originalTitle": "UBN Curiga Barbuk Kaus Tulisan Arab Sengaja untuk Memabrikasi Musuh dari Islam",
-      "originalDescription": "JAKARTA – Ustaz Bachtiar Nasir (UBN) menyoroti temuan barang bukti berupa rancangan kaus bertulisan Arab dan bergambar senjata dalam pengungkapan kasus dugaan makar yang berkembang dari perkara penyadapan ilegal...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/080754600-1795514653-830-556.jpg",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-27T20:26:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tp60cw451/ubn-curiga-barbuk-kaus-tulisan-arab-sengaja-untuk-memabrikasi-musuh-dari-islam"
-    },
-    {
-      "id": "98eb787605702c2a",
-      "title": "Serangan Israel di seluruh Gaza membunuh empat orang Palestina",
-      "description": "Serangan Israel di seluruh Gaza membunuh empat orang Palestina, serangan Israel, menewaskan empat orang Palestina di Jalur Gaza pada hari Jumat, agen berita Palestina, Wafa melaporkan. Beberapa lainnya, termasuk seorang anak, terluka dalam serangkaian serangan di seberang jalan. Di kota selatan Rafah, awak pertahanan sipil Gaza pulih tiga mayat. Mereka juga menyelamatkan dua orang yang terluka setelah serangan Israel dekat Masjid Muawiya di jalan Bahr, di barat kota. Wafa melaporkan pada hari Jumat bahwa pesawat tak berawak Israel menabrak kendaraan di daerah Bir di Naaja, sebelah barat kamp pengungsi Jabalia, membunuh orang Palestina dan melukai beberapa orang lainnya, beberapa serius. Sumber medis dan saksi mata mengatakan pasukan Israel ditempatkan di dekat begitu disebut \"Yellow Line\" berulang kali menembak pada tenda melindungi pengungsi Palestina di daerah tersebut. Yang disebut \"Garis Kuning\" adalah batas militer yang diberlakukan oleh pasukan Israel di Jalur Gaza setelah persetujuan gencatan senjata Oktober 2025. Sejak gencatan senjata terjadi pada Oktober 2025, lebih dari 1.600 warga Palestina dilaporkan tewas dan 5,833 terluka. Mourners membawa tubuh terselubung Palestina tewas dalam serangan udara Israel malam sebelumnya, di rumah sakit Al- Shifa di Gaza City, 26 November 2026 (Omar Al- Qattaa / AFP)",
-      "originalTitle": "Israeli attacks across Gaza kill four Palestinians",
-      "originalDescription": "Israeli attacks across Gaza kill four Palestinians Israeli attacks killed four Palestinians across the Gaza Strip on Friday, the Palestinian news agency Wafa reported. Several others, including a child, were wounded in a series of attacks across the strip. In the southern city of Rafah, Gaza's civil defence crews recovered three bodies. They also rescued two wounded people after an Israeli strike near the Muawiya Mosque on al-Bahr Street, in the west of the city. Wafa reported earlier on Friday that an Israeli drone struck a vehicle in the Bir al-Naaja area, west of the Jabalia refugee camp, killing a Palestinian man and wounding several others, some seriously. Medical sources and eyewitnesses said Israeli forces stationed near the so-called \"Yellow Line\" repeatedly opened fire on tents sheltering displaced Palestinians in the area. The so-called \"Yellow Line\" is a military boundary imposed by Israeli forces inside the Gaza Strip following the October 2025 ceasefire agreement. Since the ceasefire came into effect in October 2025, more than 1,600 Palestinians have reportedly been killed and 5,833 injured. Mourners carry the shrouded bodies of Palestinians killed in an Israeli air strike the night before, at Al-Shifa hospital in Gaza City, 26 November 2026 (Omar Al-Qattaa/AFP)",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/gaza-mourning-israel-palestine.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-11-27T20:22:20+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-across-gaza-kill-four-palestinians"
-    },
-    {
-      "id": "ad76ffedc496e4f9",
-      "title": "Putra terakhir kepala Hamas yang masih hidup melarikan diri dari serangan Israel di Gaza",
-      "description": "Hamas pemimpin Khadil al- Hayya terakhir hidup putra Izzeldeen selamat upaya pembunuhan Israel pada hari Jumat.",
-      "originalTitle": "Hamas chief’s last surviving son escapes Israeli strike in Gaza",
-      "originalDescription": "Hamas leader Khalil al-Hayya's last surviving son Izzeldeen survived an Israeli assassination attempt on Friday.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795810674.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-11-27T20:18:45+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126"
     }
   ]
 }
