@@ -1,18 +1,18 @@
 {
-  "status": "success",
-  "lastUpdated": "2026-12-04T23:58:01.739831+00:00",
+  "status": "partial",
+  "lastUpdated": "2026-12-05T07:44:07.350766+00:00",
   "total": 500,
-  "newArticles": 120,
+  "newArticles": 114,
   "sourcesChecked": 12,
-  "sourcesSucceeded": 12,
-  "sourcesFailed": 0,
+  "sourcesSucceeded": 11,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
+      "accepted": 3,
+      "filtered": 22,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 37,
-      "accepted": 1,
-      "filtered": 36,
-      "filteredFootball": 2,
-      "translated": 37,
+      "raw": 32,
+      "accepted": 0,
+      "filtered": 32,
+      "filteredFootball": 1,
+      "translated": 32,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 0,
       "filtered": 50,
-      "filteredFootball": 12,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -85,7 +85,7 @@
       "raw": 20,
       "accepted": 11,
       "filtered": 9,
-      "filteredFootball": 1,
+      "filteredFootball": 2,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,22 +93,22 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 1,
-      "filtered": 99,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
       "status": "success",
       "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 44,
-      "accepted": 13,
-      "filtered": 31,
+      "raw": 45,
+      "accepted": 11,
+      "filtered": 34,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 31,
-      "filtered": 19,
-      "filteredFootball": 6,
+      "accepted": 29,
+      "filtered": 21,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -156,16 +156,292 @@
     "engine": "Argos Translate",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 169,
+    "translatedArticles": 176,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 7179
+    "cacheEntries": 7268
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "986a90ab9905e85c",
+      "title": "Masalah Pertahanan Sipil Saudi semua - jelas di Farasan setelah bahaya waspada",
+      "description": "Masalah Pertahanan Sipil Saudi semua - jelas di Farasan setelah peringatan bahaya Direktorat Umum Pertahanan Sipil Saudi telah mengeluarkan semua - jelas bagi pemerintah Farasan, menit setelah peringatan memperingatkan warga dari \"potensi bahaya\". Sebelumnya, Saudi- dipimpin koalisi mengatakan pertahanan udara nya dicegat dan menghancurkan sebuah drone Houthi dan dua rudal balistik ditembakkan menuju ibukota, Riyadh.",
+      "originalTitle": "Saudi Civil Defence issues all-clear in Farasan after danger alert",
+      "originalDescription": "Saudi Civil Defence issues all-clear in Farasan after danger alert The General Directorate of Saudi Civil Defence has issued an all-clear for Farasan governorate, minutes after an alert warned residents of a “potential danger”. Earlier, the Saudi-led coalition said its air defences intercepted and destroyed a Houthi drone and two ballistic missiles fired towards the capital, Riyadh.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-05T07:30:11+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-issues-all-clear-farasan-after-danger-alert"
+    },
+    {
+      "id": "a08c58f2d5ee78b6",
+      "title": "Zakat dan Bea Cukai Saudi Perketat Pengawasan di Perbatasan",
+      "description": "Juru bicara Otoritas Zakat, Pajak, dan Bea Cukai menegaskan komitmen memperkuat pengawasan dan melindungi masyarakat dari barang terlarang.",
+      "originalTitle": "Zakat dan Bea Cukai Saudi Perketat Pengawasan di Perbatasan",
+      "originalDescription": "Juru bicara Otoritas Zakat, Pajak, dan Bea Cukai menegaskan komitmen memperkuat pengawasan dan melindungi masyarakat dari barang terlarang.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1796449368865-iuw1EtOy.jpg",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah",
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-05T06:55:15+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1r632qjlh"
+    },
+    {
+      "id": "1ace381748c7548b",
+      "title": "Loot properti Palestina yang ditakuti Israel membersihkan puing-puing Gaza, laporan mengatakan",
+      "description": "Loot properti Palestina yang ditakuti oleh Israel membersihkan puing-puing Gaza, laporan mengatakan sebuah kelompok hak asasi manusia berbasis-manusia telah menyerukan penyelidikan internasional yang mendesak untuk dugaan Israel menjarah properti Palestina selama puing-puing pembersihan di Gaza, mengutip peningkatan ekspor logam rongsokan Israel ke Eropa. Dalam laporan yang dirilis pada hari Jumat, Pemantau Hak Asasi Manusia Euro- Med mengatakan bahwa data awal menunjukkan bahwa setidaknya 10 juta ton puing-puing telah dihapus, hancur atau direlokasi di daerah yang dikendalikan Israel Gaza. Tim lapangan nya melaporkan bahwa truk Israel dan mesin berat menghapus puing-puing dari bangunan yang hancur juga menyortirnya, memisahkan baja dan besi dari beton sebelum mengangkut logam secara terpisah. Kelompok ini mengatakan operasi itu bertepatan dengan dua kali lipat impor logam tua Israel dari 113.000 ton pada tahun 2024-212.000 ton pada 2025. Italia, Yunani dan Portugal menghitung sekitar 94 persen dari impor. Namun, Euro- Med mengatakan link langsung antara clearance reruntuhan di Gaza dan peningkatan ekspor memo belum didirikan. Eropa-Med memperingatkan bahwa menghancurkan, memilah dan mengangkut puing-puing juga bisa menghancurkan sisa-sisa Palestina tewas dan terkubur di bawah bangunan yang hancur, serta bukti fisik dari kejahatan perang. Dikatakan manusia bisa menjadi campuran dengan puing-puing dan terpisah dari barang-barang pribadi yang mungkin membantu mengidentifikasi hilang orang dan korban. Kelompok ini menyerukan penyelidikan independen internasional untuk melacak asal-usul dan tujuan pengiriman memo, mengidentifikasi perusahaan, perantara dan penerima manfaat yang terlibat, dan menentukan apakah properti Palestina telah dijarah dan diperdagangkan. Hal ini juga mendorong negara-negara importif Eropa, terutama Italia, Yunani dan Portugal, untuk menangguhkan impor logam tua dari Israel. Pada 6 November, Otoritas Kualitas Lingkungan Palestina mengatakan antara",
+      "originalTitle": "Loot of Palestinian property feared as Israel clears Gaza rubble, report says",
+      "originalDescription": "Loot of Palestinian property feared as Israel clears Gaza rubble, report says A Geneva-based human rights group has called for an urgent international investigation into suspected Israeli looting of Palestinian property during rubble clearance in Gaza, citing an increase in Israeli scrap metal exports to Europe. In a report released on Friday, Euro-Med Human Rights Monitor said preliminary data indicated that at least 10 million tonnes of rubble had been removed, crushed or relocated in Israeli-controlled areas of Gaza. Its field team reported that Israeli trucks and heavy machinery removing debris from destroyed buildings were also sorting it, separating steel and scrap metal from concrete before transporting the metals separately. The group said the operations coincided with a near-doubling of European Union imports of Israeli scrap metal, from 113,000 tonnes in 2024 to 212,000 tonnes in 2025. Italy, Greece and Portugal accounted for about 94 percent of the imports. However, Euro-Med said a direct link between rubble clearance in Gaza and the increase in scrap exports had not yet been established. Euro-Med warned that crushing, sorting and transporting rubble could also destroy the remains of Palestinians killed and buried underneath destroyed buildings, as well as physical evidence of possible war crimes. It said human remains could become mixed with debris and separated from personal belongings that might help identify missing people and victims. The group called for an independent international investigation to trace the origins and destinations of scrap shipments, identify the companies, intermediaries and beneficiaries involved, and establish whether Palestinian property had been looted and traded. It also urged European importing countries, particularly Italy, Greece and Portugal, to suspend scrap metal imports from Israel. On 6 November, the Palestinian Environment Quality Authority said between 61 million and 68 million tonnes of rubble had accumulated acr",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-10/gaza-people-walk-through-destruction-mohammed-al-hajjar-mee.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-05T06:49:05+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/loot-palestinian-property-feared-israel-clears-gaza-rubble-report-says"
+    },
+    {
+      "id": "3395acf3573f8897",
+      "title": "Drone Houthi ditembakkan ke arah Riyadh dicegat atas Riyadh, koalisi mengatakan",
+      "description": "Pesawat tak berawak Houthi ditembakkan menuju Riyadh dicegat atas Riyadh, koalisi mengatakan pasukan koalisi Saudi- dipimpin mengatakan pertahanan udara telah dicegat dan menghancurkan pesawat tak berawak dipecat oleh Houthis menuju ibukota Arab Saudi, Riyadh. Sejak hari Jumat, koalisi juga dilaporkan mencegat dan menghancurkan dua rudal balistik Houthi menargetkan ibukota.",
+      "originalTitle": "Houthi drone fired towards Riyadh intercepted over Riyadh, coalition says",
+      "originalDescription": "Houthi drone fired towards Riyadh intercepted over Riyadh, coalition says The Saudi-led coalition force says its air defences have intercepted and destroyed a drone fired by Houthis towards Saudi Arabia’s capital, Riyadh. Since Friday, the coalition also reported intercepting and destroying two Houthi ballistic missiles targeting the capital.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-05T05:34:17+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-drone-fired-towards-riyadh-intercepted-over-riyadh-coalition-says"
+    },
+    {
+      "id": "4558a067786e0e2a",
+      "title": "Saudi- dipimpin koalisi mengatakan rudal Houthi ditembakkan ke arah Riyadh dicegat",
+      "description": "Koalisi Saudi- dipimpin mengatakan rudal Houthi ditembakkan ke arah Riyadh dicegat pertahanan udara Arab Saudi dan menghancurkan sebuah drone diluncurkan oleh milisi Houthi menuju daerah Riyadh, juru bicara untuk Saudi- dipimpin pasukan koalisi, Mayor Jenderal Turki al- Maliki kata. Pada akhir Jumat, koalisi mengatakan itu dicegat dan menghancurkan rudal balistik diluncurkan oleh Houthis menuju daerah Riyadh.",
+      "originalTitle": "Saudi-led coalition says Houthi missile fired towards Riyadh intercepted",
+      "originalDescription": "Saudi-led coalition says Houthi missile fired towards Riyadh intercepted Saudi Arabia's air defences intercepted and destroyed a drone launched by the Houthi militia towards the Riyadh area, spokesman for the Saudi-led coalition forces, Major General Turki al-Maliki said. On late Friday, the coalition said it intercepted and destroyed a ballistic missile launched by Houthis towards the Riyadh region.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-05T03:20:20+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthi-missile-fired-towards-riyadh-0"
+    },
+    {
+      "id": "60b261431a8b7064",
+      "title": "Koalisi Arab Saudi Tembak Jatuh Drone Houthi yang Mengarah ke Riyadh",
+      "description": "Koalisi pendukung pemerintah Yaman menyatakan sistem pertahanan udara berhasil menembak jatuh drone Houthi yang mengarah ke wilayah Riyadh pada Sabtu.",
+      "originalTitle": "Koalisi Arab Saudi Tembak Jatuh Drone Houthi yang Mengarah ke Riyadh",
+      "originalDescription": "Koalisi pendukung pemerintah Yaman menyatakan sistem pertahanan udara berhasil menembak jatuh drone Houthi yang mengarah ke wilayah Riyadh pada Sabtu.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796439665028-sOMJNe_b.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-05T03:01:09+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/gixidan8y"
+    },
+    {
+      "id": "e41c132cc26bc36f",
+      "title": "Abdul Mu’ti: Keluarga Harus Jadi Ruang Nyaman bagi Anak di Era Digital",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketahanan keluarga di tengah pesatnya perkembangan teknologi digital menjadi salah satu tantangan dakwah saat ini. Sekretaris Umum Pimpinan Pusat (PP) Muhammadiyah sekaligus Menteri Pendidikan Dasar dan Menengah (Mendikdasmen), Abdul Mu’ti, menilai pendidikan keluarga tidak cukup hanya berorientasi pada pewarisan pengetahuan. Lebih dari itu, pendidikan keluarga harus mampu membangun kedekatan emosional, menanamkan nilai-nilai […] The post Abdul Mu’ti: Keluarga Harus Jadi Ruang Nyaman bagi Anak di Era Digital appeared first on Muhammadiyah .",
+      "originalTitle": "Abdul Mu’ti: Keluarga Harus Jadi Ruang Nyaman bagi Anak di Era Digital",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketahanan keluarga di tengah pesatnya perkembangan teknologi digital menjadi salah satu tantangan dakwah saat ini. Sekretaris Umum Pimpinan Pusat (PP) Muhammadiyah sekaligus Menteri Pendidikan Dasar dan Menengah (Mendikdasmen), Abdul Mu’ti, menilai pendidikan keluarga tidak cukup hanya berorientasi pada pewarisan pengetahuan. Lebih dari itu, pendidikan keluarga harus mampu membangun kedekatan emosional, menanamkan nilai-nilai […] The post Abdul Mu’ti: Keluarga Harus Jadi Ruang Nyaman bagi Anak di Era Digital appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/abdul-muti-keluarga-harus-jadi-ruang-nyaman-bagi-anak-di-era-digital.jpg",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T02:05:41+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/abdul-muti-keluarga-harus-jadi-ruang-nyaman-bagi-anak-di-era-digital"
+    },
+    {
+      "id": "eab3f5b27c5ad023",
+      "title": "Lalu lintas kapal Mandab mencapai level tertinggi sejak Desember 2023",
+      "description": "Lalu lintas kapal Bab-Mandab mencapai level tertinggi sejak Desember 2023 lalu lintas kapal melalui selat Bab. Mandab menghantam rekor 1,380 kapal pada bulan November, tanda tertinggi sejak Desember 2023, perusahaan intelijen maritim Lloyd 's List kata. Dalam posting media sosial, dikatakan bahwa volume transit Red Sea memukul postingan krisis yang baru di bulan November, tiga bulan berturut-turut pertumbuhan, sebagai kembali baris kontainer melaju keuntungan melalui Bab el Mandeb dan Suez Canal meskipun \"Houthis memperluas ancaman mereka untuk kapal memanggil pada pelabuhan Laut Merah Arab Saudi\". Kapal pengiriman sebagian besar kapal kontainer, kapal induk dan tanker minyak mentah, kata perusahaan.",
+      "originalTitle": "Bab al-Mandab ship traffic hits highest level since December 2023",
+      "originalDescription": "Bab al-Mandab ship traffic hits highest level since December 2023 Ship traffic through the Bab al-Mandab strait hit a record 1,380 vessels in November, its highest mark since December 2023, maritime intelligence firm Lloyd’s List said. In a social media post, it said that Red Sea transit volumes hit fresh post-crisis highs in November, the third consecutive month of growth, as returning container lines drove gains through Bab el Mandeb and the Suez Canal despite the \"Houthis widening their threat to vessels calling at Saudi Arabia’s Red Sea ports\". The transiting vessels were mostly container ships, bulk carriers and crude oil tankers, the firm said.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-05T01:32:58+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/bab-al-mandab-ship-traffic-hits-highest-level-december-2023"
+    },
+    {
+      "id": "b636a4ef122c9f8f",
+      "title": "Kelompok hak cipta mendesak menyelidiki dugaan Israel menjarah properti di Gaza",
+      "description": "Euro- Med Human Rights Monitor menimbulkan kecurigaan Israel mengekspor logam dari reruntuhan Gaza ke Eropa.",
+      "originalTitle": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+      "originalDescription": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-07T073040Z_797516516_RC25YNAQ6XSR_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796429437.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-05T01:21:19+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza"
+    },
+    {
+      "id": "a3f52a72081ecbac",
+      "title": "Perancis mengeluarkan pro- Swedia akademik Andreas Malm",
+      "description": "Perancis mengeluarkan pro- Swedia akademik Andreas Malm France pada hari Jumat dideportasi ke Swedia sebuah pro- Swedia akademik, yang juga dilarang bulan lalu dari memasuki Inggris, setelah komentar dilihat sebagai memuji 7 Oktober Hamas serangan terhadap Israel, sumber yang dekat dengan kasus ini mengatakan. Andreas Malm, seorang dosen senior di bidang ekologi manusia di Lund University di selatan Swedia, mengambil bagian dalam diskusi dengan sesama aktivis di Paris pada hari Kamis ketika polisi menangkapnya, Le Parisien Koran melaporkan. Sebuah sumber yang dekat dengan kasus ini, meminta untuk tidak diberi nama, mengatakan kepada AFP bahwa setelah malam dalam penahanan Malm diperintahkan dideportasi dan dimasukkan dalam penerbangan ke Stockholm pada hari Jumat. Dia telah diharapkan untuk membahas karyanya di University Paris Panthéon-Sorbonne. Menteri Dalam Negeri Perancis Laurent Nunez kemudian mengkonfirmasi 49- tahun akademik tua telah dideportasi, mengatakan ia dilarang dari negara itu dan menimbulkan \"ancaman untuk ketertiban publik, atau paling tidak untuk kepentingan Perancis\". Pengacara Malm mengutuk pengobatan \"belum pernah terjadi sebelumnya\" kliennya, mengatakan tuduhan terhadap dirinya adalah \"tidak berdasar\" dan \"tanggapan terhadap tuntutan sensor dari jajaran kanan dan jauh ke kanan\". Malm pada bulan Oktober mengatakan kepada BBC ia telah diberitahu oleh otoritas Inggris kehadirannya ada \"tidak kondusif untuk publik baik\" setelah karena muncul pada panel. BBC mengatakan bahwa, dalam komentar untuk salah satu outlet radio, Malm telah mengakui menggambarkan 7 Oktober serangan sebagai \"tindakan fundamental pembebasan\". Dia juga mengutuk \"menyedihkan\" pembunuhan warga sipil dalam serangan itu. Kandidat presiden Perancis yang keras, Jean- Luc Mélenchon, mengutuk penangkapan Malm. \"Andreas Malm ditangkap oleh polisi tepat setelah pertemuan, di jalan. Prancis menjadi negara semacam itu,\" katanya. Namun petugas hukum Caroline Yadan menyambut aksi polisi. \"K",
+      "originalTitle": "France expels pro-Palestinian Swedish academic Andreas Malm",
+      "originalDescription": "France expels pro-Palestinian Swedish academic Andreas Malm France on Friday deported to Sweden a pro-Palestinian Swedish academic, who was also barred last month from entering Britain, after comments seen as praising the 7 October Hamas attacks against Israel, a source close to the case said. Andreas Malm, a senior lecturer in human ecology at Lund University in southern Sweden, was taking part in a discussion with fellow activists in Paris on Thursday when police arrested him, Le Parisien newspaper reported. A source close to the case, asking not to be named, told AFP that after a night in detention Malm was ordered deported and put on a flight to Stockholm on Friday. He had been expected to discuss his work at the Université Paris Panthéon-Sorbonne. French Interior Minister Laurent Nunez later confirmed the 49-year-old academic had been deported, saying he was banned from the country and posed a \"threat to public order, or at the very least to the interests of France\". Malm's lawyer condemned his client's \"unprecedented\" treatment, saying the accusations against him were \"baseless\" and \"a response to the censorship demands from the ranks of the right and far right.\" Malm in October told the BBC he had been notified by UK authorities his presence there was \"not conducive to the public good\" after being due to appear on a panel. The BBC said that, in comments to one of its radio outlets, Malm had acknowledged describing the October 7 attacks as \"fundamentally an act of liberation\". He also condemned the \"deplorable\" killing of civilians in the attack. French hard-left presidential candidate Jean-Luc Mélenchon condemned Malm's arrest. \"Andreas Malm was arrested by the police right after a meeting, in the street. France is becoming that kind of country,\" he said. However centrist lawmaker Caroline Yadan welcomed the police action. \"Academic freedom is a fundamental principle. It cannot, however, serve as a cover for the glorification of terrorism,\" she wrote on X. Ma",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/AFP__20261204__D9HP4KE__v1__MidRes__FilesCanadaSwedenFrancePoliticsEnvironmentPolice.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-05T00:05:56+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/france-expels-pro-palestinian-swedish-academic"
+    },
+    {
+      "id": "decbe88cb8dc3bdf",
+      "title": "Palestina meninggal karena kelalaian medis di penjara Israel, kelompok hak-hak tersebut mengatakan",
+      "description": "Bassem Omeir adalah salah satu dari 93 Palestina dikenal telah meninggal dalam tahanan Israel sejak awal perang Israel di Gaza.",
+      "originalTitle": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+      "originalDescription": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b134060eb-1796423777.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-04T23:47:16+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say"
+    },
     {
       "id": "dced304064ee36b7",
       "title": "Dahnil Jelaskan Alasan Pelatihan Petugas Haji Dilakukan Semi Militer",
@@ -12451,281 +12727,6 @@
       "region": "",
       "publishedAt": "2026-11-29T11:42:36+00:00",
       "originalUrl": "https://indonesian.ajel.sa/dunia/65oq93553"
-    },
-    {
-      "id": "4d7ccee63783a9c9",
-      "title": "Pertahanan Sipil Imbau Warga Waspada Cuaca Ekstrem di Sejumlah Wilayah",
-      "description": "Direktorat Jenderal Pertahanan Sipil mengimbau masyarakat untuk waspada dan mengikuti arahan terkait cuaca ekstrem di Tabuk, Madinah, Al-Jouf, dan Perbatasan Utara.",
-      "originalTitle": "Pertahanan Sipil Imbau Warga Waspada Cuaca Ekstrem di Sejumlah Wilayah",
-      "originalDescription": "Direktorat Jenderal Pertahanan Sipil mengimbau masyarakat untuk waspada dan mengikuti arahan terkait cuaca ekstrem di Tabuk, Madinah, Al-Jouf, dan Perbatasan Utara.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-10/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-pzRu49pD.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-29T11:40:43+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/hxhpt8gwd"
-    },
-    {
-      "id": "8d339c5280fa0087",
-      "title": "Amran Bicara Hubungan dengan Haji Isam: Saya Baru Bertemu Setelah Beliau Kaya",
-      "description": "Mentan Andi Amran Sulaiman menegaskan hubungan keluarganya dengan pengusaha Haji Isam tidak menimbulkan konflik kepentingan dalam kebijakan pertanian.",
-      "originalTitle": "Amran Bicara Hubungan dengan Haji Isam: Saya Baru Bertemu Setelah Beliau Kaya",
-      "originalDescription": "Mentan Andi Amran Sulaiman menegaskan hubungan keluarganya dengan pengusaha Haji Isam tidak menimbulkan konflik kepentingan dalam kebijakan pertanian.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/24/mentan-andi-amran-sulaiman-1795491332407_169.jpeg?w=360&q=90",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-29T11:32:03+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8775502/amran-bicara-hubungan-dengan-haji-isam-saya-baru-bertemu-setelah-beliau-kaya"
-    },
-    {
-      "id": "041708681f76ce72",
-      "title": "Jumlah Agen Dagang di Arab Saudi Tembus 9.000, Tumbuh 4 Persen",
-      "description": "Kementerian Perdagangan Arab Saudi mencatat jumlah agen dagang mencapai 9.344 hingga akhir kuartal ketiga 2026, naik 4 persen dibanding tahun sebelumnya.",
-      "originalTitle": "Jumlah Agen Dagang di Arab Saudi Tembus 9.000, Tumbuh 4 Persen",
-      "originalDescription": "Kementerian Perdagangan Arab Saudi mencatat jumlah agen dagang mencapai 9.344 hingga akhir kuartal ketiga 2026, naik 4 persen dibanding tahun sebelumnya.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-11/Capture-crop-KofiryAN.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-29T11:25:17+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/etc4qtov1"
-    },
-    {
-      "id": "a9b2b73642083ffa",
-      "title": "Perang Yaman bisa berakhir 'besok' jika Houthis datang ke meja, Saudi-dipimpin resmi koalisi mengatakan",
-      "description": "Perang Yaman bisa berakhir 'besok' jika Houthis datang ke meja, Saudi-dipimpin resmi koalisi mengatakan Perang di Yaman bisa berakhir \"besok\" jika Iran- Align Houthis setuju dengan rencana perdamaian yang didukung oleh UN- didukung, tetapi koalisi Saudi- yang dipimpin akan mempertahankan tekanan militer selama yang diperlukan untuk membawa mereka ke meja perundingan, juru bicara koalisi Mayor Jenderal Turki al- Maliki kata. Dalam sebuah wawancara dengan Reuters, Maliki mengatakan Riyadh telah menggambar \"garis merah\" di sekitar pemerintah Yaman sementara ibukota Aden, memperingatkan bahwa koalisi akan melakukan \"apa pun yang diperlukan\" untuk melindungi kota pelabuhan sebagai pejuang Houthi mendorong dalam jarak yang mencolok. Pelaporan oleh Reuters",
-      "originalTitle": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-      "originalDescription": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says The war in Yemen could end \"tomorrow\" if the Iran-aligned Houthis agree to a UN-backed peace plan, but the Saudi-led coalition will sustain military pressure for as long as needed to bring them to the negotiating table, coalition spokesperson Major General Turki al-Maliki said. In an interview with Reuters, Maliki said Riyadh had drawn a \"red line\" around the Yemeni government's interim capital Aden, warning that the coalition would do \"whatever it takes\" to protect the port city as Houthi fighters push within striking distance. Reporting by Reuters",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/images-story/Saudi-military-weapons-2026.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-11-29T10:47:11+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition"
-    },
-    {
-      "id": "41eb4a04fde76bad",
-      "title": "Upaya Penyelundupan 34 Kg Ganja Digagalkan, 5 Warga Ethiopia Ditangkap di Asir",
-      "description": "Patroli perbatasan Arab Saudi di Asir menangkap lima warga Ethiopia karena menyelundupkan 120 kg daun khat dan menggagalkan upaya penyelundupan 34 kg ganja.",
-      "originalTitle": "Upaya Penyelundupan 34 Kg Ganja Digagalkan, 5 Warga Ethiopia Ditangkap di Asir",
-      "originalDescription": "Patroli perbatasan Arab Saudi di Asir menangkap lima warga Ethiopia karena menyelundupkan 120 kg daun khat dan menggagalkan upaya penyelundupan 34 kg ganja.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-11/Capture-crop-U3XBkfU5.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-29T10:45:07+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/m8xo6l63v"
-    },
-    {
-      "id": "5758ef287addefc4",
-      "title": "Juru Bicara Koalisi: Arab Saudi Tidak Kekurangan Rudal Pertahanan, Siap Lindungi Diri",
-      "description": "Juru bicara Koalisi Dukungan Legitimasi, Turki Al-Maliki, menegaskan Arab Saudi mampu melindungi diri dan tidak kekurangan rudal pertahanan.",
-      "originalTitle": "Juru Bicara Koalisi: Arab Saudi Tidak Kekurangan Rudal Pertahanan, Siap Lindungi Diri",
-      "originalDescription": "Juru bicara Koalisi Dukungan Legitimasi, Turki Al-Maliki, menegaskan Arab Saudi mampu melindungi diri dan tidak kekurangan rudal pertahanan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-10/%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1-%D8%A7%D9%84%D8%B1%D9%83%D9%86-%D8%AA%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%83%D9%8A3-nLwNdAOS.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-29T10:44:41+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/qkq8rzcx7"
-    },
-    {
-      "id": "eb302fcdb67bbb7d",
-      "title": "Arab Saudi Pimpin Inovasi Pengobatan Penyakit Darah Lewat Transplantasi Sel Punca",
-      "description": "Dr. Mohammed Al-Mohammedi menyatakan Arab Saudi menjadi pelopor dalam pengobatan penyakit darah melalui transplantasi sel punca dan terapi gen.",
-      "originalTitle": "Arab Saudi Pimpin Inovasi Pengobatan Penyakit Darah Lewat Transplantasi Sel Punca",
-      "originalDescription": "Dr. Mohammed Al-Mohammedi menyatakan Arab Saudi menjadi pelopor dalam pengobatan penyakit darah melalui transplantasi sel punca dan terapi gen.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-11/%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A-oIv9yckJ.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-29T10:39:51+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/kzbsavxk0"
-    },
-    {
-      "id": "e2bdf998ce3e08a7",
-      "title": "Aklamasi, Alfika Resmi Terpilih sebagai Ketua Umum IPPNU pada Kongres XX",
-      "description": "Kongres XX IPPNU di Pondok Pesantren Darul Amanah, Kendal, Jawa Tengah resmi menetapkan Alfika Tri Maya Santi sebagai ketua umum PP IPPNU terpilih.",
-      "originalTitle": "Aklamasi, Alfika Resmi Terpilih sebagai Ketua Umum IPPNU pada Kongres XX",
-      "originalDescription": "Kongres XX IPPNU di Pondok Pesantren Darul Amanah, Kendal, Jawa Tengah resmi menetapkan Alfika Tri Maya Santi sebagai ketua umum PP IPPNU terpilih.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/alfika-ketum-ippnu_1795946525.webp",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-29T10:00:48+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/aklamasi-alfika-resmi-terpilih-sebagai-ketua-umum-ippnu-pada-kongres-xx-gHsud"
-    },
-    {
-      "id": "0e5d5ec8db96e593",
-      "title": "Sistem Pendaftaran Tanah Mulai Registrasi 12.296 Bidang di Jeddah dan Taif",
-      "description": "Sistem Pendaftaran Tanah mulai menerima permohonan registrasi tanah perdana untuk 12.296 bidang di Jeddah dan Taif, mengimbau pemilik mendaftar sebelum 4 Maret 2027.",
-      "originalTitle": "Sistem Pendaftaran Tanah Mulai Registrasi 12.296 Bidang di Jeddah dan Taif",
-      "originalDescription": "Sistem Pendaftaran Tanah mulai menerima permohonan registrasi tanah perdana untuk 12.296 bidang di Jeddah dan Taif, mengimbau pemilik mendaftar sebelum 4 Maret 2027.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-11/1001068821-crop-RipTZRAY.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-29T09:49:51+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/ke0cmtcfx"
-    },
-    {
-      "id": "dd6e14c390b0ebd0",
-      "title": "Eksekusi Mati Penyelundup Kokain Dilaksanakan di Mekkah",
-      "description": "Kementerian Dalam Negeri Arab Saudi mengeksekusi mati Saeed Aminu, warga Benin, karena menyelundupkan kokain ke Kerajaan setelah proses hukum tuntas.",
-      "originalTitle": "Eksekusi Mati Penyelundup Kokain Dilaksanakan di Mekkah",
-      "originalDescription": "Kementerian Dalam Negeri Arab Saudi mengeksekusi mati Saeed Aminu, warga Benin, karena menyelundupkan kokain ke Kerajaan setelah proses hukum tuntas.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-11/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-BGW9JRSp.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-29T09:47:49+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/5epjlmo6u"
-    },
-    {
-      "id": "5a4e67a098dc6558",
-      "title": "Kementerian Sumber Daya Manusia Lampaui Target Pemberdayaan 2026",
-      "description": "Kementerian Sumber Daya Manusia dan Pembangunan Sosial Arab Saudi melampaui target 2026 dalam pemberdayaan penerima manfaat dan pembangunan, serta meraih tingkat kepuasan layanan yang tinggi.",
-      "originalTitle": "Kementerian Sumber Daya Manusia Lampaui Target Pemberdayaan 2026",
-      "originalDescription": "Kementerian Sumber Daya Manusia dan Pembangunan Sosial Arab Saudi melampaui target 2026 dalam pemberdayaan penerima manfaat dan pembangunan, serta meraih tingkat kepuasan layanan yang tinggi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-10/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-OzlizT0H.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-29T09:46:32+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/2anpzikw1"
     }
   ]
 }
