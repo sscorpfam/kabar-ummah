@@ -253,7 +253,6 @@ def save_translation_cache():
         return
 
     try:
-        # Selalu simpan, termasuk cache kosong, agar file tersedia di repo.
         save_json(TRANSLATION_CACHE_FILE, TRANSLATION_CACHE)
         TRANSLATION_CACHE_DIRTY = False
         logging.info("Cache terjemahan tersimpan: %d entri", len(TRANSLATION_CACHE))
@@ -667,53 +666,78 @@ def refresh_missing_images(articles):
     return articles
 
 
-
 # =========================================================
-# KATEGORISASI: REGEX KATA/FRASA UTUH
-# =========================================================
-
-def categorize(title, description, categories):
-    text = normalize_text(f"{title or ''} {description or ''}")
-    scores = {}
-    matched = {}
-
-    for category, keywords in categories.items():
-        if not isinstance(keywords, list):
-            continue
-
-        score = 0
-        found = []
-
-        for raw_keyword in keywords:
-            keyword = normalize_text(raw_keyword)
-            if not keyword:
-                continue
-
-            # Hindari substring: "dai" tidak cocok dengan "pegadaian".
-            pattern = r"(?<!\w)" + re.escape(keyword) + r"(?!\w)"
-            if re.search(pattern, text, flags=re.UNICODE):
-                found.append(str(raw_keyword).strip())
-                score += 3 if len(keyword.split()) > 1 else 2
-
-        if found:
-            scores[category] = score
-            matched[category] = found
-
-    if not scores:
-        return None, []
-
-    best = max(scores, key=scores.get)
-    tags = sorted(matched, key=lambda item: scores[item], reverse=True)
-    return best, tags
-
-# =========================================================
-# FILTER KHUSUS SEPAK BOLA
+# KONTEKS ISLAMI, FILTER SEPAK BOLA, & KATEGORISASI
 # =========================================================
 
-# Kata/frasa yang secara langsung menunjukkan berita sepak bola.
-# Pencocokan menggunakan kata/frasa utuh, bukan substring.
+ISLAMIC_CONTEXT_KEYWORDS = [
+    "islam",
+    "islamic",
+    "muslim",
+    "muslims",
+    "kaum muslim",
+    "umat islam",
+    "umat muslim",
+    "al quran",
+    "al-quran",
+    "alquran",
+    "quran",
+    "hadis",
+    "hadith",
+    "sunnah",
+    "syariat",
+    "sharia",
+    "fiqh",
+    "fikih",
+    "wudu",
+    "wudhu",
+    "shalat",
+    "salat",
+    "zakat",
+    "wakaf",
+    "waqf",
+    "puasa",
+    "ramadan",
+    "ramadhan",
+    "nabi muhammad",
+    "nabi isa",
+    "rasulullah",
+    "sahabat nabi",
+    "umar bin al khattab",
+    "umar bin abd al aziz",
+    "khilafah",
+    "kalifah",
+    "khalifah",
+    "ottoman",
+    "abbasid",
+    "abbasiyah",
+    "umayyad",
+    "umayyah",
+    "masjid",
+    "mosque",
+    "pesantren",
+    "santri",
+    "ulama",
+    "dakwah",
+    "shara man qablana",
+    "akhir zaman",
+    "akhirat"
+]
+
+NON_MUSLIM_KEYWORDS = [
+    "gereja", "pendeta", "pastor", "pastur",
+    "uskup", "paus katolik", "vatikan",
+    "katedral", "kapel", "kristen", "kristiani",
+    "katolik", "protestan", "injil", "alkitab",
+    "bible", "baptis", "kebaktian", "misa",
+    "jemaat gereja", "sinode gereja",
+    "perayaan natal", "paskah",
+    "wihara", "vihara", "biksu", "bhikkhu",
+    "buddha", "budha", "hindu", "pura",
+    "konghucu", "klenteng"
+]
+
 FOOTBALL_DIRECT_KEYWORDS = [
-    # Istilah utama
     "sepak bola",
     "football",
     "soccer",
@@ -724,19 +748,6 @@ FOOTBALL_DIRECT_KEYWORDS = [
     "kualifikasi piala dunia",
     "piala dunia sepak bola",
     "world cup football",
-
-    # Olah raga
-    "olah raga",
-    "olahraga"
-    "sport"
-    "balap",
-    "race",
-    "balap kuda",
-    "horse race",
-    "balap sepeda",
-    "bicycle"
-
-    # Tim nasional
     "timnas",
     "timnas indonesia",
     "timnas malaysia",
@@ -744,8 +755,6 @@ FOOTBALL_DIRECT_KEYWORDS = [
     "tim nasional sepak bola",
     "national football team",
     "national soccer team",
-
-    # Kompetisi internasional
     "afc asian cup",
     "piala asia sepak bola",
     "asian football",
@@ -759,8 +768,6 @@ FOOTBALL_DIRECT_KEYWORDS = [
     "copa del rey",
     "euro 2028",
     "uefa nations league",
-
-    # Liga sepak bola
     "premier league",
     "english premier league",
     "la liga",
@@ -778,8 +785,6 @@ FOOTBALL_DIRECT_KEYWORDS = [
     "liga 1 indonesia",
     "bri liga 1",
     "liga 2 indonesia",
-
-    # Istilah pertandingan
     "pertandingan sepak bola",
     "laga sepak bola",
     "skor sepak bola",
@@ -788,8 +793,6 @@ FOOTBALL_DIRECT_KEYWORDS = [
     "klasemen sepak bola",
     "transfer pemain sepak bola",
     "bursa transfer sepak bola",
-
-    # Istilah khusus sepak bola
     "striker",
     "center forward",
     "centre forward",
@@ -800,7 +803,6 @@ FOOTBALL_DIRECT_KEYWORDS = [
     "bek sayap",
     "gelandang",
     "winger",
-    "penyerang",
     "penalti",
     "offside",
     "hat trick",
@@ -815,10 +817,6 @@ FOOTBALL_DIRECT_KEYWORDS = [
     "kartu kuning"
 ]
 
-
-# Nama klub dan tim yang sering muncul dalam berita sepak bola.
-# Ditambahkan agar berita tentang klub tidak lolos hanya karena
-# judulnya tidak menyebut kata "sepak bola".
 FOOTBALL_TEAM_KEYWORDS = [
     # Klub internasional
     "real madrid",
@@ -845,22 +843,6 @@ FOOTBALL_TEAM_KEYWORDS = [
     "porto",
     "sporting lisbon",
 
-    # non-muslim
-    "gereja", "pendeta", "pastor", "pastur",
-    "uskup", "paus katolik", "vatikan",
-    "katedral", "kapel", "kristen", "kristiani",
-    "katolik", "protestan", "injil", "alkitab",
-    "bible", "yesus", "isa almasih",
-    "baptis", "kebaktian", "misa",
-    "jemaat gereja", "sinode gereja",
-    "perayaan natal", "paskah",
-    "wihara", "vihara", "biksu", "bhikkhu",
-    "buddha", "budha", "hindu", "pura",
-    "konghucu", "klenteng", "natal", "pohon natal"
-
-    # Olah raga
-    "balap", "balap sepeda", "balap kuda", "race", "bicycle race", "horse race", "olah raga", "golf"
-
     # Klub Arab Saudi
     "al nassr",
     "al hilal",
@@ -885,9 +867,47 @@ FOOTBALL_TEAM_KEYWORDS = [
     "dewa united"
 ]
 
+STRONG_FOOTBALL_MARKERS = [
+    "sepak bola",
+    "football",
+    "soccer",
+    "fifa",
+    "uefa",
+    "piala dunia",
+    "world cup",
+    "liga inggris",
+    "premier league",
+    "la liga",
+    "serie a",
+    "bundesliga",
+    "ligue 1",
+    "saudi pro league",
+    "liga arab saudi",
+    "liga 1 indonesia",
+    "bri liga 1",
+    "champions league",
+    "europa league",
+    "timnas",
+    "striker",
+    "goalkeeper",
+    "penjaga gawang",
+    "kiper",
+    "offside",
+    "hat trick",
+    "clean sheet",
+    "kick off",
+    "kickoff",
+    "adu penalti",
+    "tendangan bebas",
+    "tendangan sudut",
+    "kartu merah",
+    "kartu kuning",
+    "mencetak gol",
+    "cetak gol",
+    "gol kemenangan",
+    "top skor"
+] + FOOTBALL_TEAM_KEYWORDS
 
-# Kata-kata umum yang baru dianggap sebagai berita sepak bola
-# jika muncul bersama istilah sepak bola atau nama klub.
 FOOTBALL_CONTEXT_KEYWORDS = [
     "pemain",
     "pelatih",
@@ -898,6 +918,7 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "laga",
     "kompetisi",
     "transfer",
+    "penyerang",
     "mencetak gol",
     "cetak gol",
     "gol kemenangan",
@@ -919,39 +940,33 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "babak pertama",
     "babak kedua",
     "semifinal",
-    "final",
-    "liga",
-    "liga pro"
+    "final"
 ]
 
 
-def contains_complete_keyword(text, keywords):
-    """
-    Memeriksa kata/frasa secara utuh.
-    Contoh:
-    - 'football' cocok dengan 'football match'
-    - 'timnas' cocok dengan 'timnas Indonesia'
-    - 'liga' tidak cocok dengan kata yang hanya mengandung
-      susunan huruf 'liga' di dalamnya.
-    """
-
+def find_complete_keyword(text, keywords):
     normalized = normalize_text(text)
-
     if not normalized:
-        return False
+        return None
 
     for raw_keyword in keywords:
         keyword = normalize_text(raw_keyword)
-
         if not keyword:
             continue
 
         pattern = r"(?<!\w)" + re.escape(keyword) + r"(?!\w)"
-
         if re.search(pattern, normalized, flags=re.UNICODE):
-            return True
+            return raw_keyword
 
-    return False
+    return None
+
+
+def contains_complete_keyword(text, keywords):
+    return find_complete_keyword(text, keywords) is not None
+
+
+def has_islamic_context(text):
+    return contains_complete_keyword(text, ISLAMIC_CONTEXT_KEYWORDS)
 
 
 def is_football_news(
@@ -960,19 +975,6 @@ def is_football_news(
     original_title="",
     original_description=""
 ):
-    """
-    Mengembalikan True jika berita berkaitan dengan sepak bola.
-
-    Pemeriksaan dilakukan terhadap:
-    1. Judul terjemahan.
-    2. Deskripsi terjemahan.
-    3. Judul asli RSS.
-    4. Deskripsi asli RSS.
-
-    Dengan demikian, berita sepak bola tetap bisa ditolak
-    meskipun proses penerjemahan gagal atau tidak sempurna.
-    """
-
     combined_text = " ".join([
         str(title or ""),
         str(description or ""),
@@ -981,28 +983,21 @@ def is_football_news(
     ])
 
     normalized = normalize_text(combined_text)
-
     if not normalized:
         return False
 
-    # Pemeriksaan pertama:
-    # Istilah yang secara langsung menunjukkan sepak bola.
-    if contains_complete_keyword(
-        normalized,
-        FOOTBALL_DIRECT_KEYWORDS
-    ):
+    # Penanda kuat sepak bola selalu ditolak.
+    if contains_complete_keyword(normalized, STRONG_FOOTBALL_MARKERS):
         return True
 
-    # Pemeriksaan kedua:
-    # Nama klub sepak bola.
-    if contains_complete_keyword(
-        normalized,
-        FOOTBALL_TEAM_KEYWORDS
-    ):
+    # Jika memiliki konteks Islami yang jelas dan bukan penanda sepak bola kuat,
+    # izinkan tetap masuk agar tidak terblokir oleh istilah umum.
+    if has_islamic_context(normalized):
+        return False
+
+    if contains_complete_keyword(normalized, FOOTBALL_DIRECT_KEYWORDS):
         return True
 
-    # Pemeriksaan ketiga:
-    # Kombinasi istilah umum dan istilah khusus sepak bola.
     has_football_context = contains_complete_keyword(
         normalized,
         FOOTBALL_CONTEXT_KEYWORDS
@@ -1030,16 +1025,99 @@ def is_football_news(
             "afc champions league",
             "champions league",
             "timnas",
-            "tim nasional sepak bola",
-            "liga pro",
-            "pro liga"
+            "tim nasional sepak bola"
         ]
     )
 
-    if has_football_context and has_football_anchor:
-        return True
+    return bool(has_football_context and has_football_anchor)
 
-    return False
+
+def is_non_muslim_topic(
+    title,
+    description,
+    original_title="",
+    original_description=""
+):
+    combined_text = " ".join([
+        str(title or ""),
+        str(description or ""),
+        str(original_title or ""),
+        str(original_description or "")
+    ])
+    normalized = normalize_text(combined_text)
+    if not normalized:
+        return False
+
+    # Jika konteks Islami sangat dominan (misalnya kisah nabi/sejarah Islam), jangan ditolak.
+    if has_islamic_context(normalized) and not contains_complete_keyword(
+        normalized,
+        ["gereja", "wihara", "vihara", "pura", "klenteng", "misa", "kebaktian", "perayaan natal", "paskah"]
+    ):
+        return False
+
+    return contains_complete_keyword(normalized, NON_MUSLIM_KEYWORDS)
+
+
+def infer_islamic_fallback_category(normalized_text, categories):
+    available = set(categories.keys()) if isinstance(categories, dict) else set()
+
+    if any(k in normalized_text for k in ("al quran", "alquran", "quran", "hadis", "hadith", "tafsir", "wudu", "wudhu", "shalat", "salat")):
+        if "Al-Qur'an dan Hadis" in available:
+            return "Al-Qur'an dan Hadis"
+
+    if any(k in normalized_text for k in ("nabi muhammad", "nabi isa", "rasulullah", "sahabat nabi", "umar bin al khattab", "umar bin abd al aziz", "khilafah", "kalifah", "khalifah", "ottoman", "abbasid", "abbasiyah", "umayyad", "umayyah", "shara man qablana")):
+        if "Masjid dan Peradaban" in available:
+            return "Masjid dan Peradaban"
+        if "Internasional Islam" in available:
+            return "Internasional Islam"
+
+    if has_islamic_context(normalized_text):
+        for fallback in ("Internasional Islam", "Nasional Islam", "Dakwah dan Ulama"):
+            if fallback in available:
+                return fallback
+
+    return None
+
+
+def categorize(title, description, categories, original_title="", original_description=""):
+    text = normalize_text(
+        f"{title or ''} {description or ''} {original_title or ''} {original_description or ''}"
+    )
+    scores = {}
+    matched = {}
+
+    for category, keywords in categories.items():
+        if not isinstance(keywords, list):
+            continue
+
+        score = 0
+        found = []
+
+        for raw_keyword in keywords:
+            keyword = normalize_text(raw_keyword)
+            if not keyword:
+                continue
+
+            pattern = r"(?<!\w)" + re.escape(keyword) + r"(?!\w)"
+            if re.search(pattern, text, flags=re.UNICODE):
+                found.append(str(raw_keyword).strip())
+                score += 3 if len(keyword.split()) > 1 else 2
+
+        if found:
+            scores[category] = score
+            matched[category] = found
+
+    if scores:
+        best = max(scores, key=scores.get)
+        tags = sorted(matched, key=lambda item: scores[item], reverse=True)
+        return best, tags
+
+    fallback_category = infer_islamic_fallback_category(text, categories)
+    if fallback_category:
+        return fallback_category, [fallback_category]
+
+    return None, []
+
 
 # =========================================================
 # PENGAMBILAN BERITA RSS
@@ -1099,7 +1177,7 @@ def fetch_source(source, categories):
                 result["filtered"] += 1
                 continue
 
-            # PENTING: terjemahkan terlebih dahulu, baru kategorisasi.
+            # PENTING: terjemahkan terlebih dahulu, baru filter & kategorisasi.
             translation = translate_article(
                 original_title,
                 original_description,
@@ -1118,7 +1196,7 @@ def fetch_source(source, categories):
                 result["translationFailed"] += 1
 
             # =====================================================
-            # FILTER SEPAK BOLA
+            # FILTER SEPAK BOLA & TOPIK NON-MUSLIM
             # =====================================================
 
             if is_football_news(
@@ -1134,9 +1212,20 @@ def fetch_source(source, categories):
                     "BERITA SEPAK BOLA DITOLAK: %s",
                     title[:150]
                 )
-
                 continue
 
+            if is_non_muslim_topic(
+                title=title,
+                description=description,
+                original_title=translation.get("originalTitle", ""),
+                original_description=translation.get("originalDescription", "")
+            ):
+                result["filtered"] += 1
+                logging.debug(
+                    "TOPIK NON-MUSLIM DISARING: %s",
+                    title[:150]
+                )
+                continue
 
             # =====================================================
             # KATEGORISASI BERITA
@@ -1145,7 +1234,9 @@ def fetch_source(source, categories):
             category, tags = categorize(
                 title,
                 description,
-                categories
+                categories,
+                original_title=translation.get("originalTitle", ""),
+                original_description=translation.get("originalDescription", "")
             )
 
             if not category:
@@ -1342,7 +1433,6 @@ def translation_succeeded(article):
 def merge_duplicate_metadata(preferred, other):
     result = dict(preferred)
 
-    # Jika salah satu versi memiliki terjemahan valid, prioritaskan versi itu.
     if translation_succeeded(other) and not translation_succeeded(preferred):
         for key in (
             "title", "description", "originalTitle", "originalDescription",
@@ -1351,12 +1441,10 @@ def merge_duplicate_metadata(preferred, other):
             if key in other:
                 result[key] = other[key]
 
-    # Pilih deskripsi yang lebih lengkap tanpa menimpa terjemahan sukses.
     if translation_succeeded(result):
         if len(clean_text(other.get("description", ""))) > len(
             clean_text(result.get("description", ""))
         ):
-            # Jangan menukar teks beda bahasa; hanya isi jika bahasa sama.
             if other.get("language") == "id":
                 result["description"] = other.get("description", "")
     elif len(clean_text(other.get("description", ""))) > len(
@@ -1416,7 +1504,6 @@ def load_previous_articles():
 
 
 def merge_articles(new_articles, old_articles):
-    # URL identik digabung terlebih dahulu.
     url_map = {}
 
     for article in old_articles + new_articles:
@@ -1440,8 +1527,6 @@ def merge_articles(new_articles, old_articles):
 
         url_map[url] = article
 
-    # Retensi berita: hanya simpan artikel dalam rentang 7 hari terakhir.
-    # Artikel dengan tanggal tidak valid juga dibuang agar tidak menumpuk selamanya.
     cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
     candidates = []
     expired_count = 0
@@ -1468,7 +1553,6 @@ def merge_articles(new_articles, old_articles):
 
     candidates.sort(key=lambda x: x.get("publishedAt", ""), reverse=True)
 
-    # Periksa ulang artikel lama yang masih berbahasa Inggris.
     checked = succeeded = partial = failed = skipped = 0
 
     for article in candidates:
@@ -1523,7 +1607,6 @@ def merge_articles(new_articles, old_articles):
 
     save_translation_cache()
 
-    # Dedup berdasarkan ID.
     id_map = {}
     for article in candidates:
         article_id = article.get("id") or generate_id(article.get("originalUrl", ""))
@@ -1544,7 +1627,6 @@ def merge_articles(new_articles, old_articles):
         reverse=True
     )
 
-    # Deduplikasi peristiwa lintas media.
     unique = []
     duplicate_count = 0
 
@@ -1624,7 +1706,6 @@ def main():
         successful, failed_sources
     )
 
-    # Perlindungan: jangan ubah news.json jika semua sumber gagal.
     if successful == 0:
         for item in source_stats:
             logging.error(
