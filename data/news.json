@@ -1,11 +1,11 @@
 {
-  "status": "success",
-  "lastUpdated": "2026-12-06T02:45:35.596846+00:00",
+  "status": "partial",
+  "lastUpdated": "2026-12-06T06:17:00.086939+00:00",
   "total": 500,
-  "newArticles": 166,
+  "newArticles": 165,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 20,
-  "sourcesFailed": 0,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,20 +13,20 @@
       "raw": 25,
       "accepted": 6,
       "filtered": 19,
-      "filteredFootball": 0,
-      "translated": 24,
-      "translationPartial": 1,
+      "filteredFootball": 1,
+      "translated": 25,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 23,
+      "raw": 24,
       "accepted": 0,
-      "filtered": 23,
+      "filtered": 24,
       "filteredFootball": 2,
-      "translated": 23,
+      "translated": 24,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 9,
-      "filtered": 6,
+      "accepted": 10,
+      "filtered": 5,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
-      "filteredFootball": 2,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 4,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,9 +83,9 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 7,
-      "filtered": 13,
-      "filteredFootball": 1,
+      "accepted": 10,
+      "filtered": 10,
+      "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
+      "status": "error",
+      "raw": 0,
       "accepted": 0,
-      "filtered": 100,
-      "filteredFootball": 4,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 27,
-      "filtered": 23,
+      "accepted": 26,
+      "filtered": 24,
       "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 9,
+      "accepted": 1,
+      "filtered": 49,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -237,31 +237,56 @@
     },
     {
       "name": "Arab News",
-      "status": "success",
-      "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
-      "filteredFootball": 7,
-      "translated": 50,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
     }
   ],
   "translation": {
     "engine": "Argos Translate",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 187,
+    "translatedArticles": 191,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8425
+    "cacheEntries": 8477
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "40655db4e1af5199",
+      "title": "Lelaki tumbuk imam selepas solat Asar direman 4 hari",
+      "description": "KUALA BERANG: Lelaki yang dipercayai menumbuk seorang imam Masjid Bukit Payung di sini, selepas selesai solat Asar semalam, direman empat hari bagi membantu siasatan.",
+      "originalTitle": "Lelaki tumbuk imam selepas solat Asar direman 4 hari",
+      "originalDescription": "KUALA BERANG: Lelaki yang dipercayai menumbuk seorang imam Masjid Bukit Payung di sini, selepas selesai solat Asar semalam, direman empat hari bagi membantu siasatan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH6TUMBUKBALIK-O_BHfield_image_listing_featured_v2.var_1796526067.jpg",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-06T11:01:08+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1746295/lelaki-tumbuk-imam-selepas-solat-asar-direman-4-hari"
+    },
     {
       "id": "c20af7c2bf448c9f",
       "title": "Bimbang banjir berulang, dua keluarga kekal di PPS",
@@ -311,6 +336,332 @@
       "region": "",
       "publishedAt": "2026-12-06T07:15:16+00:00",
       "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1746011/kumpulan-houthi-dakwa-serangan-pusta-kewangan-di-riyadh"
+    },
+    {
+      "id": "f159004d13245bf8",
+      "title": "Netanyahu dan Katz mengatakan Hamas sayap bersenjata kepala Nafiz Sabah menargetkan",
+      "description": "Netanyahu dan Katz mengatakan Hamas kepala sayap bersenjata Nafiz Sabah menargetkan Perdana Menteri Israel Benjamin Netanyahu dan Menteri Pertahanan Israel Katz mengatakan bahwa kepala sayap militer Hamas, Nafiz Sabah, menjadi target dalam serangan militer Israel pada Minggu pagi di Gaza. Dalam sebuah pernyataan bersama, mereka mengatakan Sabah adalah kepala kelima dari sayap militer Hamas sejak pembunuhan Yahya Sinwar pada tahun 2024. Sebelumnya, militer Israel dan Shin Bet mengklaim mereka telah menyerang anggota senior Hamas di Gaza, sementara sumber di Rumah Sakit Al- Shifa mengatakan kepada Al Jazeera bahwa tiga orang Palestina tewas dalam serangan terhadap sebuah apartemen.",
+      "originalTitle": "Netanyahu and Katz say Hamas armed wing head Nafiz Sabah targeted",
+      "originalDescription": "Netanyahu and Katz say Hamas armed wing head Nafiz Sabah targeted Israeli Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said that the head of Hamas military wing, Nafiz Sabah, was targeted in an Israeli military strike on Sunday morning in Gaza. In a joint statement, they said Sabah is the fifth head of Hamas’s military wing since the assassination of Yahya Sinwar in 2024. Earlier, Israeli military and Shin Bet claimed they have struck a senior Hamas member in Gaza, while a source at al-Shifa Hospital told Al Jazeera that three Palestinians were killed in a strike on an apartment.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T06:06:52+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-and-katz-say-hamas-armed-wing-head-nafiz-sabah-killed"
+    },
+    {
+      "id": "911544005664603e",
+      "title": "Chavistas menyerang konvoi Machado dalam perjalanan ke kuil Venezuela",
+      "description": "Para pendukung Pro- Maduro telah menyerang konvoi oposisi Venezuela karena melakukan perjalanan pada 'haji Harapan'.",
+      "originalTitle": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+      "originalDescription": "Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796536089.jpg?resize=1920%2C1080&quality=80",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T05:48:16+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226"
+    },
+    {
+      "id": "5210c141a37fe464",
+      "title": "Doha Forum: Arab Saudi mengatakan menteri asing dari lima negara mendesak dialog",
+      "description": "Doha Forum: Arab Saudi mengatakan menteri asing dari lima negara mendesak dialog Menteri luar negeri Iran, Arab Saudi, Turki, Pakistan, Mesir, dan perdana menteri Qatar, yang bertemu di sela-sela Doha Forum, telah menekankan pentingnya penguatan dialog untuk mengatasi ketegangan daerah, Kementerian Luar Negeri Arab Saudi mengatakan dalam sebuah pernyataan. Pernyataan tersebut mengatakan para menteri bertukar pandangan tentang perkembangan terbaru regional dan implikasi mereka, \"mendasari pentingnya upaya-upaya diplomatik untuk mengatasi tantangan umum dan ketegangan yang menurun, sehingga mempromosikan perdamaian dan konsolidasi keamanan daerah dan stabilitas\". Dikatakan bahwa sebuah pertemuan yang terpisah juga diadakan antara menteri-menteri Arab Saudi, Pakistan, Mesir dan Turki, sebuah kelompok yang disebut R4, yang berfokus pada \"upaya untuk menghentikan dan menahan ketegangan daerah\". Para menteri menegaskan kembali dukungan mereka untuk mediasi oleh Pakistan dan Qatar, berjanji untuk memperkuat koordinasi dan didukung \"solusi politik dan diplomatik\" yang mengatasi masalah keamanan negara-negara regional. # Doha 124; Mentri Asing HH Prince @ FaisalbinFarhan berpartisipasi dalam pertemuan dengan Perdana Menteri dan Menteri Luar Negeri Qatar dan menteri luar negeri Mesir, Pakistan, Türkiye, dan Iran di sela-sela edisi 24 dari Doha Forum. https: / / t.co / kOxD0WQPDp",
+      "originalTitle": "Doha Forum: Saudi Arabia says foreign ministers of five nations urge dialogue",
+      "originalDescription": "Doha Forum: Saudi Arabia says foreign ministers of five nations urge dialogue The foreign ministers of Iran, Saudi Arabia, Turkey and Pakistan, Egypt and the prime minister of Qatar, who met on the sidelines of Doha Forum, have emphasised the importance of strengthening dialogue to address regional tensions, Saudi Arabia's foreign ministry said in a statement. The statement said the ministers exchanged views on the latest regional developments and their implications, \"underscoring the importance of intensifying diplomatic efforts to address common challenges and de-escalate tensions, thereby promoting peace and consolidating regional security and stability\". It said a separate meeting was also held between the foreign ministers of Saudi Arabia, Pakistan, Egypt and Turkey, a group it called the R4, which focused on “efforts to de-escalate and contain regional tensions”. The ministers reaffirmed their support for mediation by Pakistan and Qatar, pledged to strengthen coordination and backed “political and diplomatic solutions” that address regional countries’ security concerns. #Doha | Foreign Minister HH Prince @FaisalbinFarhan participates in a meeting with Qatar’s Prime Minister and Foreign Minister and the foreign ministers of Egypt, Pakistan, Türkiye, and Iran on the sidelines of the 24th edition of the Doha Forum. https://t.co/kOxD0WQPDp — Foreign Ministry 🇸🇦 (@KSAmofaEN) December 6, 2026",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T05:35:07+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/doha-forum-saudi-arabia-says-foreign-ministers-five-nations-urge"
+    },
+    {
+      "id": "60645f999cc04ea7",
+      "title": "Lebih dari 220.000 pengungsi di Gaza terdampak tiga badai dan banjir",
+      "description": "Sebanyak tiga insiden badai berturut-turut yang melanda Jalur Gaza sejak awal November 2026 memperburuk keadaan lebih ...",
+      "originalTitle": "Lebih dari 220.000 pengungsi di Gaza terdampak tiga badai dan banjir",
+      "originalDescription": "Sebanyak tiga insiden badai berturut-turut yang melanda Jalur Gaza sejak awal November 2026 memperburuk keadaan lebih ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/Gaza-Israel-mematikan-aliran-listrik.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T05:27:46+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5902007/lebih-dari-220000-pengungsi-di-gaza-terdampak-tiga-badai-dan-banjir"
+    },
+    {
+      "id": "3b6f3d3a0132b704",
+      "title": "Permudah jamaah, Sulteng berupaya jadi embarkasi haji antara pada 2027",
+      "description": "Kantor Wilayah (Kanwil) Kementerian Haji dan Umrah (Kemenhaj) Sulawesi Tengah (Sulteng) bersama pemerintah provinsi ...",
+      "originalTitle": "Permudah jamaah, Sulteng berupaya jadi embarkasi haji antara pada 2027",
+      "originalDescription": "Kantor Wilayah (Kanwil) Kementerian Haji dan Umrah (Kemenhaj) Sulawesi Tengah (Sulteng) bersama pemerintah provinsi ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/upscalemedia-transformed-49.jpeg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T05:15:52+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5901983/permudah-jamaah-sulteng-berupaya-jadi-embarkasi-haji-antara-pada-2027"
+    },
+    {
+      "id": "f4c2ce92c495f162",
+      "title": "Hujan Petir dan Angin Kencang Diprediksi Landa Sejumlah Wilayah Arab Saudi Hari Ini",
+      "description": "Pusat Meteorologi Nasional memprediksi hujan petir, angin kencang, dan gelombang tinggi di beberapa wilayah Arab Saudi hari ini.",
+      "originalTitle": "Hujan Petir dan Angin Kencang Diprediksi Landa Sejumlah Wilayah Arab Saudi Hari Ini",
+      "originalDescription": "Pusat Meteorologi Nasional memprediksi hujan petir, angin kencang, dan gelombang tinggi di beberapa wilayah Arab Saudi hari ini.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796533573605-X2lG-ASz.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T05:06:26+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/xu84ycixu"
+    },
+    {
+      "id": "4b3d929f2202a442",
+      "title": "Tiga orang Palestina tewas dalam serangan Israel di apartemen Gaza, laporan mengatakan",
+      "description": "Tiga orang Palestina tewas dalam serangan Israel di apartemen Gaza, laporan mengatakan Tiga orang Palestina tewas dan beberapa lainnya terluka dalam serangan Israel menargetkan sebuah apartemen di Gaza City, Al Jazeera melaporkan, mengutip sumber di Rumah Sakit Al- Shifa. Laporan tersebut datang saat militer Israel mengklaimkan X bahwa mereka menyerang anggota senior Hamas di Gaza dalam sebuah operasi gabungan dengan Shin Bet.",
+      "originalTitle": "Three Palestinians killed in Israeli strike on Gaza apartment, report says",
+      "originalDescription": "Three Palestinians killed in Israeli strike on Gaza apartment, report says Three Palestinians were killed and several others wounded in an Israeli strike targeting an apartment in Gaza City, Al Jazeera reported, citing a source at Al-Shifa Hospital. The report came as the Israeli military claimed on X that it struck a senior Hamas member in Gaza in a joint operation with the Shin Bet.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T05:01:35+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/three-palestinians-killed-israeli-strike-gaza-apartment-report-says"
+    },
+    {
+      "id": "d752d5802e051ffe",
+      "title": "Pemprov DKI ubah skema seleksi MTQ mulai tingkat RT/RW",
+      "description": "Pemerintah Provinsi (Pemrov) DKI Jakarta mengubah mekanisme penjaringan peserta Musabaqoh Tilawatil Quran (MTQ) dengan ...",
+      "originalTitle": "Pemprov DKI ubah skema seleksi MTQ mulai tingkat RT/RW",
+      "originalDescription": "Pemerintah Provinsi (Pemrov) DKI Jakarta mengubah mekanisme penjaringan peserta Musabaqoh Tilawatil Quran (MTQ) dengan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/1000047867.jpg",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T04:50:20+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5901943/pemprov-dki-ubah-skema-seleksi-mtq-mulai-tingkat-rt-rw"
+    },
+    {
+      "id": "3caeca087c1e84cc",
+      "title": "Militer Israel, Shin Bet mengklaim anggota senior Hamas 'melanda' di Gaza",
+      "description": "Militer Israel, Shin Bet klaim anggota Hamas senior 'memukul' di Gaza militer Israel dan Shin Bet telah memukul seorang anggota senior Hamas di Gaza, pasukan Israel mengklaim pada X, menambahkan rincian akan dibagikan kemudian.",
+      "originalTitle": "Israeli military, Shin Bet claim senior Hamas member 'struck' in Gaza",
+      "originalDescription": "Israeli military, Shin Bet claim senior Hamas member 'struck' in Gaza Israeli military and Shin Bet have struck a senior Hamas member in Gaza, Israeli forces claimed on X, adding details will be shared later.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T04:35:33+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-shin-bet-claim-senior-hamas-member-struck-gaza"
+    },
+    {
+      "id": "12a9b322e85ef41a",
+      "title": "Kemenhaj Siapkan Asuransi untuk Petugas Haji Saat Bertugas di Saudi",
+      "description": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) sedang menyiapkan perlindungan asuransi bagi Petugas Penyelenggara Ibadah Haji (PPIH) 1448 H/2027 M. Perlindungan tersebut diupayakan mencakup pelaksanaan tugas di Arab Saudi. Menteri...",
+      "originalTitle": "Kemenhaj Siapkan Asuransi untuk Petugas Haji Saat Bertugas di Saudi",
+      "originalDescription": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) sedang menyiapkan perlindungan asuransi bagi Petugas Penyelenggara Ibadah Haji (PPIH) 1448 H/2027 M. Perlindungan tersebut diupayakan mencakup pelaksanaan tugas di Arab Saudi. Menteri...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/menteri-haji-dan-umrah-ri-mochamad-irfan-yusuf-memimpin_261206111534-663.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Arab Saudi"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T04:24:56+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tplvks502/kemenhaj-siapkan-asuransi-untuk-petugas-haji-saat-bertugas-di-saudi"
+    },
+    {
+      "id": "927bf113ac51ac6d",
+      "title": "Wanita Palestina terluka selama serangan Israel minggu lalu meninggal",
+      "description": "Wanita Palestina yang terluka selama serangan Israel minggu lalu meninggal dalam 40 tahun wanita Palestina, Rania Fallah Ahmed Yassin, meninggal karena pendarahan otak yang parah setelah pasukan Israel menyerbu rumahnya di desa Yasouf Selasa lalu, agen berita Palestina Wafa melaporkan. Pada hari Sabtu, pasukan Israel ditembak mati 18- tahun Palestina, Ahmed Muhammad Abdul Razeq Abu Sal, selama serangan di kota Beit Fajjar di West Bank yang ditempati. Wafa juga melaporkan bahwa kru Red Crescent Palestina merawat sembilan orang menderita menghirup gas air mata selama konfrontasi yang meletus saat pasukan Israel menyerbu desa Tayasir, timur Tubas. Pasukan Israel juga menangkap lima orang Palestina selama serangan di Jenin, Jericho dan Betlehem.",
+      "originalTitle": "Palestinian woman injured during Israeli raid last week succumbs",
+      "originalDescription": "Palestinian woman injured during Israeli raid last week succumbs A 40-year-old Palestinians woman, Rania Fallah Ahmed Yassin, died from a severe brain haemorrhage sustained after Israeli forces raided her home in the village of Yasouf last Tuesday, the Palestinian news agency Wafa reported. On Saturday, Israeli forces shot dead 18-year-old Palestinian, Ahmed Muhammad Abdul Razeq Abu Sal, during a raid on the town of Beit Fajjar in the occupied West Bank. Wafa also reported that the Palestinian Red Crescent Society crews treated nine people suffering from tear gas inhalation during confrontations that erupted as Israeli forces raided the village of Tayasir, east of Tubas. Israeli forces also arrested five Palestinians during raids in Jenin, Jericho and Bethlehem.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T04:20:28+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-woman-injured-during-israeli-raid-last-week-succumbs"
+    },
+    {
+      "id": "0dd4de90accd4532",
+      "title": "Baznas perkuat ketahanan ekonomi mustahik di Blitar lewat Balai Ternak",
+      "description": "Badan Amil Zakat Nasional (Baznas) RI memberikan bantuan pemberdayaan peternakan kepada Kelompok Tani Sido Makmur di ...",
+      "originalTitle": "Baznas perkuat ketahanan ekonomi mustahik di Blitar lewat Balai Ternak",
+      "originalDescription": "Badan Amil Zakat Nasional (Baznas) RI memberikan bantuan pemberdayaan peternakan kepada Kelompok Tani Sido Makmur di ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/IMG_20261206_101238.jpg.jpeg",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T03:57:34+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5901883/baznas-perkuat-ketahanan-ekonomi-mustahik-di-blitar-lewat-balai-ternak"
+    },
+    {
+      "id": "f82ae39cd4ac3120",
+      "title": "Pimpin Duta Santri Nasional 2026-2028, Fajar Amali Prioritaskan Program Berkelanjutan",
+      "description": "Fajar Amali prioritaskan program berkelanjutan, memperkuat kelembagaan Duta Santri Nasional. Ia mendorong kolaborasi dan pengabdian santri.",
+      "originalTitle": "Pimpin Duta Santri Nasional 2026-2028, Fajar Amali Prioritaskan Program Berkelanjutan",
+      "originalDescription": "Fajar Amali prioritaskan program berkelanjutan, memperkuat kelembagaan Duta Santri Nasional. Ia mendorong kolaborasi dan pengabdian santri.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/duta-santri-news-06122026_1796528585.webp",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T03:00:34+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/pimpin-duta-santri-nasional-2026-2028-fajar-amali-prioritaskan-program-berkelanjutan-peXMm"
     },
     {
       "id": "a83d9b77c6ce47e8",
@@ -486,6 +837,31 @@
       "region": "",
       "publishedAt": "2026-12-06T00:53:15+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/47ze6jh7t"
+    },
+    {
+      "id": "90363e12b1824a10",
+      "title": "Perang Iran hidup: Saudi, Iran, Qatar, Turkiye, Pakistan, Mesir mendesak diplomasi",
+      "description": "Diplomat top dari enam negara bertemu di Doha dan meminta diplomasi intensif untuk mengurangi ketegangan, kata Riyadh.",
+      "originalTitle": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
+      "originalDescription": "Top diplomats from six countries meet in Doha and call for intensified diplomacy to de-escalate tensions, Riyadh says.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T032531Z_1722645508_RC2W1PAJPI0B_RTRMADP_3_IRAN-CRISIS-SAUDI-QATAR-1796536820.jpg?resize=1920%2C1341",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T00:00:00+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
     },
     {
       "id": "dacc111a3864c6bd",
@@ -761,6 +1137,31 @@
       "region": "",
       "publishedAt": "2026-12-05T22:15:56+00:00",
       "originalUrl": "https://indonesian.ajel.sa/olahraga/vmnlt9ya1"
+    },
+    {
+      "id": "004532594d88221a",
+      "title": "Menlu Arab Saudi Hadiri Pertemuan di Sela Forum Doha ke-24",
+      "description": "Menteri Luar Negeri Arab Saudi, Pangeran Faisal bin Farhan, menghadiri pertemuan dengan sejumlah menlu negara kawasan di sela Forum Doha ke-24.",
+      "originalTitle": "Menlu Arab Saudi Hadiri Pertemuan di Sela Forum Doha ke-24",
+      "originalDescription": "Menteri Luar Negeri Arab Saudi, Pangeran Faisal bin Farhan, menghadiri pertemuan dengan sejumlah menlu negara kawasan di sela Forum Doha ke-24.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796510211111-rgokREjl.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-05T21:46:51+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/f0kzdc9ba"
     },
     {
       "id": "545d80ab4c55322c",
@@ -1962,7 +2363,8 @@
       ],
       "source": "Ajel Indonesia",
       "sources": [
-        "Ajel Indonesia"
+        "Ajel Indonesia",
+        "ANTARA Terkini"
       ],
       "country": "Saudi Arabia",
       "sourceCountry": "Saudi Arabia",
@@ -12427,407 +12829,6 @@
       "region": "",
       "publishedAt": "2026-11-30T17:04:53+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-journalist-faces-passport-revocation-reporting-settler-violence"
-    },
-    {
-      "id": "878ba62f37b74302",
-      "title": "Kepolisian Arab Saudi Peringatkan Larangan Publikasi Informasi Penangkalan Rudal dan Drone",
-      "description": "Kepolisian Arab Saudi memperingatkan masyarakat agar tidak merekam, menyebarkan, atau membagikan informasi terkait penangkalan rudal dan drone serta lokasi jatuhnya.",
-      "originalTitle": "Kepolisian Arab Saudi Peringatkan Larangan Publikasi Informasi Penangkalan Rudal dan Drone",
-      "originalDescription": "Kepolisian Arab Saudi memperingatkan masyarakat agar tidak merekam, menyebarkan, atau membagikan informasi terkait penangkalan rudal dan drone serta lokasi jatuhnya.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-07/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-7WPFJOH5.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T16:57:25+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9mkkygyy0"
-    },
-    {
-      "id": "804a1145502b1986",
-      "title": "Penjelasan Otoritas Zakat dan Bea Cukai soal Cara Ajukan Permohonan Cicilan Zakat dan Pajak Penghasilan",
-      "description": "Otoritas Zakat, Pajak, dan Bea Cukai Arab Saudi menjelaskan tata cara pengajuan permohonan cicilan zakat dan pajak penghasilan setelah jatuh tempo tagihan.",
-      "originalTitle": "Penjelasan Otoritas Zakat dan Bea Cukai soal Cara Ajukan Permohonan Cicilan Zakat dan Pajak Penghasilan",
-      "originalDescription": "Otoritas Zakat, Pajak, dan Bea Cukai Arab Saudi menjelaskan tata cara pengajuan permohonan cicilan zakat dan pajak penghasilan setelah jatuh tempo tagihan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-11/3710-crop-TNWpQ8Zl.jpg",
-      "category": "Ekonomi Syariah",
-      "tags": [
-        "Ekonomi Syariah",
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T16:52:47+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/pds1zjyaj"
-    },
-    {
-      "id": "08f8169ca5c5270e",
-      "title": "Kiai Tani dan Kemandirian Pangan yang Ditinggalkan",
-      "description": "Dulu kiai kampung ikut bertani dan mandiri dari benih hingga pakan. Kini kian langka, padahal di situlah kemandirian pangan.",
-      "originalTitle": "Kiai Tani dan Kemandirian Pangan yang Ditinggalkan",
-      "originalDescription": "Dulu kiai kampung ikut bertani dan mandiri dari benih hingga pakan. Kini kian langka, padahal di situlah kemandirian pangan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/kiai-tani-1_1796057327.webp",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-30T16:38:32+00:00",
-      "originalUrl": "https://www.nu.or.id/opini/kiai-tani-dan-kemandirian-pangan-yang-ditinggalkan-43a3F"
-    },
-    {
-      "id": "5c359a111dd81663",
-      "title": "Akankah pasukan Pakistan ditarik ke dalam konflik Arab Saudi di Yaman?",
-      "description": "Pakistan mengatakan pasukannya akan mempertahankan wilayah Saudi, tapi pertanyaan tetap di atas peran dan mandat mereka.",
-      "originalTitle": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
-      "originalDescription": "Pakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/36608a10-1f12-4d2f-aa5d-45a91d258f52-1796040274.jpg?resize=1200%2C630",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-11-30T16:23:48+00:00",
-      "originalUrl": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen"
-    },
-    {
-      "id": "f9f36b8959f4583f",
-      "title": "Yerusalem Daily: Israel menyetujui kekuatan asing di Gaza untuk 'melucuti Hamas'",
-      "description": "Israel menyetujui kekuatan Gaza yang didukung untuk melucuti Hamas saat serangan di Gaza berlanjut.",
-      "originalTitle": "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’",
-      "originalDescription": "Israel approves a US-backed Gaza force to disarm Hamas as attacks on Gaza continue.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796055056.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-11-30T16:11:21+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm"
-    },
-    {
-      "id": "85f43533305987e5",
-      "title": "Arab Saudi Gabung Komite Internasional Standar Laporan Cadangan Mineral",
-      "description": "Wakil Ketua Komite Industri dan Energi Kamar Dagang Riyadh mengapresiasi langkah Arab Saudi bergabung dengan Komite Internasional Standar Laporan Cadangan Mineral.",
-      "originalTitle": "Arab Saudi Gabung Komite Internasional Standar Laporan Cadangan Mineral",
-      "originalDescription": "Wakil Ketua Komite Industri dan Energi Kamar Dagang Riyadh mengapresiasi langkah Arab Saudi bergabung dengan Komite Internasional Standar Laporan Cadangan Mineral.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-11/FicON_qYrX4Y0L5u.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T16:11:21+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/34mffx84o"
-    },
-    {
-      "id": "31ab6be1103b830c",
-      "title": "Bisakah Mengaktifkan Paspor Istri Tanpa Kehadirannya? Penjelasan Imigrasi Saudi",
-      "description": "Imigrasi Arab Saudi menjelaskan prosedur aktivasi paspor istri tanpa kehadirannya, serta tata cara aktivasi paspor setelah diperbarui.",
-      "originalTitle": "Bisakah Mengaktifkan Paspor Istri Tanpa Kehadirannya? Penjelasan Imigrasi Saudi",
-      "originalDescription": "Imigrasi Arab Saudi menjelaskan prosedur aktivasi paspor istri tanpa kehadirannya, serta tata cara aktivasi paspor setelah diperbarui.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-11/111868-crop-VtyAQc0i.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T16:08:36+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/43wl0cevw"
-    },
-    {
-      "id": "2c32f1c0a8538b30",
-      "title": "Lebih dari 8.000 Faktur Pemasok Aramco dan Saudi Energy Didanai",
-      "description": "Juru bicara Dana Industri, Khalil Al-Namri, menyatakan lebih dari 8.000 faktur pemasok Aramco dan Saudi Energy telah didanai melalui program khusus.",
-      "originalTitle": "Lebih dari 8.000 Faktur Pemasok Aramco dan Saudi Energy Didanai",
-      "originalDescription": "Juru bicara Dana Industri, Khalil Al-Namri, menyatakan lebih dari 8.000 faktur pemasok Aramco dan Saudi Energy telah didanai melalui program khusus.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-11/w1U3u0KSHsWPSrRn.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T16:08:36+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/kt4fvolvn"
-    },
-    {
-      "id": "f6e741194b6aca5b",
-      "title": "RI dorong aksi nyata kemerdekaan Palestina di forum Global Alliance",
-      "description": "Indonesia menyerukan aksi nyata komunitas internasional untuk mewujudkan negara Palestina yang merdeka dan berdaulat, ...",
-      "originalTitle": "RI dorong aksi nyata kemerdekaan Palestina di forum Global Alliance",
-      "originalDescription": "Indonesia menyerukan aksi nyata komunitas internasional untuk mewujudkan negara Palestina yang merdeka dan berdaulat, ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/30/17960517366b0d9318a6f73_WhatsApp_Image_2026_11_30_at_22_07_21.jpeg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-11-30T16:02:49+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5889395/ri-dorong-aksi-nyata-kemerdekaan-palestina-di-forum-global-alliance"
-    },
-    {
-      "id": "c53448437d59e5bc",
-      "title": "Riyadh Musim menarik lebih dari 1.2 juta pengunjung selama liburan musim gugur",
-      "description": "RIYADH - General Entertainment Authority (GEA) Ketua Turki Al- Sheikh mengumumkan bahwa Riyadh Musim menyambut lebih dari 1,2 juta pengunjung selama liburan musim gugur. Zona musim dan peristiwa menarik pengunjung sebagai tujuan baru dibuka dan berbagai acara dan pengalaman ditawarkan kepada keluarga, anak-anak, dan orang-orang muda. Istirahat bertepatan dengan Festival Budaya Ethnoport di New Murabba, menandai edisi pertama festival di luar Türkiye. Menampilkan 38 olahraga tradisional dan permainan, termasuk gulat, olahraga berkuda, panahan, dan permainan rakyat, bersama pengalaman interaktif, festival memperkenalkan pengunjung untuk warisan budaya komunitas di seluruh dunia. Musim gugur juga menyaksikan pembukaan Wonder Garden di Boulevard City, menambahkan pilihan baru bagi keluarga dan anak-anak melalui wahana, pengalaman hiburan, dan pertunjukan khas, termasuk produksi internasional Nona Rachel. Sementara itu, Boulevard Dunia terus menyambut pengunjung untuk zona menampilkan budaya dari seluruh dunia melalui pertunjukan, wahana, restoran, dan pengalaman interaktif. Alhisn Maze juga menawarkan petualangan mencari serangkaian tantangan yang diuji keterampilan dan kemampuan mereka untuk mengatasi hambatan. Teater adalah salah satu pilihan hiburan yang tersedia untuk pengunjung selama istirahat, dengan beberapa drama dan menunjukkan berbagai tema sosial. Sekarang di edisi ketujuh, Riyadh Musim Panas terus menawarkan beragam program peristiwa, acara, dan pengalaman mencakup hiburan keluarga, teater, konser, dan acara olahraga, bersama makan dan tempat belanja, menarik pengunjung dari Arab Saudi dan di luar negeri.",
-      "originalTitle": "Riyadh Season draws over 1.2 million visitors during autumn break",
-      "originalDescription": "RIYADH — General Entertainment Authority (GEA) Chairman Turki Al-Sheikh announced that Riyadh Season welcomed more than 1.2 million visitors during the autumn break. The season’s zones and events attracted visitors as new destinations opened and a range of shows and experiences were offered to families, children, and young people. The break coincided with the Ethnosport Cultural Festival at New Murabba, marking the festival’s first edition outside Türkiye. Featuring 38 traditional sports and games, including wrestling, equestrian sports, archery, and folk games, alongside interactive experiences, the festival introduced visitors to the cultural heritage of communities around the world. The autumn break also saw the opening of Wonder Garden at Boulevard City, adding new options for families and children through rides, entertainment experiences, and distinctive shows, including the international production Miss Rachel. Meanwhile, Boulevard World continued to welcome visitors to zones showcasing cultures from around the world through performances, rides, restaurants, and interactive experiences. Alhisn Maze also offered adventure seekers a series of challenges that tested their skills and ability to overcome obstacles. Theater was among the entertainment options available to visitors during the break, with several plays and shows exploring a variety of social themes. Now in its seventh edition, Riyadh Season continues to offer a diverse program of events, shows, and experiences spanning family entertainment, theater, concerts, and sporting events, alongside dining and shopping destinations, attracting visitors from Saudi Arabia and abroad.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/30/2802129.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T15:53:22+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666643/saudi-arabia/riyadh-season-draws-over-12-million-visitors-during-autumn-break"
-    },
-    {
-      "id": "f6237bfc85a82f22",
-      "title": "Wakil Menteri Energi: Kantor Lokalisasi Capai Pembelian Tambahan 14 Miliar Riyal",
-      "description": "Wakil Menteri Energi Ahmed Al-Zahrani menyatakan kantor lokalisasi di perusahaan energi Arab Saudi mencatat pembelian tambahan senilai 14 miliar riyal.",
-      "originalTitle": "Wakil Menteri Energi: Kantor Lokalisasi Capai Pembelian Tambahan 14 Miliar Riyal",
-      "originalDescription": "Wakil Menteri Energi Ahmed Al-Zahrani menyatakan kantor lokalisasi di perusahaan energi Arab Saudi mencatat pembelian tambahan senilai 14 miliar riyal.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/ingested/2026-11/source-f7cWDZ4G.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T15:34:54+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/3yca6m8t1"
-    },
-    {
-      "id": "a2d517c87745d043",
-      "title": "Ekonom: Tiga Faktor Pendorong Kenaikan Surplus Perdagangan Arab Saudi",
-      "description": "Ekonom Dr. Hussein Al-Attas memaparkan tiga faktor utama yang mendorong kenaikan surplus perdagangan Arab Saudi dan indikator pertumbuhannya.",
-      "originalTitle": "Ekonom: Tiga Faktor Pendorong Kenaikan Surplus Perdagangan Arab Saudi",
-      "originalDescription": "Ekonom Dr. Hussein Al-Attas memaparkan tiga faktor utama yang mendorong kenaikan surplus perdagangan Arab Saudi dan indikator pertumbuhannya.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-11/-rDA3TKtrtWDEYy6.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T15:31:43+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/w19l0o3aw"
-    },
-    {
-      "id": "e95b1f86430912c3",
-      "title": "Otoritas Konten Lokal Targetkan Lokalisasi 80 Produk dan Tarik Investasi Rp80 Triliun",
-      "description": "Kepala Otoritas Konten Lokal menegaskan target lokalisasi lebih dari 80 produk dan menarik investasi sekitar 20 miliar riyal Saudi untuk memperkuat rantai pasok.",
-      "originalTitle": "Otoritas Konten Lokal Targetkan Lokalisasi 80 Produk dan Tarik Investasi Rp80 Triliun",
-      "originalDescription": "Kepala Otoritas Konten Lokal menegaskan target lokalisasi lebih dari 80 produk dan menarik investasi sekitar 20 miliar riyal Saudi untuk memperkuat rantai pasok.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/ingested/2026-11/source-jYO1sAvn.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T15:17:33+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/rltmxp8oq"
-    },
-    {
-      "id": "25273bad4411c279",
-      "title": "Pekerja ilegal asal Arab ditangkap karena gunakan bahan pembersih tak jelas di Al-Ahsa",
-      "description": "Otoritas Arab Saudi menangkap pekerja ilegal asal negara Arab yang menjalankan usaha pembersihan dengan bahan tak jelas di Al-Ahsa.",
-      "originalTitle": "Pekerja ilegal asal Arab ditangkap karena gunakan bahan pembersih tak jelas di Al-Ahsa",
-      "originalDescription": "Otoritas Arab Saudi menangkap pekerja ilegal asal negara Arab yang menjalankan usaha pembersihan dengan bahan tak jelas di Al-Ahsa.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-11/featured-crop-Q8UzD7wM.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T15:16:53+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/45r3alzsv"
-    },
-    {
-      "id": "1a676b7c65125581",
-      "title": "Musim Dingin Mulai Besok di Arab Saudi, Suhu Diprediksi Lebih Tinggi",
-      "description": "Musim dingin secara meteorologis akan dimulai besok di Arab Saudi, dengan prakiraan hujan meningkat dan suhu di atas rata-rata di sebagian besar wilayah.",
-      "originalTitle": "Musim Dingin Mulai Besok di Arab Saudi, Suhu Diprediksi Lebih Tinggi",
-      "originalDescription": "Musim dingin secara meteorologis akan dimulai besok di Arab Saudi, dengan prakiraan hujan meningkat dan suhu di atas rata-rata di sebagian besar wilayah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-08/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-2-pHcA4qCW.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T14:47:47+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/pbb8rntr6"
-    },
-    {
-      "id": "6c0fca64bd4dc572",
-      "title": "Pengamat: Arab Saudi Terapkan Kesabaran Strategis, Tak Akan Biarkan Keamanannya Terancam",
-      "description": "Pengamat politik Dr. Faisal Al-Sumairi menyatakan Arab Saudi menerapkan kesabaran strategis dan tidak akan membiarkan keamanannya terancam oleh kelompok Houthi.",
-      "originalTitle": "Pengamat: Arab Saudi Terapkan Kesabaran Strategis, Tak Akan Biarkan Keamanannya Terancam",
-      "originalDescription": "Pengamat politik Dr. Faisal Al-Sumairi menyatakan Arab Saudi menerapkan kesabaran strategis dan tidak akan membiarkan keamanannya terancam oleh kelompok Houthi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-11/97CwMo6__3L8ilVR.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T14:32:47+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/4f1kcavc5"
     }
   ]
 }
