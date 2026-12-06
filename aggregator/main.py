@@ -3627,11 +3627,11 @@ def main():
     previous_articles = load_previous_articles()
 
     old_id_articles = load_articles_from_file(
-        OUTPUT_ID_FILE
+        OUTPUT_FILE_ID
     )
 
     old_en_articles = load_articles_from_file(
-        OUTPUT_EN_FILE
+        OUTPUT_FILE_EN
     )
 
     # Gabungkan seluruh data lama.
@@ -3769,12 +3769,12 @@ def main():
     # -----------------------------------------------------
 
     save_json(
-        OUTPUT_ID_FILE,
+        OUTPUT_FILE_ID,
         output_id
     )
 
     save_json(
-        OUTPUT_EN_FILE,
+        OUTPUT_FILE_EN,
         output_en
     )
 
@@ -3868,12 +3868,12 @@ def main():
 
     logging.info(
         "File Indonesia         : %s",
-        OUTPUT_ID_FILE
+        OUTPUT_FILE_ID
     )
 
     logging.info(
         "File Inggris           : %s",
-        OUTPUT_EN_FILE
+        OUTPUT_FILE_EN
     )
 
     logging.info(
