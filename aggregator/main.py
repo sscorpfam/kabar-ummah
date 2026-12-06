@@ -724,6 +724,8 @@ FOOTBALL_DIRECT_KEYWORDS = [
     "kualifikasi piala dunia",
     "piala dunia sepak bola",
     "world cup football",
+    "balap",
+    "race",
 
     # Tim nasional
     "timnas",
@@ -905,7 +907,9 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "babak pertama",
     "babak kedua",
     "semifinal",
-    "final"
+    "final",
+    "liga",
+    "liga pro"
 ]
 
 
@@ -1014,7 +1018,9 @@ def is_football_news(
             "afc champions league",
             "champions league",
             "timnas",
-            "tim nasional sepak bola"
+            "tim nasional sepak bola",
+            "liga pro",
+            "pro liga"
         ]
     )
 
