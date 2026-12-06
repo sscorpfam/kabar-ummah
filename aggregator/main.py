@@ -847,7 +847,10 @@ FOOTBALL_TEAM_KEYWORDS = [
     "perayaan natal", "paskah",
     "wihara", "vihara", "biksu", "bhikkhu",
     "buddha", "budha", "hindu", "pura",
-    "konghucu", "klenteng"
+    "konghucu", "klenteng", "natal", "pohon natal"
+
+    # Olah raga
+    "balap", "balap sepeda", "balap kuda", "race", "bicycle race", "horse race", "olah raga"
 
     # Klub Arab Saudi
     "al nassr",
