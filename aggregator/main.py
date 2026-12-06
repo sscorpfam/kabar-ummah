@@ -726,7 +726,9 @@ FOOTBALL_DIRECT_KEYWORDS = [
     "world cup football",
 
     # Olah raga
-    "olah raga,
+    "olah raga",
+    "olahraga"
+    "sport"
     "balap",
     "race",
     "balap kuda",
