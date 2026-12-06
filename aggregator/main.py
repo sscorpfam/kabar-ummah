@@ -3061,25 +3061,24 @@ def merge_duplicate_metadata(
 # =========================================================
 
 def load_previous_articles():
+    """
+    Memuat artikel sebelumnya.
+    Prioritas:
+    1. news_id.json sebagai database utama.
+    2. news.json sebagai file lama untuk migrasi.
+    """
 
-    previous = load_json(
-        OUTPUT_FILE,
-        default={}
-    )
+    if os.path.exists(OUTPUT_FILE_ID):
+        return load_articles_from_file(OUTPUT_FILE_ID)
 
-    if not isinstance(previous, dict):
-        return []
+    if os.path.exists(LEGACY_OUTPUT_FILE):
+        print(
+            "[MIGRASI] Menggunakan news.json "
+            "karena news_id.json belum tersedia."
+        )
+        return load_articles_from_file(LEGACY_OUTPUT_FILE)
 
-    articles = previous.get(
-        "articles",
-        []
-    )
-
-    return (
-        articles
-        if isinstance(articles, list)
-        else []
-    )
+    return []
 
 
 def load_articles_from_file(path):
