@@ -724,8 +724,15 @@ FOOTBALL_DIRECT_KEYWORDS = [
     "kualifikasi piala dunia",
     "piala dunia sepak bola",
     "world cup football",
+
+    # Olah raga
+    "olah raga,
     "balap",
     "race",
+    "balap kuda",
+    "horse race",
+    "balap sepeda",
+    "bicycle"
 
     # Tim nasional
     "timnas",
