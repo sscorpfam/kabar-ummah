@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-06T13:30:22.276039+00:00",
+  "lastUpdated": "2026-12-06T21:56:19.922223+00:00",
   "total": 500,
-  "newArticles": 220,
+  "newArticles": 215,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
-      "filteredFootball": 1,
+      "accepted": 2,
+      "filtered": 23,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 26,
+      "raw": 34,
       "accepted": 1,
-      "filtered": 25,
+      "filtered": 33,
       "filteredFootball": 0,
-      "translated": 26,
+      "translated": 34,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 1,
       "filtered": 49,
-      "filteredFootball": 7,
+      "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -85,7 +85,7 @@
       "raw": 20,
       "accepted": 13,
       "filtered": 7,
-      "filteredFootball": 0,
+      "filteredFootball": 2,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 2,
-      "filtered": 98,
-      "filteredFootball": 2,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 22,
-      "filtered": 28,
+      "accepted": 20,
+      "filtered": 30,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -143,8 +143,8 @@
       "name": "Saudi Gazette",
       "status": "success",
       "raw": 50,
-      "accepted": 47,
-      "filtered": 3,
+      "accepted": 48,
+      "filtered": 2,
       "filteredFootball": 0,
       "translated": 50,
       "translationPartial": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 0,
-      "filtered": 10,
+      "accepted": 2,
+      "filtered": 8,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 2,
       "filtered": 48,
-      "filteredFootball": 5,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,443 @@
     "engine": "Argos Translate",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 182,
+    "translatedArticles": 186,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8637
+    "cacheEntries": 8763
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "d84d9e2cbfeaa8bd",
+      "title": "Gaza: Kem penduduk hilang tempat tinggal diisytihar 'zon bencana'",
+      "description": "ISTANBUL: Jawatankuasa Kecemasan Musim Sejuk Gaza pada Ahad memaklumkan bahawa hujan lebat telah mengubah kem-kem yang menempatkan rakyat Palestin yang kehilangan tempat tinggal menjadi “zon bencana”, sambil menggesa tindakan segera diambil bagi melindungi penduduk ketika air banjir menenggelamkan khemah dan kawasan kediaman, lapor Anadolu Ajansi.",
+      "originalTitle": "Gaza: Kem penduduk hilang tempat tinggal diisytihar 'zon bencana'",
+      "originalDescription": "ISTANBUL: Jawatankuasa Kecemasan Musim Sejuk Gaza pada Ahad memaklumkan bahawa hujan lebat telah mengubah kem-kem yang menempatkan rakyat Palestin yang kehilangan tempat tinggal menjadi “zon bencana”, sambil menggesa tindakan segera diambil bagi melindungi penduduk ketika air banjir menenggelamkan khemah dan kawasan kediaman, lapor Anadolu Ajansi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BHBICANAK_BHfield_image_listing_featured_v2.var_1796572541.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-06T23:55:43+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1747387/gaza-kem-penduduk-hilang-tempat-tinggal-diisytihar-zon-bencana"
+    },
+    {
+      "id": "241952342a695266",
+      "title": "Hamas sahkan ketua sayap tentera, Nafez Sbeih, terkorban bersama 3 komander dalam serangan Israel",
+      "description": "BANDARAYA GAZA: Hamas pada Ahad mengesahkan ketua sayap tenteranya, Nafez Sbeih dan tiga komander lain terkorban dalam serangan udara Israel ke atas sebuah pangsapuri kediaman di sini, lapor Anadolu Ajansi.",
+      "originalTitle": "Hamas sahkan ketua sayap tentera, Nafez Sbeih, terkorban bersama 3 komander dalam serangan Israel",
+      "originalDescription": "BANDARAYA GAZA: Hamas pada Ahad mengesahkan ketua sayap tenteranya, Nafez Sbeih dan tiga komander lain terkorban dalam serangan udara Israel ke atas sebuah pangsapuri kediaman di sini, lapor Anadolu Ajansi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BHAMAS_BHfield_image_listing_featured_v2.var_1796571872.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-06T23:44:33+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1747381/hamas-sahkan-ketua-sayap-tentera-nafez-sbeih-terkorban-bersama-3-komander"
+    },
+    {
+      "id": "b9f057f255c9465e",
+      "title": "World: Komite Darurat Musim Dingin Gaza Menyatakan Pemindahan Camps",
+      "description": "ISTANBUL, Dec 6 (beriman) -- Komite Darurat Musim Dingin Gaza mengatakan bahwa hujan lebat telah mengubah perkemahan orang Palestina menjadi \"zona bencana\", menyerukan tindakan mendesak untuk melindungi warga sebagai tenda yang dibanjiri air dan daerah perumahan, Andolu Ajansi melaporkan.",
+      "originalTitle": "World : Gaza Winter Emergency Committee Declares Displacement Camps â€˜disaster Zonesâ€™",
+      "originalDescription": "ISTANBUL, Dec 6 (Bernama-Anadolu) -- Gaza’s Winter Emergency Committee said Sunday that heavy rains had turned camps for displaced Palestinians into “disaster zones,” calling for urgent action to protect residents as floodwaters inundated tents and residential areas, Anadolu Ajansi reported.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.bernama.com/storage/photos/d1d347be9e275d938a8dda3d1a3525546b156e675a05e-medium",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T21:55:30.325157+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2644640"
+    },
+    {
+      "id": "449fd31f41f61800",
+      "title": "Dunia: Hamas mengkonfirmasi Kepala Wing Militer, 3 Komandan lainnya tewas dalam serangan Israel di Gaza City",
+      "description": "GAZA CITY, Dec 6 (beriman - Andolu) -- Hamas mengkonfirmasi hari Minggu bahwa ketua sayap militernya Nafez Sbeih dan tiga komandan lainnya tewas dalam serangan udara Israel di sebuah apartemen di Gaza City, Andolu Ajansi dilaporkan.",
+      "originalTitle": "World : Hamas Confirms Military Wing Chief, 3 Other Commanders Killed In Israeli Strike In Gaza City",
+      "originalDescription": "GAZA CITY, Dec 6 (Bernama-Anadolu) -- Hamas confirmed Sunday that its military wing chief Nafez Sbeih and three other commanders were killed in an Israeli airstrike on a residential apartment in Gaza City, Anadolu Ajansi reported.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.bernama.com/storage/photos/778bd9fb8da4274ed54c630028ad77696b157ac51b4d9-medium",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T21:55:27.298301+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2644644"
+    },
+    {
+      "id": "e6b373a96a9aa220",
+      "title": "Presiden Somalia Bertemu Wakil Menteri Luar Negeri Arab Saudi di Forum Doha 2026",
+      "description": "Presiden Somalia Hassan Sheikh Mohamud bertemu Wakil Menteri Luar Negeri Arab Saudi Waleed Al-Khuraiji di sela-sela Forum Doha 2026 di Doha.",
+      "originalTitle": "Presiden Somalia Bertemu Wakil Menteri Luar Negeri Arab Saudi di Forum Doha 2026",
+      "originalDescription": "Presiden Somalia Hassan Sheikh Mohamud bertemu Wakil Menteri Luar Negeri Arab Saudi Waleed Al-Khuraiji di sela-sela Forum Doha 2026 di Doha.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796589320864-aZriKm9a.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T20:45:49+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/6gqy5q634"
+    },
+    {
+      "id": "76faca8181d11e85",
+      "title": "Presiden Chechnya Tiba di Jeddah untuk Menunaikan Umrah",
+      "description": "Presiden Chechnya Ramzan Kadyrov tiba di Jeddah hari ini untuk menunaikan ibadah umrah dan disambut sejumlah pejabat Arab Saudi di Bandara Internasional King Abdulaziz.",
+      "originalTitle": "Presiden Chechnya Tiba di Jeddah untuk Menunaikan Umrah",
+      "originalDescription": "Presiden Chechnya Ramzan Kadyrov tiba di Jeddah hari ini untuk menunaikan ibadah umrah dan disambut sejumlah pejabat Arab Saudi di Bandara Internasional King Abdulaziz.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796588363102-uKrZC_gW.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Haji dan Umrah"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T20:34:19+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/c24e0rmj2"
+    },
+    {
+      "id": "398cc0f322eb0241",
+      "title": "Pesawat tak berawak menyerang menara Riyadh.",
+      "description": "Serangan terakhir Houthi di ibukota Saudi datang setelah koalisi menyerang Sanaa.",
+      "originalTitle": "Houthi drone strikes iconic Riyadh tower",
+      "originalDescription": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP23005560694589-1796573537_328499-1796582875.jpg?resize=1200%2C630&quality=80",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T20:24:16+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+    },
+    {
+      "id": "77b108cd83824f99",
+      "title": "Pemimpin oposisi Israel Eisenkot mengumumkan pemerintahan baru",
+      "description": "Pemimpin oposisi Israel Eisenkot mengumumkan pemerintah baru Diberikan oleh Bilge Kotan on Sun, 12 / 06 / 2026 - 19: 21 Pemungutan suara akan menentukan apakah pemimpin oposisi dan sekutunya bisa menggulingkan Netanyahu dan rekan-rekannya. Dalam foto ini, mantan kepala militer Gadi Eisenkot memberikan jempol berikut polling keluar di kantor pusat partai, pada malam pemilihan nasional Israel, di Tel Aviv, Israel 28 Oktober 2026 (Reuters) dari pemimpin oposisi Israel Gadi Eisenkot mengumumkan bahwa ia telah membentuk pemerintahan darurat dan akan mencari kepercayaan diri untuk menggantikan Perdana Menteri Benjamin Netanyahu. Suara Knesset akan menyelesaikan apakah akan menyetujui Eisenkot dan koalisi centrist nya, kanan dan kiri partai untuk membuka kursi Netanyahu dan mitra far-right nya. \"Saya melakukannya!\", kata Eisenkot dalam posting di X dan menjelaskan dalam pernyataan video terpisah bahwa ia akan membentuk pemerintah darurat baru pertama, dan dari sana, dia \"akan terus negosiasi untuk memperluas dari posisi stabil dan kuat.\" Pemimpin itu juga menuduh kepemimpinan Netanyahu sebagai prioritas kepentingan politik atas kepentingan nasional dengan mencoba memaksakan pemilihan dan penyalahgunaan institusi negara dan keamanan untuk tujuan politik. Eisenkot ditugaskan untuk membentuk pemerintahan bulan lalu setelah pemilihan 27 Oktober Knesset di mana dia dan sekutunya atau Netanyahu dan rekannya memenangkan mayoritas Soviet. Bloc pemerintahan Netanyahu dijamin 53 kursi di Knesset 120 anggota, sementara bloc oposisi dipimpin oleh Eisenkot memenangkan 48 kursi. Setelah empat minggu negosiasi, pemimpin oposisi tidak mencapai kesepakatan dengan partai USG-Ortodoks United Judaisme (UTJ) untuk membentuk pemerintahan. framework langganan haredi tetap salah satu topik yang luar biasa partai dan pemimpin terus bernegosiasi. Eisenkot dapat membentuk pemerintahan minoritas yang bergantung pada dukungan partai Palestina yang dipimpin, Ra 'am and the Joint List. Sejumlah sekutu E",
+      "originalTitle": "Israeli opposition leader Eisenkot announces new government",
+      "originalDescription": "Israeli opposition leader Eisenkot announces new government Submitted by Bilge Kotan on Sun, 12/06/2026 - 19:21 A confidence vote will determine whether the opposition leader and his allies can unseat Netanyahu and his far-right partners In this file photo, former military chief Gadi Eisenkot gives a thumbs-up following the exit polls at his party headquarters, on the evening of Israel's national election, in Tel Aviv, Israel 28 October 2026 (Reuters) Off Israeli opposition leader Gadi Eisenkot announced that he has formed an emergency government and will seek a confidence vote in the next few days to replace Prime Minister Benjamin Netanyahu. The Knesset vote will settle whether to approve Eisenkot and his coalition of centrist, right and left-wing parties to unseat Netanyahu and his far-right partners. \"I did it!\", Eisenkot said in a post on X and explained in a separate video statement that he will form a new emergency government first, and from there, he \"will continue negotiations to expand it from a stable and strong position\". The leader also accused Netanyahu's outgoing leadership of prioritising political interests over national interest by trying to force another election and misusing state institutions and security matters for political ends. Eisenkot was tasked with forming a government last month following the 27 October Knesset election in which neither he and his allies nor Netanyahu and his partners won a clear ‌majority. Netanyahu’s ruling bloc secured 53 seats in the 120-member Knesset, while the opposition bloc led by Eisenkot won 48 seats. After four weeks of negotiation, the opposition leader did not reach an agreement with the ultra-Orthodox party United Torah Judaism (UTJ) to form a government. The haredi conscription framework remains one of the outstanding topics the party and the leader continue negotiating. Eisenkot could form a minority government that would rely on the support of the Palestinian -led parties, Ra'am and the Joint List. A ",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Gadi%20Eisenkot%20gives%20a%20thumbs%20up%20following%20the%20exit%20polls%20at%20his%20party%20headquarters%2C%20on%20the%20evening%20of%20Israel%27s%20national%20election%2C%20in%20Tel%20Aviv%2C%20Israel%20October%2028%2C%202026.%20REUTERS.JPG.jpg?itok=rDAVL_KP",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T20:17:00+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/israeli-opposition-leader-eisenkot-announces-new-government"
+    },
+    {
+      "id": "0b96076fde5fc5bf",
+      "title": "Bahrain Kecam Serangan Houthi ke Arab Saudi dan Serangan Drone di Riyadh",
+      "description": "Kementerian Luar Negeri Bahrain mengecam keras serangan Houthi ke fasilitas sipil di Arab Saudi dan menegaskan dukungan penuh kepada Kerajaan.",
+      "originalTitle": "Bahrain Kecam Serangan Houthi ke Arab Saudi dan Serangan Drone di Riyadh",
+      "originalDescription": "Kementerian Luar Negeri Bahrain mengecam keras serangan Houthi ke fasilitas sipil di Arab Saudi dan menegaskan dukungan penuh kepada Kerajaan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796586712958-Js9N7ikG.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T19:58:06+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/fltlpx5h5"
+    },
+    {
+      "id": "e8d4fac3560c341d",
+      "title": "Menteri Pertahanan Arab Saudi dan Irak Bahas Penguatan Kerja Sama Militer",
+      "description": "Menteri Pertahanan Pangeran Khalid bin Salman menerima telepon dari Menteri Pertahanan Irak Naif Makif Al-Shammari untuk membahas penguatan kerja sama militer kedua negara.",
+      "originalTitle": "Menteri Pertahanan Arab Saudi dan Irak Bahas Penguatan Kerja Sama Militer",
+      "originalDescription": "Menteri Pertahanan Pangeran Khalid bin Salman menerima telepon dari Menteri Pertahanan Irak Naif Makif Al-Shammari untuk membahas penguatan kerja sama militer kedua negara.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796585933812-uA1LTg9C.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T19:50:25+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/l4pkyrxuq"
+    },
+    {
+      "id": "96563b3dce9898f5",
+      "title": "Pengunjung ke Arab Saudi mendesak untuk mendaftar rincian di muka melalui 'Absher Traveler'",
+      "description": "RIYADH - Departemen Dalam Negeri telah mendesak pengunjung memasuki Arab Saudi melalui perbatasan tanah melintasi perbatasan untuk mendaftarkan informasi mereka terlebih dahulu melalui platform \"Perjalanan Absher\" sebelum tiba di persimpangan, surat kabar Okaz melaporkan. Layanan ini memungkinkan wisatawan untuk mendaftarkan rincian pribadi dan kendaraan mereka sebelum tiba di perbatasan Saudi, membantu mempercepat prosedur masuk secara perlahan. Mentri ini menguraikan proses pendaftaran, menginstruksikan pengguna untuk mengakses aplikasi \"Absher\", pilih layanan \"Absher Travel\", tentukan kategori ID mereka (GCC atau bukan-GCC), masukkan informasi perjalanan dan kendaraan yang diperlukan, dan buat jadwal perjalanan sebelum melanjutkan melintasi perbatasan darat. Layanan ini tersedia untuk warga negara Saudi, GCC nasional, dan pengunjung dari negara-negara non-GCC. Perlu dicatat bahwa Kementerian Dalam Negeri baru-baru ini meluncurkan layanan \"Perjalanan Absher untuk Pengunjung\" melalui aplikasi Absher untuk Dewan Kerja Teluk (GCC) dan pengunjung lainnya yang tiba melalui semua perbatasan tanah Kingdom. Menteri meluncurkannya, bekerja sama dengan kementrian luar negeri, Kementerian Turisme, Otoritas Data Saudi (SDAIA), zakat, pajak dan Bea Cukai (ZATCA), Komunikasi, Komisi Luar Angkasa dan Teknologi (CST), Otoritas Asuransi, Direktorat Umum Paspor, dan Keamanan Umum. Layanan, yang akan menjadi wajib untuk pengunjung enam bulan setelah peluncuran, memfasilitasi dan otomat prosedur masuk bagi wisatawan dan kendaraan dengan memungkinkan pengguna untuk menyelesaikan prosedur perjalanan dan memenuhi persyaratan secara digital sebelum tiba di perbatasan, termasuk daftar wisatawan dan informasi kendaraan dan jaminan kendaraan dan memperoleh kendaraan.",
+      "originalTitle": "Visitors to Saudi Arabia urged to register details in advance via ‘Absher Travel’",
+      "originalDescription": "RIYADH — The Ministry of Interior has urged visitors entering Saudi Arabia through land border crossings to register their information in advance through the “Absher Travel” platform before arriving at the crossings, Okaz newspaper reported. The service enables travelers to electronically register their personal and vehicle details ahead of arrival at Saudi land border crossings, helping expedite and streamline entry procedures. The ministry outlined the registration process, instructing users to access the “Absher” application, select the “Absher Travel” service, specify their ID category (GCC or non-GCC), enter the required traveler and vehicle information, and create a travel itinerary before proceeding to the land border crossing. The service is available to Saudi citizens, GCC nationals, and visitors from non-GCC countries. It is noteworthy that the Ministry of Interior recently launched the “Absher Travel for Visitors” service electronically through the Absher app for Gulf Cooperation Council (GCC) nationals and other visitors arriving through all of the Kingdom’s land border crossings. The ministry launched the service, in partnership with the Ministry of Foreign Affairs, the Ministry of Tourism, the Saudi Data and AI Authority (SDAIA), the Zakat, Tax and Customs Authority (ZATCA), the Communications, Space and Technology Commission (CST), the Insurance Authority, the General Directorate of Passports, and Public Security. The service, which will become mandatory for visitors six months after its launch, facilitates and automates entry procedures for travelers and vehicles by enabling users to complete travel procedures and fulfill requirements digitally before arriving at the border crossing, including registering traveler and vehicle information and obtaining vehicle insurance.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/06/2805267.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Ekonomi Syariah"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T19:37:15+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666772/saudi-arabia/visitors-to-saudi-arabia-urged-to-register-details-in-advance-via-absher-travel"
+    },
+    {
+      "id": "d4748837dfed318d",
+      "title": "Pakistan ditangkap karena perdagangan 16.250 pil diatur",
+      "description": "RIYADH - patroli keamanan di Al- Qunfudhah gubernur di wilayah Mekah menangkap seorang warga Pakistan untuk perdagangan 16.250 pil yang tunduk pada peraturan medis, tersembunyi di dalam kendaraannya. Tersangka itu disebut kepada pihak berwenang yang relevan setelah mengambil prosedur hukum terhadap dirinya, Okaz surat kabar dilaporkan. Pihak berwenang keamanan telah mendesak warga dan warga untuk melaporkan informasi mereka mungkin tentang penyelundupan narkoba atau kegiatan perdagangan dengan memanggil 911 di daerah Mekah, Madinah, Riyadh, dan Provinsi Timur, dan 999 di daerah lain Kerajaan. Laporan juga dapat dibuat melalui General Directorat dari Narcotics Control hotline pada 995 atau melalui email di 995 @ gdnc.gov.sa.. Semua laporan akan diperlakukan dengan kerahasiaan lengkap, dan whistleblower tidak akan menanggung kewajiban, kata mereka.",
+      "originalTitle": "Pakistani arrested for trafficking 16,250 regulated pills",
+      "originalDescription": "RIYADH — Security patrols in Al-Qunfudhah governorate in the Makkah region arrested a Pakistani resident for trafficking 16,250 pills that are subject to medical regulation, concealed inside his vehicle. The suspect was referred to the relevant authorities after taking the legal procedures against him, Okaz newspaper reported.Security authorities have urged citizens and residents to report any information they may have concerning drug smuggling or trafficking activities by calling 911 in the regions of Makkah, Madinah, Riyadh, and the Eastern Province, and 999 in other regions of the Kingdom. Reports can also be made through the General Directorate of Narcotics Control hotline at 995 or by email at 995@gdnc.gov.sa. All reports will be treated with complete confidentiality, and whistleblowers will bear no liability, they said.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/06/2805266.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T19:27:36+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666771/saudi-arabia/pakistani-arrested-for-trafficking-16250-regulated-pills"
+    },
+    {
+      "id": "8841f0d6cb4b8786",
+      "title": "Wakil Menteri Luar Negeri Saudi bertemu Lord Tariq Ahmad di sela Forum Doha 2026",
+      "description": "Wakil Menteri Luar Negeri Arab Saudi Walid Al-Khuraiji bertemu Lord Tariq Ahmad di Doha, membahas kerja sama bilateral dan isu-isu bersama.",
+      "originalTitle": "Wakil Menteri Luar Negeri Saudi bertemu Lord Tariq Ahmad di sela Forum Doha 2026",
+      "originalDescription": "Wakil Menteri Luar Negeri Arab Saudi Walid Al-Khuraiji bertemu Lord Tariq Ahmad di Doha, membahas kerja sama bilateral dan isu-isu bersama.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796584545647-TN6VnwZf.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T19:16:26+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/q5a5x2a83"
+    },
+    {
+      "id": "32012130e9fcfb3b",
+      "title": "Saudi- dipimpin koalisi mengatakan Pesawat tak berawak Houthi menuju Riyadh dicegat",
+      "description": "Koalisi Saudi- dipimpin mengatakan Pesawat tak berawak Houthi menuju Riyadh mencegat koalisi Saudi- dipimpin untuk Yaman mengatakan telah dicegat dan menghancurkan sebuah drone diluncurkan oleh Houthis menuju daerah Riyadh, Al Jazeera dilaporkan. Badan Pertahanan Sipil Arab Saudi mengatakan bahwa sebuah pesawat tak berawak oleh pemberontak Houthi menabrak menara kantor terkemuka di ibukota Riyadh tapi itu menyebabkan kerusakan terbatas dan tidak ada cedera.",
+      "originalTitle": "Saudi-led coalition says Houthi drone headed towards Riyadh intercepted",
+      "originalDescription": "Saudi-led coalition says Houthi drone headed towards Riyadh intercepted The Saudi-led coalition for Yemen said it has intercepted and destroyed a drone launched by the Houthis towards the Riyadh region, Al Jazeera reported. Saudi Arabia’s civil defence agency said earlier that a drone by Houthi rebels hit a prominent office tower in the capital Riyadh but it caused limited damage and no injuries.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/images-story/Palestinians%20react%20near%20rubble%20following%20Israeli%20forces%27%20withdrawal%20from%20the%20area%2C%20after%20Israel%20and%20Hamas%20agreed%20on%20the%20Gaza%20ceasefire%2C%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20October%2010%2C%202025-reuters_0.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T19:16:07+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthi-drone-headed-towards-riyadh-intercepted"
+    },
+    {
+      "id": "0976e8e43066a610",
+      "title": "Akankah Inggris menjatuhkan oposisi ke Lana Nusseibeh setelah UAE melepaskan tahanan Inggris?",
+      "description": "Akankah Inggris menjatuhkan oposisi ke Lana Nusseibeh setelah UAE melepaskan tahanan Inggris? Inggris diyakini adalah satu-satunya dari lima anggota permanen Dewan Keamanan PBB yang menentang Lana Nusseibeh 's pencalonan untuk menjadi Sekretaris Umum PBB minggu lalu. Tapi apakah Inggris akan memegang perusahaan sebagai Uni Emirat Arab meningkatkan upaya untuk kedua lobi dan tekanan sekutu nya? Selama akhir pekan UEE membebaskan tahanan Inggris Ryan Cornelius dan Charles Ridley setelah 18 tahun. Mereka telah dihukum atas penipuan pada tahun 2011 tapi kemudian kalimat mereka diperpanjang oleh 20 tahun kecuali utang $430m untuk Bank Islam Dubai dilunasi pada tahun 2018. Langkah ini diyakini secara luas sebagai upaya untuk memenangkan Inggris atas pada Nusseibeh - atau bahkan bagian dari kesepakatan potensial. Baca lagi: Akankah Inggris menjatuhkan oposisi untuk Lana Nusseibeh setelah UAE melepaskan tahanan Inggris? Perdana Menteri Inggris Andy Burnham meninggalkan 10 Downing Street untuk menghadiri sesi parlemen pada hari pertama anggaran, di London, Inggris, 28 Oktober 2026 (Reuters)",
+      "originalTitle": "Will the UK drop opposition to Lana Nusseibeh after UAE releases British prisoners?",
+      "originalDescription": "Will the UK drop opposition to Lana Nusseibeh after UAE releases British prisoners? The UK is believed to be the only one of the five permanent members of the UN Security Council to have opposed Lana Nusseibeh's candidacy to be UN secretary general last week. But will Britain hold firm as the United Arab Emirates ramps up its efforts to both lobby and pressure its ally? Over the weekend the UAE released the British prisoners Ryan Cornelius and Charles Ridley after 18 years. They had been convicted of fraud in 2011 but then had their sentences extended by 20 years unless a $430m debt to Dubai Islamic Bank was repaid in 2018. This move is widely believed to be an attempt at winning the UK over on Nusseibeh - or even part of a potential deal. Read more: Will the UK drop opposition to Lana Nusseibeh after UAE releases British prisoners? Britain's Prime Minister Andy Burnham leaves 10 Downing Street to attend a parliament session on the day of his first budget, in London, Britain, 28 October 2026 (Reuters)",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/images-story/Britain%27s%20Prime%20Minister%20Andy%20Burnham%20leaves%2010%20Downing%20Street%20to%20attend%20a%20parliament%20session%20on%20the%20day%20of%20his%20first%20budget%2C%20in%20London%2C%20Britain%2C%2028%20October%202026.%20%28Reuters%29%20%281%29.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T19:09:59+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/will-uk-drop-opposition-lana-nusseibeh-after-uae-releases-british"
+    },
+    {
+      "id": "61739feca6112777",
+      "title": "Koalisi Arab Saudi Tembak Jatuh Drone Houthi yang Mengarah ke Riyadh",
+      "description": "Juru bicara Koalisi Arab Saudi menyatakan pertahanan udara berhasil mencegat dan menghancurkan drone Houthi yang mengarah ke Riyadh pada Minggu malam.",
+      "originalTitle": "Koalisi Arab Saudi Tembak Jatuh Drone Houthi yang Mengarah ke Riyadh",
+      "originalDescription": "Juru bicara Koalisi Arab Saudi menyatakan pertahanan udara berhasil mencegat dan menghancurkan drone Houthi yang mengarah ke Riyadh pada Minggu malam.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796583491405-e1aKOVqJ.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T18:58:15+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/sguhfchd9"
+    },
+    {
+      "id": "e17ea0908381794d",
+      "title": "Serangan klaim Houthis pada Menara Faisallah Riyadh",
+      "description": "Serangan terhadap Menara Faisaliah Houthis di ibukota Saudi, Riyadh, yang kami laporkan sebelumnya. \"Dengan rahmat Allah, pemogokan adalah hit langsung, menyebabkan kerusakan signifikan ke menara,\" Juru bicara Houthi Yahya Saree mengatakan dalam sebuah pernyataan. Serangan itu merupakan respon terhadap agresi yang dilakukan kemarin oleh \"musuh kriminal Saudi terhadap ibukota, Sana 'a\", kata Saree.",
+      "originalTitle": "Houthis claim attack on Riyadh’s Faisaliah Tower",
+      "originalDescription": "Houthis claim attack on Riyadh’s Faisaliah Tower The Houthis claimed the attack on the Faisaliah Tower in the Saudi capital, Riyadh, which we earlier reported on. “By the grace of God, the strike was a direct hit, causing significant damage to the tower,” Houthi spokesman Yahya Saree said in a statement. The attack was a response to the “aggression” carried out yesterday by “the criminal Saudi enemy against the capital, Sana’a”, Saree said.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/images-story/Palestinians%20react%20near%20rubble%20following%20Israeli%20forces%27%20withdrawal%20from%20the%20area%2C%20after%20Israel%20and%20Hamas%20agreed%20on%20the%20Gaza%20ceasefire%2C%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20October%2010%2C%202025-reuters_0.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T17:27:11+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-attack-riyadhs-faisaliah-tower"
+    },
     {
       "id": "b021d52e87fe736f",
       "title": "20,000 pelajar asnaf Pulau Pinang terima bantuan seragam sekolah RM3j",
@@ -313,6 +740,206 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1746858/87-peratus-tanah-wakaf-di-pulau-pinang-sudah-dibangunkan"
     },
     {
+      "id": "1910d0a54af7f4e2",
+      "title": "Ditlantas Amankan 8.031 Sepeda Motor Melanggar Aturan dalam Sepekan",
+      "description": "Ditlantas Arab Saudi mengamankan 8.031 sepeda motor melanggar aturan dalam razia 29 November–5 Desember 2026, terbanyak di Riyadh dan Jeddah.",
+      "originalTitle": "Ditlantas Amankan 8.031 Sepeda Motor Melanggar Aturan dalam Sepekan",
+      "originalDescription": "Ditlantas Arab Saudi mengamankan 8.031 sepeda motor melanggar aturan dalam razia 29 November–5 Desember 2026, terbanyak di Riyadh dan Jeddah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796574601395-jklDJx6W.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T16:51:36+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/e7yco41yh"
+    },
+    {
+      "id": "2a965b38972f15c8",
+      "title": "Serangan Drone Houthi di Riyadh Sebabkan Kerusakan Ringan, Tidak Ada Korban",
+      "description": "Sebuah drone yang diluncurkan kelompok Houthi menyerang gedung perkantoran di Riyadh, menyebabkan kerusakan ringan tanpa korban jiwa.",
+      "originalTitle": "Serangan Drone Houthi di Riyadh Sebabkan Kerusakan Ringan, Tidak Ada Korban",
+      "originalDescription": "Sebuah drone yang diluncurkan kelompok Houthi menyerang gedung perkantoran di Riyadh, menyebabkan kerusakan ringan tanpa korban jiwa.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796575778632-SPPPexfw.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T16:47:44+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/7hdocjvl7"
+    },
+    {
+      "id": "9b4b07eae53dae3e",
+      "title": "Drone Houthi memukul Riyadh menara kantor, menyebabkan kerusakan terbatas tapi tidak ada cedera",
+      "description": "RIYADH - Sebuah menara kantor di Riyadh diserang oleh pesawat tak berawak, ditembakkan oleh teroris milisi Houthi, pada hari Minggu. Direktorat Umum Pertahanan Sipil menyatakan bahwa timnya menanggapi insiden yang terjadi pada pukul 6: 15 sore, menyebabkan kerusakan material terbatas, tanpa cedera dilaporkan. Direktorat mengatakan bahwa pihak berwenang menanggapi segera untuk insiden dan menerapkan semua prosedur yang disetujui dan tindakan. Mereka telah mengambil langkah-langkah yang diperlukan untuk memastikan keselamatan hidup dan properti, katanya. Sebelumnya, Mayor Jenderal Turki Al- Maliki, juru bicara Koalisi untuk memulihkan Legitimasi di Yaman, mengatakan bahwa sebuah menara kantor di Riyadh diserang oleh proyektil. \"Penilaian awal menunjukkan bahwa tidak ada luka\", katanya. Mayor Jenderal Al- Maliki mengatakan dalam pernyataan terpisah bahwa pertahanan udara Saudi dicegat dan menghancurkan tiga drone ditembakkan oleh milisi ke arah daerah Riyadh. Jumlah yang sama dari drone dipecat di wilayah selatan juga dicegat dan hancur, ia menambahkan.",
+      "originalTitle": "Houthi drone hits Riyadh office tower, causing limited damage but no injuries",
+      "originalDescription": "RIYADH — An office tower in Riyadh was struck by a drone, fired by the terrorist Houthi militia, on Sunday. The General Directorate of Civil Defense stated that its teams responded to the incident that occurred at 6:15 p.m., resulting in limited material damage, with no injuries reported. The directorate said that the relevant authorities responded immediately to the incident and implemented all approved procedures and measures. They have taken the necessary steps to ensure the safety of lives and property, it said. Earlier on the day, Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, said that an office tower in Riyadh was struck by a projectile. “Initial assessments indicate that there were no injuries,” he said. Maj. Gen. Al-Maliki said in separate statements that the Saudi air defenses intercepted and destroyed three drones fired by the militia toward the Riyadh region. A similar number of drones fired at the southern region were also intercepted and destroyed, he added.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/06/2805233.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T16:20:56+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666770/saudi-arabia/projectile-hits-riyadh-office-tower-no-injuries-reported"
+    },
+    {
+      "id": "a858df1c9056f50b",
+      "title": "Riyadh 's Faisaliah menara menghantam oleh drone, laporan mengatakan",
+      "description": "Menara Riyadh 's Faisatuh diserang oleh pesawat tak berawak, laporan mengatakan sebuah pesawat tak berawak menghantam pencakar langit landmark di distrik komersial sibuk Riyadh pada hari Minggu, tapi tidak ada laporan cedera dalam serangan terbaru tersebut di ibukota Saudi. Houthis Yaman mengatakan pada hari Sabtu mereka akan menargetkan menara 250meter dalam menanggapi serangan koalisi Saudi- dipimpin pada instalasi minyak di Perumahan-diadakan ibukota Yaman Sanaa. Seorang reporter Reuters melihat sebuah drone terbang rendah di Riyadh pada hari Minggu sebelum meledak melawan arah timur menghadap menghadap menghadap ke arah Menara Faisallah, struktur monumental dengan bola kaca besar.",
+      "originalTitle": "Riyadh’s Faisaliah tower struck by drone, report says",
+      "originalDescription": "Riyadh’s Faisaliah tower struck by drone, report says A drone struck a landmark skyscraper in a busy commercial district of Riyadh on Sunday, but there were no reports of injuries in the latest such strike on the Saudi capital. Yemen's Houthis said on Saturday they would target the 250-metre tower in response to a Saudi-led coalition attack on an oil installation in the Houthi-held Yemeni capital Sanaa. A Reuters reporter saw a drone flying low over Riyadh on Sunday before exploding against the east-facing facade of the Faisaliah Tower, a monumental structure with a large glass orb.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/images-story/Palestinians%20react%20near%20rubble%20following%20Israeli%20forces%27%20withdrawal%20from%20the%20area%2C%20after%20Israel%20and%20Hamas%20agreed%20on%20the%20Gaza%20ceasefire%2C%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20October%2010%2C%202025-reuters_0.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T16:18:53+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/riyadhs-faisaliah-tower-struck-drone-report-says"
+    },
+    {
+      "id": "210bc7dd64ad1310",
+      "title": "Yerusalem Daily: Eisenkot siap untuk mengumumkan pemerintah",
+      "description": "Gadi Eisenkot berusaha menggantikan Benjamin Netanyahu, tapi masih perlu dukungan Knesset untuk mulai memerintah.",
+      "originalTitle": "Jerusalem Daily: Eisenkot poised to announce government",
+      "originalDescription": "Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796573125.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T16:06:46+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government"
+    },
+    {
+      "id": "d7473a6d6dd30563",
+      "title": "Arab Saudi memungkinkan subkontraksi maksimum 50% dari nilai kontrak",
+      "description": "RIYADH - Menteri Keuangan Mohammed Al- Jataan telah menyetujui Peraturan Eksekutif dari Tenders Pemerintah baru dan Pengadaan Hukum. Peraturan ini menjelaskan prosedur dan kontrol yang diperlukan untuk menerapkan ketentuan hukum, berkontribusi untuk meningkatkan efisiensi pengeluaran pemerintah, mempromosikan transparansi dan kesempatan yang sama, dan menjaga hak-hak para penawar dan kontraktor. Peraturan menurunkan periode untuk mencabut perintah pembayaran ke 22 hari kerja bukan 45 hari; membutuhkan entitas pemerintah untuk mengembalikan klaim yang tidak lengkap dalam waktu 15 hari, menyatakan alasan; dan memungkinkan subkontraktor hingga 50% dari nilai kontrak dengan persetujuan pemerintah entitas, tanpa membutuhkan persetujuan dari otoritas yang bertanggung jawab untuk pengadaan terpadu. Peraturan Eksekutif memungkinkan kerangka kerja partai multi- untuk disimpulkan berdasarkan kualifikasi teknis tanpa menetapkan harga unit, asalkan kompetisi tertutup dilakukan antara pihak-pihak melalui portal ketika kebutuhan muncul. Peraturan ini meningkatkan kesiapan proyek sebelum tendering oleh entitas yang dibutuhkan pemerintah untuk menerapkan National Project Management Guide untuk proyek konstruksi dan memenuhi persyaratan stage- gerbang sebelum termasuk mereka dalam anggaran. Mereka juga menetapkan tunjangan kontingensi dari 10% untuk diperkirakan biaya dan melarang kondisi atau spesifikasi yang akan mengecualikan produk nasional yang memenuhi persyaratan. Mengenai prosedur tender, peraturan menetapkan periode penyerahan tawaran berdasarkan tipe dan diperkirakan biaya kerja dan pengadaan dan memerlukan entitas pemerintah untuk memperpanjang periode ini jika mereka terlambat dalam menanggapi pertanyaan para penawar. Mereka juga memberikan entitas fleksibilitas untuk memilih antara pre-kualifikasi dan post- kualifikasi, dengan informasi post- kualifikasi yang diajukan bersama penawaran ke prosedur slamline. Peraturan mempercepat prosedur dengan memungkinkan komite untuk",
+      "originalTitle": "Saudi Arabia allows subcontracting of maximum 50% of contract value",
+      "originalDescription": "RIYADH — Minister of Finance Mohammed Al-Jadaan has approved the Executive Regulations of the new Government Tenders and Procurement Law. The regulations spell out the procedures and controls required to implement the provisions of the law, contributing to improving government spending efficiency, promoting transparency and equal opportunity, and safeguarding the rights of bidders and contractors.The regulations bring down the period for disbursing payment orders to 22 working days instead of 45 days; require government entities to return incomplete claims within 15 working days, specifying the reasons; and allow subcontracting of up to 50% of the contract value with the government entity's approval, without requiring approval from the authority responsible for unified procurement.The Executive Regulations allow multi-party framework agreements to be concluded based on technical qualification without specifying unit prices, provided that a closed competition is conducted among the parties through the portal when a need arises. The regulations enhance project readiness before tendering by requiring government entities to apply the National Project Management Guide to construction projects and meet stage-gate requirements before including them in the budget. They also set a contingency allowance of 10% for estimated costs and prohibit conditions or specifications that would exclude national products that meet the requirements. Regarding tender procedures, the regulations establish bid submission periods based on the type and estimated cost of works and procurement and require government entities to extend these periods if they are late in responding to bidders' inquiries. They also give entities the flexibility to choose between pre-qualification and post-qualification, with post-qualification information submitted alongside bids to streamline procedures. The regulations expedite procedures by allowing committees to hold meetings and vote on decisions remotely, author",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/06/2805144.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T16:01:32+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666769/saudi-arabia/saudi-arabia-allows-subcontracting-of-maximum-50-of-contract-value"
+    },
+    {
+      "id": "7b5c383b005e47a0",
+      "title": "Tokoh-tokoh yang Khatamkan Alquran dalam Satu Rakaat (4): Abu Hanifah Sang Imam Pendiri Mazhab Fikih",
+      "description": "JAKARTA- Tokoh keempat selanjutnya yang pernah mengkhatamkan Alquran dalam satu rakaat shalat adalah Imam Abu Hanifah, pendiri Mazhab Hanafi. Menurut penjelasan Muhammad Ali Ibad Hamisan dengan judul A’lam Khatamu Alquran fi...",
+      "originalTitle": "Tokoh-tokoh yang Khatamkan Alquran dalam Satu Rakaat (4): Abu Hanifah Sang Imam Pendiri Mazhab Fikih",
+      "originalDescription": "JAKARTA- Tokoh keempat selanjutnya yang pernah mengkhatamkan Alquran dalam satu rakaat shalat adalah Imam Abu Hanifah, pendiri Mazhab Hanafi. Menurut penjelasan Muhammad Ali Ibad Hamisan dengan judul A’lam Khatamu Alquran fi...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/088736200-1716518187-830-556.jpg",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T16:00:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tplv1e320/tokohtokoh-yang-khatamkan-alquran-dalam-satu-rakaat-4-abu-hanifah-sang-imam-pendiri-mazhab-fikih"
+    },
+    {
+      "id": "7d709b8ef012d692",
+      "title": "Koalisi: Serangan Proyektil Hantam Gedung Perkantoran di Riyadh, Tidak Ada Korban",
+      "description": "Juru bicara koalisi menyatakan sebuah gedung perkantoran di Riyadh terkena serangan proyektil, tanpa laporan korban jiwa.",
+      "originalTitle": "Koalisi: Serangan Proyektil Hantam Gedung Perkantoran di Riyadh, Tidak Ada Korban",
+      "originalDescription": "Juru bicara koalisi menyatakan sebuah gedung perkantoran di Riyadh terkena serangan proyektil, tanpa laporan korban jiwa.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796572438496-kPeCPy98.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T15:54:16+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/xhy9oibed"
+    },
+    {
       "id": "1cd4d7fd4087f967",
       "title": "Uji Rashid syukur impian umrah arwah Cico bakal terlaksana",
       "description": "KUALA LUMPUR: Penyanyi dan pelakon era 1970-an, Uji Rashid, 73, amat bersyukur apabila ada pihak sudi merealisasikan impian terakhir anaknya, Allahyarham Cico Harahap, 48, untuk menunaikan umrah.",
@@ -336,6 +963,56 @@
       "region": "",
       "publishedAt": "2026-12-06T15:53:12+00:00",
       "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1746746/uji-rashid-syukur-impian-umrah-arwah-cico-bakal-terlaksana"
+    },
+    {
+      "id": "91148b5e0525f3a0",
+      "title": "Sebuah Gedung Perkantoran di Riyadh Diserang Proyektil, Tidak Ada Korban",
+      "description": "Koalisi Arab Saudi mengumumkan sebuah gedung perkantoran di Riyadh diserang proyektil pada Minggu malam, tanpa korban berdasarkan estimasi awal.",
+      "originalTitle": "Sebuah Gedung Perkantoran di Riyadh Diserang Proyektil, Tidak Ada Korban",
+      "originalDescription": "Koalisi Arab Saudi mengumumkan sebuah gedung perkantoran di Riyadh diserang proyektil pada Minggu malam, tanpa korban berdasarkan estimasi awal.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796571857009-t5GGp9lw.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T15:44:23+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/qt77yeei8"
+    },
+    {
+      "id": "ddda55d4f319c963",
+      "title": "Arab Saudi mencari kemitraan dengan Iran tetapi tuntutan tindakan dan 'tidak hanya kata'",
+      "description": "Arab Saudi mencari kemitraan dengan Iran tapi tuntutan tindakan dan 'tidak hanya kata' Diberikan oleh Maya Saad on Sun, 12 / 06 / 2026 - 14: 09 Riyadh mengatakan sebuah pengaturan keamanan regional baru harus mengatasi dukungan warga Iran untuk Houthis dan serangan terhadap menteri luar negeri Saudi dan utusan khusus untuk negosiasi dan upaya perdamaian, Manal Radwan, berbicara selama Doha Forum, 6 Desember 2026 (Mahmud Hams / AFP) Off Arab Saudi mengatakan pada hari Minggu bahwa ia ingin membantu Iran menjadi \"mitra untuk perdamaian dan keamanan internasional\", tapi itu tidak akan mungkin jika Teheran melanjutkan \"menyangkal fakta\" dan menentang Riadhan. Manal Radwan, penasihat dan utusan khusus untuk menteri luar negeri Saudi, mengatakan bahwa Iran harus \"mengubah persepsi melalui tindakan\" bahwa itu adalah \"sumber ancaman bagi wilayah\". \"Arab Saudi akan bekerja sangat erat dengan Iran, lagi melalui tindakan, bukan hanya kata-kata, bagi Iran untuk menjadi mitra\", kata Radwan. Komentar-komentar yang dibuat dalam sebuah panel bersama Wakil Menteri Luar Negeri Iran Saeed Khatibzadeh di Forum Doha pada hari Minggu datang ketika menteri-menteri luar negeri Saudi dan Iran bertemu di sela-sela forum untuk mendiskusikan bilateral, keamanan regional dan upaya pereskalasi. Referensi ke Iran sebagai mitra potensial di wilayah tersebut telah dibaca sebagai tanda pragmatisme tumbuh pada bagian Arab Saudi, karena berusaha untuk mengelola dampak regional dari perang AS dan Israel terhadap Iran dan munculnya kebijakan AS yang lebih tak terduga di wilayah tersebut. Kebutuhan kepemilikan regional dari konflik bukan intervensi eksternal telah menjadi tema yang konsisten dari Forum Doha, karena negara-negara Teluk bersaing dengan periode ketidakpastian yang berkepanjangan sejak perang Iran dan ketidak-konsistenan keterlibatan AS dengan wilayah tersebut. \"Kita harus mengirim pesan yang kuat dari wilayah bahwa tidak ada faktor ketiga pihak dapat mempengaruhi perjanjian lokal lokal bila",
+      "originalTitle": "Saudi Arabia seeks partnership with Iran but demands action and 'not just words'",
+      "originalDescription": "Saudi Arabia seeks partnership with Iran but demands action and 'not just words' Submitted by Maya Saad on Sun, 12/06/2026 - 14:09 Riyadh says a new regional security arrangement must address Iranian support for the Houthis and attacks on Gulf states Saudi foreign minister's adviser and special envoy for negotiations and peace efforts, Manal Radwan, speaks during the Doha Forum, 6 December 2026 (Mahmud Hams/AFP) Off Saudi Arabia said on Sunday that it wants to help Iran become a “partner for international peace and security”, but that would not be possible if Tehran continued “denying the facts” and sanctioning hostile action against Riyadh. Manal Radwan, adviser and special envoy to the Saudi foreign minister, said that Iran must \"change the perception through action\" that it was \"a source of threat to the region\". \"Saudi Arabia will work very closely with Iran, again through action, not just words, for Iran to be a partner,” Radwan said. The comments made during a panel with Iran's Deputy Foreign Minister Saeed Khatibzadeh at the Doha Forum on Sunday came as the Saudi and Iranian foreign ministers met on the sidelines of the forum to discuss bilateral ties, regional security and de-escalation efforts. The reference to Iran as a potential partner in the region has been read as a sign of growing pragmatism on the part of Saudi Arabia, as it seeks to manage the regional fallout of the US and Israel’s war on Iran and the advent of a more unpredictable US policy in the region. The need for regional ownership of conflicts rather than external intervention has been a consistent theme of the Doha Forum, as the Gulf countries contend with a period of prolonged uncertainty since the start of the Iran war and the inconsistency of US engagement with the region. “We have to send a strong message from the region that no third-party factor can affect our bilateral indigenous local arrangement in this region,” said Khatibzadeh, denouncing Israel’s “adventurism” and America’s “cri",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Saudi%20Foreign%20Minister%E2%80%99s%20adviser%20and%20special%20envoy%20for%20negotiations%20and%20peace%20efforts%20Manal%20Radwan%20speaks%20during%20the%2024th%20Doha%20Forum%20in%20Doha%2C%206%20December%202026%20%28Mahmud%20Hams%20AFP%29.jpg.jpg?itok=jWxLX6I9",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T15:36:18+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/saudi-arabia-seeks-partnership-iran-demands-action-and-not-just-words"
     },
     {
       "id": "65d46db025d5fc72",
@@ -388,6 +1065,81 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1746684/teknologi-kecerdasan-buatan-ai-bukan-pengganti-ulama"
     },
     {
+      "id": "498b6b9d87c6cf3b",
+      "title": "Verifikasi Paspor Jamaah Haji 2027 Capai 80 Persen, Pelunasan 69 Persen",
+      "description": "Verifikasi paspor jamaah haji 2027 mencapai 80 persen, sedangkan pelunasan tahap pertama 69 persen. Pemerintah mempercepat persiapan keberangkatan.",
+      "originalTitle": "Verifikasi Paspor Jamaah Haji 2027 Capai 80 Persen, Pelunasan 69 Persen",
+      "originalDescription": "Verifikasi paspor jamaah haji 2027 mencapai 80 persen, sedangkan pelunasan tahap pertama 69 persen. Pemerintah mempercepat persiapan keberangkatan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/menhaj-pelunasan-haji-2027-news-06122026_1796569943.webp",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T15:00:45+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/verifikasi-paspor-jamaah-haji-2027-capai-80-persen-pelunasan-69-persen-Oi4mA"
+    },
+    {
+      "id": "0471b7a8cdf1e164",
+      "title": "1.036 hewan dirilis menjadi Pangeran Mohammed bin Salman Royal Reserve",
+      "description": "RIYADH - National Center for Wildlife (NCW) telah melepaskan 1.036 hewan liar ke Pangeran Mohammed bin Salman Royal Reserve. Hal ini dilakukan, dalam kerjasama dengan Pangeran Mohammed bin Salman Royal Reserve Development Authority, di bawah program untuk memperkenalkan kembali spesies yang terancam punah, mengembalikan keseimbangan ekologi, dan memperkaya keanekaragaman hayati. Pembebasan tersebut termasuk 30 rusa pasir Arab (reem), empat burung unta berambut merah, dua karacaral, dan 1.000 partrid chukar, sebagai bagian dari upaya pusat untuk membangun populasi satwa liar asli di habitat alami mereka dan mendukung stabilitas jangka panjang mereka. * * media [2805089] * * Pelepasan karang menandai tonggak untuk program pembiakan pusat. Wanita yang dilepaskan adalah yang pertama lahir di bawah program pembiakan karakal Pusat diluncurkan pada tahun 2022 di Pangeran Saud Al-Faisal Wildlife Research Center di Taif, mencerminkan kemajuan dalam berkembang biak predator asli dan dalam mengembangkan ilmiah dan kemampuan teknis diperlukan untuk berkembang biak dan memperkenalkan kembali mereka. * * media [2805091] * * NCW, bekerja dengan entitas yang relevan, terus mengimplementasikan rencana strategis untuk mengembangkan dan memperkenalkan kembali program dan mengembangkan penelitian dan kerangka teknis. Upaya ini membantu mengembalikan spesies satwa liar ke rentang sejarah mereka, membuat ekosistem lebih berkelanjutan, memenuhi target konservasi keanekaragaman nasional, dan mendukung tujuan dari Inisiatif Hijau Saudi dan Saudi Vision 2030. * * media [2805090] *",
+      "originalTitle": "1,036 animals released into Prince Mohammed bin Salman Royal Reserve",
+      "originalDescription": "RIYADH — The National Center for Wildlife (NCW) has released 1,036 wild animals into the Prince Mohammed bin Salman Royal Reserve. This was carried out, in cooperation with the Prince Mohammed bin Salman Royal Reserve Development Authority, under programs to reintroduce endangered native species, restore ecological balance, and enrich biodiversity. The release included 30 Arabian sand gazelles (reem), four red-necked ostriches, two caracals, and 1,000 chukar partridges, as part of the center's efforts to build up populations of native wildlife in their natural habitats and support their long-term stability. **media[2805089]** The release of the caracals marks a milestone for the center's breeding programs. The female released was the first born under the caracal breeding program the center launched in 2022 at the Prince Saud Al-Faisal Wildlife Research Center in Taif, reflecting progress in breeding native predators and in developing the scientific and technical capabilities needed to breed and reintroduce them. **media[2805091]** The NCW, working with relevant entities, continues to implement its strategic plans to expand breeding and reintroduction programs and develop its research and technical frameworks. These efforts help restore wildlife species to their historical ranges, make ecosystems more sustainable, meet national biodiversity conservation targets, and support the goals of the Saudi Green Initiative and Saudi Vision 2030. **media[2805090]**",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/06/2805092.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T14:52:42+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666768/saudi-arabia/1036-animals-released-into-prince-mohammed-bin-salman-royal-reserve"
+    },
+    {
+      "id": "6a9426cd0be390b2",
+      "title": "Sebanyak 12 kamp pengungsian di Gaza terendam banjir akibat hujan",
+      "description": "Dalam sebuah pernyataan, kantor media pemerintah di Gaza menyebutkan bahwa banjir terjadi pada malam hari dan berdampak ...",
+      "originalTitle": "Sebanyak 12 kamp pengungsian di Gaza terendam banjir akibat hujan",
+      "originalDescription": "Dalam sebuah pernyataan, kantor media pemerintah di Gaza menyebutkan bahwa banjir terjadi pada malam hari dan berdampak ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/CjkinzN000009_20261206_CBMFN0A001.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T14:33:29+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5902731/sebanyak-12-kamp-pengungsian-di-gaza-terendam-banjir-akibat-hujan"
+    },
+    {
       "id": "594e87c1c2e372ed",
       "title": "Banjir di Marang pulih, PPS terakhir ditutup",
       "description": "KUALA TERENGGANU: Keadaan banjir di Marang pulih sepenuhnya apabila pusat pemindahan sementara (PPS) terakhir di Dewan Sivik Wakaf Tapai ditutup jam 9 pagi tadi.",
@@ -411,6 +1163,181 @@
       "region": "",
       "publishedAt": "2026-12-06T14:28:04+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1746633/banjir-di-marang-pulih-pps-terakhir-ditutup"
+    },
+    {
+      "id": "f2d4b09220a73860",
+      "title": "Pengusaha Inggris dipenjara di Dubai selama 18 tahun dibebaskan setelah intervensi diplomatik",
+      "description": "Pengusaha Inggris dipenjara di Dubai selama 18 tahun dibebaskan setelah intervensi diplomatik Ditugaskan oleh staf MEE di Sun, 12 / 06 / 2026 - 13: 16 Ryan Cornelius dan Charles Ridley ditahan pada tahun 2008 atas konflik pinjaman $501m. Release mereka muncul di tengah ketegangan atas oposisi Inggris terhadap diplomat Emiri Lana Nusseesebeh menawarkan kepada Ryan Cornelius, pusat, bersama kerabat dan staf Campaign Keadilan Global Magnitsky di Bandara Heathrow setelah pembebasannya, 5 Desember 2026 (Global Magnitsky Justice Campaign) dua pengusaha Inggris yang menghabiskan 18 tahun penjara di Dubai dibebaskan pada hari Sabtu dan kembali ke Inggris, setelah intervensi diplomatik oleh pemerintah Inggris. Ryan Cornelius, 72, dan rekan bisnisnya Charles Ridley, 67, ditahan di UEE pada tahun 2008 sehubungan dengan pengaturan pendanaan properti yang melibatkan Bank Islam Dubai (DIB). Cornelius kemudian dihukum karena penggelapan dan memerintahkan untuk membayar sekitar $501m. Release mereka datang sementara Inggris diharapkan menjadi anggota terakhir dari Dewan Keamanan PBB menggunakan kekuatan veto untuk memblokir diplomat Emiri Lana Nusseibeh 's pencalonan PBB, yang telah ditentang oleh beberapa kelompok hak atas dukungan UAE untuk Pasukan Dukungan Rapid, seorang paramiliter yang telah melakukan kekejaman yang meluas dalam perang Sudan. Orang-orang ditangkap pada tahun 2008 dan kemudian dihukum sehubungan dengan sengketa yang melibatkan Bank Islam Dubai. Cornelius dijatuhi hukuman 10 tahun penjara tahun 2011. Sesaat sebelum hukumannya berakhir pada tahun 2018, pengadilan Dubai memerintahkan penahanannya selama lebih dari 20 tahun selama diduga utang yang luar biasa, berikut proses dimulai oleh bank. Mengamankan peluncuran Cornelius dan Ridley adalah tujuan lama Inggris dan sumber ketegangan diplomatik antara Abu Dhabi dan London, dengan Menteri Luar Negeri Inggris Ed Miliband secara pribadi bertemu dengan kedua keluarga pada bulan November. Dalam sebuah pos di X pada har",
+      "originalTitle": "British businessmen jailed in Dubai for 18 years freed after diplomatic intervention",
+      "originalDescription": "British businessmen jailed in Dubai for 18 years freed after diplomatic intervention Submitted by MEE staff on Sun, 12/06/2026 - 13:16 Ryan Cornelius and Charles Ridley were detained in 2008 over a disputed $501m loan. Their release comes amid tensions over Britain's opposition to Emirati diplomat Lana Nusseibeh's UN bid Ryan Cornelius, centre, poses with relatives and Global Magnitsky Justice Campaign staff at Heathrow Airport after his release, 5 December 2026 (Global Magnitsky Justice Campaign) Off Two British businessmen who spent 18 years in prison in Dubai were released on Saturday and returned to the UK, following a diplomatic intervention by the UK government. Ryan Cornelius, 72, and his business partner Charles Ridley, 67, were detained in the UAE in 2008 in connection with a property development financing arrangement involving Dubai Islamic Bank (DIB). Cornelius was later convicted of embezzlement and ordered to repay approximately $501m. Their release comes while the UK is widely expected to be the final member of the UN Security Council using its veto power to block the Emirati diplomat Lana Nusseibeh's candidacy for UN secretary-general, which has been opposed by some rights groups over the UAE’s support for the Rapid Support Forces, a paramilitary that has committed widespread atrocities in Sudan’s war. The men were arrested in 2008 and subsequently convicted in connection with the dispute involving Dubai Islamic Bank. Cornelius was sentenced to 10 years in prison in 2011. Shortly before his sentence was due to end in 2018, a Dubai court ordered his imprisonment for a further 20 years over an alleged outstanding debt, following proceedings initiated by the bank. Securing Cornelius and Ridley’s release has been a longtime UK goal and source of diplomatic tension between Abu Dhabi and London, with UK Foreign Secretary Ed Miliband personally meeting the families of both men in November. In a post on X on Saturday, Miliband wrote: “I am very pleased that R",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Ryan%20Cornelius%2C%20centre%2C%20poses%20with%20relatives%20and%20Global%20Magnitsky%20Justice%20Campaign%20staff%20at%20Heathrow%20Airport%20after%20his%20release%2C%205%20December%202026%20%28Global%20Magnitsky%20Justice%20Campaign%29.jpg.jpg?itok=ThS9l0y3",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T14:19:12+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/british-businessmen-jailed-dubai-18-years-return-uk-after-diplomatic-intervention"
+    },
+    {
+      "id": "e34662e535fbe749",
+      "title": "Negara Islam besar panggilan untuk keamanan daerah yang lebih kuat",
+      "description": "DOHA - Menteri Luar Negeri Pangeran Faisal bin Farhan menghadiri pertemuan dengan Perdana Menteri dan Menteri Luar Negeri Qatar dan menteri luar negeri menteri Mesir, Pakistan, Türkiye, dan Iran pada sisi 24 Doha Forum di Doha pada hari Sabtu. Para menteri bertukar pandangan pada perkembangan regional dan implikasi mereka terhadap wilayah tersebut. Mereka menekankan pentingnya penguatan konsultasi, koordinasi, dan dialog. Para menteri juga menekankan kebutuhan untuk mengintensifkan upaya diplomatik untuk mengatasi tantangan yang sama dan ketegangan yang meningkat dengan cara yang berkontribusi untuk mempromosikan perdamaian dan konsolidasi keamanan daerah dan stabilitas. Para menteri asing yang menghadiri pertemuan itu termasuk Hakan Fidan (Turkiye), Badar Abdelatty (Mesir), Ishak Dar (Pakistan), Abbas Araghchi (Iran), bersama dengan Perdana Menteri dan Menteri Luar Negeri Qatar Sheikh Mohammed bin Abdulrahman bin Jasim.",
+      "originalTitle": "Major Islamic states call for stronger regional security",
+      "originalDescription": "DOHA — Minister of Foreign Affairs Prince Faisal bin Farhan attended a meeting with the Prime Minister and Minister of Foreign Affairs of Qatar and the foreign ministers of Egypt, Pakistan, Türkiye, and Iran on the sidelines of the 24th Doha Forum in Doha on Saturday. The ministers exchanged views on regional developments and their implications for the region. They stressed the importance of strengthening consultation, coordination, and dialogue. The ministers also emphasized the need to intensify diplomatic efforts to address shared challenges and de-escalate tensions in a manner that contributes to promoting peace and consolidating regional security and stability.The foreign ministers who attended the meeting included Hakan Fidan (Turkiye), Badr Abdelatty (Egypt), Ishaq Dar (Pakistan), Abbas Araghchi (Iran), along with Prime Minister and Foreign Minister of Qatar Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/06/2805061.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T14:14:36+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666767/saudi-arabia/major-islamic-states-call-for-stronger-regional-security"
+    },
+    {
+      "id": "9efb1d23460ee5cd",
+      "title": "Tim Balap Sepeda Saudi Raih Tujuh Medali dan Catat Rekor Asia",
+      "description": "Tim balap sepeda Arab Saudi menutup keikutsertaan di Piala Asia Trek 2026 di Tagaytay, Filipina, dengan tujuh medali dan rekor Arab baru.",
+      "originalTitle": "Tim Balap Sepeda Saudi Raih Tujuh Medali dan Catat Rekor Asia",
+      "originalDescription": "Tim balap sepeda Arab Saudi menutup keikutsertaan di Piala Asia Trek 2026 di Tagaytay, Filipina, dengan tujuh medali dan rekor Arab baru.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796565507985-Y261sGR5.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T13:58:47+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/1gd8tcsrm"
+    },
+    {
+      "id": "1bb240066eefd773",
+      "title": "'Kami selamat dari perang, sekarang kami tenggelam dalam hujan': Gaza terasing menghadapi banjir musim dingin",
+      "description": "'Kami selamat dari perang, sekarang kami tenggelam dalam hujan': Gaza menghadapi musim dingin banjir Dipersembahkan oleh Hani Abu Rezeq di Sun, 12 / 06 / 2026 - 09: 32 Hujan lebat telah membanjiri tempat penampungan darurat selama tiga hari berturut-turut, meninggalkan ratusan ribu orang Palestina yang mengungsi terkena unsur-unsur A anak menggigil dari dingin setelah air hujan membanjiri tenda keluarganya di Gaza, 5 Desember 2026 (Hani Abu Rezeq / MEE) Off Akram al- Hilou dan istrinya Basima sedang tidur di tenda terpencil dekat pelabuhan Gaza di sekitar 1.30am ketika angin kencang dan hujan deras mengalir ke dalam tenda mereka. Air dibanjiri daerah sekitarnya, mencapai lebih dari 70 cm di beberapa tempat. Akram, yang menderita asma, mengatakan angin dingin, kuat dan hujan terus-menerus paparan telah memperburuk kondisinya dan menyebabkan masalah pernapasan. \"Istri saya memiliki kondisi jantung dan stent. Dia mengalami kesulitan bernapas, jadi kami memanggil ambulans dan membawanya ke rumah sakit,\" Akram mengatakan kepada Mata Timur Tengah. \"Aku juga menderita asma. Saya memiliki masalah tulang rawan di kaki saya dan kembali, serta tekanan darah tinggi. Aku tidak tahan terkena hujan seperti ini\". Akram mengumpulkan pakaian basah dan kasur yang ditinggalkan air banjir di lumpur. Dia mengatakan dia belum pernah diberi tenda pengganti sejak awal perang genosida Israel di Gaza, meskipun dipindahkan 12 kali antara utara dan selatan wilayah. \"Tetangga telah menawarkan saya pakaian kering karena saya telah kehilangan hampir semua dalam banjir\", katanya. \"Saya tidak tahu ke mana harus pergi atau di mana saya akan tidur malam ini. Dan saya tahu kebanyakan orang di Gaza menghadapi nasib yang sama\". Akram al- Hilou memegang jaket istrinya terendam dalam banjir setelah hujan membasahi tenda mereka dan menghancurkan barang-barang mereka dekat pelabuhan Gaza City, 5 Desember 2026 (Hani Abu Rezeq / MeE) Beberapa meter jauhnya, Akram putra, Eyad, menyelamatkan apa yang dia bisa da",
+      "originalTitle": "'We survived the war, now we are drowning in rain': Gaza's displaced face winter floods",
+      "originalDescription": "'We survived the war, now we are drowning in rain': Gaza's displaced face winter floods Submitted by Hani Abu Rezeq on Sun, 12/06/2026 - 09:32 Heavy rain has flooded makeshift shelters for a third consecutive day, leaving hundreds of thousands of displaced Palestinians exposed to the elements A child shivers from the cold after rainwater floods his family's tent in Gaza, 5 December 2026 (Hani Abu Rezeq/MEE) Off Akram al-Hilou and his wife Basima were sleeping in their makeshift tent near Gaza port at around 1.30am when strong winds and heavy rain sent floodwater rushing into their shelter. The water inundated the surrounding area, reaching more than 70 centimetres in some places. Akram, who suffers from asthma, said the cold, strong winds and constant rain exposure had worsened his condition and caused breathing problems. “My wife has a heart condition and a stent. She experienced breathing difficulties, so we called an ambulance and took her to hospital,” Akram told Middle East Eye. “I also suffer from asthma. I have cartilage problems in my leg and back, as well as high blood pressure. I cannot bear being exposed to the rain like this.” Akram gathered up the soaked clothes and mattresses that the floodwater had left in the mud. He said he had not been given a replacement tent since the beginning of Israel's genocidal war on Gaza, despite being displaced 12 times between the north and south of the territory. “Neighbours had offered me dry clothes because I had lost almost everything in the flooding,” he said. “I don't know where to go or where I will sleep tonight. And I know that most people in Gaza are facing the same fate.” Akram al-Hilou holds his wife’s jacket submerged in floodwater after rain inundated their tent and destroyed their belongings near Gaza City’s port, 5 December 2026 (Hani Abu Rezeq/MEE) A few metres away, Akram's son, Eyad, salvaged what he could from his tent, which was flooded. He lived there with his wife, nine months pregnant, and his two",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/gaza%20flooding%20tent.jpg.jpg?itok=M4wSnzmf",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T13:45:51+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/we-survived-war-now-we-are-drowning-rain-gazas-displaced-face-winter-floods"
+    },
+    {
+      "id": "cb6219ccd675d6b1",
+      "title": "Saudi, menteri dalam negeri Irak mendiskusikan kerjasama keamanan dalam panggilan telepon",
+      "description": "RIYADH - Saudi Menteri Dalam Negeri Pangeran Abdullah bin Saud bin Naif menerima telepon pada hari Minggu dari Menteri Dalam Negeri Irak Yasser Al- Maliki. Selama panggilan, para menteri mendiskusikan terbaru perkembangan regional dan cara untuk memperkuat kerjasama keamanan antara dua negara. Menteri Irak menegaskan bahwa keamanan Arab Saudi dan Irak tidak terpisahkan, menekankan bahwa setiap agresi terhadap Kerajaan merupakan agresi terhadap Irak. Dia juga menyatakan solidaritas Irak dengan Kerajaan dalam segala hal diperlukan untuk menjaga keamanan dan melawan ancaman terhadap stabilitas. Al- Maliki lebih lanjut mendasari komitmen Irak untuk meningkatkan keamanan kerjasama dengan Kingdom.",
+      "originalTitle": "Saudi, Iraqi interior ministers discuss security cooperation in phone call",
+      "originalDescription": "RIYADH — Saudi Minister of Interior Prince Abdulaziz bin Saud bin Naif received on Sunday a phone call from Iraqi Minister of Interior Yasser Al-Maliki. During the call, the ministers discussed the latest regional developments and ways to further strengthen security cooperation between the two countries. The Iraqi minister affirmed that the security of Saudi Arabia and Iraq is indivisible, stressing that any aggression against the Kingdom constitutes an aggression against Iraq. He also expressed Iraq’s solidarity with the Kingdom in all measures it takes to safeguard its security and counter threats to its stability. Al-Maliki further underscored Iraq’s commitment to enhancing security cooperation with the Kingdom.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/06/2805057.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T13:36:28+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666766/saudi-arabia/saudi-iraqi-interior-ministers-discuss-security-cooperation-in-phone-call"
+    },
+    {
+      "id": "b99b5cd95096d802",
+      "title": "Jerman ditetapkan untuk menyetujui $1bn dalam ekspor senjata untuk Israel pada tahun 2026, total lima kali tahun lalu",
+      "description": "Jerman ditetapkan untuk menyetujui $1bn dalam ekspor senjata kepada Israel pada tahun 2026, lima kali total Jerman tahun lalu ditetapkan untuk menyetujui 1 miliar euro ($1.08bn) dalam ekspor senjata kepada Israel pada akhir tahun, menurut statistik pemerintah Jerman. Penjualan diperkirakan akan menjadi lima kali lebih tinggi dari tahun sebelumnya, dibeli oleh sebuah kapal selam besar di mana Israel akan memperoleh sebuah kapal kelas Dolphin mampu membawa hulu ledak nuklir. Peralatan lainnya terdaftar untuk ekspor termasuk senjata, amunisi, perangkat peledak, alat pengawasan, kendaraan, kapal angkatan laut dan pesawat terbang, menurut data pemerintah Jerman dilihat oleh koran Israel Haaretz. Jerman, pemasok senjata terbesar kedua Israel setelah Amerika Serikat, menghadapi tuduhan keterlibatan dalam tindakan genosida yang dilakukan oleh Israel di Gaza di Pengadilan Internasional (ICJ), berikut kasus yang diajukan oleh Nikaragua pada bulan Maret 2024. Sebuah putusan banding Jerman untuk memberhentikan kasus ini diharapkan pada bulan Februari. Israel telah membunuh lebih dari 74.000 warga Palestina di Gaza sejak serangan Hamas- dipimpin pada Oktober 2023, dan itu sendiri dikenakan genosida di ICJ oleh Afrika Selatan, juga oleh komisi penyelidikan PBB dan organisasi hak asasi manusia besar. Sosok ekspor Jerman yang baru diungkapkan mengikuti pertanyaan formal parlemen yang diajukan oleh partai Die Linke (The Left), yang telah lama menyatakan solidaritas dengan Palestina dan mengkritik tindakan Israel di Gaza. Lea Reisner, juru bicara Lea Linke untuk urusan internasional, mengatakan kepada Haaretz bahwa ia menganggap lanjutan ekspor skandal \"dalam terang pelanggaran hak asasi manusia makam dan kejahatan perang yang sedang berlangsung di Gaza, terutama mengingat bahwa senjata Jerman mungkin telah berkontribusi untuk kejahatan ini\". Baca lebih lanjut: Jerman ditetapkan untuk menyetujui $1bn dalam ekspor senjata untuk Israel pada tahun 2026, lima kali tahun lalu total Demons",
+      "originalTitle": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total",
+      "originalDescription": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total Germany is set to have approved 1 billion euros ($1.08bn) in arms exports to Israel by the end of the year, according to German government statistics. Sales are expected to be five times higher than the previous year, buoyed by a major submarine deal under which Israel will acquire a Dolphin-class vessel capable of carrying nuclear warheads. Other equipment licenced for export includes guns, ammunition, explosive devices, surveillance devices, vehicles, naval vessels and aircraft, according to German government data seen by the Israeli newspaper Haaretz. Germany, Israel's second-largest arms supplier after the United States , is facing accusations of complicity in acts of genocide perpetrated by Israel in Gaza at the International Court of Justice (ICJ), following a case filed by Nicaragua in March 2024. A ruling on Germany's appeal to dismiss the case is expected in February. Israel has killed over 74,000 Palestinians in Gaza since the Hamas-led attacks in October 2023, and is itself charged with genocide at the ICJ by South Africa, as well as by a UN commission of investigators and major human rights organisations. The new German export figures were disclosed following a formal parliamentary question submitted by Germany's Die Linke (The Left) party, which has long expressed solidarity with Palestinians and criticised Israel's actions in Gaza. Lea Reisner, Die Linke's spokesperson for international affairs, told Haaretz that she considers the continued exports a scandal \"in light of the grave human rights violations and ongoing war crimes in Gaza, particularly given that German weapons may have contributed to these crimes\". Read more: Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total Demonstrators attend a pro-Palestine rally titled United4Palestine in Berlin, 10 October 2026 (Adam Berry/AFP)",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Demonstrators%20attend%20a%20pro-Palestinian%20rally%20titled%20United4Palestine%20in%20Berlin%2C%2010%20October%202026%20%28Adam%20Berry%20AFP%29.jpg.jpg?itok=DvJxEfZP",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T13:33:19+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/germany-set-approve-1bn-arms-exports-israel-2026-five-times-last-years"
+    },
+    {
+      "id": "36369446c90b2148",
+      "title": "Bursa Saham Saudi Ditutup Turun ke 10.190 Poin dengan Transaksi 1,8 Miliar Riyal",
+      "description": "Indeks utama Bursa Saham Arab Saudi hari ini ditutup melemah 33,73 poin ke 10.190,03, dengan nilai transaksi mencapai 1,8 miliar riyal Saudi.",
+      "originalTitle": "Bursa Saham Saudi Ditutup Turun ke 10.190 Poin dengan Transaksi 1,8 Miliar Riyal",
+      "originalDescription": "Indeks utama Bursa Saham Arab Saudi hari ini ditutup melemah 33,73 poin ke 10.190,03, dengan nilai transaksi mencapai 1,8 miliar riyal Saudi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796563828692-jZSyDRU0.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T13:31:17+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/spxtz642i"
     },
     {
       "id": "7892890dd9ffb85b",
@@ -1241,31 +2168,6 @@
       "region": "",
       "publishedAt": "2026-12-06T09:22:33+00:00",
       "originalUrl": "https://indonesian.ajel.sa/dunia/qbjnigi76"
-    },
-    {
-      "id": "140b86517ee5380b",
-      "title": "Jerman ditetapkan untuk menyetujui $1bn dalam ekspor senjata untuk Israel pada tahun 2026, total lima kali tahun lalu",
-      "description": "Jerman ditetapkan untuk menyetujui $1bn dalam ekspor senjata untuk Israel pada tahun 2026, lima kali tahun lalu, total dari Daniel Temter pada Sat, 12 / 05 / 2026 - 16: 23 Eksport lonjakan meskipun tuduhan kejahatan perang Israel di Gaza dan kasus menuduh Berlin terlibat dalam keterlibatan dalam genosida di ICJ Demonstrtator di Sat, menghadiri demonstrasi pro- Palestina berjudul United4pales di Berlin, 10 Oktober 2026 (Adam Berry / AFAP) Jerman telah ditetapkan selama $1.8000000 pada tahun tersebut pada tahun tersebut. Penjualan diharapkan menjadi lima kali lebih tinggi dari tahun sebelumnya, dibintangi oleh sebuah kapal selam besar di mana Israel akan mendapatkan sebuah kapal kelas Dolphin mampu membawa hulu ledak nuklir. Peralatan lainnya terdaftar untuk ekspor termasuk senjata, amunisi, perangkat peledak, alat pengawasan, kendaraan, kapal angkatan laut dan pesawat terbang, menurut data pemerintah Jerman dilihat oleh koran Israel Haaretz. Jerman, pemasok senjata kedua terbesar Israel setelah Amerika Serikat, menghadapi tuduhan keterlibatan dalam tindakan genosida yang dilakukan oleh Israel di Gaza di Pengadilan Internasional (ICJ), berikut kasus yang diajukan oleh Nikaragua pada bulan Maret 2024. Sebuah putusan banding Jerman untuk memberhentikan kasus ini diharapkan pada bulan Februari. Israel telah membunuh lebih dari 74.000 warga Palestina di Gaza sejak serangan Hamas- dipimpin pada Oktober 2023, dan itu sendiri dikenakan genosida di ICJ di Afrika Selatan, juga oleh komisi penyelidikan PBB dan organisasi hak asasi manusia besar. Angka ekspor Jerman yang baru diungkapkan mengikuti pertanyaan resmi parlemen yang diajukan oleh partai Die Linke (The Left), yang telah lama menyatakan solidaritas dengan Palestina dan mengkritik tindakan Israel di Gaza. Lea Reisner, juru bicara Lea Linke untuk urusan internasional, mengatakan kepada Haaretz bahwa dia menganggap eksportasi terus-menerus sebuah skandal \"dalam terang-terangan pelanggaran hak asasi manusia makam dan kejah",
-      "originalTitle": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total",
-      "originalDescription": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total Submitted by Daniel Tester on Sat, 12/05/2026 - 16:23 Exports surge despite accusations of Israeli war crimes in Gaza and a case accusing Berlin of complicity in genocide at the ICJ Demonstrators attend a pro-Palestine rally titled United4Palestine in Berlin, 10 October 2026 (Adam Berry/AFP) Off Germany is set to have approved 1 billion euros ($1.08bn) in arms exports to Israel by the end of the year, according to German government statistics. Sales are expected to be five times higher than the previous year, buoyed by a major submarine deal under which Israel will acquire a Dolphin-class vessel capable of carrying nuclear warheads. Other equipment licenced for export includes guns, ammunition, explosive devices, surveillance devices, vehicles, naval vessels and aircraft, according to German government data seen by the Israeli newspaper Haaretz. Germany, Israel's second-largest arms supplier after the United States , is facing accusations of complicity in acts of genocide perpetrated by Israel in Gaza at the International Court of Justice (ICJ), following a case filed by Nicaragua in March 2024. A ruling on Germany's appeal to dismiss the case is expected in February. Israel has killed over 74,000 Palestinians in Gaza since the Hamas-led attacks in October 2023, and is itself charged with genocide at the ICJ by South Africa, as well as by a UN commission of investigators and major human rights organisations. The new German export figures were disclosed following a formal parliamentary question submitted by Germany's Die Linke (The Left) party, which has long expressed solidarity with Palestinians and criticised Israel's actions in Gaza. Lea Reisner, Die Linke's spokesperson for international affairs, told Haaretz that she considers the continued exports a scandal \"in light of the grave human rights violations and ongoing war crimes in Gaza, particularly given that German weap",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Demonstrators%20attend%20a%20pro-Palestinian%20rally%20titled%20United4Palestine%20in%20Berlin%2C%2010%20October%202026%20%28Adam%20Berry%20AFP%29.jpg.jpg?itok=DvJxEfZP",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-06T09:22:11+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/germany-approve-eu1bn-arms-exports-israel"
     },
     {
       "id": "a134e275839f6c0e",
@@ -4662,31 +5564,6 @@
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthi-missile-fired-towards-riyadh-0"
     },
     {
-      "id": "60b261431a8b7064",
-      "title": "Koalisi Arab Saudi Tembak Jatuh Drone Houthi yang Mengarah ke Riyadh",
-      "description": "Koalisi pendukung pemerintah Yaman menyatakan sistem pertahanan udara berhasil menembak jatuh drone Houthi yang mengarah ke wilayah Riyadh pada Sabtu.",
-      "originalTitle": "Koalisi Arab Saudi Tembak Jatuh Drone Houthi yang Mengarah ke Riyadh",
-      "originalDescription": "Koalisi pendukung pemerintah Yaman menyatakan sistem pertahanan udara berhasil menembak jatuh drone Houthi yang mengarah ke wilayah Riyadh pada Sabtu.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796439665028-sOMJNe_b.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-05T03:01:09+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/gixidan8y"
-    },
-    {
       "id": "e6126c42d4472068",
       "title": "Dua Rakaat Sebelum Subuh, Lebih Baik daripada Dunia dan Seisinya",
       "description": "Rasulullah saw menyebut dua rakaat shalat sunnah sebelum Subuh lebih baik daripada dunia dan seisinya. Apa maksudnya?",
@@ -7981,31 +8858,6 @@
       "region": "",
       "publishedAt": "2026-12-03T13:57:03+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ssvp61q5d"
-    },
-    {
-      "id": "4cad56c2835fec96",
-      "title": "Indeks Saham Saudi Ditutup Naik ke 10.223 Poin dengan Transaksi 2,8 Miliar Riyal",
-      "description": "Indeks utama Bursa Saham Arab Saudi ditutup naik 15,22 poin ke 10.223,76 dengan nilai transaksi mencapai 2,8 miliar riyal.",
-      "originalTitle": "Indeks Saham Saudi Ditutup Naik ke 10.223 Poin dengan Transaksi 2,8 Miliar Riyal",
-      "originalDescription": "Indeks utama Bursa Saham Arab Saudi ditutup naik 15,22 poin ke 10.223,76 dengan nilai transaksi mencapai 2,8 miliar riyal.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-08/%D9%85%D8%A4%D8%B4%D8%B1-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-XzwBJTLw.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-03T13:41:50+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/0hkp400nf"
     },
     {
       "id": "65fcfa1bf0e4ede2",
@@ -11983,863 +12835,6 @@
       "region": "",
       "publishedAt": "2026-12-02T02:46:06+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-saw-surge-turkish-imported-goods-2026"
-    },
-    {
-      "id": "ded4250948c7dead",
-      "title": "Pemerintah Kota Madinah Luncurkan Survei Kepuasan Layanan Publik",
-      "description": "Pemerintah Kota Madinah meluncurkan survei kepuasan masyarakat terhadap layanan publik untuk mengetahui pendapat dan usulan warga serta menentukan prioritas perbaikan.",
-      "originalTitle": "Pemerintah Kota Madinah Luncurkan Survei Kepuasan Layanan Publik",
-      "originalDescription": "Pemerintah Kota Madinah meluncurkan survei kepuasan masyarakat terhadap layanan publik untuk mengetahui pendapat dan usulan warga serta menentukan prioritas perbaikan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-10/%D8%A3%D9%85%D8%A7%D9%86%D8%A9-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9-U0SUxl7s.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T01:29:52+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/bd3r75ne5"
-    },
-    {
-      "id": "3db1f1b8f5ceb754",
-      "title": "Ini Tiga Tugas yang Wajib Dikuasai Petugas Haji Indonesia 2026",
-      "description": "JAKARTA -- Direktur Jenderal Bina Penyelenggaraan Haji dan Umrah Kementerian Haji dan Umrah (Kemenhaj), Puji Raharjo, menekankan tiga tugas utama yang harus dijalankan Petugas Penyelenggara Ibadah Haji (PPIH) dalam...",
-      "originalTitle": "Ini Tiga Tugas yang Wajib Dikuasai Petugas Haji Indonesia 2026",
-      "originalDescription": "JAKARTA -- Direktur Jenderal Bina Penyelenggaraan Haji dan Umrah Kementerian Haji dan Umrah (Kemenhaj), Puji Raharjo, menekankan tiga tugas utama yang harus dijalankan Petugas Penyelenggara Ibadah Haji (PPIH) dalam...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261201085259-221.png",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-02T01:10:13+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpe8l1366/ini-tiga-tugas-yang-wajib-dikuasai-petugas-haji-indonesia-2026"
-    },
-    {
-      "id": "f6a1a2a8ca029dbd",
-      "title": "Mengapa setelah Beribadah Kita Justru Merasa Lebih Baik dari Orang Lain?",
-      "description": "Rajin beribadah terkadang membuat seseorang merasa lebih saleh dari orang lain. Kenali bahaya sifat ujub dan cara mengobatinya menurut para ulama.",
-      "originalTitle": "Mengapa setelah Beribadah Kita Justru Merasa Lebih Baik dari Orang Lain?",
-      "originalDescription": "Rajin beribadah terkadang membuat seseorang merasa lebih saleh dari orang lain. Kenali bahaya sifat ujub dan cara mengobatinya menurut para ulama.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-2026-03-05t095612407_1796015954.webp",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-02T01:00:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/tasawuf-akhlak/mengapa-setelah-beribadah-kita-justru-merasa-lebih-baik-dari-orang-lain-uOwbR"
-    },
-    {
-      "id": "6f1ea800f0dd6240",
-      "title": "Peringatan Hujan di Riyadh dan Wilayah Timur dari BMKG Arab Saudi",
-      "description": "Badan Meteorologi Arab Saudi memperingatkan hujan ringan hingga sedang di Riyadh dan hujan lebat di Wilayah Timur pada Rabu, disertai angin kencang dan potensi banjir.",
-      "originalTitle": "Peringatan Hujan di Riyadh dan Wilayah Timur dari BMKG Arab Saudi",
-      "originalDescription": "Badan Meteorologi Arab Saudi memperingatkan hujan ringan hingga sedang di Riyadh dan hujan lebat di Wilayah Timur pada Rabu, disertai angin kencang dan potensi banjir.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-07/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D8%A7%D8%AD%D8%A9-TgTqd-gL.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T00:47:16+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/3jfc74jne"
-    },
-    {
-      "id": "607a70aa0e0b4bf2",
-      "title": "Watch: Sekolah Gaza membangun penghalang banjir dari memasak pot depan badai musim dingin",
-      "description": "Perhatikan: Sekolah Gaza membangun hambatan banjir dari badai musim dingin di depan panci memasak yang rusak dari World Central Kitchen telah diubah menjadi dinding pertahanan darurat di Ilham dan Amal Separative School di al- Mawasi, barat Khan Younis di Gaza selatan. Sekolah, yang terdiri dari tenda yang melayani sebagai ruang kelas untuk siswa Palestina yang dipindahkan, menggunakan penghalang untuk melindungi terhadap banjir, erosi tanah dan air hujan. Inisiatif datang sebagai badai musim dingin yang kuat pendekatan, meningkatkan ketakutan mengulangi badai sebelumnya yang membanjiri sekolah dan kelas rusak. Bekerja dengan sumber daya yang terbatas, administrator sekolah telah mengambil langkah-langkah untuk melindungi siswa dari hujan yang datang dan dingin. Sebuah sekolah untuk murid-murid Palestina yang dipindahkan di Gaza Selatan telah kembali rusak memasak pot dari World Central Kitchen untuk membangun dinding darurat melindungi tenda kelas dari banjir depan badai musim dingin yang kuat. https: / / t.co / ARGfLvAVng - Middle East Eye (@ MiddleEastEye) December 2, 2026",
-      "originalTitle": "Watch: Gaza school builds flood barrier from cooking pots ahead of winter storm",
-      "originalDescription": "Watch: Gaza school builds flood barrier from cooking pots ahead of winter storm Old, damaged cooking pots from World Central Kitchen have been repurposed into a makeshift retaining wall at the Ilham and Amal Secondary School in al-Mawasi, west of Khan Younis in southern Gaza. The school, which consists of tents serving as classrooms for displaced Palestinian students, is using the barrier to protect against flooding, soil erosion and rainwater runoff. The initiative comes as a powerful winter storm approaches, raising fears of a repeat of an earlier storm that flooded the school and damaged classrooms. Working with limited resources, school administrators have taken steps to protect students from the incoming rain and cold. A school for displaced Palestinian students in southern Gaza has repurposed damaged cooking pots from World Central Kitchen to build a makeshift wall protecting its classroom tents from flooding ahead of a powerful winter storm. https://t.co/ARGfLvAVng — Middle East Eye (@MiddleEastEye) December 2, 2026",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261201__D97M2TJ__v1__HighRes__UsTrumpAzerbaijan.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-02T00:37:06+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-gaza-school-builds-flood-barrier-cooking-pots-ahead-winter-storm"
-    },
-    {
-      "id": "1d95a54e0d11f4c7",
-      "title": "Majelis Umum PBB mendesak mengakhiri 'kehadiran melanggar hukum' Israel di Palestina",
-      "description": "Negara-negara kembali pada resolusi-tekad Palestina dan menentang pendudukan Israel di Golan Heights.",
-      "originalTitle": "UN General Assembly urges end to Israel’s ‘unlawful presence’ in Palestine",
-      "originalDescription": "Countries back resolutions on Palestinian self-determination and opposing Israel’s occupation of the Golan Heights.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-07T112628Z_1535192246_RC2XIOARIBZS_RTRMADP_3_ISRAEL-PALESTINIANS-HEBRON-SETTLERS-1796166465.jpg?resize=1920%2C1440",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-02T00:18:17+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine"
-    },
-    {
-      "id": "04c8f9a819d4888f",
-      "title": "Bintang Al Nassr Kingsley Coman Dikabarkan Resmi Menjadi Mualaf",
-      "description": "RIYADH -- Pemain internasional Prancis sekaligus pemain sayap Al Nassr, Kingsley Coman, secara terbuka memeluk Islam pada Ahad sore di Masjid Agung Raja Khalid di distrik Umm Al Hamam,...",
-      "originalTitle": "Bintang Al Nassr Kingsley Coman Dikabarkan Resmi Menjadi Mualaf",
-      "originalDescription": "RIYADH -- Pemain internasional Prancis sekaligus pemain sayap Al Nassr, Kingsley Coman, secara terbuka memeluk Islam pada Ahad sore di Masjid Agung Raja Khalid di distrik Umm Al Hamam,...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/kingsley-coman_201104095612-792.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-02T00:17:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpe64c430/bintang-al-nassr-kingsley-coman-dikabarkan-resmi-menjadi-mualaf"
-    },
-    {
-      "id": "0c70bbd075b1b0fb",
-      "title": "Sebanyak 1.499 Travel Umrah Terindikasi Bermasalah, Kemenhaj Siapkan Sanksi hingga Penutupan",
-      "description": "Kemenhaj menemukan 1.499 travel umrah bermasalah dan menyiapkan penertiban. Pemerintah juga memperkuat perlindungan dana jamaah.",
-      "originalTitle": "Sebanyak 1.499 Travel Umrah Terindikasi Bermasalah, Kemenhaj Siapkan Sanksi hingga Penutupan",
-      "originalDescription": "Kemenhaj menemukan 1.499 travel umrah bermasalah dan menyiapkan penertiban. Pemerintah juga memperkuat perlindungan dana jamaah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/daniel-kemenhaj-news02122026_1796167929.webp",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-02T00:00:19+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/sebanyak-1-499-travel-umrah-terindikasi-bermasalah-kemenhaj-siapkan-sanksi-hingga-penutupan-YsVDI"
-    },
-    {
-      "id": "a278ee981e26bbd4",
-      "title": "Perang Iran hidup: Arab Saudi, Qatar tanda pakta pertahanan untuk koordinasi bersama",
-      "description": "Arab Saudi dan Qatar menandatangani perjanjian pertahanan untuk memperkuat \"koordinasi gabungan\" di antara ketegangan regional yang meningkat.",
-      "originalTitle": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
-      "originalDescription": "Saudi Arabia and Qatar sign a defence pact to strengthen \"joint coordination\" amid heightened regional tensions.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T040222Z_756917507_RC29ZOAP1W1H_RTRMADP_3_IRAN-CRISIS-SAUDI-QATAR-1796188207_7cfd82-1796191855.jpg?resize=1200%2C630&quality=80",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination"
-    },
-    {
-      "id": "479503661bc51f34",
-      "title": "Dua masjid Texas diserang oleh kebakaran diduga pembakaran",
-      "description": "Kebakaran di dua masjid di Texas sedang diselidiki oleh pihak berwenang setelah pejabat masjid mengangkat kecurigaan pembakaran.",
-      "originalTitle": "Two Texas mosques hit by fires in suspected arson",
-      "originalDescription": "Fires at two mosques in Texas are under investigation by authorities after mosque officials raised suspicions of arson.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796168029.jpg?resize=1440%2C1080&quality=80",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-01T23:34:20+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/1/1-12-sv-texas-mosques-suspected-arson-fires"
-    },
-    {
-      "id": "6b8ed4c244861e12",
-      "title": "Warga Sudan Ditangkap karena Berkemah Ilegal di Cagar Alam Tuwaik",
-      "description": "Petugas keamanan lingkungan Arab Saudi menangkap seorang warga Sudan karena berkemah tanpa izin di Cagar Alam Tuwaik dan menindak sesuai aturan.",
-      "originalTitle": "Warga Sudan Ditangkap karena Berkemah Ilegal di Cagar Alam Tuwaik",
-      "originalDescription": "Petugas keamanan lingkungan Arab Saudi menangkap seorang warga Sudan karena berkemah tanpa izin di Cagar Alam Tuwaik dan menindak sesuai aturan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%AA%D8%AE%D9%8A%D9%8A%D9%85-fOqRllRC.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T22:39:38+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/197ikjsq0"
-    },
-    {
-      "id": "898265b3e360d49f",
-      "title": "Kekurangan bahan bakar mengancam 'operasi penyelamatan nyawa' di Gaza, kata WHO chief",
-      "description": "Kekurangan bahan bakar mengancam 'operasi penyelamatan jiwa' di Gaza, kata WHO ketua Direktur Organisasi Kesehatan Dunia (WHO) Tedros Adhanom Ghebreygesus memperingatkan hari Selasa bahwa kekurangan bahan bakar bisa berdampak parah terhadap layanan kesehatan kritis di Gaza. \"Kekurangan bahan bakar mengancam akan menutup operasi kesehatan kritis di Gaza, sementara rumah sakit dan fasilitas kesehatan sedang berjuang untuk menjaga layanan penting tetap berjalan\", kata Kepala WHO dalam posisi X \"Tanpa pengiriman bahan bakar yang mendesak, penunjang kehidupan, perawatan intensif dan layanan kesehatan ibu yang beresiko ditutup\", dia menambahkan, menyoroti pembatasan bahan bakar dan pasokan energi Israel sebagai tanggung jawab dan kurangnya pendanaan untuk senyawa krisis. Kekurangan bahan bakar mengancam akan menutup operasi kesehatan yang kritis di # Gaza, sementara rumah sakit dan fasilitas kesehatan sedang berjuang untuk menjaga layanan penting tetap berjalan. Tanpa pengiriman bahan bakar mendesak, penunjang kehidupan, perawatan intensif dan layanan kesehatan ibu beresiko ditutup. Selama tiga tahun, pembatasan akses Israel memiliki persediaan bahan bakar dan energi terbatas ke fasilitas kesehatan Gaza. Kekurangan pendanaan membuat krisis lebih buruk, meninggalkan @ UN, @ WHO dan mitra kemanusiaan berjuang untuk memenuhi kebutuhan energi penting. Fasilitas kesehatan Gaza memerlukan pasokan bahan bakar yang dapat diandalkan dan dana yang berkelanjutan untuk tetap memberikan layanan keselamatan.",
-      "originalTitle": "Fuel shortages threaten 'life saving operations' in Gaza, says WHO chief",
-      "originalDescription": "Fuel shortages threaten 'life saving operations' in Gaza, says WHO chief Director general of the World Health Organisation (WHO) Tedros Adhanom Ghebreyesus warned on Tuesday that fuel shortages could have severe impacts on critical health services in Gaza. “Fuel shortages threaten to shut down critical life-saving health operations in Gaza, while hospitals and health facilities are struggling to keep essential services running,” the WHO chief said in a post on X. “Without urgent fuel deliveries, life support, intensive care and maternal health services are at risk of shutting down,” he added, highlighting Israel's restrictions on fuel and energy supplies as responsible and the lack of funding for compounding the crisis. Fuel shortages threaten to shut down critical life-saving health operations in #Gaza, while hospitals and health facilities are struggling to keep essential services running. Without urgent fuel deliveries, life support, intensive care and maternal health services are at risk of shutting down. For three years, Israeli access restrictions have limited fuel and energy supplies to Gaza’s health facilities. Now, funding shortages are making the crisis worse, leaving the @UN, @WHO and humanitarian partners struggling to meet essential energy needs. Gaza’s health facilities need reliable fuel supplies and sustained funding to keep delivering life-saving care. — Tedros Adhanom Ghebreyesus (@DrTedros) December 1, 2026",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261201__D97M2TJ__v1__HighRes__UsTrumpAzerbaijan.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-01T22:10:07+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/fuel-shortages-threaten-life-saving-operations-gaza-says-who-chief"
-    },
-    {
-      "id": "ece468df2ea748b7",
-      "title": "Arab Saudi, Qatar tanda perjanjian kerjasama pertahanan",
-      "description": "RIYADH - Saudi Menteri Pertahanan Pangeran Khalid bin Salman dan Qatar Wakil Perdana Menteri dan Menteri Pertahanan Negara Sheikh Saoud bin Abdulrahman Hassan Al Thani menandatangani perjanjian antara pemerintah Saudi dan Qatar untuk meningkatkan kerjasama pertahanan. Upacara penandatanganan itu diadakan selama pertemuan mereka di Riyadh pada hari Senin. Para menteri meninjau prospek untuk militer dan kerjasama pertahanan dalam kerangka hubungan persaudaraan yang berlangsung lama antara Arab Saudi dan Qatar, sejalan dengan aspirasi kepemimpinan dari dua negara. Mereka juga menekankan pentingnya koordinasi upaya dan memperkuat aksi bersama untuk mendukung keamanan dan stabilitas regional. Beberapa pejabat dari kedua negara menghadiri pertemuan.",
-      "originalTitle": "Saudi Arabia, Qatar sign defense cooperation agreement",
-      "originalDescription": "RIYADH — Saudi Minister of Defense Prince Khalid bin Salman and Qatari Deputy Prime Minister and Minister of State for Defense Affairs Sheikh Saoud bin Abdulrahman bin Hassan Al Thani signed an agreement between the Saudi and Qatari governments on enhancing defense cooperation.The signing ceremony was held during their meeting in Riyadh on Monday. The ministers reviewed prospects for military and defense cooperation within the framework of the longstanding fraternal relations between Saudi Arabia and Qatar, in line with the aspirations of the leaderships of the two countries. They also emphasized the importance of coordinating efforts and strengthening joint action to support regional security and stability. Several officials from both countries attended the meeting.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/02/2802927.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette",
-        "Al Jazeera",
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T21:41:31+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666675/saudi-arabia/saudi-arabia-qatar-sign-defense-cooperation-agreement"
-    },
-    {
-      "id": "dac86086cc43e6af",
-      "title": "Afrika Selatan menyetujui kesepakatan dengan perusahaan minyak Israel yang mendanai badan amal tentara",
-      "description": "Afrika Selatan menyetujui perjanjian dengan perusahaan minyak Israel yang mendanai badan amal tentara An Israel oil and gas company dibersihkan oleh Afrika Selatan untuk mengambil alih eksplorasi lepas pantai dekat perbatasan Namibian maritim menyumbangkan lebih dari $145.000 pada tahun 2024 ke lengan nirlaba dari brigade infantri Israel yang dituduh melakukan kejahatan perang di Gaza. Penemuan sumbangan Navas Petroleum kepada Asosiasi Brigade Givati, sebuah organisasi nirlaba resmi didanai terutama oleh Kementerian Pertahanan Israel, datang sebagai aktivis memperbaharui dorongan mereka untuk Pretoria untuk mempertimbangkan kembali keputusannya untuk memungkinkan perusahaan Israel untuk mengeksplorasi minyak dan gas dari pantai barat Afrika Selatan. Para aktivis mengatakan keputusan untuk memberikan hak-hak eksplorasi Navita di Afrika Selatan beresiko terlibat dalam kejahatan perang Israel di Gaza - yang Pretoria telah membawa Israel ke Pengadilan Internasional (ICJ) dengan tuduhan genosida - dan secara kategori meremehkan kebijakan iklim Pretoria. Laporan Komisi Internasional Independen PBB, dirilis pada bulan Juni 2025, menuduh Brigade Givati - sebuah formasi infanteri di bawah komando tentara Israel Selatan - menghancurkan infrastruktur sipil, termasuk sekolah perempuan di Beit Hanoun terletak di Gaza Utara pada bulan November 2023. Komisi yang sama, yang dipimpin oleh ahli hukum Afrika Selatan Navi Pillay, menemukan bahwa Batalion Rotem Givati juga sengaja membakar sekolah kedua putra Mahdia - Shawa di Beit Hanoun, yang telah melindungi warga sipil pada bulan November 2024. Baca lebih lanjut: Afrika Selatan menyetujui kesepakatan dengan perusahaan minyak Israel yang mendanai badan amal tentara Givati, tentara Brigade berpartisipasi dalam pelatihan simulasi (situs Givati Brigade)",
-      "originalTitle": "South Africa approved deal with Israeli oil firm that bankrolls army charity",
-      "originalDescription": "South Africa approved deal with Israeli oil firm that bankrolls army charity An Israeli oil and gas company cleared by South Africa to take over offshore exploration near the Namibian maritime border donated over $145,000 in 2024 to the nonprofit arm of an Israeli infantry brigade accused of war crimes in Gaza. The discovery of Navitas Petroleum’s donation to the Givati Brigade Association, an official nonprofit funded primarily by Israel’s Ministry of Defence, comes as activists renew their push for Pretoria to reconsider its decision to allow the Israeli company to explore for oil and gas off South Africa’s west coast. Activists say the decision to award Navitas exploration rights places South Africa at risk of being complicit in Israel's war crimes in Gaza - for which Pretoria has taken Israel to the International Court of Justice (ICJ) with the charge of genocide - and categorically undermines Pretoria's climate policies. The United Nations' Independent International Commission report, released in June 2025, accused the Givati Brigade - an infantry formation under the Israeli army’s Southern Command - of destroying civilian infrastructure, including a girls' school in Beit Hanoun located in northern Gaza in November 2023. The same commission, led by South African jurist Navi Pillay, found that Givati's Rotem Battalion also intentionally set fire to Mahdia al-Shawa boys' secondary school in Beit Hanoun, which had been sheltering civilians in November 2024. Read more: South Africa approved deal with Israeli oil firm that bankrolls army charity Givati Brigade soldiers participate in a simulation training exercise (Givati Brigade website)",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/givati%20brigade.jpg.jpg?itok=p6raFb7t",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-01T21:24:57+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/south-africa-approved-deal-israeli-oil-firm-bankrolls-army-charity"
-    },
-    {
-      "id": "52601fca617b0c9c",
-      "title": "757,6 mm Curah Hujan Tercatat di Seluruh Arab Saudi dalam 24 Jam",
-      "description": "Stasiun Pusat Meteorologi Nasional mencatat total curah hujan 757,6 mm di berbagai wilayah Arab Saudi dalam 24 jam terakhir, sementara hujan masih berlangsung.",
-      "originalTitle": "757,6 mm Curah Hujan Tercatat di Seluruh Arab Saudi dalam 24 Jam",
-      "originalDescription": "Stasiun Pusat Meteorologi Nasional mencatat total curah hujan 757,6 mm di berbagai wilayah Arab Saudi dalam 24 jam terakhir, sementara hujan masih berlangsung.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-08/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-3-GIBPTiQd.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T21:18:18+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1szgcvt5d"
-    },
-    {
-      "id": "5c9755ac69f57ab7",
-      "title": "Riyadh Public Transport membawa lebih dari 500 juta penumpang dalam 2 tahun",
-      "description": "RIYADH - Komisi Kerajaan untuk Riyadh City (RCRC) mengatakan jaringan transportasi umum ibukota telah melayani lebih dari 500 juta penumpang sejak operasi dimulai. Lebih dari 331 juta penumpang bepergian di Riyadh Metro, 189 juta di Riyadh Bus, dan 1.15 juta menggunakan Bus pada layanan Demand, merefleksikan peningkatan ketergantungan pada transportasi umum di seluruh kota. Milestone bertepatan dengan ulang tahun kedua peluncuran Riyadh Metro. Dengan semua enam baris sekarang operasional, metro telah mendorong pergeseran besar dalam sistem transportasi umum ibukota, membangun sendiri sebagai pilihan perjalanan yang dapat diandalkan dan bagian dari kehidupan sehari-hari untuk penduduk Riyadh dan pengunjung. Jaringan transportasi umum Riyadh melayani lebih dari lima juta penumpang seminggu. Peak jam jatuh antara 7: 00 dan 9: 00 dan antara 4: 00 dan 7: 00 Riksi pada hari kerja adalah sekitar 63 persen lebih tinggi daripada pada akhir pekan untuk Riyadh Metro dan 22 persen lebih tinggi untuk Bus Riyadh, mencerminkan penggunaan transportasi publik untuk kegiatan sehari-hari untuk bekerja, lembaga pendidikan dan tujuan-tujuan lain di seluruh kota. Sejak operasi dimulai, jaringan metro dan bus telah menyelesaikan lebih dari sembilan juta perjalanan, meliputi lebih dari 200 juta kilometer secara total, setara untuk mengelilingi Bumi lebih dari 5.000 kali. Tingkat kualitas operasional cumulatif mencapai 99,76 persen untuk Riyadh Metro dan 99,23 persen untuk Bus Riyadh, merefleksikan efisiensi operasional dan pengiriman layanan yang konsisten. Rayadh Metro enam garis rentang 176 kilometer dan termasuk 85 stasiun. Ini menyatu dengan Bus Riyadh, Bus pada layanan Demand, dan fasilitas parkir transportasi umum, menawarkan berbagai pilihan perjalanan dan lebih mudah akses ke tujuan di seluruh kota. Jaringan terpadu juga membantu mengurangi kemacetan lalu lintas dan mengurangi emisi. RCRC terus mengembangkan sistem transportasi publik, memperkuat integrasi di antara jasanya dan men",
-      "originalTitle": "Riyadh Public Transport carries over 500 million passengers in 2 years",
-      "originalDescription": "RIYADH — The Royal Commission for Riyadh City (RCRC) said the capital’s public transport network has served more than 500 million passengers since operations began. More than 331 million passengers traveled on Riyadh Metro, 189 million on Riyadh Bus, and 1.15 million used the Bus on Demand service, reflecting growing reliance on public transport across the city.The milestone coincides with the second anniversary of Riyadh Metro’s launch. With all six lines now operational, the metro has driven a major shift in the capital’s public transport system, establishing itself as a reliable travel option and a part of daily life for Riyadh residents and visitors.Riyadh’s public transport network serves more than five million passengers a week. Peak hours fall between 7 a.m. and 9 a.m. and between 4 p.m. and 7 p.m. Ridership on weekdays is around 63 percent higher than on weekends for Riyadh Metro and 22 percent higher for Riyadh Bus, reflecting the growing use of public transport for daily commutes to work, educational institutions and other destinations across the city.Since operations began, the metro and bus networks have completed more than nine million trips, covering over 200 million kilometers in total, equivalent to circling the Earth more than 5,000 times. The cumulative operational service quality rate reached 99.76 percent for Riyadh Metro and 99.23 percent for Riyadh Bus, reflecting operational efficiency and consistent service delivery.Riyadh Metro’s six lines span 176 kilometers and include 85 stations. It integrates with Riyadh Bus, the Bus on Demand service, and public transport parking facilities, offering passengers a range of travel options and easier access to destinations across the city. The integrated network also helps ease traffic congestion and reduce emissions.RCRC continues to develop the public transport system, strengthen integration among its services and improve operational efficiency to keep pace with the capital’s growing population and urba",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/02/2802919.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T21:17:02+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666674/saudi-arabia/riyadh-public-transport-carries-over-500-million-passengers-in-2-years"
-    },
-    {
-      "id": "24983ba2a9e087c2",
-      "title": "Perusahaan-perusahaan reafrif Arab Saudi terus mendukung untuk mitra kemanusiaan di UNHCR Pledging Conference",
-      "description": "GENEVA - Arab Saudi telah menegaskan kembali komitmennya untuk melanjutkan untuk mendukung Kantor Komisaris Tinggi PBB untuk Pengungsi (UNHCR) dalam melindungi pengungsi dan mempertahankan martabat mereka. The Kingdom menekankan kebutuhan untuk beban yang adil dan tanggung jawab berbagi dan untuk negara-negara tuan rumah untuk terlibat dalam mengatur prioritas pendanaan dan solusi-solusi berkembang yang memperhitungkan kapasitas mereka dan tekanan yang mereka hadapi. Permanent Representative of Saudi Arabia to the United Nations Office in Geneva Ambassador Abdulmohsen Mamed bin Khothaila membuat komentar sambil menyampaikan pidato the Kingdom di UNHCR Pledging Conference di Jenewa. Duta besar mengatakan Arab Saudi peringkat kedua secara global antara negara-negara donor bantuan kemanusiaan. Dia mencatat bahwa bantuan kemanusiaan disediakan melalui King Salman Humanity Aid and Relief Center (KSlief) melebihi $1 miliar dari 2025 sampai November 2026. Bantuan meliputi lebih dari 1.131 proyek di beberapa sektor, termasuk kesehatan dan keamanan makanan. Arab Saudi juga menekankan komitmennya untuk memastikan bantuan kemanusiaan dan pengembangan mengatasi kebutuhan mendesak dan menciptakan kondisi untuk pemulihan dengan berinvestasi dalam pelayanan penting dan memperkuat ketahanan masyarakat yang terpengaruh dan host. Arab Saudi menyatakan niatnya untuk terus bekerja dengan Komisaris Tinggi PBB untuk Pengungsi dan timnya, negara donor, dan negara-negara host untuk mengatasi penyebab krisis kemanusiaan, termasuk perpindahan, dan untuk memfasilitasi pengiriman bantuan. Pendekatan ini berlangsung seiring dengan diplomasi kemanusiaan, termasuk mediasi dan perdamaian, serta dukungan untuk solusi abadi, terutama di antara mereka sukarela, aman, dan kembalinya bermartabat pengungsi. Arab Saudi menegaskan kembali dukungan berkelanjutan untuk mitra kemanusiaan, terutama UNHCR, dalam melindungi pengungsi dan memastikan keberlanjutan upaya kemanusiaan.",
-      "originalTitle": "Saudi Arabia reaffirms continued support to humanitarian partners at UNHCR Pledging Conference",
-      "originalDescription": "GENEVA — Saudi Arabia has reaffirmed its commitment to continuing to support the Office of the UN High Commissioner for Refugees (UNHCR) in protecting refugees and preserving their dignity. The Kingdom emphasized the need for equitable burden- and responsibility-sharing and for host countries to be involved in setting funding priorities and developing solutions that take into account their capacities and the pressures they face.Permanent Representative of Saudi Arabia to the United Nations Office in Geneva Ambassador Abdulmohsen Majed bin Khothaila made the remarks while delivering the Kingdom’s speech at the UNHCR Pledging Conference in Geneva. The ambassador said Saudi Arabia ranks second globally among humanitarian aid donor countries. He noted that humanitarian assistance provided through the King Salman Humanitarian Aid and Relief Center (KSrelief) exceeded $1 billion from 2025 through November 2026. The assistance covered more than 1,131 projects across several sectors, including health and food security.Saudi Arabia also emphasized its commitment to ensuring its humanitarian and development assistance addresses urgent needs and creates conditions for recovery by investing in essential services and strengthening the resilience of affected and host communities.Saudi Arabia expressed its intention to continue working with the UN High Commissioner for Refugees and his team, donor countries, and host countries to address the root causes of humanitarian crises, including displacement, and to facilitate aid delivery. This approach goes hand in hand with humanitarian diplomacy, including mediation and peacebuilding, as well as support for lasting solutions, foremost among them the voluntary, safe, and dignified return of refugees.Saudi Arabia reaffirmed its continued support for its humanitarian partners, particularly UNHCR, in protecting refugees and ensuring the sustainability of humanitarian efforts.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/02/2802916.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T21:07:41+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666673/saudi-arabia/saudi-arabia-reaffirms-continued-support-to-humanitarian-partners-at-unhcr-pledging-conference"
-    },
-    {
-      "id": "a9b62a272037f6ed",
-      "title": "Pendaftaran dibuka untuk 2027 Haji dari negara-negara di bawah Program Haji Langsung",
-      "description": "MakKAH - Kementerian Haji dan Umrah telah mengumumkan pembukaan pendaftaran untuk musim haji 2027 bagi peziarah prospektif dari negara-negara termasuk dalam Program Haji Langsung. Pendaftaran tersedia melalui platform Nasak haji, sebuah ekosistem digital terpadu yang diawasi oleh kementerian yang memungkinkan peziarah untuk mendaftar, memilih dan buku paket Haji, dan melakukan pembayaran langsung tanpa perantara. Menteri menjelaskan bahwa fase saat ini memungkinkan peziarah prospektif untuk membuat akun dan menyelesaikan prosedur pendaftaran mereka. Platform ini akan memungkinkan pengguna untuk melihat dan membandingkan paket haji dan mengaktifkan dompet digital di Rajab 15, 1448 AH, sementara booking paket akan terbuka di Shaban 1, 1448 AH. Pendaftaran tersedia melalui website platform (https: / / hajj.nusukk.sa /). Para pelamar harus memilih negara mereka tinggal, memasukkan rincian pribadi mereka, dan mengunggah dokumen yang diperlukan. Mereka juga dapat melacak status aplikasi mereka dan menambahkan hingga tujuh anggota keluarga ke rekening yang sama. Platform ini juga memungkinkan individu-individu yang tertarik bekerja sebagai pemandu ziarah untuk menerapkan melalui layanan \"Tour Guide\". Profil sukses pelamar kemudian akan dibuat tersedia untuk layanan haji penyedia berlisensi oleh pelayanan. Menteri menekankan bahwa platform Nasak haji adalah satu-satunya saluran resmi untuk pendaftaran, pemesanan paket-paket haji, dan membuat pembayaran di bawah Program Haji Langsung. Hal ini mendorong peziarah prospektif untuk menghindari website pihak ketiga dan perantara, mengabaikan iklan tidak resmi dan tautan, dan menahan diri dari mentransfer dana di luar platform. Dukungan tersedia melalui layanan live chat platform, dengan email di Dukungan @ hajj.nusuk.sa, atau melalui call center di + 966 920031201. Pembukaan awal pendaftaran adalah bagian dari upaya Kerajaan yang sedang berlangsung untuk meningkatkan layanan bagi peziarah, prosedur kedatangan perlahan, dan memung",
-      "originalTitle": "Registration opens for 2027 Hajj from countries under Direct Hajj Program",
-      "originalDescription": "MAKKAH — The Ministry of Hajj and Umrah has announced the opening of registration for the 2027 Hajj season for prospective pilgrims from countries included in the Direct Hajj Program. Registration is available through the Nusuk Hajj platform, an integrated digital ecosystem overseen by the ministry that enables pilgrims to register, select and book Hajj packages, and make payments directly without intermediaries.The ministry explained that the current phase allows prospective pilgrims to create accounts and complete their registration procedures. The platform will enable users to view and compare Hajj packages and activate digital wallets on Rajab 15, 1448 AH, while package bookings will open on Shaban 1, 1448 AH.Registration is available through the platform's website (‏https://hajj.nusuk.sa/). Applicants must select their country of residence, enter their personal details, and upload the required documents. They can also track their application status and add up to seven family members to the same account. The platform also allows individuals interested in working as Hajj guides to apply through the \"Tour Guide\" service. Profiles of successful applicants will then be made available to Hajj service providers licensed by the ministry.The ministry emphasized that the Nusuk Hajj platform is the sole official channel for registration, booking Hajj packages, and making payments under the Direct Hajj Program. It urged prospective pilgrims to avoid third-party websites and intermediaries, disregard unofficial advertisements and links, and refrain from transferring funds outside the platform.Support is available through the platform's live chat service, by email at Support@hajj.nusuk.sa, or through the call center at +966 920031201. The early opening of registration is part of the Kingdom's ongoing efforts to improve services for pilgrims, streamline arrival procedures, and enable them to plan their spiritual journey and perform their rituals with ease and peace of mind. I",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802894.webp",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T20:16:09+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666672/saudi-arabia/registration-opens-for-2027-hajj-from-countries-under-direct-hajj-program"
-    },
-    {
-      "id": "ceb175078bec8b5f",
-      "title": "Menteri Sumber Daya Manusia Hadiri Sidang ke-46 Dewan Menteri Sosial Arab di Kairo",
-      "description": "Menteri Sumber Daya Manusia Arab Saudi, Ahmed Al-Rajhi, menghadiri sidang ke-46 Dewan Menteri Sosial Arab di Kairo dan membahas prioritas kerja sosial kawasan.",
-      "originalTitle": "Menteri Sumber Daya Manusia Hadiri Sidang ke-46 Dewan Menteri Sosial Arab di Kairo",
-      "originalDescription": "Menteri Sumber Daya Manusia Arab Saudi, Ahmed Al-Rajhi, menghadiri sidang ke-46 Dewan Menteri Sosial Arab di Kairo dan membahas prioritas kerja sosial kawasan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/ingested/2026-12/source-XJ_2bXmj.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T20:11:54+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1mblw6yxm"
-    },
-    {
-      "id": "8da70533d3e85dcc",
-      "title": "Pangeran Turki bin Musaad bin Saud bin Abdulaziz Al Saud Wafat, Salat Jenazah Digelar Besok di Riyadh",
-      "description": "Istana Kerajaan mengumumkan wafatnya Pangeran Turki bin Musaad bin Saud bin Abdulaziz Al Saud. Salat jenazah akan dilaksanakan besok di Riyadh.",
-      "originalTitle": "Pangeran Turki bin Musaad bin Saud bin Abdulaziz Al Saud Wafat, Salat Jenazah Digelar Besok di Riyadh",
-      "originalDescription": "Istana Kerajaan mengumumkan wafatnya Pangeran Turki bin Musaad bin Saud bin Abdulaziz Al Saud. Salat jenazah akan dilaksanakan besok di Riyadh.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-09/%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A--VkBmBVD.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T20:07:00+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/xhub8hiw7"
-    },
-    {
-      "id": "0a8936bba688cd50",
-      "title": "Arab Saudi Tegaskan Komitmen Dukung UNHCR dan Aksi Kemanusiaan",
-      "description": "Arab Saudi menegaskan komitmennya untuk terus mendukung UNHCR dan pentingnya berbagi beban serta membantu masyarakat terdampak.",
-      "originalTitle": "Arab Saudi Tegaskan Komitmen Dukung UNHCR dan Aksi Kemanusiaan",
-      "originalDescription": "Arab Saudi menegaskan komitmennya untuk terus mendukung UNHCR dan pentingnya berbagi beban serta membantu masyarakat terdampak.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-09/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-k7OZcc34-RTWxc0Hj.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T19:23:11+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/0z2d33z0m"
-    },
-    {
-      "id": "39b0a4dbe04c65f1",
-      "title": "Jaringan Transportasi Umum Riyadh Layani Lebih dari Setengah Miliar Penumpang dalam Dua Tahun",
-      "description": "Otoritas Kerajaan Kota Riyadh mengumumkan jumlah penumpang transportasi umum di ibu kota telah melampaui setengah miliar sejak mulai beroperasi.",
-      "originalTitle": "Jaringan Transportasi Umum Riyadh Layani Lebih dari Setengah Miliar Penumpang dalam Dua Tahun",
-      "originalDescription": "Otoritas Kerajaan Kota Riyadh mengumumkan jumlah penumpang transportasi umum di ibu kota telah melampaui setengah miliar sejak mulai beroperasi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-08/%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-dfzOlyF5.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T19:20:03+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9nhhsyca1"
-    },
-    {
-      "id": "b7af3f01b4dd457e",
-      "title": "Haji 2027 Pendaftaran Membuka pada Nusak",
-      "description": "The Islam Informasi haji 2027 Registrasi Membuka pada Registrasi Nusak untuk haji 2027 (1448 AH) terbuka pada Haji Nusak. Buat akun Anda sekarang, bandingkan paket dari 15 Rajab dan buku dari 1 Shaban. Haji 2027 Pendaftaran Membuka pada Nusak Warda Shahid.",
-      "originalTitle": "Hajj 2027 Registration Opens on Nusuk",
-      "originalDescription": "The Islamic Information Hajj 2027 Registration Opens on Nusuk Registration for Hajj 2027 (1448 AH) is open on Nusuk Hajj. Create your account now, compare packages from 15 Rajab and book from 1 Shaban. Hajj 2027 Registration Opens on Nusuk Warda Shahid .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/Hajj-2027-Registration-Opens-on-Nusuk-Hajj-Platform.webp",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-01T18:41:35+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/hajj-2027-registration-opens-on-nusuk-hajj-platform"
-    },
-    {
-      "id": "bd8a273b2909b1b6",
-      "title": "Gubernur Bank Sentral Saudi Bahas Kerja Sama Keuangan dengan Gubernur Bank Sentral Suriah",
-      "description": "Gubernur Bank Sentral Saudi bertemu Gubernur Bank Sentral Suriah di Riyadh untuk memperkuat kerja sama dan berbagi pengalaman di sektor keuangan.",
-      "originalTitle": "Gubernur Bank Sentral Saudi Bahas Kerja Sama Keuangan dengan Gubernur Bank Sentral Suriah",
-      "originalDescription": "Gubernur Bank Sentral Saudi bertemu Gubernur Bank Sentral Suriah di Riyadh untuk memperkuat kerja sama dan berbagi pengalaman di sektor keuangan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/ingested/2026-12/source-9AWOuduW.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T18:37:00+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/n6jk9inn4"
-    },
-    {
-      "id": "0255385c4b8ad50f",
-      "title": "Hujan Ringan Guyur Sejumlah Wilayah di Jeddah Sore Ini",
-      "description": "Sejumlah wilayah di Jeddah diguyur hujan ringan pada sore hari, menurut laporan Kantor Berita Saudi.",
-      "originalTitle": "Hujan Ringan Guyur Sejumlah Wilayah di Jeddah Sore Ini",
-      "originalDescription": "Sejumlah wilayah di Jeddah diguyur hujan ringan pada sore hari, menurut laporan Kantor Berita Saudi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/ingested/2026-12/source-zXfYbPPj.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T18:31:21+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/paaew0jpm"
-    },
-    {
-      "id": "02a081645baaf922",
-      "title": "Kementerian Haji dan Umrah Buka Pendaftaran Haji Langsung 1448H di Nusuk Hajj",
-      "description": "Kementerian Haji dan Umrah membuka pendaftaran haji 1448H bagi negara yang termasuk program haji langsung melalui platform Nusuk Hajj, dengan pemesanan dan pembayaran paket secara online.",
-      "originalTitle": "Kementerian Haji dan Umrah Buka Pendaftaran Haji Langsung 1448H di Nusuk Hajj",
-      "originalDescription": "Kementerian Haji dan Umrah membuka pendaftaran haji 1448H bagi negara yang termasuk program haji langsung melalui platform Nusuk Hajj, dengan pemesanan dan pembayaran paket secara online.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-07/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%AC-%D9%88%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A9-Qr-SfhSr.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T18:28:49+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/db3b7vse2"
-    },
-    {
-      "id": "5d9bf7a428fe4bc9",
-      "title": "Abdullah Kamel meminta keberlanjutan keuangan dan administratif dari Akademi Fiqh",
-      "description": "- Sheikh Abdullah Saleh Kamel, ketua Dewan Ketuhanan AlBaraka Forum untuk ekonomi Islam, menyerukan untuk mengubah Internasional Akademi Fiqh Islam menjadi lembaga yang berkelanjutan secara finansial dan administratif. * * media [2802820] * * Dalam alamat khusus sebagai tamu kehormatan pada upacara pembukaan dari sesi ke-27 dari International Islamic Academy Council Conference, di Putrajaya, Malaysia pada hari Selasa, dia mengatakan bahwa ini akan memungkinkan akademi untuk menggandakan upaya dan terus berjalan dengan isu kontemporer yang berkembang dengan cepat menghadapi Muslim di seluruh dunia, koran Okaz dilaporkan. * * media [2802822] * * Konferensi sedang diadakan di bawah perlindungan Perdana Menteri Malaysia Anwar Ibrahim. Para pejabat yang menghadiri sesi pembukaan termasuk Sheikh Saleh bin Abdullah bin Humaid, imam dan khateeb dari Masjid Besar Mekah, penasihat Pengadilan Kerajaan, dan presiden Akademi Fiqh Islam Internasional. Dalam pidatonya, Abdullah Kamel berkata: \"Saya menemukan kesempatan penting untuk menekankan kebutuhan untuk bekerja dengan rajin dan sungguh-sungguh untuk mengubah akademi menjadi institusi yang berkelanjutan secara finansial dan administratif, memungkinkan hal itu untuk menggandakan upaya, mempercepat penurunan rekomendasi, menyebarkan resolusi, dan menerjemahkannya ke berbagai bahasa. Hal ini bersama-sama memenuhi tanggung jawab penting lainnya dipercayakan kepadanya di bawah piagam pendiri.\" * * media [2802818] * * Sheikh Kamel menghubungkan panggilan ini dengan perubahan cepat dari era sekarang, yang dideskripsikan sebagai satu \"di mana perkembangan baru berkumpul dan berkomunikasi seperti banjir\". Dia mencatat bahwa bahkan ulasan singkat agenda tahun ini, dibandingkan dengan sesi sebelumnya dan resolusi dan rekomendasi yang dikeluarkan oleh akademi, mendasari besarnya tanggung jawab dipercayakan kepadanya. * * media [2802819] * * Sesi dewan saat ini mempertimbangkan 139 makalah ilmiah di bawah tujuh tema, meliputi perkembangan",
-      "originalTitle": "Abdullah Kamel calls for financial and administrative sustainability of Fiqh Academy",
-      "originalDescription": "PUTRAJAYA — Sheikh Abdullah Saleh Kamel, chairman of the Board of Trustees of the AlBaraka Forum for Islamic Economy, called for transforming the International Islamic Fiqh Academy into a financially and administratively sustainable institution. **media[2802820]** In his special address as a guest of honor at the opening ceremony of the 27th session of the International Islamic Fiqh Academy Council Conference, in Putrajaya, Malaysia on Tuesday, he said that this will enable the academy to redouble its efforts and keep pace with the rapidly evolving contemporary issues confronting Muslims worldwide, Okaz newspaper reported. **media[2802822]**The conference is being held under the patronage of Malaysian Prime Minister Anwar Ibrahim. The dignitaries who attend the opening session include Sheikh Saleh bin Abdullah bin Humaid, imam and khateeb of the Makkah Grand Mosque, advisor to the Royal Court, and president of the International Islamic Fiqh Academy. In his speech, Abdullah Kamel said: \"I find this an important opportunity to emphasize the need to work diligently and earnestly to transform the academy into a financially and administratively sustainable institution, enabling it to redouble its efforts, expedite the issuance of its recommendations, disseminate its resolutions, and translate them into various languages. This is alongside fulfilling its other significant responsibilities entrusted to it under its founding charter.\" **media[2802818]** Sheikh Kamel linked this call to the rapidly changing nature of the present era, which he described as one \"where new developments converge and communicate like a deluge.\" He noted that even a cursory review of this year's agenda, in comparison with previous sessions and the resolutions and recommendations issued by the academy, underscores the magnitude of the responsibility entrusted to it. **media[2802819]** The current council session considers 139 scientific papers under seven themes, covering developments in digital co",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802821.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Masjid dan Peradaban",
-        "Ekonomi Syariah"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T18:17:23+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666671/saudi-arabia/abdullah-kamel-calls-for-financial-and-administrative-sustainability-of-fiqh-academy"
-    },
-    {
-      "id": "9903aa1b585d969f",
-      "title": "Kementerian SDM dan Otoritas Wakaf Teken Nota Kesepahaman",
-      "description": "Kementerian Sumber Daya Manusia dan Pembangunan Sosial menandatangani nota kesepahaman dengan Otoritas Umum Wakaf untuk memperkuat kerja sama kelembagaan.",
-      "originalTitle": "Kementerian SDM dan Otoritas Wakaf Teken Nota Kesepahaman",
-      "originalDescription": "Kementerian Sumber Daya Manusia dan Pembangunan Sosial menandatangani nota kesepahaman dengan Otoritas Umum Wakaf untuk memperkuat kerja sama kelembagaan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/298020-crop-0qa1vl-u.jpg",
-      "category": "Ekonomi Syariah",
-      "tags": [
-        "Ekonomi Syariah"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T17:14:50+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/5f9mg5icy"
-    },
-    {
-      "id": "b744b764eaf2d683",
-      "title": "Pertumbuhan 18% dalam hiburan registrasi kota di Arab Saudi",
-      "description": "RIYADH - Departemen Perdagangan telah melaporkan peningkatan yang signifikan dalam registrasi komersial untuk aktivitas yang menjanjikan di sektor hiburan selama 2026. Hal ini didorong oleh musim hiburan dan acara Kingdom, serta keragaman pengalaman dan pilihan hiburan, surat kabar Okaz dilaporkan. Departemen menjelaskan bahwa jumlah dari pendaftaran komersial yang ada untuk aktivitas kota hiburan naik sebesar 18 persen, mencapai 6,412 pada akhir kuartal ketiga 2026, dibandingkan dengan 5.407 selama periode yang sama pada tahun 2025. Sama halnya, aktivitas organisasi hiburan merekam peningkatan 10 persen, dengan total pendaftaran komersial mencapai 18.438 pada akhir kuartal ketiga 2026, naik dari 16,692 selama periode yang berhubungan tahun lalu. Registrasi komersial di sektor manajemen bakat dan pengembangan artistik dan hiburan meningkat menjadi 20 persen, mencapai 6,564 registrasi aktif, dibandingkan dengan 5.469 pada kuartal ketiga 2025. Sektor pusat hiburan juga mencatat pertumbuhan 16 persen, dengan pendaftaran komersial yang aktif naik menjadi 8.908, dibandingkan dengan 7.621 pada akhir seperempat tahun sebelumnya.",
-      "originalTitle": "18% growth in entertainment city registrations in Saudi Arabia",
-      "originalDescription": "RIYADH — The Ministry of Commerce has reported a significant increase in commercial registrations for promising activities in the entertainment sector during 2026. This was driven by the Kingdom’s entertainment seasons and events, as well as the growing diversity of experiences and entertainment options, Okaz newspaper reported. The ministry explained that the number of existing commercial registrations for the entertainment city activity rose by 18 percent, reaching 6,412 by the end of the third quarter of 2026, compared to 5,407 during the same period in 2025. Similarly, the entertainment event organization activity recorded a 10 percent increase, with total existing commercial registrations reaching 18,438 by the end of the third quarter of 2026, up from 16,692 during the corresponding period of the previous year. Commercial registrations in the artistic and entertainment talent management and development sector increased by 20 percent, reaching 6,564 active registrations, compared to 5,469 in the third quarter of 2025. The entertainment centers sector also recorded 16 percent growth, with active commercial registrations rising to 8,908, compared to 7,621 at the end of the same quarter of the previous year.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802762.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T16:44:51+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666670/saudi-arabia/18-growth-in-entertainment-city-registrations-in-saudi-arabia"
-    },
-    {
-      "id": "c87d58c9f33b387b",
-      "title": "Arab Saudi mendesak pengiriman bantuan tanpa hambatan untuk mencegah bencana kemanusiaan Gaza",
-      "description": "HAGUE Arab Saudi menyerukan pembukaan semua perbatasan perbatasan Jalur Gaza dan pengiriman langsung dan tanpa hambatan bantuan yang memadai. Addressing pertemuan Global Alliance for the Implementation of the Two-State Solution in The Hague, Manal Radwan, kepala delegasi Saudi dan menteri urusan luar negeri 'utusan untuk negosiasi dan upaya perdamaian, menarik perhatian pada bencana situasi kemanusiaan di Gaza, di mana Palestina menghadapi musim dingin lain di tenda dan di tengah puing-puing. Dia menggarisbawahi kebutuhan untuk perlindungan pekerja bantuan, dan peluncuran mendesak pemulihan dan rekonstruksi usaha di Gaza. Pertemuan Den Haag diadakan oleh Indonesia dan Belanda, dalam kapasitas mereka sebagai kursi bersama Norwegia dan Uni Eropa. Radwan menekankan bahwa keamanan berkelanjutan hanya dapat dicapai melalui pembentukan negara Palestina. Dia mencatat bahwa setiap penundaan akan menawarkan apa-apa lagi sebelum putaran konflik. Radwan juga mengutuk Israel akibat pelanggaran gencatan senjata sehari-hari, kontrol terbengkalai lebih dari 70 persen dari Jalur Gaza, dan penolakan dari rencana 15- point untuk konsolidasi senjata dan penarikan pasukan Israel, semua di tengah kurangnya akuntabilitas. Dia menekankan bahwa keragaman anggota aliansi adalah sumber kekuatan yang harus dimanfaatkan di bawah prinsip \"kesatuan dalam keragaman\" dan penuh hormat terhadap hukum internasional. Ini akan melestarikan persatuan Gaza dan Tepi Barat di bawah Otoritas Palestina, mengkonsolidasikan dan mengkoordinasikan dukungan global, dan mencapai hasil nyata di lapangan. Radwan mengusulkan lima prioritas untuk aksi gabungan. Yang pertama adalah mengkonsolidasi lengan di bawah kendali lembaga-lembaga Palestina yang sah, mencegah munculnya milisi atau otoritas paralel, dan memastikan bahwa aktivitas bersenjata tidak merusak proses perdamaian. Ini termasuk mendukung kekuatan stabilisasi internasional sesuai dengan Resolusi Dewan Keamanan PBB 2803, dengan mandat yang terkait dengan kem",
-      "originalTitle": "Saudi Arabia urges unhindered aid delivery to avert Gaza’s humanitarian catastrophe",
-      "originalDescription": "THE HAGUE — Saudi Arabia called for the opening of all border crossings of the Gaza Strip and the immediate and unimpeded delivery of adequate aid. Addressing the meeting of the Global Alliance for the Implementation of the Two-State Solution in The Hague, Manal Radwan, head of the Saudi delegation and minister of foreign affairs’ envoy for negotiations and peace efforts, drew attention to the catastrophic humanitarian situation in Gaza, where Palestinians face another winter in tents and amid rubble. She underlined the need for the protection of relief workers, and the urgent launch of recovery and reconstruction efforts in Gaza. The Hague meeting was hosted by Indonesia and the Netherlands, in their capacity as co-chair alongside Norway and the European Union. Radwan stressed that sustainable security can only be achieved through the establishment of a Palestinian state. She noted that any delay would offer nothing more than a temporary lull before another round of conflict. Radwan also condemned Israel’s continued daily violations of the ceasefire, its entrenched control over approximately 70 percent of the Gaza Strip, and its rejection of the 15-point plan for the consolidation of arms and the withdrawal of Israeli forces, all amid a lack of accountability. She emphasized that the diversity of the alliance’s members is a source of strength that should be harnessed under the principle of \"unity in diversity\" and full respect for international law. This would preserve the unity of Gaza and the West Bank under the Palestinian Authority, consolidate and coordinate global support, and achieve tangible results on the ground. Radwan proposed five priorities for joint action. The first is consolidating arms under the control of legitimate Palestinian institutions, preventing the emergence of militias or parallel authorities, and ensuring that armed activity does not undermine the peace process. This includes supporting an international stabilization force in accordance ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802753.webp",
-      "category": "Palestina",
-      "tags": [
-        "Palestina",
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T16:22:23+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666669/saudi-arabia/saudi-arabia-urges-unhindered-aid-delivery-to-avert-gazas-humanitarian-catastrophe"
-    },
-    {
-      "id": "8792f6348e7e82da",
-      "title": "Asas Makin Bangun Pabrik Saudi, Produksi Satu Rumah Setiap Dua Jam",
-      "description": "Ketua Asas Makin, Abdulrahman Saud Al-Hadlaq, mengumumkan pembangunan pabrik yang mampu memproduksi satu unit rumah setiap dua jam.",
-      "originalTitle": "Asas Makin Bangun Pabrik Saudi, Produksi Satu Rumah Setiap Dua Jam",
-      "originalDescription": "Ketua Asas Makin, Abdulrahman Saud Al-Hadlaq, mengumumkan pembangunan pabrik yang mampu memproduksi satu unit rumah setiap dua jam.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/whatsapp-0135a630-f431-4ab0-a0ea-3957b7cac43d-zd6zS4jF.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T15:56:39+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/spc100trp"
-    },
-    {
-      "id": "043a5d698ffcbd6f",
-      "title": "Penangkapan Nazaha 128 karyawan atas tuduhan korupsi",
-      "description": "RIYADH - total 128 karyawan ditangkap atas tuduhan korupsi, termasuk penyuapan dan penyalahgunaan pengaruh resmi, setelah pemeriksaan dilakukan oleh Oversight dan Otoritas Korupsi Anti- (Nazaha). Beberapa tersangka ditangkap kemudian dibebaskan dengan jaminan, menurut pernyataan Nazaha. Nazaha mengumumkan bahwa telah dilakukan 2.512 pemeriksaan tur selama November. Pemeriksaan mengarah ke 433 investigasi ke dalam kasus pidana dan administratif dan penangkapan 128 individu, surat kabar Okaz dilaporkan. Otoritas tersebut menyatakan bahwa kasus-kasus tersebut melibatkan beberapa entitas pemerintah, termasuk Kementerian Dalam Negeri, Departemen Kehakiman, Kesehatan, Kementerian Kota, Perumahan, dan Kementerian Luar Negeri.",
-      "originalTitle": "Nazaha arrests 128 employees over corruption charges",
-      "originalDescription": "RIYADH — A total of 128 employees were arrested over charges of corruption, including bribery and abuse of official influence, following inspections carried out by the Oversight and Anti-Corruption Authority (Nazaha). Some of the arrested suspects were later released on bail, according to Nazaha statement. The Nazaha announced that it had conducted 2,512 inspection tours during November. The inspections led to 433 investigations into criminal and administrative cases and the arrest of 128 individuals, Okaz newspaper reported. The authority stated that the cases involved several government entities, including the Ministry of Interior, Ministry of Justice, Ministry of Health, Ministry of Municipalities and Housing, and Ministry of Foreign Affairs.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802670.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T15:00:25+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666668/saudi-arabia/nazaha-arrests-128-employees-over-corruption-charges"
-    },
-    {
-      "id": "4621b6f5fb65937e",
-      "title": "China Perpanjang Bebas Visa untuk Warga Saudi hingga Akhir 2028",
-      "description": "China memperpanjang kebijakan bebas visa bagi warga Arab Saudi dan 48 negara lain hingga 31 Desember 2028, menurut Duta Besar Zhang Hua.",
-      "originalTitle": "China Perpanjang Bebas Visa untuk Warga Saudi hingga Akhir 2028",
-      "originalDescription": "China memperpanjang kebijakan bebas visa bagi warga Arab Saudi dan 48 negara lain hingga 31 Desember 2028, menurut Duta Besar Zhang Hua.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/298008-Eq6ezab8.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T14:31:38+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/xw3j94tya"
-    },
-    {
-      "id": "c204bb3d148ebda7",
-      "title": "Koalisi Arab Saudi Hancurkan 5 Drone di Wilayah Timur",
-      "description": "Juru bicara Koalisi Arab Saudi, Mayor Jenderal Turki al-Maliki, menyatakan pertahanan udara menghancurkan lima drone di wilayah timur dalam beberapa jam terakhir.",
-      "originalTitle": "Koalisi Arab Saudi Hancurkan 5 Drone di Wilayah Timur",
-      "originalDescription": "Juru bicara Koalisi Arab Saudi, Mayor Jenderal Turki al-Maliki, menyatakan pertahanan udara menghancurkan lima drone di wilayah timur dalam beberapa jam terakhir.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-09/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%83%D9%8A-jAdFc_io.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T13:48:01+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/3vo0gusgi"
     }
   ]
 }
