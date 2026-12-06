@@ -26,8 +26,6 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Fetch Islamic News
-        env:
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python aggregator/main.py
 
       - name: Commit Updated News
