@@ -1,21 +1,21 @@
 {
-  "status": "partial",
-  "lastUpdated": "2026-12-06T02:23:15.339421+00:00",
+  "status": "success",
+  "lastUpdated": "2026-12-06T02:45:35.596846+00:00",
   "total": 500,
-  "newArticles": 164,
+  "newArticles": 166,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 20,
+  "sourcesFailed": 0,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 5,
-      "filtered": 20,
+      "accepted": 6,
+      "filtered": 19,
       "filteredFootball": 0,
-      "translated": 25,
-      "translationPartial": 0,
+      "translated": 24,
+      "translationPartial": 1,
       "translationFailed": 0,
       "error": null
     },
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 1,
       "filtered": 49,
-      "filteredFootball": 3,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -85,7 +85,7 @@
       "raw": 20,
       "accepted": 7,
       "filtered": 13,
-      "filteredFootball": 0,
+      "filteredFootball": 1,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 31,
-      "filtered": 19,
-      "filteredFootball": 10,
+      "accepted": 27,
+      "filtered": 23,
+      "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 4,
       "filtered": 46,
-      "filteredFootball": 10,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -237,31 +237,56 @@
     },
     {
       "name": "Arab News",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
-      "translated": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 7,
+      "translated": 50,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
+      "error": null
     }
   ],
   "translation": {
     "engine": "Argos Translate",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 184,
+    "translatedArticles": 187,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8315
+    "cacheEntries": 8425
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "c20af7c2bf448c9f",
+      "title": "Bimbang banjir berulang, dua keluarga kekal di PPS",
+      "description": "KUALA TERENGGANU: Kebimbangan hujan kembali melanda selain kawasan kediaman yang masih digenangi air menyebabkan sembilan mangsa daripada dua keluarga terus berlindung di pusat pemindahan sementara (PPS) Dewan Sivik Wakaf Tapai, Marang.",
+      "originalTitle": "Bimbang banjir berulang, dua keluarga kekal di PPS",
+      "originalDescription": "KUALA TERENGGANU: Kebimbangan hujan kembali melanda selain kawasan kediaman yang masih digenangi air menyebabkan sembilan mangsa daripada dua keluarga terus berlindung di pusat pemindahan sementara (PPS) Dewan Sivik Wakaf Tapai, Marang.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH6BIMBANG-O_BHfield_image_listing_featured_v2.var_1796524322.jpg",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-06T10:32:03+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1746247/bimbang-banjir-berulang-dua-keluarga-kekal-di-pps"
+    },
     {
       "id": "ca3fbf21e6f36788",
       "title": "Kumpulan Houthi dakwa serangan pusta kewangan di Riyadh",
@@ -286,6 +311,31 @@
       "region": "",
       "publishedAt": "2026-12-06T07:15:16+00:00",
       "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1746011/kumpulan-houthi-dakwa-serangan-pusta-kewangan-di-riyadh"
+    },
+    {
+      "id": "a83d9b77c6ce47e8",
+      "title": "Mengapa quadcopters Israel menjatuhkan rokok di Gaza?",
+      "description": "Quadcopters Israel menjatuhkan rokok, kopi dan korek api di Gaza bersama selebaran.",
+      "originalTitle": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+      "originalDescription": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-01.56.51-1796522341.png?resize=1200%2C675",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T02:00:38+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza"
     },
     {
       "id": "d65f1c791ca74e98",
@@ -561,6 +611,31 @@
       "region": "",
       "publishedAt": "2026-12-05T23:10:17+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/xbc6d4bvu"
+    },
+    {
+      "id": "0664348a17f94391",
+      "title": "Roman Kopylov merampas kembali Israel Adetanya dalam waktu singkat di UFC Arab Saudi",
+      "description": "Roman Kopylov melangkah dalam waktu singkat dan mengalahkan Israel Adetanya dengan keputusan bulat di UFC Arab Fight Night. Kemenangan Kopylov dicatat untuk menyerang lebih efektif.",
+      "originalTitle": "Roman Kopylov spoils Israel Adesanya’s return on short notice at UFC Saudi Arabia",
+      "originalDescription": "Roman Kopylov stepped in on short notice and defeated Israel Adesanya by unanimous decision at UFC Saudi Arabia’s Fight Night. Kopylov’s victory was noted for his more effective striking.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796512137100-e1712c0e825cf3d5.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-05T23:09:15+00:00",
+      "originalUrl": "https://www.arabnews.com/sport/roman-kopylov-spoils-israel-adesanyas-return-on-short-notice-at-ufc-saudi-arabia-3015390"
     },
     {
       "id": "8da13760256a5d48",
@@ -863,6 +938,31 @@
       "originalUrl": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement"
     },
     {
+      "id": "15614e47f134e066",
+      "title": "Peran Basij dalam menekan ketidakpuasan populer di Iran",
+      "description": "Pada Nov 29, ulama Iran Hossein Taeb, kepala Organisasi untuk Mobilisasi Oppressed, dikenal sebagai Basij, dan kepala polisi Iran, Ahmad- Reza Radian, menandatangani memorandum pemahaman untuk memperkuat kerjasama intelijen dan memperluas partisipasi publik dalam upaya untuk mempertahankan keamanan lingkungan. Keesokan harinya, Taeb berbicara tentang kontribusi organisasinya untuk upaya mengatasi krisis energi negara yang dihadapi sebagai akibat dari blokade AS. Dia",
+      "originalTitle": "The role of Basij in suppressing popular discontent in Iran",
+      "originalDescription": "On Nov. 29, the Iranian cleric Hossein Taeb, head of the Organization for the Mobilization of the Oppressed, commonly known as the Basij, and Iran’s police chief, Ahmad-Reza Radan, signed a memorandum of understanding to strengthen intelligence cooperation and expand public participation in efforts to maintain neighborhood security. The following day, Taeb spoke about his organization’s contribution to efforts to address the energy crisis the country was facing as a result of the US blockade. He",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796498747165-b3d9a72e891e200c.webp",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-05T19:26:54+00:00",
+      "originalUrl": "https://www.arabnews.com/opinion/the-role-of-basij-in-suppressing-popular-discontent-in-iran-3015221"
+    },
+    {
       "id": "47f7c68b81afe268",
       "title": "Arab Saudi Pelopori Kerja Sukarela dan Penanaman Nilai Kepedulian",
       "description": "Kepala Urusan Keagamaan Masjidil Haram dan Masjid Nabawi, Abdulrahman Al-Sudais, menegaskan Arab Saudi terdepan dalam kerja sukarela dan penanaman nilai kepedulian.",
@@ -888,6 +988,31 @@
       "region": "",
       "publishedAt": "2026-12-05T19:20:31+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/60i6vy8hn"
+    },
+    {
+      "id": "f0d312bd7841028b",
+      "title": "Arab Saudi, Mesir, Pakistan dan Turkiye membahas ketegangan daerah pada pertemuan Doha",
+      "description": "DOHA: menteri luar negeri Arab Saudi, Mesir, Pakistan, dan Turkiye bertemu pada hari Sabtu untuk mendiskusikan upaya untuk meringankan ketegangan daerah dan memperkuat koordinasi diplomatik. Pertemuan, ketujuh diadakan oleh empat negara pengelompokan, terjadi di pinggir Doha Forum 2026, menurut Saudi Press Agency. Para menteri meninjau kunci regional dan internasional perkembangan, fokus pada cara untuk menahan ketegangan, alamat yang sedang berlangsung krisis dan mendukung keamanan dan stabilitas di seluruh",
+      "originalTitle": "Saudi Arabia, Egypt, Pakistan and Turkiye discuss regional tensions at Doha meeting",
+      "originalDescription": "DOHA: The foreign ministers of Saudi Arabia, Egypt, Pakistan and Turkiye met on Saturday to discuss efforts to ease regional tensions and strengthen diplomatic coordination. The meeting, the seventh held by the four-country grouping, took place on the sidelines of the Doha Forum 2026, according to the Saudi Press Agency. The ministers reviewed key regional and international developments, focusing on ways to contain tensions, address ongoing crises and support security and stability across the",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796498122299-d80bf04ab765a9e9.jpeg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-05T19:19:35+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/saudi-arabia-egypt-pakistan-and-turkiye-discuss-regional-tensions-at-doha-meeting-3015370"
     },
     {
       "id": "df21ad376fc77483",
@@ -1014,6 +1139,31 @@
       "region": "",
       "publishedAt": "2026-12-05T18:28:54+00:00",
       "originalUrl": "https://theislamicinformation.com/more/imam-schedule-masjid-al-haram-nabawi"
+    },
+    {
+      "id": "65802333aa827d52",
+      "title": "Al- Attiyah menang Qassim Baja dan segel 2026 gelar Kejuaraan Toyota Saudi",
+      "description": "QASSIM: Nasser AlAttiyah Qatar memenangkan Toyota Rally Qassim pada hari Sabtu untuk mengamankan gelar Kejuaraan Toyota Saudi 2026, setelah saingan terdekatnya, Yazeed Al- Rajhi, pensiun dengan masalah teknis. Al- Attiyah menyelesaikan reli dalam 2 jam, 40 menit dan 59,9 detik, menyegel kejuaraan setelah tiga musim bulat yang turun ke acara terakhir di Qassim. Fahhad Al- Fahhad selesai kedua, 14 menit dan 29.8 detik di belakang, sementara Abdullah Al- Fahad mengambil ketiga, 26 menit",
+      "originalTitle": "Al-Attiyah wins Qassim Baja and seals 2026 Saudi Toyota Championship title",
+      "originalDescription": "QASSIM: Qatar’s Nasser Al-Attiyah won the Qassim Baja Toyota Rally on Saturday to secure the 2026 Saudi Toyota Championship Baja title, after his closest rival, Yazeed Al-Rajhi, retired with a technical problem. Al-Attiyah completed the rally in 2 hours, 40 minutes and 59.9 seconds, sealing the championship after a three-round season that went down to the final event in Qassim. Fahhad Al-Fahhad finished second, 14 minutes and 29.8 seconds behind, while Abdullah Al-Fahad took third, 26 minutes",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796494963421-46dcf43f0ff6ae36.jpeg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-05T18:23:25+00:00",
+      "originalUrl": "https://www.arabnews.com/motorsport/al-attiyah-wins-qassim-baja-and-seals-2026-saudi-toyota-championship-title-3015366"
     },
     {
       "id": "e7be7feac3db34b3",
@@ -1391,6 +1541,31 @@
       "region": "",
       "publishedAt": "2026-12-05T16:25:56+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5901459/kemenag-saring-100-calon-pemimpin-muda-lewat-akminas-connect-2026"
+    },
+    {
+      "id": "83c96a89969b946a",
+      "title": "Hujan lebat banjir 12 Gaza perpindahan kamp, meninggalkan lebih dari 4.000 Palestina terkena badai musim dingin",
+      "description": "Hujan lebat membanjiri 12 kamp perpindahannya di Gaza dalam semalam, mempengaruhi lebih dari 4.000 warga Palestina dan memaksa keluarga-keluarga mereka untuk meninggalkan tenda yang dipenuhi air tawar saat badai musim dingin memperdalam krisis penampungan enclave, pemerintah setempat mengatakan pada hari Sabtu. Lebih dari 1.000 keluarga, kebanyakan dari mereka adalah wanita, anak-anak, dan orang tua, terpengaruh oleh banjir, yang membasahi tempat tidur, selimut, dan barang-barang pribadi lainnya, menurut Kantor Media Pemerintah Gaza. Beberapa keluarga dipaksa t",
+      "originalTitle": "Heavy rains flood 12 Gaza displacement camps, leaving over 4,000 Palestinians exposed to winter storms",
+      "originalDescription": "GAZA: Heavy rains flooded 12 displacement camps across Gaza overnight, affecting more than 4,000 Palestinians and forcing families to abandon their waterlogged tents as winter storms deepen the enclave’s shelter crisis, local authorities said on Saturday. More than 1,000 families, most of them women, children and elderly people, were affected by the flooding, which soaked bedding, blankets and remaining personal belongings, according to Gaza’s Government Media Office. Some families were forced t",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261205/386f92267e03-Israel_Palestinians_Gaza_69459--2ebbb.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-05T16:22:22+00:00",
+      "originalUrl": "https://www.arabnews.com/middle-east/heavy-rains-flood-12-gaza-displacement-camps-leaving-over-4000-palestinians-exposed-to-winter-storms-3015351"
     },
     {
       "id": "a781036e56cb09fd",
@@ -12653,183 +12828,6 @@
       "region": "",
       "publishedAt": "2026-11-30T14:32:47+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/4f1kcavc5"
-    },
-    {
-      "id": "fb70da52e9eb6695",
-      "title": "Abdullah Kamel ke alamat 27 Internasional Konferensi Akademi Fiqh Islam sebagai tamu kehormatan",
-      "description": "RIYADH - Abdullah Saleh Kamel, Ketua Dewan Ketuhanan AlBaraka Forum untuk Ekonomi Islam, berpartisipasi sebagai tamu kehormatan dalam upacara pembukaan dari 27 sesi Dewan Konferensi Akademi Fiqh Internasional Islam. Kamel dijadwalkan untuk memberikan pidato pada upacara pembukaan konferensi, yang diadakan di Putrajaya, Malaysia, dari 30 November sampai 3 Desember 2026, di bawah dukungan Perdana Menteri Malaysia Doto 'Seri Anwar Ibrahim. Diorganisir oleh General Secretariat Akademi dengan tema \"Mencapai Sosital Well-Menjadi dan Memindah Nilai-Nilai Peradaban\", konferensi membawa bersama-sama sekitar 250 ulama dan ahli untuk mendiskusikan 139 makalah penelitian ilmiah di tujuh sesi. Konferensi ini membahas beberapa isu kontemporer dalam Yurisprudence Islam, termasuk kecerdasan buatan, teknologi medis, keluarga penting, jurisprudence dari koeksistensi dan keuangan sosial Islam. Keikutsertaan Kamel datang atas undangan Sekretaris Umum akademi, mencerminkan hubungan institusional yang sudah lama berlangsung antara akademi dan Forum AlBaraka untuk Economy Islam dan ketertarikan mereka untuk mempelajari perkembangan ekonomi dan keuangan yang muncul dalam ketentuan Islam Syariah. Akademi Fiqh Islam Internasional adalah badan ilmiah di bawah Organisasi Kerjasama Islam (OIC), didirikan oleh resolusi diadopsi di Konferensi Islam Islam Ketiga di Mekah pada tahun 1981. Headquartered di Jeddah, akademi berfokus pada pemeriksaan dan menangani isu kontemporer melalui penalaran Islam kolektif (ijtihad).",
-      "originalTitle": "Abdullah Kamel to address 27th International Islamic Fiqh Academy conference as guest of honor",
-      "originalDescription": "RIYADH — Abdullah Saleh Kamel, Chairman of the Board of Trustees of the AlBaraka Forum for Islamic Economy, is participating as a guest of honor in the opening ceremony of the 27th session of the Council Conference of the International Islamic Fiqh Academy. Kamel is scheduled to deliver a speech at the opening ceremony of the conference, which is being held in Putrajaya, Malaysia, from November 30 to December 3, 2026, under the patronage of Malaysian Prime Minister Dato’ Seri Anwar Ibrahim. Organized by the academy’s General Secretariat under the theme “Achieving Societal Well-Being and Promoting the Values of Civility,” the conference brings together approximately 250 scholars and experts to discuss 139 scholarly research papers across seven sessions. The conference addresses several contemporary issues in Islamic jurisprudence, including artificial intelligence, medical technologies, family matters, the jurisprudence of coexistence and Islamic social finance. Kamel’s participation comes at the invitation of the academy’s General Secretariat, reflecting the longstanding institutional relationship between the academy and the AlBaraka Forum for Islamic Economy and their shared interest in examining emerging economic and financial developments in light of Islamic Sharia provisions. The International Islamic Fiqh Academy is a scholarly body under the Organization of Islamic Cooperation (OIC), established by a resolution adopted at the Third Islamic Summit Conference in Makkah in 1981. Headquartered in Jeddah, the academy focuses on examining and addressing contemporary issues through collective Islamic jurisprudential reasoning (ijtihad).",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/30/2802047.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Dakwah dan Ulama"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T14:27:07+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666641/saudi-arabia/abdullah-saleh-kamel-to-address-27th-international-islamic-fiqh-academy-conference-as-guest-of-honor"
-    },
-    {
-      "id": "9870d1b571d7e155",
-      "title": "Menteri Energi Tantang Negara Lain Pulihkan Jalur Pipa Minyak Secepat Saudi",
-      "description": "Menteri Energi Pangeran Abdulaziz bin Salman menantang negara mana pun untuk memulihkan jalur pipa minyak sepanjang jalur Timur-Barat dalam waktu lima hari setelah terkena serangan.",
-      "originalTitle": "Menteri Energi Tantang Negara Lain Pulihkan Jalur Pipa Minyak Secepat Saudi",
-      "originalDescription": "Menteri Energi Pangeran Abdulaziz bin Salman menantang negara mana pun untuk memulihkan jalur pipa minyak sepanjang jalur Timur-Barat dalam waktu lima hari setelah terkena serangan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-07/%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%B3%D9%84%D9%85%D8%A7%D9%86-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-GTxgTGTT.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T13:50:05+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/82nuqaccj"
-    },
-    {
-      "id": "b22a34d3facfd763",
-      "title": "Riyadh Emir menerima duta besar Swiss keluar ke Arab Saudi",
-      "description": "RIYADH - Riyadh Emir Pangeran Faisal bin Bandar menerima Duta Besar Konfederasi Swiss ke Arab Saudi Yasmina Chatila di kantornya di istana pemerintah di Riyadh pada hari Senin. Pertemuan ini diadakan pada kesempatan akhir dari jabatan Chatila sebagai duta besar negaranya ke Arab Saudi. Emir menyatakan terima kasih dan apresiasi kepada Duta Besar Chatila atas usahanya selama masa jabatannya untuk memperkuat hubungan bilateral antara dua negara yang ramah, berharap dia terus sukses. Untuk bagiannya, Duta Besar Chatila menyatakan rasa terima kasihnya kepada Emir untuk dukungan yang dia terima selama masa jabatannya dan untuk dukungan yang dinikmati oleh warga Swiss di daerah Riyadh. Dia menyoroti kedalaman hubungan bilateral dibedakan antara dua negara yang ramah.",
-      "originalTitle": "Riyadh Emir receives outgoing Swiss ambassador to Saudi Arabia",
-      "originalDescription": "RIYADH — Riyadh Emir Prince Faisal bin Bandar received Ambassador of the Swiss Confederation to Saudi Arabia Yasmina Chatila at his office at the government Palace in Riyadh on Monday. The meeting was held on the occasion of the end of Chatila’s tenure as her country's ambassador to Saudi Arabia. The Emir expressed his thanks and appreciation to Ambassador Chatila for her efforts during her term in strengthening bilateral relations between the two friendly countries, wishing her continued success. For her part, Ambassador Chatila expressed her gratitude to the Emir for the support she received during her tenure and for the support enjoyed by Swiss citizens in the Riyadh region. She highlighted the depth of the distinguished bilateral relations between the two friendly countries.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/30/2802021.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T13:46:36+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666639/saudi-arabia/riyadh-emir-receives-outgoing-swiss-ambassador-to-saudi-arabia"
-    },
-    {
-      "id": "9ef731465bd28274",
-      "title": "Indeks Saham Saudi Ditutup Menguat di 10.121,91 Poin dengan Transaksi 7,9 Miliar Riyal",
-      "description": "Indeks utama saham Arab Saudi mengakhiri perdagangan hari ini naik 112,69 poin ke 10.121,91 poin, dengan nilai transaksi mencapai 7,9 miliar riyal Saudi.",
-      "originalTitle": "Indeks Saham Saudi Ditutup Menguat di 10.121,91 Poin dengan Transaksi 7,9 Miliar Riyal",
-      "originalDescription": "Indeks utama saham Arab Saudi mengakhiri perdagangan hari ini naik 112,69 poin ke 10.121,91 poin, dengan nilai transaksi mencapai 7,9 miliar riyal Saudi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-08/%D9%85%D8%A4%D8%B4%D8%B1-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-XzwBJTLw.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T13:19:26+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/3b71v4c3l"
-    },
-    {
-      "id": "2a4ce61933e13c13",
-      "title": "Bank Sentral Arab Saudi Terbitkan Izin untuk Nextfin Solutions Jalankan Layanan Perantara Digital",
-      "description": "Bank Sentral Arab Saudi mengumumkan pemberian izin kepada Nextfin Solutions untuk menjalankan layanan perantara digital bagi lembaga pembiayaan di Arab Saudi.",
-      "originalTitle": "Bank Sentral Arab Saudi Terbitkan Izin untuk Nextfin Solutions Jalankan Layanan Perantara Digital",
-      "originalDescription": "Bank Sentral Arab Saudi mengumumkan pemberian izin kepada Nextfin Solutions untuk menjalankan layanan perantara digital bagi lembaga pembiayaan di Arab Saudi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-07/cEs9oFJPigbGZ_DE.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T13:13:47+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/ewv24z5ax"
-    },
-    {
-      "id": "884e91b2f8cebadc",
-      "title": "Menteri Energi: Forum Lokalisasi untuk mengamankan SR510 miliar dalam transaksi dan kemitraan",
-      "description": "RIYADH - Menteri Energi dan Menteri Industri dan Sumber Daya Mineral Pangeran Abdullah bin Salman meresmikan edisi kedua Forum Lokalisasi di Riyadh pada hari Senin. forum dua hari, di bawah tema \"Lokalisasi & Ekspor\", bersama-sama diselenggarakan oleh ekosistem energi dan industri dan sumber daya mineral. Dalam alamat keynote-nya, Pangeran Abdulaziz menegaskan pentingnya perjanjian mengikat dan kontrak pembelian ditandatangani di forum inaugural, mencatat bahwa mereka telah membuka jalan untuk prestasi lebih lanjut pada edisi tahun ini, terutama dengan penyertaan ekspor bersama lokalisasi sebagai tujuan strategis. Dia mengumumkan bahwa lebih dari 600 perjanjian yang dikonfirmasi bernilai nilai gabungan dari SR510 miliar akan ditandatangani di forum, mencerminkan hasil dicapai melalui integrasi sektor-sektor. Perjanjian-perjanjian yang menutupi minyak, gas, dan petrokimia, listrik dan energi terbarukan, pertambangan, dan industri. Menteri tersebut juga mengumumkan peluncuran beberapa program yang bernilai sama dengan SR56 miliar untuk membantu keuangan dan rantai pasokan aman dan mendukung produk-produk dalam negeri, memfasilitasi implementasi perjanjian. Dia mencatat bahwa nilai proyek masa depan yang akan disajikan di forum tahun ini dan dikembangkan selama lima tahun ke depan diharapkan untuk mencapai SR1.8 triliun. Proyek-proyek ini akan merangsang permintaan masa depan untuk lebih dari 2.300 produk yang ditargetkan untuk lokalisasi. Menteri ini menghubungkan pertumbuhan jumlah perjanjian, kemitraan, dan proyek masa depan ke beberapa faktor, integrasi yang lebih besar di seluruh sektor. Pangeran Abdullah menekankan bahwa upaya lokalisasi terus menerima dukungan dan bimbingan Kustodian dari Dua Masjid Suci Raja Salman dan Putra Mahkota dan Perdana Menteri Mohammed bin Salman, dalam mengakui pentingnya lokalisasi dalam memajukan Saudi Vision 2030 tujuan untuk memperkuat dan mengubah ekonomi nasional, meningkatkan pasokan energi keamanan dan persediaan rantai ketaha",
-      "originalTitle": "Energy minister: Localization Forum to secure SR510 billion in deals and partnerships",
-      "originalDescription": "RIYADH — Minister of Energy and Minister of Industry and Mineral Resources Prince Abdulaziz bin Salman inaugurated the second edition of the Localization Forum in Riyadh on Monday. The two-day forum, under the theme “Localization & Export,” is jointly organized by the energy and industry and mineral resources ecosystems. In his keynote address, Prince Abdulaziz underscored the importance of the binding agreements and purchase contracts signed at the inaugural forum, noting that they had paved the way for further achievements at this year’s edition, particularly with the inclusion of exports alongside localization as a strategic objective. He announced that more than 600 confirmed agreements worth a combined value of SR510 billion would be signed at the forum, reflecting the gains achieved through cross-sector integration. The agreements cover oil, gas, and petrochemicals; electricity and renewable energy; mining; and industry. The minister also announced the launch of several enablement programs worth a combined SR56 billion to help finance and secure supply chains and support domestic products, facilitating the implementation of the agreements. He noted that the value of future projects to be presented at this year’s forum and developed over the next five years is expected to reach SR1.8 trillion. These projects will stimulate future demand for more than 2,300 products targeted for localization. The minister attributed the growth in the number of agreements, partnerships, and future projects to several factors, notably greater integration across sectors. Prince Abdulaziz emphasized that localization efforts continue to receive the support and guidance of Custodian of the Two Holy Mosques King Salman and Crown Prince and Prime Minister Mohammed bin Salman, in recognition of the importance of localization in advancing Saudi Vision 2030 objectives to strengthen and diversify the national economy, enhance energy supply security and supply chain resilience, and create h",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/30/2801951.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T12:48:17+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666635/saudi-arabia/energy-minister-localization-forum-to-secure-sr510-billion-in-deals-and-partnerships"
-    },
-    {
-      "id": "21e73a71dc64d0eb",
-      "title": "Lebih dari 16,8 Juta Kendaraan Lintasi Jalan Arab Saudi Saat Libur Musim Gugur",
-      "description": "Otoritas Umum Jalan mencatat lebih dari 16,8 juta kendaraan melintasi jalan-jalan Arab Saudi selama libur musim gugur pada 19–28 November 2026.",
-      "originalTitle": "Lebih dari 16,8 Juta Kendaraan Lintasi Jalan Arab Saudi Saat Libur Musim Gugur",
-      "originalDescription": "Otoritas Umum Jalan mencatat lebih dari 16,8 juta kendaraan melintasi jalan-jalan Arab Saudi selama libur musim gugur pada 19–28 November 2026.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-07/%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B7%D8%B1%D9%82-tbmW7Ue5.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-30T12:37:25+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/7qnt90v6o"
     }
   ]
 }
