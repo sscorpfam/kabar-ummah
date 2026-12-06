@@ -857,7 +857,7 @@ FOOTBALL_TEAM_KEYWORDS = [
     "konghucu", "klenteng", "natal", "pohon natal"
 
     # Olah raga
-    "balap", "balap sepeda", "balap kuda", "race", "bicycle race", "horse race", "olah raga"
+    "balap", "balap sepeda", "balap kuda", "race", "bicycle race", "horse race", "olah raga", "golf"
 
     # Klub Arab Saudi
     "al nassr",
