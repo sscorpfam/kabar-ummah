@@ -357,6 +357,43 @@ def initialize_translator():
         return False
 
 
+
+def is_translation_valid(original, translated, source_language, target_language):
+    original = str(original or "").strip()
+    translated = str(translated or "").strip()
+
+    if not original or not translated or translated == original:
+        return False
+
+    source_language = normalize_language_code(source_language)
+    target_language = normalize_language_code(target_language)
+
+    if source_language == "en" and target_language == "id":
+        # Kata fungsi bahasa Inggris yang biasanya tertinggal ketika model
+        # hanya menerjemahkan sebagian kalimat.
+        english_markers = {
+            "the", "and", "with", "against", "from", "for", "of", "to",
+            "in", "on", "at", "by", "as", "is", "are", "was", "were",
+            "be", "been", "being", "that", "this", "these", "those",
+            "will", "would", "should", "could", "has", "have", "had",
+            "not", "after", "before", "over", "under", "into", "while",
+            "when", "where", "who", "which", "what", "how", "than",
+            "their", "his", "her", "they", "them", "it", "he", "she",
+            "its", "according", "reported", "reports", "says", "said"
+        }
+
+        words = re.findall(r"[a-zA-Z]+", translated.lower())
+        if words:
+            english_count = sum(1 for word in words if word in english_markers)
+            english_ratio = english_count / len(words)
+
+            # Dua atau lebih kata fungsi Inggris dengan proporsi nyata
+            # menunjukkan hasil campuran, bukan sekadar nama/tempat asing.
+            if english_count >= 2 and english_ratio >= 0.08:
+                return False
+
+    return True
+
 def translate_with_groq(text, source_language, target_language):
     global GROQ_DISABLED
 
@@ -395,10 +432,13 @@ def translate_with_groq(text, source_language, target_language):
                             "role": "system",
                             "content": (
                                 f"You are a professional news translator. "
-                                f"Translate faithfully from {source_name} to {target_name}. "
+                                f"Translate the ENTIRE text faithfully from {source_name} to {target_name}. "
+                                f"Every sentence and phrase must be in {target_name}. "
+                                "Do not leave English words or phrases untranslated, except proper names, "
+                                "official organization names, and unavoidable technical terms. "
                                 "Preserve names, dates, numbers, quotations, religious terms, "
-                                "and the original meaning. Do not summarize, add facts, "
-                                "or explain anything. Return only the translated text."
+                                "and the original meaning. Do not summarize, omit, add facts, "
+                                "or explain anything. Return only the complete translated text."
                             )
                         },
                         {
@@ -443,12 +483,12 @@ def translate_with_groq(text, source_language, target_language):
                 data["choices"][0]["message"]["content"] or ""
             ).strip()
 
-            if translated and translated != text:
-                logging.info("Terjemahan berhasil menggunakan Groq model: %s", model_name)
+            if is_translation_valid(text, translated, source_language, target_language):
+                logging.info("Terjemahan lolos validasi menggunakan Groq model: %s", model_name)
                 return translated
 
             logging.warning(
-                "Groq model %s memberikan hasil kosong/tidak berubah. "
+                "Hasil Groq model %s kosong, tidak berubah, atau masih bercampur bahasa. "
                 "Mencoba model berikutnya...",
                 model_name
             )
@@ -478,7 +518,11 @@ def translate_with_argos(text, source_language, target_language):
 
         try:
             translated = str(TRANSLATION_MODEL.translate(text) or "").strip()
-            return translated if translated and translated != text else None
+            return (
+                translated
+                if is_translation_valid(text, translated, source_language, target_language)
+                else None
+            )
         except Exception as error:
             logging.warning("Argos en-id gagal: %s", error)
             return None
@@ -536,7 +580,11 @@ def translate_with_argos(text, source_language, target_language):
             return None
 
         translated = str(translation.translate(text) or "").strip()
-        return translated if translated and translated != text else None
+        return (
+            translated
+            if is_translation_valid(text, translated, source_language, target_language)
+            else None
+        )
 
     except Exception as error:
         logging.exception(
@@ -562,7 +610,15 @@ def translate_text(text, source_language, target_language):
 
     cached = cache.get(key)
     if isinstance(cached, str) and cached.strip():
-        return cached.strip()
+        if is_translation_valid(original, cached, source_language, target_language):
+            return cached.strip()
+
+        logging.warning(
+            "Cache terjemahan tidak lolos validasi (%s-%s). Menerjemahkan ulang.",
+            source_language, target_language
+        )
+        cache.pop(key, None)
+        TRANSLATION_CACHE_DIRTY = True
 
     translated = translate_with_groq(
         original,
@@ -577,7 +633,11 @@ def translate_text(text, source_language, target_language):
             target_language
         )
 
-    if not translated:
+    if not is_translation_valid(original, translated, source_language, target_language):
+        logging.error(
+            "Terjemahan %s-%s gagal validasi. Teks asli dipertahankan dan tidak disimpan ke cache.",
+            source_language, target_language
+        )
         return original
 
     cache[key] = translated
@@ -697,9 +757,9 @@ def build_english_output_articles(articles):
 def translate_article(title, description, language):
     original_title = str(title or "").strip()
     original_description = str(description or "").strip()
-    language = str(language or "id").lower().strip()
+    language = normalize_language_code(language)
 
-    if language not in ("en", "eng", "english"):
+    if language != "en":
         return {
             "title": original_title,
             "description": original_description,
@@ -717,12 +777,13 @@ def translate_article(title, description, language):
         if original_description else ""
     )
 
-    title_ok = bool(translated_title) and translated_title != original_title
+    title_ok = is_translation_valid(
+        original_title, translated_title, "en", "id"
+    )
     description_ok = (
         not original_description
-        or (
-            bool(translated_description)
-            and translated_description != original_description
+        or is_translation_valid(
+            original_description, translated_description, "en", "id"
         )
     )
 
@@ -1681,7 +1742,9 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "final",
     "balap",
     "balapan",
-    "race"
+    "race",
+    "mma",
+    "championship"
 ]
 
 
@@ -2166,11 +2229,29 @@ def article_quality(article):
 
 
 def translation_succeeded(article):
-    return (
+    if not (
         article.get("translated") is True
         and str(article.get("language", "")).lower() == "id"
         and article.get("translationStatus") == "success"
+    ):
+        return False
+
+    original_title = article.get("originalTitle") or ""
+    translated_title = article.get("title") or ""
+    original_description = article.get("originalDescription") or ""
+    translated_description = article.get("description") or ""
+
+    title_ok = is_translation_valid(
+        original_title, translated_title, "en", "id"
     )
+    description_ok = (
+        not str(original_description).strip()
+        or is_translation_valid(
+            original_description, translated_description, "en", "id"
+        )
+    )
+
+    return title_ok and description_ok
 
 
 def merge_duplicate_metadata(preferred, other):
