@@ -1,3 +1,4 @@
+
 name: Update Kabar Ummah
 
 on:
@@ -27,12 +28,15 @@ jobs:
 
       - name: Fetch Islamic News
         run: python aggregator/main.py
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
 
       - name: Commit Updated News
         run: |
           git config user.name "Kabar Ummah Bot"
           git config user.email "bot@users.noreply.github.com"
           git add data/news.json
+          git add data/news_en.json
           git add data/translation_cache.json
           git diff --cached --quiet || git commit -m "Update Kabar Ummah news"
           git push
