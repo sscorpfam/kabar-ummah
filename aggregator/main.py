@@ -25,6 +25,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES_FILE = os.path.join(BASE_DIR, "aggregator", "sources.json")
 CATEGORIES_FILE = os.path.join(BASE_DIR, "aggregator", "categories.json")
 OUTPUT_FILE = os.path.join(BASE_DIR, "data", "news.json")
+EN_OUTPUT_FILE = os.path.join(BASE_DIR, "data", "news_en.json")
 TRANSLATION_CACHE_FILE = os.path.join(BASE_DIR, "data", "translation_cache.json")
 
 MAX_ARTICLES = 500
@@ -64,6 +65,19 @@ TRANSLATOR_INITIALIZED = False
 TRANSLATOR_FAILED = False
 TRANSLATION_CACHE = None
 TRANSLATION_CACHE_DIRTY = False
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
+GROQ_MODEL = "llama-3.3-70b-versatile"
+PREFERRED_GROQ_MODELS = [
+    GROQ_MODEL,
+    "llama-3.3-70b-versatile",
+    "qwen/qwen3-32b",
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b",
+    "allam-2-7b",
+    "llama-3.1-8b-instant",
+]
+GROQ_DISABLED = False
 
 
 # =========================================================
@@ -260,8 +274,12 @@ def save_translation_cache():
         logging.error("Gagal menyimpan cache terjemahan: %s", error)
 
 
-def get_translation_cache_key(text):
-    raw = f"{TRANSLATION_SOURCE_LANGUAGE}|{TRANSLATION_TARGET_LANGUAGE}|{text.strip()}"
+def get_translation_cache_key(
+    text,
+    source_language=TRANSLATION_SOURCE_LANGUAGE,
+    target_language=TRANSLATION_TARGET_LANGUAGE
+):
+    raw = f"{source_language}|{target_language}|{text.strip()}"
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
 
 
@@ -339,7 +357,196 @@ def initialize_translator():
         return False
 
 
-def translate_to_indonesian(text):
+def translate_with_groq(text, source_language, target_language):
+    global GROQ_DISABLED
+
+    if GROQ_DISABLED:
+        return None
+
+    api_key = os.environ.get("GROQ_API_KEY", "").strip() or GROQ_API_KEY
+    if not api_key:
+        GROQ_DISABLED = True
+        logging.warning("GROQ_API_KEY tidak ditemukan. Menggunakan Argos Translate.")
+        return None
+
+    language_names = {
+        "en": "English",
+        "id": "Indonesian",
+        "ms": "Malay"
+    }
+    source_name = language_names.get(source_language, source_language)
+    target_name = language_names.get(target_language, target_language)
+
+    # Hilangkan model duplikat tanpa mengubah urutan prioritas.
+    models_to_try = list(dict.fromkeys(PREFERRED_GROQ_MODELS))
+
+    for model_name in models_to_try:
+        try:
+            response = requests.post(
+                "https://api.groq.com/openai/v1/chat/completions",
+                headers={
+                    "Authorization": f"Bearer {api_key}",
+                    "Content-Type": "application/json"
+                },
+                json={
+                    "model": model_name,
+                    "messages": [
+                        {
+                            "role": "system",
+                            "content": (
+                                f"You are a professional news translator. "
+                                f"Translate faithfully from {source_name} to {target_name}. "
+                                "Preserve names, dates, numbers, quotations, religious terms, "
+                                "and the original meaning. Do not summarize, add facts, "
+                                "or explain anything. Return only the translated text."
+                            )
+                        },
+                        {
+                            "role": "user",
+                            "content": text
+                        }
+                    ],
+                    "temperature": 0.1,
+                    "max_completion_tokens": 2048
+                },
+                timeout=35
+            )
+
+            if response.status_code == 429:
+                logging.warning(
+                    "Groq model %s mencapai rate limit/kuota (HTTP 429). "
+                    "Mencoba model berikutnya...",
+                    model_name
+                )
+                continue
+
+            if response.status_code in (401, 403):
+                GROQ_DISABLED = True
+                logging.error(
+                    "Autentikasi Groq gagal (HTTP %d). "
+                    "Groq dinonaktifkan untuk sisa proses; beralih ke Argos Translate.",
+                    response.status_code
+                )
+                return None
+
+            if response.status_code in (400, 404, 422):
+                logging.warning(
+                    "Groq model %s tidak tersedia/tidak dapat digunakan (HTTP %d). "
+                    "Mencoba model berikutnya...",
+                    model_name, response.status_code
+                )
+                continue
+
+            response.raise_for_status()
+            data = response.json()
+            translated = str(
+                data["choices"][0]["message"]["content"] or ""
+            ).strip()
+
+            if translated and translated != text:
+                logging.info("Terjemahan berhasil menggunakan Groq model: %s", model_name)
+                return translated
+
+            logging.warning(
+                "Groq model %s memberikan hasil kosong/tidak berubah. "
+                "Mencoba model berikutnya...",
+                model_name
+            )
+
+        except requests.RequestException as error:
+            logging.warning(
+                "Permintaan Groq dengan model %s gagal: %s. Mencoba model berikutnya...",
+                model_name, error
+            )
+        except (KeyError, IndexError, TypeError, ValueError) as error:
+            logging.warning(
+                "Respons Groq model %s tidak valid: %s. Mencoba model berikutnya...",
+                model_name, error
+            )
+
+    logging.warning(
+        "Semua model Groq dalam PREFERRED_GROQ_MODELS gagal/tidak tersedia. "
+        "Beralih ke Argos Translate."
+    )
+    return None
+
+
+def translate_with_argos(text, source_language, target_language):
+    if source_language == "en" and target_language == "id":
+        if not initialize_translator() or TRANSLATION_MODEL is None:
+            return None
+
+        try:
+            translated = str(TRANSLATION_MODEL.translate(text) or "").strip()
+            return translated if translated and translated != text else None
+        except Exception as error:
+            logging.warning("Argos en-id gagal: %s", error)
+            return None
+
+    try:
+        import argostranslate.package
+        import argostranslate.translate
+
+        def find_translation():
+            languages = argostranslate.translate.get_installed_languages()
+            source = next((item for item in languages if item.code == source_language), None)
+            target = next((item for item in languages if item.code == target_language), None)
+            if not source or not target:
+                return None
+            return source.get_translation(target)
+
+        translation = find_translation()
+
+        if translation is None:
+            logging.info(
+                "Model Argos %s-%s belum tersedia. Memeriksa paket...",
+                source_language, target_language
+            )
+            argostranslate.package.update_package_index()
+            packages = argostranslate.package.get_available_packages()
+            package = next(
+                (
+                    item for item in packages
+                    if item.from_code == source_language
+                    and item.to_code == target_language
+                ),
+                None
+            )
+
+            if package is not None:
+                download_path = package.download()
+                if download_path:
+                    argostranslate.package.install_from_path(download_path)
+
+                    clear_cache = getattr(
+                        argostranslate.translate.get_installed_languages,
+                        "cache_clear",
+                        None
+                    )
+                    if callable(clear_cache):
+                        clear_cache()
+
+                    translation = find_translation()
+
+        if translation is None:
+            logging.error(
+                "Model Argos untuk %s-%s tidak tersedia.",
+                source_language, target_language
+            )
+            return None
+
+        translated = str(translation.translate(text) or "").strip()
+        return translated if translated and translated != text else None
+
+    except Exception as error:
+        logging.exception(
+            "Argos gagal menerjemahkan %s-%s: %s",
+            source_language, target_language, error
+        )
+        return None
+
+
+def translate_text(text, source_language, target_language):
     global TRANSLATION_CACHE_DIRTY
 
     original = str(text or "").strip()
@@ -347,28 +554,145 @@ def translate_to_indonesian(text):
         return original
 
     cache = load_translation_cache()
-    key = get_translation_cache_key(original)
+    key = get_translation_cache_key(
+        original,
+        source_language,
+        target_language
+    )
 
     cached = cache.get(key)
     if isinstance(cached, str) and cached.strip():
         return cached.strip()
 
-    if not initialize_translator() or TRANSLATION_MODEL is None:
+    translated = translate_with_groq(
+        original,
+        source_language,
+        target_language
+    )
+
+    if not translated:
+        translated = translate_with_argos(
+            original,
+            source_language,
+            target_language
+        )
+
+    if not translated:
         return original
 
-    try:
-        translated = str(TRANSLATION_MODEL.translate(original) or "").strip()
-        if not translated or translated == original:
-            return original
+    cache[key] = translated
+    TRANSLATION_CACHE_DIRTY = True
+    return translated
 
-        cache[key] = translated
-        TRANSLATION_CACHE_DIRTY = True
-        return translated
 
-    except Exception:
-        logging.exception("Gagal menerjemahkan: %s", original[:120])
-        return original
+def translate_to_indonesian(text):
+    return translate_text(text, "en", "id")
 
+
+def normalize_language_code(language):
+    language = str(language or "").lower().strip().replace("_", "-")
+
+    if language in ("en", "eng", "english"):
+        return "en"
+    if language in ("id", "in", "ind", "indonesian", "bahasa indonesia"):
+        return "id"
+    if language in ("ms", "may", "mal", "malay", "malaysian", "bahasa melayu"):
+        return "ms"
+
+    return language.split("-")[0] if language else "id"
+
+
+def build_english_output_articles(articles):
+    english_articles = []
+
+    def translate_category_or_tags(value):
+        if isinstance(value, str):
+            if not value.strip():
+                return value
+
+            translated = translate_text(value, "id", "en")
+            return translated or value
+
+        if isinstance(value, list):
+            translated_items = []
+
+            for item in value:
+                if isinstance(item, str) and item.strip():
+                    translated = translate_text(item, "id", "en")
+                    translated_items.append(translated or item)
+                else:
+                    translated_items.append(item)
+
+            return translated_items
+
+        return value
+
+    for source_article in articles:
+        article = dict(source_article)
+        source_language = normalize_language_code(
+            article.get("originalLanguage", article.get("language", "id"))
+        )
+
+        original_title = str(
+            article.get("originalTitle") or article.get("title") or ""
+        ).strip()
+        original_description = str(
+            article.get("originalDescription") or article.get("description") or ""
+        ).strip()
+
+        if source_language == "en":
+            article["title"] = original_title
+            article["description"] = original_description[:2000]
+            article["language"] = "en"
+            article["translated"] = False
+            article["translationStatus"] = "not_required"
+
+        elif source_language in ("id", "ms"):
+            translated_title = translate_text(
+                original_title,
+                source_language,
+                "en"
+            )
+            translated_description = (
+                translate_text(original_description, source_language, "en")
+                if original_description else ""
+            )
+
+            title_ok = bool(translated_title) and translated_title != original_title
+            description_ok = (
+                not original_description
+                or (
+                    bool(translated_description)
+                    and translated_description != original_description
+                )
+            )
+
+            if title_ok and description_ok:
+                status = "success"
+            elif title_ok or description_ok:
+                status = "partial"
+            else:
+                status = "failed"
+
+            article["title"] = translated_title or original_title
+            article["description"] = (
+                translated_description or original_description
+            )[:2000]
+            article["language"] = "en" if title_ok else source_language
+            article["translated"] = status == "success"
+            article["translationStatus"] = status
+
+        # Terjemahkan category dan tags hanya pada salinan untuk news_en.json.
+        # Artikel sumber (news.json) tidak diubah.
+        if "category" in article:
+            article["category"] = translate_category_or_tags(article["category"])
+
+        if "tags" in article:
+            article["tags"] = translate_category_or_tags(article["tags"])
+
+        english_articles.append(article)
+
+    return english_articles
 
 def translate_article(title, description, language):
     original_title = str(title or "").strip()
@@ -671,57 +995,471 @@ def refresh_missing_images(articles):
 # =========================================================
 
 ISLAMIC_CONTEXT_KEYWORDS = [
+    # Umum & identitas keislaman
     "islam",
     "islamic",
     "muslim",
     "muslims",
+    "muslimah",
+    "muslimin",
     "kaum muslim",
+    "kaum muslimin",
     "umat islam",
     "umat muslim",
+    "masyarakat muslim",
+    "dunia islam",
+    "muslim world",
+    "islamic world",
+    "ummah",
+    "umat",
+    "syahadat",
+    "shahada",
+    "rukun islam",
+    "rukun iman",
+
+    # Akidah, tauhid & nama/sifat allah
+    "tauhid",
+    "tawhid",
+    "aqidah",
+    "akidah",
+    "iman",
+    "takwa",
+    "taqwa",
+    "ihsan",
+    "allah",
+    "subhanahu wa ta ala",
+    "subhanahu wa ta'ala",
+    "asmaul husna",
+    "asma al husna",
+    "malaikat",
+    "angels in islam",
+    "jibril",
+    "mikail",
+    "israfil",
+    "izrail",
+    "kitabullah",
+    "taurat",
+    "zabur",
+    "injil dalam islam",
+    "qada dan qadar",
+    "takdir",
+    "syirik",
+    "bidah",
+    "bid'ah",
+    "kufur",
+    "munafik",
+    "niat",
+    "ikhlas",
+    "tawakal",
+    "istighfar",
+    "taubat",
+    "repentance in islam",
+
+    # Al-quran, hadis & ilmu keislaman
     "al quran",
     "al-quran",
     "alquran",
     "quran",
+    "koran",
+    "holy quran",
+    "quranic",
+    "ayat",
+    "surah",
+    "sura",
+    "juz",
+    "mushaf",
+    "tilawah",
+    "tajwid",
+    "tahfidz",
+    "hafiz",
+    "hafidz",
+    "tafsir",
     "hadis",
     "hadith",
     "sunnah",
+    "atsar",
+    "sanad",
+    "matan",
+    "shahih bukhari",
+    "sahih bukhari",
+    "shahih muslim",
+    "sahih muslim",
+    "sunan abu dawud",
+    "sunan at tirmidhi",
+    "sunan an nasai",
+    "sunan ibn majah",
+    "riyad us saliheen",
+    "ushul fiqh",
+    "usul al fiqh",
+    "maqashid syariah",
+    "maqasid al shariah",
+    "ijma",
+    "qiyas",
+    "ijtihad",
+    "fatwa",
+    "shara man qablana",
+    "syar man qablana",
+
+    # Fikih & ibadah
     "syariat",
+    "syariah",
     "sharia",
     "fiqh",
     "fikih",
+    "halal",
+    "haram",
+    "mubah",
+    "makruh",
+    "wajib",
+    "sunat",
+    "fardhu",
+    "fardu",
+    "thaharah",
+    "taharah",
+    "bersuci",
     "wudu",
     "wudhu",
+    "ablution",
+    "tayammum",
+    "mandi wajib",
+    "junub",
+    "najis",
     "shalat",
+    "sholat",
     "salat",
+    "salah",
+    "prayer in islam",
+    "adzan",
+    "azan",
+    "iqamah",
+    "iqamat",
+    "shaf",
+    "imam shalat",
+    "makmum",
+    "khutbah",
+    "jumat",
+    "jumaat",
+    "friday prayer",
+    "shalat jumat",
+    "shalat id",
+    "idul fitri",
+    "eid al fitr",
+    "idul adha",
+    "eid al adha",
+    "qurban",
+    "korban",
+    "udhiyah",
     "zakat",
+    "zakat fitrah",
+    "zakat mal",
+    "infak",
+    "infaq",
+    "sedekah",
+    "sadaqah",
     "wakaf",
     "waqf",
     "puasa",
+    "shaum",
+    "sawm",
+    "fasting in ramadan",
     "ramadan",
     "ramadhan",
-    "nabi muhammad",
-    "nabi isa",
+    "sahur",
+    "suhur",
+    "berbuka",
+    "iftar",
+    "tarawih",
+    "lailatul qadar",
+    "itikaf",
+    "i'tikaf",
+    "haji",
+    "hajj",
+    "umrah",
+    "umroh",
+    "miqat",
+    "ihram",
+    "thawaf",
+    "tawaf",
+    "sai",
+    "sa'i",
+    "wukuf",
+    "arafah",
+    "muzdlifah",
+    "mina",
+    "lempar jumrah",
+    "ka'bah",
+    "kaaba",
+    "kabah",
+    "masjidil haram",
+    "masjid nabawi",
+    "masjid al aqsa",
+    "al aqsa",
+    "nikah",
+    "pernikahan islam",
+    "islamic marriage",
+    "mahar",
+    "walimah",
+    "talak",
+    "iddah",
+    "waris",
+    "faraidh",
+    "muamalah",
+    "riba",
+    "gharar",
+    "maysir",
+    "bank syariah",
+    "ekonomi syariah",
+    "keuangan syariah",
+    "islamic finance",
+    "islamic banking",
+    "sukuk",
+    "takaful",
+    "jenazah",
+    "sholat jenazah",
+    "doa",
+    "dzikir",
+    "dhikr",
+    "wirid",
+    "kaffarah",
+    "nadzar",
+    "nazar",
+
+    # Para nabi & rasul dalam islam
+    "nabi",
+    "rasul",
     "rasulullah",
+    "prophet muhammad",
+    "prophet jesus",
+    "nabi muhammad",
+    "nabi adam",
+    "nabi idris",
+    "nabi nuh",
+    "nabi hud",
+    "nabi shaleh",
+    "nabi ibrahim",
+    "nabi ismail",
+    "nabi ishaq",
+    "nabi yaqub",
+    "nabi yusuf",
+    "nabi ayyub",
+    "nabi syuaib",
+    "nabi musa",
+    "nabi harun",
+    "nabi dzulkifli",
+    "nabi daud",
+    "nabi sulaiman",
+    "nabi ilyas",
+    "nabi ilyasa",
+    "nabi yunus",
+    "nabi zakariya",
+    "nabi yahya",
+    "nabi isa",
+    "isa almasih",
+    "isa ibn maryam",
+    "maryam",
+    "ahlul bait",
+    "keluarga nabi",
+    "istri nabi",
+    "ummul mukminin",
+    "khadijah",
+    "aisha",
+    "fatimah az zahra",
+
+    # Sahabat nabi & ulama besar
     "sahabat nabi",
+    "companions of the prophet",
+    "khulafaur rasyidin",
+    "rashidun",
+    "abu bakar",
+    "abu bakr",
     "umar bin al khattab",
+    "umar bin khattab",
+    "umar ibn al khattab",
+    "umar",
+    "utsman bin affan",
+    "uthman ibn affan",
+    "ali bin abi thalib",
+    "ali ibn abi talib",
     "umar bin abd al aziz",
+    "umar ibn abd al aziz",
+    "bilal bin rabah",
+    "khalid bin walid",
+    "salman al farisi",
+    "abdullah bin masud",
+    "abdullah bin abbas",
+    "anas bin malik",
+    "abu hurairah",
+    "imam abu hanifah",
+    "imam malik",
+    "imam syafii",
+    "imam shafi'i",
+    "imam ahmad",
+    "imam ahmad bin hanbal",
+    "imam al ghazali",
+    "al ghazali",
+    "ibnu taimiyah",
+    "ibn taymiyyah",
+    "ibnu katsir",
+    "ibn kathir",
+    "imam nawawi",
+    "al bukhari",
+    "muslim bin al hajjaj",
+    "wali songo",
+    "ulama",
+    "kyai",
+    "kiai",
+    "ustaz",
+    "ustadz",
+    "habib",
+    "mufti",
+    "qadi",
+    "qadhi",
+    "dai",
+    "da'i",
+    "muballigh",
+    "dakwah",
+    "dawah",
+
+    # Sejarah, kekhalifahan & peradaban islam
+    "sejarah islam",
+    "islamic history",
+    "peradaban islam",
+    "islamic civilization",
+    "golden age of islam",
+    "zaman keemasan islam",
+    "sirah nabawiyah",
+    "seerah",
+    "hijrah",
+    "fathu mekkah",
+    "perang badar",
+    "perang uhud",
+    "perang khandaq",
+    "perjanjian hudaibiyah",
+    "perjanjian umar",
+    "pact of umar",
     "khilafah",
     "kalifah",
     "khalifah",
-    "ottoman",
-    "abbasid",
-    "abbasiyah",
+    "caliphate",
+    "caliph",
+    "kekhalifahan",
+    "daulah islamiyah",
     "umayyad",
     "umayyah",
+    "bani umayyah",
+    "abbasid",
+    "abbasiyah",
+    "bani abbasiyah",
+    "ottoman",
+    "utsmaniyah",
+    "kekaisaran ottoman",
+    "kesultanan utsmaniyah",
+    "andalusia",
+    "al andalus",
+    "cordoba",
+    "granada",
+    "baitul hikmah",
+    "house of wisdom",
+    "salahuddin al ayyubi",
+    "saladin",
+    "muhammad al fatih",
+    "mehmeth ii",
+    "konstantinopel",
+    "constantinople",
+    "istanbul",
+    "baghdad",
+    "damaskus",
+    "kairo",
+    "al azhar",
     "masjid",
     "mosque",
+    "mushola",
+    "surau",
+    "menara masjid",
+    "kubah masjid",
+    "mimbar",
+    "mihrab",
+
+    # Pendidikan, organisasi & kemasyarakatan islam
     "pesantren",
+    "pondok pesantren",
     "santri",
-    "ulama",
-    "dakwah",
-    "shara man qablana",
+    "santriwati",
+    "madrasah",
+    "madrasa",
+    "sekolah islam",
+    "islamic school",
+    "islamic boarding school",
+    "universitas islam",
+    "islamic university",
+    "majelis taklim",
+    "majelis ulama",
+    "mui",
+    "kementerian agama",
+    "kemenag",
+    "nahdlatul ulama",
+    "muhammadiyah",
+    "islamic relief",
+    "bantuan kemanusiaan muslim",
+    "pengungsi muslim",
+    "muslim refugees",
+    "muslim minority",
+    "minoritas muslim",
+    "islamophobia",
+    "islamofobia",
+    "anti muslim",
+    "anti-muslim",
+
+    # Eskatologi, akhir zaman & akhirat
     "akhir zaman",
-    "akhirat"
+    "akhirat",
+    "yaumul akhir",
+    "yaumul qiyamah",
+    "qiyamah",
+    "hari kiamat",
+    "hari akhir",
+    "hari pembalasan",
+    "hari kebangkitan",
+    "day of judgment",
+    "day of judgement",
+    "day of resurrection",
+    "islamic eschatology",
+    "end times in islam",
+    "islamic end times",
+    "signs of qiyamah",
+    "signs of judgment day",
+    "signs of the day of judgment",
+    "tanda kiamat",
+    "tanda-tanda kiamat",
+    "tanda kiamat besar",
+    "tanda kiamat kecil",
+    "kiamat kubra",
+    "kiamat sugra",
+    "dajjal",
+    "fitnah dajjal",
+    "imam mahdi",
+    "al mahdi",
+    "turunnya nabi isa",
+    "yajuj majuj",
+    "ya'juj ma'juj",
+    "ya'juj and ma'juj",
+    "gog and magog",
+    "dukhan",
+    "dukhon",
+    "malhamah kubra",
+    "perang akhir zaman",
+    "alam kubur",
+    "barzakh",
+    "sirath",
+    "shirath",
+    "hisab",
+    "mizan",
+    "syafaat",
+    "surga",
+    "jannah",
+    "neraka",
+    "jahannam",
+    "bidadari"
 ]
 
 NON_MUSLIM_KEYWORDS = [
@@ -940,7 +1678,10 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "babak pertama",
     "babak kedua",
     "semifinal",
-    "final"
+    "final",
+    "balap",
+    "balapan",
+    "race"
 ]
 
 
@@ -1025,7 +1766,9 @@ def is_football_news(
             "afc champions league",
             "champions league",
             "timnas",
-            "tim nasional sepak bola"
+            "tim nasional sepak bola",
+            "liga pro",
+            "pro league"
         ]
     )
 
@@ -1749,7 +2492,7 @@ def main():
         "sourcesFailed": failed_sources,
         "sourceStats": source_stats,
         "translation": {
-            "engine": "Argos Translate",
+            "engine": "Groq with Argos Translate fallback",
             "sourceLanguage": "en",
             "targetLanguage": "id",
             "translatedArticles": translated_count,
@@ -1765,6 +2508,41 @@ def main():
     }
 
     save_json(OUTPUT_FILE, output)
+
+    english_articles = build_english_output_articles(final_articles)
+    save_translation_cache()
+
+    english_translated_count = sum(
+        1 for item in english_articles
+        if item.get("translationStatus") == "success"
+        and normalize_language_code(item.get("originalLanguage")) in ("id", "ms")
+    )
+    english_partial_count = sum(
+        1 for item in english_articles
+        if item.get("translationStatus") == "partial"
+    )
+    english_failed_count = sum(
+        1 for item in english_articles
+        if item.get("translationStatus") == "failed"
+    )
+
+    english_output = dict(output)
+    english_output["translation"] = {
+        "engine": "Groq with Argos Translate fallback",
+        "sourceLanguage": "id/ms",
+        "targetLanguage": "en",
+        "translatedArticles": english_translated_count,
+        "partialArticles": english_partial_count,
+        "failedArticles": english_failed_count,
+        "cacheEntries": len(load_translation_cache())
+    }
+    english_output["articles"] = english_articles
+
+    save_json(EN_OUTPUT_FILE, english_output)
+
+    logging.info("File Indonesia tersimpan: %s", OUTPUT_FILE)
+    logging.info("File Inggris tersimpan   : %s", EN_OUTPUT_FILE)
+    logging.info("Berita diterjemahkan ke Inggris: %d", english_translated_count)
 
     logging.info("========== UPDATE SELESAI ==========")
     logging.info("Status                 : %s", status)
