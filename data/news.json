@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-17T01:01:46.719907+00:00",
+  "lastUpdated": "2026-12-17T07:20:52.865429+00:00",
   "total": 500,
-  "newArticles": 233,
+  "newArticles": 250,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 8,
-      "filtered": 17,
+      "accepted": 6,
+      "filtered": 19,
       "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 6,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 13,
+      "filtered": 87,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 17,
-      "filtered": 33,
-      "filteredFootball": 12,
+      "accepted": 18,
+      "filtered": 32,
+      "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 3,
+      "filtered": 7,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7c727a84bc20>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 6,
       "filtered": 44,
-      "filteredFootball": 5,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,166 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 205,
+    "translatedArticles": 198,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 13411
+    "cacheEntries": 13520
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "43fe62d8c7aaa5f6",
+      "title": "Syarat Awie buat anak ceburi seni, wajib genggam ijazah",
+      "description": "KUALA LUMPUR: Meskipun tidak menggalakkan anak-anak menceburi bidang seni, penyanyi terkenal Datuk Awie mengambil pendekatan menubuhkan beberapa syarikat untuk diuruskan kerana memahami minat mereka.",
+      "originalTitle": "Syarat Awie buat anak ceburi seni, wajib genggam ijazah",
+      "originalDescription": "KUALA LUMPUR: Meskipun tidak menggalakkan anak-anak menceburi bidang seni, penyanyi terkenal Datuk Awie mengambil pendekatan menubuhkan beberapa syarikat untuk diuruskan kerana memahami minat mereka.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/syaratawie1712_BHfield_image_listing_featured_v2.var_1797491771.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-17T15:16:12+00:00",
+      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1764458/syarat-awie-buat-anak-ceburi-seni-wajib-genggam-ijazah"
+    },
+    {
+      "id": "274fe3600fba4728",
+      "title": "Tragedi Nepal: Tarikh pengisytiharan kematian asas kiraan idah - Dr Zulkifli",
+      "description": "KUALA LUMPUR: Tarikh pengisytiharan rasmi kematian oleh kerajaan Nepal wajar dijadikan asas permulaan tempoh idah bagi isteri mangsa yang hilang dalam tragedi banjir dan tanah runtuh di negara itu, tertakluk kepada pensabitan kematian serta ketetapan Mahkamah Syariah di Malaysia.",
+      "originalTitle": "Tragedi Nepal: Tarikh pengisytiharan kematian asas kiraan idah - Dr Zulkifli",
+      "originalDescription": "KUALA LUMPUR: Tarikh pengisytiharan rasmi kematian oleh kerajaan Nepal wajar dijadikan asas permulaan tempoh idah bagi isteri mangsa yang hilang dalam tragedi banjir dan tanah runtuh di negara itu, tertakluk kepada pensabitan kematian serta ketetapan Mahkamah Syariah di Malaysia.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BHMATAKANA-O_BHfield_image_listing_featured_v2.var_1797491096.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-17T15:04:57+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1764453/tragedi-nepal-tarikh-pengisytiharan-kematian-asas-kiraan-idah-dr"
+    },
+    {
+      "id": "cb7a7bbf125fe3a7",
+      "title": "Alya Iman mahu trofi FFM macam arwah bapa",
+      "description": "SUNGAI BULOH: Impian untuk mengukir nama di Festival Filem Malaysia (FFM) menjadi antara sasaran terbesar Alya Iman dalam perjalanan kerjaya seninya, malah, hasrat itu turut didorong kenangan terhadap pencapaian bapa, Allahyarham Azmil Mustapha.",
+      "originalTitle": "Alya Iman mahu trofi FFM macam arwah bapa",
+      "originalDescription": "SUNGAI BULOH: Impian untuk mengukir nama di Festival Filem Malaysia (FFM) menjadi antara sasaran terbesar Alya Iman dalam perjalanan kerjaya seninya, malah, hasrat itu turut didorong kenangan terhadap pencapaian bapa, Allahyarham Azmil Mustapha.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/AlyaIdamLiner_BHfield_image_listing_featured_v2.var_1797486895.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-17T13:54:56+00:00",
+      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1764326/alya-iman-mahu-trofi-ffm-macam-arwah-bapa"
+    },
+    {
+      "id": "a2d623f9f9d381df",
+      "title": "Hilang dalam bencana: Bukti kukuh boleh jadi asas pengesahan kematian - Mufti",
+      "description": "KUALA LUMPUR: Kehilangan individu dalam bencana alam yang dahsyat boleh dinilai berdasarkan bukti dan petunjuk keadaan (qarinah) yang kukuh bagi menentukan status kematiannya menurut hukum syarak, tanpa semestinya perlu menunggu hingga genap empat tahun.",
+      "originalTitle": "Hilang dalam bencana: Bukti kukuh boleh jadi asas pengesahan kematian - Mufti",
+      "originalDescription": "KUALA LUMPUR: Kehilangan individu dalam bencana alam yang dahsyat boleh dinilai berdasarkan bukti dan petunjuk keadaan (qarinah) yang kukuh bagi menentukan status kematiannya menurut hukum syarak, tanpa semestinya perlu menunggu hingga genap empat tahun.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH17BOKTO_BHfield_image_listing_featured_v2.var_1797485627.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-17T13:33:48+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1764308/hilang-dalam-bencana-bukti-kukuh-boleh-jadi-asas-pengesahan-kematian"
+    },
+    {
+      "id": "d3ac860af548361c",
+      "title": "'Jangan hanya hukum PATI, pegawai bersubahat mesti diambil tindakan' - MCW",
+      "description": "PUTRAJAYA: Tindakan tegas terhadap sindiket, ejen, majikan serta pegawai penguat kuasa yang bersubahat dengan aktiviti rasuah, salah guna kuasa dan perlindungan kegiatan haram perlu dilaksanakan seiring usaha meningkatkan hukuman terhadap pendatang asing tanpa izin (PATI).",
+      "originalTitle": "'Jangan hanya hukum PATI, pegawai bersubahat mesti diambil tindakan' - MCW",
+      "originalDescription": "PUTRAJAYA: Tindakan tegas terhadap sindiket, ejen, majikan serta pegawai penguat kuasa yang bersubahat dengan aktiviti rasuah, salah guna kuasa dan perlindungan kegiatan haram perlu dilaksanakan seiring usaha meningkatkan hukuman terhadap pendatang asing tanpa izin (PATI).",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH17MCWPATI-O_BHfield_image_listing_featured_v2.var_1797482961.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-17T12:49:21+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1764258/jangan-hanya-hukum-pati-pegawai-bersubahat-mesti-diambil-tindakan"
+    },
+    {
+      "id": "256951849d925191",
+      "title": "Husam letak jawatan Pengerusi, Ahli Lembaga Pengarah TH Properties",
+      "description": "KUALA LUMPUR: Datuk Husam Musa meletak jawatan sebagai Pengerusi dan Ahli Lembaga Pengarah TH Properties Sdn Bhd berkuat kuasa 16 Dis 2026, menurut Lembaga Tabung Haji (TH).",
+      "originalTitle": "Husam letak jawatan Pengerusi, Ahli Lembaga Pengarah TH Properties",
+      "originalDescription": "KUALA LUMPUR: Datuk Husam Musa meletak jawatan sebagai Pengerusi dan Ahli Lembaga Pengarah TH Properties Sdn Bhd berkuat kuasa 16 Dis 2026, menurut Lembaga Tabung Haji (TH).",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BHhusam17-o_BHfield_image_listing_featured_v2.var_1797481398.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-17T12:02:07+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1764143/husam-letak-jawatan-pengerusi-ahli-lembaga-pengarah-th-properties"
+    },
     {
       "id": "6188f54978ea7e36",
       "title": "KDN perkukuh kawalan sempadan, 454 lorong tikus dikenal pasti, dipantau ketat",
@@ -311,6 +461,1134 @@
       "region": "",
       "publishedAt": "2026-12-17T08:21:47+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1763904/gesaan-indonesia-elak-transit-di-malaysia-berpotensi-jejas-trafik"
+    },
+    {
+      "id": "6bbfa870df192302",
+      "title": "Dunia : Iran Merencanakan Pemadaman Listrik Selama Dua Jam untuk Rumah Tangga di Tengah Kekurangan Energi Musim Dingin",
+      "description": "ISTANBUL, 17 Des (Bernama-Anadolu) -- Iran berencana memberlakukan pemotongan listrik dua jam pada rumah tangga di tengah memburuknya kekurangan energi dan meningkatnya permintaan musim dingin, lapor Anadolu Ajansi, mengutip seorang pejabat senior.",
+      "originalTitle": "World : Iran Plans Two-hour Power Cuts For Households Amid Winter Energy Shortages",
+      "originalDescription": "ISTANBUL, Dec 17 (Bernama-Anadolu) -- Iran plans to impose two-hour power cuts on households amid worsening energy shortages and rising winter demand, Anadolu Ajansi reported, citing a senior official.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.bernama.com/storage/photos/ee4f5dec359b370f4c548b3e027d5fab6b2380fdc236c-medium",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T07:19:53.713727+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2649170"
+    },
+    {
+      "id": "26267a5030ba2ce7",
+      "title": "Dunia: Trump Veto RUU Baru Berkas Epstein Menjelang Batas Tengah Malam",
+      "description": "ISTANBUL, 17 Dis (Bernama-Anadolu) -- Presiden Amerika Serikat Donald Trump pada Rabu malam memveto undang-undang bipartisan yang memerintahkan Departemen Kehakiman untuk merilis lebih banyak catatan terkait pelaku kejahatan seksual yang telah divonis, Jeffrey Epstein, sesaat sebelum tenggat waktu tengah malam, demikian dilaporkan Anadolu Ajansi.",
+      "originalTitle": "World : Trump Vetoes New Epstein Files Bill Ahead Of Midnight Deadline",
+      "originalDescription": "ISTANBUL, Dec 17 (Bernama-Anadolu) --US President Donald Trump late Wednesday vetoed bipartisan legislation directing the Justice Department to release more records on convicted sex offender Jeffrey Epstein, shortly before a midnight deadline, Anadolu Ajansi reported.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.bernama.com/storage/photos/a0758aedb7ac33c93b809cc05eadb2876b2383f6e3968-medium",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T07:19:41.509464+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2649176"
+    },
+    {
+      "id": "fd8195b7c8beaf97",
+      "title": "Dunia: Tiga Warganegara Malaysia Ditangkap, 148 kg Metamfetamin Kristal Disita di Bangkok",
+      "description": "BANGKOK, 17 Dis (Bernama) -- Polis Thailand telah menahan tiga rakyat Malaysia dan merampas 148 kilogram (kg) metamfetamin kristal serta aset-aset lain bernilai gabungan 19 juta baht (RM2.3 juta) dalam satu operasi penguatkuasaan dadah di Bangkok, dengan pemeriksaan mendedahkan bahawa salah seorang suspek mempunyai 22 kes jenayah sebelumnya.",
+      "originalTitle": "World : Three Malaysians Arrested, 148kg Of Crystal Meth Seized In Bangkok",
+      "originalDescription": "BANGKOK, Dec 17 (Bernama) -- Thai police have arrested three Malaysians and seized 148 kilograms (kg) of crystal methamphetamine and other assets worth a combined 19 million baht (RM2.3 million) in a drug bust in Bangkok, with checks revealing that one of the suspects had 22 previous criminal cases.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.bernama.com/storage/photos/e18f465c7000b03e2b03a8be0e10611c68b7e756cac34-medium",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T07:19:38.195356+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2649177"
+    },
+    {
+      "id": "12290e4f2bdbb691",
+      "title": "Kronologi Duel Tewaskan Pria Paruh Baya di Jakpus gagara Urusan Cekcok Mulut",
+      "description": "Seorang pria berinisial MAA ditangkap setelah duel senjata tajam dengan korban S di Jakpus, yang mengakibatkan kematian. Pelaku terancam 10 tahun penjara.",
+      "originalTitle": "Kronologi Duel Tewaskan Pria Paruh Baya di Jakpus gagara Urusan Cekcok Mulut",
+      "originalDescription": "Seorang pria berinisial MAA ditangkap setelah duel senjata tajam dengan korban S di Jakpus, yang mengakibatkan kematian. Pelaku terancam 10 tahun penjara.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/seorang-pria-usia-22-tahun-ditangkap-karena-diduga-terlibat-duel-senjata-tajam-hingga-menewaskan-pria-berusia-59-tahun-di-jaka-1797480932343_169.webp?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T07:06:32+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8802169/kronologi-duel-tewaskan-pria-paruh-baya-di-jakpus-gagara-urusan-cekcok-mulut"
+    },
+    {
+      "id": "f681d808a75551f8",
+      "title": "Dua Khatib Salat Jumat di Masjidil Haram dan Masjid Nabawi Diumumkan",
+      "description": "Otoritas Urusan Dua Masjid Suci mengumumkan dua khatib Salat Jumat di Masjidil Haram dan Masjid Nabawi untuk 18 Desember 2026.",
+      "originalTitle": "Dua Khatib Salat Jumat di Masjidil Haram dan Masjid Nabawi Diumumkan",
+      "originalDescription": "Otoritas Urusan Dua Masjid Suci mengumumkan dua khatib Salat Jumat di Masjidil Haram dan Masjid Nabawi untuk 18 Desember 2026.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797490027182-P1jZlvQg.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Masjid dan Peradaban"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T07:04:21+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/zd6irxvi7"
+    },
+    {
+      "id": "2d41754d8995e590",
+      "title": "Kitab At-Tafsir Al-Maqashidi: Menjawab Isu Kontemporer dengan Spirit Kemaslahatan",
+      "description": "Kitab At-Tafsir Al-Maqashidi karya Abdul Mustaqim mengulas sepuluh isu kontemporer melalui pendekatan tafsir yang berorientasi pada kemaslahatan umat.",
+      "originalTitle": "Kitab At-Tafsir Al-Maqashidi: Menjawab Isu Kontemporer dengan Spirit Kemaslahatan",
+      "originalDescription": "Kitab At-Tafsir Al-Maqashidi karya Abdul Mustaqim mengulas sepuluh isu kontemporer melalui pendekatan tafsir yang berorientasi pada kemaslahatan umat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsulajhkjh_1797488731.webp",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T07:00:00+00:00",
+      "originalUrl": "https://www.nu.or.id/pustaka/kitab-at-tafsir-al-maqashidi-menjawab-isu-kontemporer-dengan-spirit-kemaslahatan-y6I0u"
+    },
+    {
+      "id": "12d1db07f6d509da",
+      "title": "Kecelakaan Beruntun di Pasuruan, Saksi Sebut Belasan Korban Bergeletakan",
+      "description": "Kecelakaan beruntun terjadi di Jalan Raya Pasuruan-Purwosari, Desa Bakalan, Kabupaten Pasuruan, Jawa Timur. Saksi menyebut banyak korban bergeletakan.",
+      "originalTitle": "Kecelakaan Beruntun di Pasuruan, Saksi Sebut Belasan Korban Bergeletakan",
+      "originalDescription": "Kecelakaan beruntun terjadi di Jalan Raya Pasuruan-Purwosari, Desa Bakalan, Kabupaten Pasuruan, Jawa Timur. Saksi menyebut banyak korban bergeletakan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/kecelakaan-beruntun-di-pasuruan-1797482112772_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:45:07+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8802147/kecelakaan-beruntun-di-pasuruan-saksi-sebut-belasan-korban-bergeletakan"
+    },
+    {
+      "id": "2364067f7c098d30",
+      "title": "Suriah dan Arab Saudi akan gelar pelatihan militer di bidang kontraterorisme dan keamanan perbatasan",
+      "description": "Suriah dan Arab Saudi akan menggelar pelatihan militer di bidang kontraterorisme dan keamanan ...",
+      "originalTitle": "Suriah dan Arab Saudi akan gelar pelatihan militer di bidang kontraterorisme dan keamanan perbatasan",
+      "originalDescription": "Suriah dan Arab Saudi akan menggelar pelatihan militer di bidang kontraterorisme dan keamanan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/CjkinzN000009_20261217_CBMFN0A001.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:44:47+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5925374/suriah-dan-arab-saudi-akan-gelar-pelatihan-militer-di-bidang-kontraterorisme-dan-keamanan-perbatasan"
+    },
+    {
+      "id": "047cddbd5aad6e0f",
+      "title": "Pangsa Pasar KPR Terus Meningkat, BRI Optimistis Dorong Pertumbuhan Bisnis Konsumer",
+      "description": "Memiliki hunian yang layak merupakan salah satu kebutuhan penting sekaligus aspirasi masyarakat dalam membangun ...",
+      "originalTitle": "Pangsa Pasar KPR Terus Meningkat, BRI Optimistis Dorong Pertumbuhan Bisnis Konsumer",
+      "originalDescription": "Memiliki hunian yang layak merupakan salah satu kebutuhan penting sekaligus aspirasi masyarakat dalam membangun ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/WhatsApp-Image-2026-12-17-at-11.00.15.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:41:15+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5925362/pangsa-pasar-kpr-terus-meningkat-bri-optimistis-dorong-pertumbuhan-bisnis-konsumer"
+    },
+    {
+      "id": "dd91d8ed58eacc52",
+      "title": "Aksi Heroik Brimob Selamatkan Keluarga Korban Mobil Terbakar di SPBU Kutoarjo",
+      "description": "Mobil Suzuki Carry terbakar di depan SPBU Sumber Alam, Purworejo, Jawa Tengah. Para personel Brimob nekat menerobos kepulan asap demi mengevakuasi para korban.",
+      "originalTitle": "Aksi Heroik Brimob Selamatkan Keluarga Korban Mobil Terbakar di SPBU Kutoarjo",
+      "originalDescription": "Mobil Suzuki Carry terbakar di depan SPBU Sumber Alam, Purworejo, Jawa Tengah. Para personel Brimob nekat menerobos kepulan asap demi mengevakuasi para korban.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/anggota-brimob-mengevakuasi-korban-kebakaran-mobil-di-depan-spbu-di-kutoarjo-purworejo-rabu-16122026-1797486381285_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:40:01+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8802134/aksi-heroik-brimob-selamatkan-keluarga-korban-mobil-terbakar-di-spbu-kutoarjo"
+    },
+    {
+      "id": "dd6cea815416843a",
+      "title": "Arab Saudi Kecam Serangan Israel ke Fasilitas PBB di Suriah",
+      "description": "Kementerian Luar Negeri Arab Saudi mengecam keras serangan artileri Israel yang menyasar fasilitas pasukan PBB di Suriah selatan.",
+      "originalTitle": "Arab Saudi Kecam Serangan Israel ke Fasilitas PBB di Suriah",
+      "originalDescription": "Kementerian Luar Negeri Arab Saudi mengecam keras serangan artileri Israel yang menyasar fasilitas pasukan PBB di Suriah selatan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797488736066-fkQabkyX.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:30:33+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/w09o9cpn7"
+    },
+    {
+      "id": "218e1b3d0abbe5ce",
+      "title": "Kemenhaj gelar manasik haji akbar di GBK 6 Januari 2027",
+      "description": "Kementerian Haji dan Umrah berencana menggelar manasik haji akbar bagi jamaah calon haji di wilayah Jakarta, Bogor, ...",
+      "originalTitle": "Kemenhaj gelar manasik haji akbar di GBK 6 Januari 2027",
+      "originalDescription": "Kementerian Haji dan Umrah berencana menggelar manasik haji akbar bagi jamaah calon haji di wilayah Jakarta, Bogor, ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/23333.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:20:53+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5925320/kemenhaj-gelar-manasik-haji-akbar-di-gbk-6-januari-2027"
+    },
+    {
+      "id": "ae1c4fc25bb338c2",
+      "title": "Pemerintah koordinasi dengan Syarikah pastikan kualitas layanan haji",
+      "description": "Pemerintah terus berkoordinasi dengan perusahaan penyedia layanan haji di Arab Saudi atau Syarikah dalam menentukan ...",
+      "originalTitle": "Pemerintah koordinasi dengan Syarikah pastikan kualitas layanan haji",
+      "originalDescription": "Pemerintah terus berkoordinasi dengan perusahaan penyedia layanan haji di Arab Saudi atau Syarikah dalam menentukan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/23332.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:06:27+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5925284/pemerintah-koordinasi-dengan-syarikah-pastikan-kualitas-layanan-haji"
+    },
+    {
+      "id": "9f1ced6221c39884",
+      "title": "2 Pemutilasi yang Simpan Mayat Korban di Freezer Dituntut Hukuman Mati!",
+      "description": "Masih ingat kasus mutilasi terhadap karyawan kios ayam di Bekasi, Jawa Barat, yang bikin geger Maret lalu? Kini, dua pelaku dituntut hukuman mati.",
+      "originalTitle": "2 Pemutilasi yang Simpan Mayat Korban di Freezer Dituntut Hukuman Mati!",
+      "originalDescription": "Masih ingat kasus mutilasi terhadap karyawan kios ayam di Bekasi, Jawa Barat, yang bikin geger Maret lalu? Kini, dua pelaku dituntut hukuman mati.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2016/04/04/2e7993e1-d03b-49c3-9f3d-8a913c8dc5d2_169.jpg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T05:15:02+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801971/2-pemutilasi-yang-simpan-mayat-korban-di-freezer-dituntut-hukuman-mati"
+    },
+    {
+      "id": "a1268db367950815",
+      "title": "TransJ Buka Rute ke Priok Lagi Selama Libur Natal dan Tahun Baru",
+      "description": "Transjakarta kembali mengoperasikan rute 10C (Terminal Tanjung Priok-Pelabuhan Tanjung Priok) mulai Jumat (18/12) besok untuk dukung arus Nataru.",
+      "originalTitle": "TransJ Buka Rute ke Priok Lagi Selama Libur Natal dan Tahun Baru",
+      "originalDescription": "Transjakarta kembali mengoperasikan rute 10C (Terminal Tanjung Priok-Pelabuhan Tanjung Priok) mulai Jumat (18/12) besok untuk dukung arus Nataru.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/ilustrasi-bus-transjakarta-transj-dok-ig-infotije-1797484239478_169.png?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T05:11:38+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801959/transj-buka-rute-ke-priok-lagi-selama-libur-natal-dan-tahun-baru"
+    },
+    {
+      "id": "727108b9ecd44d69",
+      "title": "Trump memveto RUU Epstein menit sebelum batas waktu tengah malam",
+      "description": "Rancangan undang-undang itu akan memberikan hak kepada korban Epstein untuk memperoleh catatan lengkap tentang diri mereka, termasuk laporan FBI.",
+      "originalTitle": "Trump vetoes Epstein bill minutes before midnight deadline",
+      "originalDescription": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2161f9a3f16-1797349881.jpg?resize=1920%2C1440",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T05:09:15+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
+    },
+    {
+      "id": "d52f3fbb1dc53ec7",
+      "title": "Kejanggalan Santri Tewas di Tasik: Disebut Serangan Jantung tapi Babak Belur",
+      "description": "Keluarga mengungkap Muhammad Hasbi Alfaqih (17), santri yang tewas di Pondok Pesantren, Tasikmalaya, disebut serangan jantung. Tapi, ada darah di kain kafan.",
+      "originalTitle": "Kejanggalan Santri Tewas di Tasik: Disebut Serangan Jantung tapi Babak Belur",
+      "originalDescription": "Keluarga mengungkap Muhammad Hasbi Alfaqih (17), santri yang tewas di Pondok Pesantren, Tasikmalaya, disebut serangan jantung. Tapi, ada darah di kain kafan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/suasana-pemakaman-hasbi-alfaqih-di-sukabumi-santri-yang-tewas-di-ponpes-tasikmalaya-1797400155442_169.jpeg?w=360&q=90",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T04:40:28+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801906/kejanggalan-santri-tewas-di-tasik-disebut-serangan-jantung-tapi-babak-belur"
+    },
+    {
+      "id": "a401bd0144112534",
+      "title": "SiberMu Bidik Pengembangan Mikrokredensial AI bagi Guru STEM",
+      "description": "MUHAMMADIYAH.OR.ID PENANG – Universitas Siber Muhammadiyah (SiberMu) menjajaki kerja sama dengan SEAMEO Regional Centre for Education in Science and Mathematics (SEAMEO RECSAM) Malaysia dalam pengembangan pelatihan kecerdasan buatan (Artificial Intelligence/AI) bagi guru sains dan matematika. Kolaborasi ini diarahkan untuk meningkatkan kompetensi guru dalam memanfaatkan teknologi AI sebagai bagian dari pembelajaran sains, teknologi, rekayasa, dan matematika […] The post SiberMu Bidik Pengembangan Mikrokredensial AI bagi Guru STEM appeared first on Muhammadiyah .",
+      "originalTitle": "SiberMu Bidik Pengembangan Mikrokredensial AI bagi Guru STEM",
+      "originalDescription": "MUHAMMADIYAH.OR.ID PENANG – Universitas Siber Muhammadiyah (SiberMu) menjajaki kerja sama dengan SEAMEO Regional Centre for Education in Science and Mathematics (SEAMEO RECSAM) Malaysia dalam pengembangan pelatihan kecerdasan buatan (Artificial Intelligence/AI) bagi guru sains dan matematika. Kolaborasi ini diarahkan untuk meningkatkan kompetensi guru dalam memanfaatkan teknologi AI sebagai bagian dari pembelajaran sains, teknologi, rekayasa, dan matematika […] The post SiberMu Bidik Pengembangan Mikrokredensial AI bagi Guru STEM appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Kerjasama-Sibermu-Recsam.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T04:27:24+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/sibermu-bidik-pengembangan-mikrokredensial-ai-bagi-guru-stem"
+    },
+    {
+      "id": "aee9677dc9e58668",
+      "title": "Peringatan Gelombang Dingin di Wilayah Perbatasan Utara",
+      "description": "Pusat Meteorologi Nasional Arab Saudi memperingatkan gelombang dingin di Wilayah Perbatasan Utara mulai Jumat hingga Senin, dengan suhu minimum diperkirakan antara 4°C hingga -2°C.",
+      "originalTitle": "Peringatan Gelombang Dingin di Wilayah Perbatasan Utara",
+      "originalDescription": "Pusat Meteorologi Nasional Arab Saudi memperingatkan gelombang dingin di Wilayah Perbatasan Utara mulai Jumat hingga Senin, dengan suhu minimum diperkirakan antara 4°C hingga -2°C.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1797455772988-piFZ3aBc.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T04:26:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/il94rnsge"
+    },
+    {
+      "id": "1ef16e233d4a5351",
+      "title": "Arab menjadi korban utama dari protes anti‑pemerintah di Israel.",
+      "description": "Warga Arab di Israel menghadapi serangan dan penghinaan rasis di tengah demonstrasi sayap kanan yang sedang berlangsung terhadap Gadi Eisenkot.",
+      "originalTitle": "Arabs bear the brunt of anti-govt protests in Israel",
+      "originalDescription": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797481027.jpg?resize=1918%2C1080&quality=80",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T04:17:18+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel"
+    },
+    {
+      "id": "b8a246b91ab4e40e",
+      "title": "Haedar Nashir: Jangan Bawa Kerumitan Politik ke Lingkungan Muhammadiyah",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Gejolak politik tanah air yang begitu rupa menyedot banyak perhatian dari berbagai pihak, termasuk dari lingkungan atau institusi pendidikan. Namun jangan sampai terlena dan lupa peran utama pendidikanya. Perguruan tinggi, termasuk Perguruan Tinggi Muhammadiyah-’Aisyiyah (PTMA) harus memiliki fokus pada kerja-kerja pengelolaan kampus Muhammadiyah sehingga berkembang ke arah yang lebih baik dan unggul. […] The post Haedar Nashir: Jangan Bawa Kerumitan Politik ke Lingkungan Muhammadiyah appeared first on Muhammadiyah .",
+      "originalTitle": "Haedar Nashir: Jangan Bawa Kerumitan Politik ke Lingkungan Muhammadiyah",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Gejolak politik tanah air yang begitu rupa menyedot banyak perhatian dari berbagai pihak, termasuk dari lingkungan atau institusi pendidikan. Namun jangan sampai terlena dan lupa peran utama pendidikanya. Perguruan tinggi, termasuk Perguruan Tinggi Muhammadiyah-’Aisyiyah (PTMA) harus memiliki fokus pada kerja-kerja pengelolaan kampus Muhammadiyah sehingga berkembang ke arah yang lebih baik dan unggul. […] The post Haedar Nashir: Jangan Bawa Kerumitan Politik ke Lingkungan Muhammadiyah appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Haedar-Nashir-Jangan-Bawa-Kerumitan-Politik-ke-Lingkungan-Muhammadiyah.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T04:14:51+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/haedar-nashir-jangan-bawa-kerumitan-politik-ke-lingkungan-muhammadiyah"
+    },
+    {
+      "id": "c992cd90e9486832",
+      "title": "Motor Oleng Usai Gagal Nyalip di Bogor, Penumpang Tewas Terlindas Truk",
+      "description": "Kecelakaan tragis di Cileungsi, Bogor, melibatkan sepeda motor dan truk, mengakibatkan satu korban meninggal dan satu lainnya terluka.",
+      "originalTitle": "Motor Oleng Usai Gagal Nyalip di Bogor, Penumpang Tewas Terlindas Truk",
+      "originalDescription": "Kecelakaan tragis di Cileungsi, Bogor, melibatkan sepeda motor dan truk, mengakibatkan satu korban meninggal dan satu lainnya terluka.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/05/04/ilustrasi-kecelakaan-tunggal-di-sanur_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T04:02:22+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801851/motor-oleng-usai-gagal-nyalip-di-bogor-penumpang-tewas-terlindas-truk"
+    },
+    {
+      "id": "a53b4f5c9dab823d",
+      "title": "Detik-detik Truk Kecelakaan di Tol Japek hingga Kontainer Nutup Jalan",
+      "description": "Kecelakaan truk di Tol Jakarta-Cikampek menyebabkan kemacetan parah hingga 10 km. Beruntung, tidak ada korban jiwa dalam insiden ini.",
+      "originalTitle": "Detik-detik Truk Kecelakaan di Tol Japek hingga Kontainer Nutup Jalan",
+      "originalDescription": "Kecelakaan truk di Tol Jakarta-Cikampek menyebabkan kemacetan parah hingga 10 km. Beruntung, tidak ada korban jiwa dalam insiden ini.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/kecelakaan-di-tol-jakarta-cikampek-km-51-melibatkan-truk-kontainer-istimewa-1797476583276_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T04:02:14+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801850/detik-detik-truk-kecelakaan-di-tol-japek-hingga-kontainer-nutup-jalan"
+    },
+    {
+      "id": "0e2159fca0004d94",
+      "title": "Kolaborasi SiberMu-UMAM Buka Peluang Kuliah Jarak Jauh Lintas Negara",
+      "description": "MUHAMMADIYAH.OR.ID PERLIS – Universitas Siber Muhammadiyah (SiberMu) dan Universiti Muhammadiyah Malaysia (UMAM) memperkuat sinergi dalam pengembangan pendidikan tinggi berbasis Open and Distance Learning (ODL) atau pembelajaran terbuka dan jarak jauh. Kolaborasi ini menjadi langkah strategis untuk memperluas akses pendidikan tinggi sekaligus memperkuat jejaring akademik Muhammadiyah di kawasan Asia Tenggara. Komitmen tersebut dibahas dalam kunjungan Rektor […] The post Kolaborasi SiberMu-UMAM Buka Peluang Kuliah Jarak Jauh Lintas Negara appeared first on Muhammadiyah .",
+      "originalTitle": "Kolaborasi SiberMu-UMAM Buka Peluang Kuliah Jarak Jauh Lintas Negara",
+      "originalDescription": "MUHAMMADIYAH.OR.ID PERLIS – Universitas Siber Muhammadiyah (SiberMu) dan Universiti Muhammadiyah Malaysia (UMAM) memperkuat sinergi dalam pengembangan pendidikan tinggi berbasis Open and Distance Learning (ODL) atau pembelajaran terbuka dan jarak jauh. Kolaborasi ini menjadi langkah strategis untuk memperluas akses pendidikan tinggi sekaligus memperkuat jejaring akademik Muhammadiyah di kawasan Asia Tenggara. Komitmen tersebut dibahas dalam kunjungan Rektor […] The post Kolaborasi SiberMu-UMAM Buka Peluang Kuliah Jarak Jauh Lintas Negara appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Kolaborasi-SiberMu-UMAM-Buka-Peluang-Kuliah-Jarak-Jauh-Lintas-Negara.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T03:50:53+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/kolaborasi-sibermu-umam-buka-peluang-kuliah-jarak-jauh-lintas-negara"
+    },
+    {
+      "id": "95f61f90ff5968b0",
+      "title": "Pasutri Lansia Tewas dalam Toko 175 di Semarang, Diduga Dibunuh",
+      "description": "Pasangan suami istri lanjut usia ditemukan tewas mengenaskan di dalam toko kelontong di Kelurahan Bulustalan, Kota Semarang. Korban diduga dibunuh.",
+      "originalTitle": "Pasutri Lansia Tewas dalam Toko 175 di Semarang, Diduga Dibunuh",
+      "originalDescription": "Pasangan suami istri lanjut usia ditemukan tewas mengenaskan di dalam toko kelontong di Kelurahan Bulustalan, Kota Semarang. Korban diduga dibunuh.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/tkp-dugaan-pembunuhan-pasutri-di-jalan-suyudono-kelurahan-bulustalan-kecamatan-semarang-selatan-kota-semarang-kamis-17122026-d-1797462760630_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T03:49:53+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801838/pasutri-lansia-tewas-dalam-toko-175-di-semarang-diduga-dibunuh"
+    },
+    {
+      "id": "c32ee9f0600589f9",
+      "title": "SiberMu Jajaki Kolaborasi dengan SEAMEO SEN, Dorong Pendidikan Inklusif",
+      "description": "MUHAMMADIYAH.OR.ID MELAKA – Universitas Siber Muhammadiyah (SiberMu) menjajaki kerja sama dengan SEAMEO Regional Centre for Special Educational Needs (SEAMEO SEN) Malaysia untuk mengembangkan pembelajaran daring yang inklusif dan ramah bagi penyandang disabilitas. Penjajakan tersebut dilakukan melalui kunjungan Rektor SiberMu, Bambang Riyanta ke kantor SEAMEO SEN di Melaka, Malaysia, pada Rabu (9/12). Dalam kunjungan tersebut, Bambang […] The post SiberMu Jajaki Kolaborasi dengan SEAMEO SEN, Dorong Pendidikan Inklusif appeared first on Muhammadiyah .",
+      "originalTitle": "SiberMu Jajaki Kolaborasi dengan SEAMEO SEN, Dorong Pendidikan Inklusif",
+      "originalDescription": "MUHAMMADIYAH.OR.ID MELAKA – Universitas Siber Muhammadiyah (SiberMu) menjajaki kerja sama dengan SEAMEO Regional Centre for Special Educational Needs (SEAMEO SEN) Malaysia untuk mengembangkan pembelajaran daring yang inklusif dan ramah bagi penyandang disabilitas. Penjajakan tersebut dilakukan melalui kunjungan Rektor SiberMu, Bambang Riyanta ke kantor SEAMEO SEN di Melaka, Malaysia, pada Rabu (9/12). Dalam kunjungan tersebut, Bambang […] The post SiberMu Jajaki Kolaborasi dengan SEAMEO SEN, Dorong Pendidikan Inklusif appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/SiberMu-Jajaki-Kolaborasi-dengan-SEAMEO-SEN-Dorong-Pendidikan-Inklusif.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T03:41:53+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/sibermu-jajaki-kolaborasi-dengan-seameo-sen-dorong-pendidikan-inklusif"
+    },
+    {
+      "id": "68e05db81ea9574e",
+      "title": "Penjaga Perbatasan Raih Dua Penghargaan di Bidang Relawan",
+      "description": "Direktorat Jenderal Penjaga Perbatasan Arab Saudi meraih dua penghargaan atas kinerja dan inisiatif relawan pada peringatan Hari Relawan Saudi 2026.",
+      "originalTitle": "Penjaga Perbatasan Raih Dua Penghargaan di Bidang Relawan",
+      "originalDescription": "Direktorat Jenderal Penjaga Perbatasan Arab Saudi meraih dua penghargaan atas kinerja dan inisiatif relawan pada peringatan Hari Relawan Saudi 2026.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797456420476-rwM6iClO.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T03:32:03+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/jmwpokj0x"
+    },
+    {
+      "id": "b09ead71028d39d6",
+      "title": "BMKG Arab Saudi Peringatkan Kabut dan Angin Kencang di Wilayah Timur",
+      "description": "Pusat Meteorologi Nasional Arab Saudi mengeluarkan peringatan kabut dan angin kencang di sejumlah kota dan wilayah di bagian timur.",
+      "originalTitle": "BMKG Arab Saudi Peringatkan Kabut dan Angin Kencang di Wilayah Timur",
+      "originalDescription": "Pusat Meteorologi Nasional Arab Saudi mengeluarkan peringatan kabut dan angin kencang di sejumlah kota dan wilayah di bagian timur.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797478096270-JXHrwDz1.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T03:30:02+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/56f1gpl0t"
+    },
+    {
+      "id": "b3d3711c850237ed",
+      "title": "Kejinya Dwi Bagus Sempat Ingin Larutkan Jasad Dini dan Anak Pakai Air Aki",
+      "description": "Polisi mengungkap fakta baru dalam kasus Dwi Bagus Martono. Dwi Bagus sempat berencana melarutkan jasad Dini dan anaknya dengan air aki sebelum membakar korban.",
+      "originalTitle": "Kejinya Dwi Bagus Sempat Ingin Larutkan Jasad Dini dan Anak Pakai Air Aki",
+      "originalDescription": "Polisi mengungkap fakta baru dalam kasus Dwi Bagus Martono. Dwi Bagus sempat berencana melarutkan jasad Dini dan anaknya dengan air aki sebelum membakar korban.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/dwi-bagus-martono-1797427481640_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T03:29:42+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801812/kejinya-dwi-bagus-sempat-ingin-larutkan-jasad-dini-dan-anak-pakai-air-aki"
+    },
+    {
+      "id": "1ddff403d8dfbc5f",
+      "title": "SiberMu Bidik Guru Indonesia di Luar Negeri melalui Program Mikrokredensial",
+      "description": "MUHAMMADIYAH.OR.ID KUALA LUMPUR – Universitas Siber Muhammadiyah (SiberMu) siap memperluas jangkauan program mikrokredensial bagi guru Indonesia di luar negeri. Kesiapan tersebut disampaikan Rektor SiberMu, Bambang Riyanta, saat bertemu Atase Pendidikan dan Kebudayaan (Atdikbud) Kedutaan Besar Republik Indonesia (KBRI) Kuala Lumpur, Ahmad Romadhoni Surya Putra, di Kantor Atdikbud KBRI Kuala Lumpur, pada Jumat (11/12). Dalam pertemuan […] The post SiberMu Bidik Guru Indonesia di Luar Negeri melalui Program Mikrokredensial appeared first on Muhammadiyah .",
+      "originalTitle": "SiberMu Bidik Guru Indonesia di Luar Negeri melalui Program Mikrokredensial",
+      "originalDescription": "MUHAMMADIYAH.OR.ID KUALA LUMPUR – Universitas Siber Muhammadiyah (SiberMu) siap memperluas jangkauan program mikrokredensial bagi guru Indonesia di luar negeri. Kesiapan tersebut disampaikan Rektor SiberMu, Bambang Riyanta, saat bertemu Atase Pendidikan dan Kebudayaan (Atdikbud) Kedutaan Besar Republik Indonesia (KBRI) Kuala Lumpur, Ahmad Romadhoni Surya Putra, di Kantor Atdikbud KBRI Kuala Lumpur, pada Jumat (11/12). Dalam pertemuan […] The post SiberMu Bidik Guru Indonesia di Luar Negeri melalui Program Mikrokredensial appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Sibermu.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T03:28:52+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/sibermu-bidik-guru-indonesia-di-luar-negeri-melalui-program-mikrokredensial"
+    },
+    {
+      "id": "b2deaeac38966c71",
+      "title": "Dua Rudal Houthi Ditembak Jatuh di Wilayah Timur Arab Saudi",
+      "description": "Pertahanan udara Arab Saudi berhasil mencegat dan menghancurkan dua rudal balistik yang diluncurkan kelompok Houthi ke arah timur kerajaan.",
+      "originalTitle": "Dua Rudal Houthi Ditembak Jatuh di Wilayah Timur Arab Saudi",
+      "originalDescription": "Pertahanan udara Arab Saudi berhasil mencegat dan menghancurkan dua rudal balistik yang diluncurkan kelompok Houthi ke arah timur kerajaan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797477977283-l_CdY91q.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T03:27:52+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/fpbtm2sdi"
+    },
+    {
+      "id": "a155fa24395fcb4f",
+      "title": "Majelis Diktilitbang Perluas Peran LPTK PTMA dalam Peningkatan Kompetensi Guru",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Majelis Pendidikan Tinggi, Penelitian, dan Pengembangan (Diktilitbang) Pimpinan Pusat (PP) Muhammadiyah menjalin kerja sama dengan Direktorat Guru Pendidikan Menengah dan Pendidikan Khusus (PMPK), Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) RI. Kolaborasi ini diarahkan untuk meningkatkan kompetensi guru pada jenjang sekolah menengah atas (SMA), sekolah menengah kejuruan (SMK), dan sekolah luar biasa (SLB). […] The post Majelis Diktilitbang Perluas Peran LPTK PTMA dalam Peningkatan Kompetensi Guru appeared first on Muhammadiyah .",
+      "originalTitle": "Majelis Diktilitbang Perluas Peran LPTK PTMA dalam Peningkatan Kompetensi Guru",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Majelis Pendidikan Tinggi, Penelitian, dan Pengembangan (Diktilitbang) Pimpinan Pusat (PP) Muhammadiyah menjalin kerja sama dengan Direktorat Guru Pendidikan Menengah dan Pendidikan Khusus (PMPK), Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) RI. Kolaborasi ini diarahkan untuk meningkatkan kompetensi guru pada jenjang sekolah menengah atas (SMA), sekolah menengah kejuruan (SMK), dan sekolah luar biasa (SLB). […] The post Majelis Diktilitbang Perluas Peran LPTK PTMA dalam Peningkatan Kompetensi Guru appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Majelis-Diktilitbang-Perluas-Peran-LPTK-PTMA-dalam-Peningkatan-Kompetensi-Guru.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T02:21:59+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/majelis-diktilitbang-perluas-peran-lptk-ptma-dalam-peningkatan-kompetensi-guru"
+    },
+    {
+      "id": "06957bbca0c7ec67",
+      "title": "Anggota dari kelompok far-right Tommy Robinson menyelesaikan perjalanan kepada peringatan hukum tidak mengalami peringatan hukum karena mengganggu jurnalis. \n\nTommy Robinson, seorang anggota dari kelompok far-right, berhasil menghindari peringatan hukum karena mengganggu jurnalis. \n\nTommy Robinson, seorang pemimpin dari kelompok far-right, mengambil kesempatan untuk menghindari peringatan hukum karena melanggar undang-undang dengan mengganggu jurnalis. \n\nTommy Robinson, seorang pemimpin far-right, menyelesaikan peringatan hukum karena mengganggu jurnalis.",
+      "description": "Aktivis anti-Islam asal Inggris, Tommy Robinson, berhasil menghindari hukuman penjara setelah dinyatakan bersalah atas tuduhan mengintimidasi dua jurnalis.",
+      "originalTitle": "Far-right Tommy Robinson avoids jail for harassing journalists",
+      "originalDescription": "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797473938.jpg?resize=1620%2C1080&quality=80",
+      "category": "Islamofobia dan Diskriminasi",
+      "tags": [
+        "Islamofobia dan Diskriminasi"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T02:20:35+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists"
+    },
+    {
+      "id": "c444a2645451acdf",
+      "title": "Sebelum Tewas, Santri di Tasikmalaya Sempat Menangis Minta Dijemput Keluarga",
+      "description": "Keluarga santri MH (17), yang meninggal di Tasikmalaya, curiga ada penganiayaan. Mereka laporkan ke polisi setelah menemukan kejanggalan pada jenazah.",
+      "originalTitle": "Sebelum Tewas, Santri di Tasikmalaya Sempat Menangis Minta Dijemput Keluarga",
+      "originalDescription": "Keluarga santri MH (17), yang meninggal di Tasikmalaya, curiga ada penganiayaan. Mereka laporkan ke polisi setelah menemukan kejanggalan pada jenazah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/suasana-pemakaman-hasbi-alfaqih-di-sukabumi-santri-yang-tewas-di-ponpes-tasikmalaya-1797400155442_169.jpeg?w=360&q=90",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T02:18:40+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801731/sebelum-tewas-santri-di-tasikmalaya-sempat-menangis-minta-dijemput-keluarga"
+    },
+    {
+      "id": "c12ff733c50bcedf",
+      "title": "Tiga Pesan Strategis Haedar Nashir untuk Kampus Muhammadiyah Berdaya Saing",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, menyampaikan tiga pesan strategis kepada pimpinan Perguruan Tinggi Muhammadiyah dan ‘Aisyiyah (PTMA) dalam menghadapi dinamika pendidikan tinggi serta berdaya saing. Pesan tersebut mencakup pentingnya perencanaan strategis jangka panjang, pendampingan antarkampus secara sistematis, serta menjaga fokus pengembangan akademik. Pesan itu disampaikan Haedar dalam amanat pembukaan […] The post Tiga Pesan Strategis Haedar Nashir untuk Kampus Muhammadiyah Berdaya Saing appeared first on Muhammadiyah .",
+      "originalTitle": "Tiga Pesan Strategis Haedar Nashir untuk Kampus Muhammadiyah Berdaya Saing",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, menyampaikan tiga pesan strategis kepada pimpinan Perguruan Tinggi Muhammadiyah dan ‘Aisyiyah (PTMA) dalam menghadapi dinamika pendidikan tinggi serta berdaya saing. Pesan tersebut mencakup pentingnya perencanaan strategis jangka panjang, pendampingan antarkampus secara sistematis, serta menjaga fokus pengembangan akademik. Pesan itu disampaikan Haedar dalam amanat pembukaan […] The post Tiga Pesan Strategis Haedar Nashir untuk Kampus Muhammadiyah Berdaya Saing appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Tiga-Pesan-Strategis-Haedar-Nashir-untuk-Kampus-Muhammadiyah-Berdaya-Saing.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T01:59:38+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/tiga-pesan-strategis-haedar-nashir-untuk-kampus-muhammadiyah-berdaya-saing"
+    },
+    {
+      "id": "435466d7a289ff4a",
+      "title": "Haedar Nashir Ingatkan PTMA Siapkan Strategi Menghadapi Tantangan Masa Depan",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir apresiasi semangat berkemajuan yang menjadi tradisi di Perguruan Tinggi Muhammadiyah-’Aisyiyah (PTMA). Apresiasi itu disampaikan Haedar Nashir pada Rabu (16/12) dalam agenda Rapat Koordinasi Nasional (Rakornas) PTMA di Hotel Mercure Batavia, Jakarta Barat. Menurut Haedar, kemajuan yang berhasil diraih oleh PTMA di banyak aspek layak […] The post Haedar Nashir Ingatkan PTMA Siapkan Strategi Menghadapi Tantangan Masa Depan appeared first on Muhammadiyah .",
+      "originalTitle": "Haedar Nashir Ingatkan PTMA Siapkan Strategi Menghadapi Tantangan Masa Depan",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir apresiasi semangat berkemajuan yang menjadi tradisi di Perguruan Tinggi Muhammadiyah-’Aisyiyah (PTMA). Apresiasi itu disampaikan Haedar Nashir pada Rabu (16/12) dalam agenda Rapat Koordinasi Nasional (Rakornas) PTMA di Hotel Mercure Batavia, Jakarta Barat. Menurut Haedar, kemajuan yang berhasil diraih oleh PTMA di banyak aspek layak […] The post Haedar Nashir Ingatkan PTMA Siapkan Strategi Menghadapi Tantangan Masa Depan appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/4.-Haedar-Nashir-Ingatkan-PTMA-Siapkan-Strategi-Menghadapi-Tantangan-Masa-Depan.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T01:50:03+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/haedar-nashir-ingatkan-ptma-siapkan-strategi-menghadapi-tantangan-masa-depan"
+    },
+    {
+      "id": "2b6f9e3983138b0d",
+      "title": "مجلس الأمن يفشل في كسر الجمود بشأن الأمين العام المقبل للأمم المتحدة",
+      "description": "Poll tinggal minggu Jumat menunjukkan pemisahkan antara penyelaras keamanan seluruh bagian pentadbirannya yang sempit.",
+      "originalTitle": "Security Council fails to break deadlock over next UN secretary-general",
+      "originalDescription": "Wednesday's straw poll reflects divisions among the Security Council's five permanent members.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2011/08/201183192527283734_20.jpeg?resize=1200%2C675",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T01:48:50+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
+    },
+    {
+      "id": "739380c5b2b3d9a4",
+      "title": "Dakwah Mendunia Menjadi Karakter Khas Muhammadiyah",
+      "description": "MUHAMMADIYAH.OR.ID, JEPANG – Pimpinan Cabang Istimewa Muhammadiyah (PCIM) Jepang menyelenggarakan Musyawarah Cabang Istimewa (MUSCABI) pada Ahad, (13/12), bertempat di Fukuoka International Scholarship Foundation, Fukuoka, Jepang. Kegiatan ini menjadi momentum penting bagi konsolidasi organisasi, evaluasi kepengurusan, serta penguatan peran Muhammadiyah dalam memberikan kontribusi bagi masyarakat Indonesia dan komunitas internasional di Jepang. Agenda ini dihadiri oleh Pimpinan […] The post Dakwah Mendunia Menjadi Karakter Khas Muhammadiyah appeared first on Muhammadiyah .",
+      "originalTitle": "Dakwah Mendunia Menjadi Karakter Khas Muhammadiyah",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JEPANG – Pimpinan Cabang Istimewa Muhammadiyah (PCIM) Jepang menyelenggarakan Musyawarah Cabang Istimewa (MUSCABI) pada Ahad, (13/12), bertempat di Fukuoka International Scholarship Foundation, Fukuoka, Jepang. Kegiatan ini menjadi momentum penting bagi konsolidasi organisasi, evaluasi kepengurusan, serta penguatan peran Muhammadiyah dalam memberikan kontribusi bagi masyarakat Indonesia dan komunitas internasional di Jepang. Agenda ini dihadiri oleh Pimpinan […] The post Dakwah Mendunia Menjadi Karakter Khas Muhammadiyah appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/1.-Syafiq-A.-Mughni-Dakwah-Mendunia-Menjadi-Karakter-Khas-Muhammadiyah.jpeg",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T01:40:29+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/dakwah-mendunia-menjadi-karakter-khas-muhammadiyah"
+    },
+    {
+      "id": "59646955a64868bc",
+      "title": "Menganiaya Sesama Muslim, Perbuatan yang Bisa Mencabut Iman dari Hati",
+      "description": "JAKARTA -- Menganiaya sesama manusia bukan sekadar perbuatan dosa, tetapi juga dapat menjadi penyebab tercabutnya iman dari dalam hati. Bahkan, dosa yang berkaitan dengan hak sesama manusia dinilai lebih...",
+      "originalTitle": "Menganiaya Sesama Muslim, Perbuatan yang Bisa Mencabut Iman dari Hati",
+      "originalDescription": "JAKARTA -- Menganiaya sesama manusia bukan sekadar perbuatan dosa, tetapi juga dapat menjadi penyebab tercabutnya iman dari dalam hati. Bahkan, dosa yang berkaitan dengan hak sesama manusia dinilai lebih...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/penyekapan-dan-penganiayaan-ilustrasi-_150220143355-417.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T01:40:17+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq61z5430/menganiaya-sesama-muslim-perbuatan-yang-bisa-mencabut-iman-dari-hati"
+    },
+    {
+      "id": "a64e4125390876e4",
+      "title": "Muhammadiyah Terima Kunjungan Mufti Irkutsk, Bahas Kehidupan Muslim di Rusia",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Kemuftian Wilayah Irkutsk Rusia mengunjungi Kantor Pimpinan Pusat (PP) Muhammadiyah di Jakarta pada Senin (14/12). Dalam hal ini Kemuftian Wilayah Irkutsk Rusia diwakili oleh Farid Hazrat Mingaleev selaku Ketua Kemuftian Baikal dan Ms. Makhmutova Rakhima Khafizovna. Kunjungan keduanya diterima oleh Lembaga Hubungan dan Kerjasama Internasional (LHKI) Pimpinan Pusat (PP) Muhammadiyah yang dalam […] The post Muhammadiyah Terima Kunjungan Mufti Irkutsk, Bahas Kehidupan Muslim di Rusia appeared first on Muhammadiyah .",
+      "originalTitle": "Muhammadiyah Terima Kunjungan Mufti Irkutsk, Bahas Kehidupan Muslim di Rusia",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Kemuftian Wilayah Irkutsk Rusia mengunjungi Kantor Pimpinan Pusat (PP) Muhammadiyah di Jakarta pada Senin (14/12). Dalam hal ini Kemuftian Wilayah Irkutsk Rusia diwakili oleh Farid Hazrat Mingaleev selaku Ketua Kemuftian Baikal dan Ms. Makhmutova Rakhima Khafizovna. Kunjungan keduanya diterima oleh Lembaga Hubungan dan Kerjasama Internasional (LHKI) Pimpinan Pusat (PP) Muhammadiyah yang dalam […] The post Muhammadiyah Terima Kunjungan Mufti Irkutsk, Bahas Kehidupan Muslim di Rusia appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/PP-Muhammadiyah.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T01:31:06+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhammadiyah-terima-kunjungan-mufti-irkutsk-bahas-kehidupan-muslim-di-rusia"
+    },
+    {
+      "id": "faef790f195eae14",
+      "title": "Sikap Uni Eropa Terhadap Kekerasan Pemukim dan Masa Depan Palestina",
+      "description": "RAMALLAH -- Perwakilan Tinggi Uni Eropa (UE) untuk Urusan Luar Negeri dan Kebijakan Keamanan, Kaja Kallas, menyatakan pada Selasa (15/12/2026) bahwa kekerasan pemukim Israel dan ekspansi permukiman telah menggerus...",
+      "originalTitle": "Sikap Uni Eropa Terhadap Kekerasan Pemukim dan Masa Depan Palestina",
+      "originalDescription": "RAMALLAH -- Perwakilan Tinggi Uni Eropa (UE) untuk Urusan Luar Negeri dan Kebijakan Keamanan, Kaja Kallas, menyatakan pada Selasa (15/12/2026) bahwa kekerasan pemukim Israel dan ekspansi permukiman telah menggerus...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261210185037-714.png",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T01:25:33+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq61al430/sikap-uni-eropa-terhadap-kekerasan-pemukim-dan-masa-depan-palestina"
+    },
+    {
+      "id": "224af13ae5f168c0",
+      "title": "Usai Serangan di Milwaukee, Anggota Kongres AS Kecam Pernyataan Islamofobia",
+      "description": "WASHINGTON -- Sejumlah anggota Kongres Amerika Serikat berkumpul di luar gedung Capitol AS di Washington, DC, pada Selasa (15/12/2026) untuk mengecam ujaran kebencian serta pernyataan bernada Islamofobia yang dilontarkan...",
+      "originalTitle": "Usai Serangan di Milwaukee, Anggota Kongres AS Kecam Pernyataan Islamofobia",
+      "originalDescription": "WASHINGTON -- Sejumlah anggota Kongres Amerika Serikat berkumpul di luar gedung Capitol AS di Washington, DC, pada Selasa (15/12/2026) untuk mengecam ujaran kebencian serta pernyataan bernada Islamofobia yang dilontarkan...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/islamofobia-ilustrasi-_120501141404-460.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T01:10:52+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq60m4430/usai-serangan-di-milwaukee-anggota-kongres-as-kecam-pernyataan-islamofobia"
+    },
+    {
+      "id": "ad03fc0cc440e1a2",
+      "title": "Tantangan Petugas Haji 2027 di tengah Perubahan Aturan Saudi",
+      "description": "JAKARTA -- Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, mengatakan penyelenggaraan haji 2027 akan memiliki pola berbeda dibandingkan tahun-tahun sebelumnya. Jika sebelumnya petugas haji didorong terlibat...",
+      "originalTitle": "Tantangan Petugas Haji 2027 di tengah Perubahan Aturan Saudi",
+      "originalDescription": "JAKARTA -- Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, mengatakan penyelenggaraan haji 2027 akan memiliki pola berbeda dibandingkan tahun-tahun sebelumnya. Jika sebelumnya petugas haji didorong terlibat...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261214084749-179.png",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Arab Saudi"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T01:10:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq60ch430/tantangan-petugas-haji-2027-di-tengah-perubahan-aturan-saudi"
+    },
+    {
+      "id": "14d1309b053ddf9f",
+      "title": "Actuasi Bagdad: Tujuan Irak adalah grup terbangun, mencari kontrak oleh kebangkitan minyak AS",
+      "description": "بغداد تقوي الترابط الاقتصادي مع الولايات المتحدة الأمريكية مع محاولة الحد من نفوذ المجموعات المسلحة المدعومة من إيران.",
+      "originalTitle": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+      "originalDescription": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6ad175ddeb-1792112093-1797469328.jpg?resize=1200%2C630&quality=80",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T01:02:48+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants"
+    },
+    {
+      "id": "f94f9c5c436679d8",
+      "title": "Komnas Haji Ingatkan Petugas Siapkan Fisik dan Kesabaran Layani Jamaah Lansia",
+      "description": "JAKARTA -- Pelayanan terhadap jamaah lanjut usia (lansia) menjadi salah satu tantangan petugas haji Indonesia pada penyelenggaraan 2027. Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, menyebut...",
+      "originalTitle": "Komnas Haji Ingatkan Petugas Siapkan Fisik dan Kesabaran Layani Jamaah Lansia",
+      "originalDescription": "JAKARTA -- Pelayanan terhadap jamaah lanjut usia (lansia) menjadi salah satu tantangan petugas haji Indonesia pada penyelenggaraan 2027. Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, menyebut...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/komnas-haji-dan-umrah-mustolih-siradj-memberikan-keterangan-kepada-_170524185705-549.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T01:02:36+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq608c430/komnas-haji-ingatkan-petugas-siapkan-fisik-dan-kesabaran-layani-jamaah-lansia"
     },
     {
       "id": "9b35e34514f09c33",
@@ -1739,6 +3017,31 @@
       "region": "",
       "publishedAt": "2026-12-16T17:06:06+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israeli-strike-un-peacekeepers-rises-three"
+    },
+    {
+      "id": "9d096940d7a83fcf",
+      "title": "Karyawan SPPG di Salatiga Ditusuk Rekannya di Mess, Pelaku Diburu",
+      "description": "Seorang karyawan SPPG di Salatiga ditusuk rekan kerjanya di mess. Pelaku melarikan diri setelah teriakan minta tolong terdengar. Investigasi sedang berlangsung.",
+      "originalTitle": "Karyawan SPPG di Salatiga Ditusuk Rekannya di Mess, Pelaku Diburu",
+      "originalDescription": "Seorang karyawan SPPG di Salatiga ditusuk rekan kerjanya di mess. Pelaku melarikan diri setelah teriakan minta tolong terdengar. Investigasi sedang berlangsung.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/tkp-penusukan-sppg-salatiga-1797419542270_169.jpeg?w=360&q=90",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T16:59:23+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801552/karyawan-sppg-di-salatiga-ditusuk-rekannya-di-mess-pelaku-diburu"
     },
     {
       "id": "28e0de1a29ce1f78",
@@ -11516,1309 +12819,6 @@
       "region": "",
       "publishedAt": "2026-12-13T14:31:51+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/666927/saudi-arabia/alula-habitat-restoration-bolsters-saudi-arabias-drive-to-protect-arabian-oryx"
-    },
-    {
-      "id": "3ce49200e6a60946",
-      "title": "Indeks Saham Saudi Ditutup Turun ke 10.110,56 Poin, Transaksi Rp1,6 Triliun",
-      "description": "Indeks utama Bursa Saham Arab Saudi ditutup melemah 35,37 poin, sementara indeks pasar paralel naik 18,87 poin, menurut laporan ekonomi harian.",
-      "originalTitle": "Indeks Saham Saudi Ditutup Turun ke 10.110,56 Poin, Transaksi Rp1,6 Triliun",
-      "originalDescription": "Indeks utama Bursa Saham Arab Saudi ditutup melemah 35,37 poin, sementara indeks pasar paralel naik 18,87 poin, menurut laporan ekonomi harian.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797171318512-Y2Ylf73w.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T14:15:37+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/01db5d2ar"
-    },
-    {
-      "id": "3ddeeff6c21b4595",
-      "title": "Bisnis: Isu Upah Akan Menjadi Prioritas Utama Agenda Kementerian Ekonomi Tahun 2027",
-      "description": "KUALA LUMPUR, 13 Dis (Bernama) -- Isu gaji akan menjadi salah satu keutamaan Kementerian Ekonomi pada tahun 2027, selaras dengan usaha menangani perangkap pendapatan sederhana serta memastikan pendapatan pekerja lebih seimbang dengan kos sara hidup dan produktiviti.",
-      "originalTitle": "Business : Wage Issues To Top Economy Ministry's 2027 Agenda",
-      "originalDescription": "KUALA LUMPUR, Dec 13 (Bernama) -- Wage issues will be among the Economy Ministry's priorities in 2027 as it seeks to address the middle-income trap and ensure workers' earnings are more commensurate with the cost of living and productivity.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.bernama.com/storage/photos/8feb83f905efb797407c64d1dcab1c806b1e9054cd081-medium",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T13:29:36.212392+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2647674"
-    },
-    {
-      "id": "c4c80d9ad1f2e5b9",
-      "title": "Dunia : Staf Aston Martin F1 Mengundurkan Diri Karena Kemitraan dengan Pembuat Drone Israel: Laporan",
-      "description": "ISTANBUL, Dec 13 (Bernama-Anadolu) -- Beberapa karyawan Aston Martin Formula One telah meninggalkan tim setelah diminta untuk membuat materi promosi bagi Ondas, sebuah perusahaan teknologi berbasis AS yang memegang kontrak multimiliar dolar untuk mengembangkan drone bagi Kementerian Pertahanan Israel, lapor Anadolu Ajansi (AA), mengutip Guardian pada hari Minggu.",
-      "originalTitle": "World : Aston Martin F1 Staff Leave Over Partnership With Israeli Drone Maker: Report",
-      "originalDescription": "ISTANBUL, Dec 13 (Bernama-Anadolu) -- Several Aston Martin Formula One employees have left the team after being asked to produce promotional material for Ondas, a US-based technology company that holds a multimillion-dollar contract to develop drones for Israel's Defence Ministry, Anadolu Ajansi (AA) reported, citing the Guardian on Sunday.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.bernama.com/storage/photos/34c44e4ba42f66c8e5efbe07210e27a56b1e920d0e33b-medium",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T13:29:32.416655+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2647681"
-    },
-    {
-      "id": "f5aa33174e9b1416",
-      "title": "Dunia : Iran Mengatakan Tiga Tanker Minyak Terbakar Setelah Menabrak Ranji Laut di Selat Hormuz",
-      "description": "ISTANBUL, 13 Des (Bernama-Anadolu) -- Tiga \"kapal tanker minyak yang melanggar\" telah meledak dan terbakar setelah menabrak ranjau laut di Selat Hormuz sejak Sabtu malam, Iran's Islamic Revolutionary Guard Corps (IRGC) mengatakan pada hari Minggu, lapor Anadolu Ajansi (AA).",
-      "originalTitle": "World : Iran Says Three Oil Tankers Caught Fire After Hitting Naval Mines In Strait Of Hormuz",
-      "originalDescription": "ISTANBUL, Dec 13 (Bernama-Anadolu) -- Three \"violating oil tankers\" have exploded and caught fire after striking naval mines in the Strait of Hormuz since Saturday night, Iran's Islamic Revolutionary Guard Corps (IRGC) said Sunday, Anadolu Ajansi (AA) reported.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.bernama.com/storage/photos/21cf7f27881607599dc28b5b0b9a5a7c6b1e935fb79cf-medium",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T13:29:26.451205+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2647683"
-    },
-    {
-      "id": "846534ede38841cd",
-      "title": "Korban Heli Jatuh di Ciwidey Diidentifikasi Tim DVI Polri di RS Dustira",
-      "description": "Suasana kamar jenazah RS Dustira sibuk setelah jatuhnya helikopter TNI di Ciwidey. Proses identifikasi korban oleh DVI Polda Jabar masih berlangsung.",
-      "originalTitle": "Korban Heli Jatuh di Ciwidey Diidentifikasi Tim DVI Polri di RS Dustira",
-      "originalDescription": "Suasana kamar jenazah RS Dustira sibuk setelah jatuhnya helikopter TNI di Ciwidey. Proses identifikasi korban oleh DVI Polda Jabar masih berlangsung.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/suasana-kamar-jenazah-rs-dustira-1797167220703_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T13:09:58+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796533/korban-heli-jatuh-di-ciwidey-diidentifikasi-tim-dvi-polri-di-rs-dustira"
-    },
-    {
-      "id": "67cfb040d681a74c",
-      "title": "Penjelasan Otoritas Zakat dan Bea Cukai soal Aturan Impor Pribadi",
-      "description": "Otoritas Zakat dan Bea Cukai Arab Saudi menegaskan impor pribadi dari luar negeri harus dalam jumlah wajar untuk keperluan pribadi, bukan komersial.",
-      "originalTitle": "Penjelasan Otoritas Zakat dan Bea Cukai soal Aturan Impor Pribadi",
-      "originalDescription": "Otoritas Zakat dan Bea Cukai Arab Saudi menegaskan impor pribadi dari luar negeri harus dalam jumlah wajar untuk keperluan pribadi, bukan komersial.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797164754336-mzIZMm1n.jpg",
-      "category": "Ekonomi Syariah",
-      "tags": [
-        "Ekonomi Syariah",
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:59:38+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/ceeg7ytro"
-    },
-    {
-      "id": "541985b317f133b2",
-      "title": "Pakar: Arab Saudi dan Produsen Teluk Berhasil Tingkatkan Ekspor Minyak Lewat Jalur Alternatif",
-      "description": "Pakar minyak Dr. Mohammed Al-Shatti memuji keberhasilan Arab Saudi dan produsen Teluk dalam meningkatkan ekspor minyak mereka melalui jalur alternatif.",
-      "originalTitle": "Pakar: Arab Saudi dan Produsen Teluk Berhasil Tingkatkan Ekspor Minyak Lewat Jalur Alternatif",
-      "originalDescription": "Pakar minyak Dr. Mohammed Al-Shatti memuji keberhasilan Arab Saudi dan produsen Teluk dalam meningkatkan ekspor minyak mereka melalui jalur alternatif.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1797166174228-enR1dJtO.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:59:36+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/f1l2repnl"
-    },
-    {
-      "id": "7511be68c479641d",
-      "title": "Arab Saudi Tetapkan Aturan Baru Pemberian Tunjangan Prestasi Tenaga Kesehatan",
-      "description": "Pemerintah Arab Saudi menetapkan aturan baru pemberian tunjangan prestasi bagi tenaga kesehatan, dengan batas penerima maksimal 10% dari total tenaga kesehatan.",
-      "originalTitle": "Arab Saudi Tetapkan Aturan Baru Pemberian Tunjangan Prestasi Tenaga Kesehatan",
-      "originalDescription": "Pemerintah Arab Saudi menetapkan aturan baru pemberian tunjangan prestasi bagi tenaga kesehatan, dengan batas penerima maksimal 10% dari total tenaga kesehatan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797166499916-40CUd5nA.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:59:15+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/los0yiy4l"
-    },
-    {
-      "id": "1966dc300a27cb65",
-      "title": "Polresta Bandung: Korban kecelakaan helikopter dibawa ke RS Dustira",
-      "description": "Polresta Bandung, Jawa Barat, menyatakan enam orang meninggal dunia dan satu orang selamat dalam kecelakaan helikopter ...",
-      "originalTitle": "Polresta Bandung: Korban kecelakaan helikopter dibawa ke RS Dustira",
-      "originalDescription": "Polresta Bandung, Jawa Barat, menyatakan enam orang meninggal dunia dan satu orang selamat dalam kecelakaan helikopter ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/666314.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:50:11+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918547/polresta-bandung-korban-kecelakaan-helikopter-dibawa-ke-rs-dustira"
-    },
-    {
-      "id": "32c0b962962a3fba",
-      "title": "Pakar: Arab Saudi Perlu Tarik Pabrik Asing Bernilai Tambah",
-      "description": "Dr. Mohammed Al-Qahtani menilai Arab Saudi perlu menarik pabrik asing yang memberi nilai tambah nyata bagi perekonomian nasional.",
-      "originalTitle": "Pakar: Arab Saudi Perlu Tarik Pabrik Asing Bernilai Tambah",
-      "originalDescription": "Dr. Mohammed Al-Qahtani menilai Arab Saudi perlu menarik pabrik asing yang memberi nilai tambah nyata bagi perekonomian nasional.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1797164624082-ycMalA_K.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:36:58+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/t9uff3g3s"
-    },
-    {
-      "id": "2154ec22bf2f7e39",
-      "title": "Menteri Pertahanan Arab Saudi dan Turki membahas perluasan kemitraan militer bilateral",
-      "description": "ISTANBUL — Menteri Pertahanan Arab Saudi Pangeran Khalid bin Salman bertemu dengan Menteri Pertahanan Nasional Turki Yaşar Güler di Istanbul pada hari Sabtu. Mereka membahas prospek perluasan kemitraan bilateral di bidang militer dan pertahanan. Para menteri menekankan pentingnya kelanjutan kerja sama dan upaya bersama untuk mengatasi isu-isu dan tantangan terkini, guna mendukung keamanan dan stabilitas regional serta internasional. Pertemuan tersebut dihadiri oleh Kepala Staf Umum Arab Saudi dan Komandan Sementara Pasukan Gabungan Jenderal Fayyad Al-Ruwaili, Wakil Menteri Pertahanan untuk Urusan Eksekutif Dr. Khalid Al-Biyari, Penasihat Menteri Pertahanan untuk Urusan Intelijen Hisham bin Saif, dan Duta Besar Arab Saudi untuk Türkiye Fahad Abu Al-Nasr. Pejabat Turki yang hadir meliputi Kepala Staf Umum Jenderal Selçuk Bayraktaroğlu, Kepala Organisasi Intelijen Nasional İbrahim Kalın, dan Presiden Badan Industri Pertahanan Haluk Görgün. Selama kunjungan resminya saat ini ke Türkiye, Pangeran Khalid bin Salman mengadakan serangkaian pertemuan di Istanbul pada hari Sabtu dengan Presiden Badan Industri Pertahanan Prof. Haluk Görgün serta para kepala dan eksekutif dari beberapa perusahaan industri utama Turki. **media[2808765]** Pembicaraan tersebut berfokus pada perluasan kerja sama, penguatan hubungan, serta memfasilitasi transfer dan lokalisasi teknologi canggih untuk meningkatkan kemampuan militer dan pertahanan serta mendukung pengembangan masa depan kemitraan industri antara Arab Saudi dan Türkiye. Pertemuan-pertemuan tersebut dihadiri oleh Kepala Staf Umum dan Komandan Sementara Pasukan Gabungan Jenderal Fayyad Al-Ruwaili, Wakil Menteri Pertahanan untuk Urusan Eksekutif Dr. Khalid Al-Biyari, Penasihat Menteri Pertahanan untuk Urusan Intelijen Hisham bin Saif, dan Duta Besar Arab Saudi untuk Türkiye Fahad Abu Al-Nasr.",
-      "originalTitle": "Saudi, Turkish defense ministers discuss expanding bilateral military partnership",
-      "originalDescription": "ISTANBUL — Saudi Minister of Defense Prince Khalid bin Salman met with Turkish Minister of National Defense Yaşar Güler in Istanbul on Saturday. They discussed prospects for expanding the bilateral partnership in the military and defense fields. The ministers stressed the importance of continued cooperation and joint efforts to address current issues and challenges, in support of regional and international security and stability. The meeting was attended by Saudi Chief of the General Staff and Acting Commander of the Joint Forces Gen. Fayyad Al-Ruwaili, Assistant Minister of Defense for Executive Affairs Dr. Khalid Al-Biyari, Advisor to the Minister of Defense for Intelligence Affairs Hisham bin Saif, and Saudi Ambassador to Türkiye Fahad Abu Al-Nasr. The Turkish officials included Chief of the General Staff Gen. Selçuk Bayraktaroğlu, Head of the National Intelligence Organization İbrahim Kalın, and Defense Industries Agency President Haluk Görgün. During his current official visit to Türkiye, Prince Khalid bin Salman held a series of meetings in Istanbul on Saturday with President of the Defense Industries Agency Prof. Haluk Görgün and the heads and executives of several major Turkish industrial companies. **media[2808765]** The talks focused on expanding cooperation, strengthening ties, and facilitating the transfer and localization of advanced technologies to enhance military and defense capabilities and support the future development of the industrial partnership between Saudi Arabia and Türkiye. The meetings were attended by Chief of the General Staff and Acting Commander of the Joint Forces Gen. Fayyad Al-Ruwaili, Assistant Minister of Defense for Executive Affairs Dr. Khalid Al-Biyari, Advisor to the Minister of Defense for Intelligence Affairs Hisham bin Saif, and Saudi Ambassador to Türkiye Fahad Abu Al-Nasr.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/13/2808764.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:30:02+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666921/saudi-arabia/saudi-turkish-defense-ministers-discuss-expanding-bilateral-military-partnership"
-    },
-    {
-      "id": "876910648319d587",
-      "title": "Serbia berduka saat jumlah korban jiwa akibat ledakan pabrik meningkat menjadi 13",
-      "description": "Tiga hari berkabung dimulai setelah ledakan di dekat Belgrade juga melukai lebih dari 1.700 orang.",
-      "originalTitle": "Serbia mourns as factory explosions death toll rises to 13",
-      "originalDescription": "Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T141613Z_87152619_RC276PA2HNXM_RTRMADP_3_SERBIA-BLAST-1797164930.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T12:25:50+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
-    },
-    {
-      "id": "0fea7ece169768ee",
-      "title": "Pakar: Visi 2030 Membentuk Generasi Muda Saudi yang Lebih Visioner dan Berjiwa Kepemimpinan",
-      "description": "Abdullah Al-Mutrafi menyatakan Visi Saudi 2030 telah membekali generasi muda dengan jiwa kepemimpinan, kesadaran, dan pola pikir praktis.",
-      "originalTitle": "Pakar: Visi 2030 Membentuk Generasi Muda Saudi yang Lebih Visioner dan Berjiwa Kepemimpinan",
-      "originalDescription": "Abdullah Al-Mutrafi menyatakan Visi Saudi 2030 telah membekali generasi muda dengan jiwa kepemimpinan, kesadaran, dan pola pikir praktis.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797162512184-jQkAqve0.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:19:47+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/xok8u4s4t"
-    },
-    {
-      "id": "1504809c7f566315",
-      "title": "Korban tewas ledakan pabrik di Serbia bertambah Jadi 13 orang",
-      "description": "Tim penyelamat menemukan dua jenazah lagi di lokasi ledakan pabrik bahan peledak di Serbia, sehingga jumlah korban ...",
-      "originalTitle": "Korban tewas ledakan pabrik di Serbia bertambah Jadi 13 orang",
-      "originalDescription": "Tim penyelamat menemukan dua jenazah lagi di lokasi ledakan pabrik bahan peledak di Serbia, sehingga jumlah korban ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/Serbia-Lokasi-ledakan.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:19:45+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918495/korban-tewas-ledakan-pabrik-di-serbia-bertambah-jadi-13-orang"
-    },
-    {
-      "id": "6eb422c43231a2e7",
-      "title": "Fatayat NU gandeng KPAI-Polri perkuat perlindungan perempuan-anak",
-      "description": "Pimpinan Pusat Fatayat Nahdlatul Ulama (PP Fatayat NU) memperkuat gerakan perlindungan perempuan dan anak melalui ...",
-      "originalTitle": "Fatayat NU gandeng KPAI-Polri perkuat perlindungan perempuan-anak",
-      "originalDescription": "Pimpinan Pusat Fatayat Nahdlatul Ulama (PP Fatayat NU) memperkuat gerakan perlindungan perempuan dan anak melalui ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/22812.jpg",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:18:46+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918491/fatayat-nu-gandeng-kpai-polri-perkuat-perlindungan-perempuan-anak"
-    },
-    {
-      "id": "c4e6927222ab710e",
-      "title": "Update Korban Heli TNI AD Jatuh di Ciwidey Bandung: 6 Prajurit Meninggal",
-      "description": "Helikopter Bell-412EP milik Puspenerbad jatuh di Ciwidey, Bandung. Enam prajurit TNI dilaporkan meninggal dunia.",
-      "originalTitle": "Update Korban Heli TNI AD Jatuh di Ciwidey Bandung: 6 Prajurit Meninggal",
-      "originalDescription": "Helikopter Bell-412EP milik Puspenerbad jatuh di Ciwidey, Bandung. Enam prajurit TNI dilaporkan meninggal dunia.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/02/57efc5c4-818a-4e25-9935-6dc21a17f9d0_169.jpg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T11:43:22+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796475/update-korban-heli-tni-ad-jatuh-di-ciwidey-bandung-6-prajurit-meninggal"
-    },
-    {
-      "id": "0006bca0a53c9bcc",
-      "title": "Film “Ni'am” karya santri Gontor raih 5 penghargaan Sanffest 2026",
-      "description": "Santri Pondok Modern Darussalam Gontor (PMDG) meraih lima penghargaan dalam Santri Film Festival (Sanffest) 2026 ...",
-      "originalTitle": "Film “Ni'am” karya santri Gontor raih 5 penghargaan Sanffest 2026",
-      "originalDescription": "Santri Pondok Modern Darussalam Gontor (PMDG) meraih lima penghargaan dalam Santri Film Festival (Sanffest) 2026 ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/946371.jpg",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T11:39:04+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918451/film-niam-karya-santri-gontorraih-5-penghargaan-sanffest-2026"
-    },
-    {
-      "id": "3b66e6cc2f7ad86f",
-      "title": "Polisi di Palembang Ditembak OTK saat Bonceng Istri dan Anak, Pelaku Diburu",
-      "description": "Seorang polisi di Palembang ditembak setelah cekcok dengan dua pria. Pelaku diketahui dan penyelidikan sedang berlangsung. Keluarga korban masih trauma.",
-      "originalTitle": "Polisi di Palembang Ditembak OTK saat Bonceng Istri dan Anak, Pelaku Diburu",
-      "originalDescription": "Seorang polisi di Palembang ditembak setelah cekcok dengan dua pria. Pelaku diketahui dan penyelidikan sedang berlangsung. Keluarga korban masih trauma.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/petugas-melakukan-olah-tkp-polisi-ditembak-empat-kali-oleh-otk-saat-bonceng-anak-dan-istri-1797057159489_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T11:29:52+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796469/polisi-di-palembang-ditembak-otk-saat-bonceng-istri-dan-anak-pelaku-diburu"
-    },
-    {
-      "id": "962de60ca58804e6",
-      "title": "Imigrasi Arab Saudi imbau warga asing cek syarat perjalanan sebelum keluar negeri",
-      "description": "Direktorat Jenderal Imigrasi Arab Saudi mengingatkan warga asing untuk memastikan seluruh persyaratan perjalanan telah dipenuhi sebelum meninggalkan negara itu.",
-      "originalTitle": "Imigrasi Arab Saudi imbau warga asing cek syarat perjalanan sebelum keluar negeri",
-      "originalDescription": "Direktorat Jenderal Imigrasi Arab Saudi mengingatkan warga asing untuk memastikan seluruh persyaratan perjalanan telah dipenuhi sebelum meninggalkan negara itu.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797159094781-BfDuWkLH.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T11:28:22+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/v0jw7hju1"
-    },
-    {
-      "id": "7edad006b6c65407",
-      "title": "'Mati Arab': Ribuan Israel turun ke jalanan Tel Aviv menentang pemerintah baru",
-      "description": "‘Mati Arab’: Ribuan Israel Turun ke Jalan Tel Aviv Menentang Pemerintah Baru\n\nDiajukan oleh Nadav Rapaport pada Minggu, 13/12/2026 - 10:13\n\nBen Gvir bergabung dalam demonstrasi, di mana para pengunjuk rasa mengancam para legislator Arab, sementara ribuan orang di sebuah rapat umum terdekat menyatakan dukungan mereka terhadap pemerintah baru.\n\nPara pengunjuk rasa menghancurkan sebuah mobil sambil memblokir jalan tol selama protes sayap kanan terhadap pemerintah baru Israel di Tel Aviv, 12 Desember 2026 (Ilia Yefimovich/AFP)\n\nRibuan warga Israel turun ke jalan-jalan Tel Aviv pada malam Sabtu untuk menentang pemerintah Israel yang baru, dengan para pengunjuk rasa sayap kanan berseru “mati Arab” dan berdemonstrasi menentang perdana menteri yang baru terpilih, Gadi Eisenkot, sementara para demonstran sayap kiri menunjukkan dukungan mereka terhadap pemerintah baru.\n\nMenurut situs berita Israel Ynet, beberapa ribu warga Israel menjawab seruan mantan perdana menteri Benjamin Netanyahu untuk berkumpul di pusat Tel Aviv, hanya berjarak beberapa ratus meter dari demonstrasi sayap kiri, untuk menyuarakan penolakan mereka terhadap pemerintah yang baru terpilih karena dukungan yang diterimanya dari partai-partai yang dipimpin oleh Palestina.\n\nMantan menteri keamanan nasional, Itamar Ben Gvir, mantan menteri pendidikan, Yoav Kisch, dan anggota-anggota Knesset sayap kanan jauh lainnya bergabung dengan para pengunjuk rasa, sementara para penyelenggara menayangkan pesan video dari Netanyahu, yang sekali lagi tidak hadir dalam demonstrasi yang ia serukan, dengan alasan keamanan.\n\nNetanyahu, yang digulingkan dari kekuasaan pada Kamis setelah empat tahun, mengatakan kepada para pendukungnya bahwa pemerintah Eisenkot “adalah pemerintah paling berbahaya” dalam sejarah Israel. Ia kemudian mengulang klaim rasis bahwa anggota Knesset Palestina dari Daftar Bersama (Joint List) dan Ra'am-lah yang sebenarnya mengendalikan pemerintah baru.\n\n“Sejarah akan mencatat bahwa untuk pertama kalinya, seb",
-      "originalTitle": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government",
-      "originalDescription": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government Submitted by Nadav Rapaport on Sun, 12/13/2026 - 10:13 Ben Gvir joined the demonstration, where protesters threatened Arab lawmakers, while thousands at a nearby rally expressed support for the new government Demonstrators destroy a car while blocking a highway during a right-wing protest against Israel’s new government in Tel Aviv, 12 December 2026 (Ilia Yefimovich/AFP) Off Thousands of Israelis took to the streets of Tel Aviv on Saturday night against the new Israeli government, with right-wing protesters chanting \"death to Arabs\" and demonstrating against the newly elected prime minister, Gadi Eisenkot , while left-wing demonstrators showed their support for the new government. According to the Israeli news website Ynet, a few thousand Israelis answered former prime minister Benjamin Netanyahu's call to gather in central Tel Aviv, just hundreds of metres from the left-wing demonstration, to voice their rejection of the newly elected government because of the backing it received from the Palestinian -led parties. Former national security minister, Itamar Ben Gvir, former education minister, Yoav Kisch, and other far-right Knesset members joined the protesters, while the organisers screened a video message from Netanyahu, who again did not show up for a demonstration he called for, citing security reasons. Netanyahu, who was ousted from power on Thursday after four years, told his supporters that Eisenkot's government \"is the most dangerous government\" in Israeli history. He then repeated the racist trope that Palestinian Knesset members from the Joint List and Ra'am are the ones who actually steer the new government. \"History will record that for the first time, a government was formed without a Jewish majority,\" Netanyahu said, referring to Thursday's confidence vote in the new government, which passed the Knesset with the support of Ra'am and the abstention of the Joint List.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Demonstrators%20destroy%20a%20car%20while%20blocking%20a%20highway%20during%20a%20right-wing%20protest%20against%20Israel%E2%80%99s%20new%20government%20in%20Tel%20Aviv%2C%2012%20December%202026%20%28Ilia%20Yefimovich%20AFP%29.jpg.jpg?itok=4IhGb3s_",
-      "category": "Palestina",
-      "tags": [
-        "Palestina",
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T11:04:30+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/death-arabs-thousands-israelis-take-tel-aviv-streets-against-new-government"
-    },
-    {
-      "id": "2e232f63ad26ed4a",
-      "title": "Libur Nataru: Jangan Jadikan Liburan sebagai Momen Berbuat Zina",
-      "description": "Libur Nataru menjadi kesempatan bersenang-senang. Namun, bagaimana Islam mengingatkan umatnya untuk menjaga diri dari perbuatan zina?",
-      "originalTitle": "Libur Nataru: Jangan Jadikan Liburan sebagai Momen Berbuat Zina",
-      "originalDescription": "Libur Nataru menjadi kesempatan bersenang-senang. Namun, bagaimana Islam mengingatkan umatnya untuk menjaga diri dari perbuatan zina?",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/2149275772_1797149057.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T11:00:17+00:00",
-      "originalUrl": "https://islam.nu.or.id/syariah/libur-nataru-jangan-jadikan-liburan-sebagai-momen-berbuat-zina-ILAkz"
-    },
-    {
-      "id": "de3cacf74a97f073",
-      "title": "Mendes Yandri Raih Penghargaan Berkat Program 12 Aksi Bangun Desa",
-      "description": "Mendes PDT Yandri Susanto dianugerahi 'Pemimpin Publik Inspiratif' atas program '12 Aksi Bangun Desa'. Penghargaan diserahkan di Jakarta, Jumat malam.",
-      "originalTitle": "Mendes Yandri Raih Penghargaan Berkat Program 12 Aksi Bangun Desa",
-      "originalDescription": "Mendes PDT Yandri Susanto dianugerahi 'Pemimpin Publik Inspiratif' atas program '12 Aksi Bangun Desa'. Penghargaan diserahkan di Jakarta, Jumat malam.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/kemendes-1797158794415_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T10:46:45+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796403/mendes-yandri-raih-penghargaan-berkat-program-12-aksi-bangun-desa"
-    },
-    {
-      "id": "8ebf4ce34113ea50",
-      "title": "Pertahanan Sipil Nyatakan Ancaman di Najran Telah Berlalu",
-      "description": "Direktorat Jenderal Pertahanan Sipil Arab Saudi menyatakan ancaman di Najran telah berlalu setelah sebelumnya mengeluarkan peringatan kepada warga.",
-      "originalTitle": "Pertahanan Sipil Nyatakan Ancaman di Najran Telah Berlalu",
-      "originalDescription": "Direktorat Jenderal Pertahanan Sipil Arab Saudi menyatakan ancaman di Najran telah berlalu setelah sebelumnya mengeluarkan peringatan kepada warga.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797157852544-y0UpkRqX.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T10:42:06+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/duz9s4vip"
-    },
-    {
-      "id": "df2bdea0b9744826",
-      "title": "Kurs Riyal Saudi Hari Ini 4-7-1448 terhadap Dolar dan Mata Uang Asing",
-      "description": "Nilai tukar riyal Saudi pada Minggu, 4-7-1448, stabil terhadap berbagai mata uang asing, dengan dolar AS tetap di level 3,7500 riyal Saudi.",
-      "originalTitle": "Kurs Riyal Saudi Hari Ini 4-7-1448 terhadap Dolar dan Mata Uang Asing",
-      "originalDescription": "Nilai tukar riyal Saudi pada Minggu, 4-7-1448, stabil terhadap berbagai mata uang asing, dengan dolar AS tetap di level 3,7500 riyal Saudi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797156841704-oAv1q480.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T10:40:44+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/rxy4lu6a9"
-    },
-    {
-      "id": "4002acff29a9b217",
-      "title": "Di Tepi Barat yang diduduki, Google Maps mengarahkan warga Palestina ke tembok pemisah dan pos pemeriksaan",
-      "description": "Google Maps memandu pengemudi menuju permukiman Israel, tetapi mengabaikan sebagian besar pos pemeriksaan yang dihadapi warga Palestina di Tepi Barat yang diduduki.",
-      "originalTitle": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
-      "originalDescription": "Google Maps guides drivers to Israeli settlements but omits most checkpoints Palestinians face in occupied West Bank.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796510270.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T10:33:18+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints"
-    },
-    {
-      "id": "8f8ea25887beaf0e",
-      "title": "Kurs Riyal Saudi terhadap Pound Mesir dan Mata Uang Arab Hari Ini, Minggu 4-7-1448",
-      "description": "Nilai tukar riyal Saudi terhadap mata uang Arab stabil pada Minggu, 4-7-1448, dengan dinar Kuwait di 11,9388 riyal dan dirham UEA di 1,0209 riyal.",
-      "originalTitle": "Kurs Riyal Saudi terhadap Pound Mesir dan Mata Uang Arab Hari Ini, Minggu 4-7-1448",
-      "originalDescription": "Nilai tukar riyal Saudi terhadap mata uang Arab stabil pada Minggu, 4-7-1448, dengan dinar Kuwait di 11,9388 riyal dan dirham UEA di 1,0209 riyal.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797156555874-1lV7Crkt.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T10:22:58+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/l07hedbtz"
-    },
-    {
-      "id": "c17219e82e258f19",
-      "title": "Sopir yang Biarkan Pacar Meninggal dalam Truk di Jakut Diamankan Polisi",
-      "description": "Mayat wanita berinisial NM ditemukan di kabin truk di Jakarta Utara. Sopir inisial E diamankan polisi setelah membiarkan korban tanpa melapor.",
-      "originalTitle": "Sopir yang Biarkan Pacar Meninggal dalam Truk di Jakut Diamankan Polisi",
-      "originalDescription": "Mayat wanita berinisial NM ditemukan di kabin truk di Jakarta Utara. Sopir inisial E diamankan polisi setelah membiarkan korban tanpa melapor.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/08/23/penemuan-mayat-wanita-duduk-di-melaya_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T10:12:57+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796364/sopir-yang-biarkan-pacar-meninggal-dalam-truk-di-jakut-diamankan-polisi"
-    },
-    {
-      "id": "9c7aedd0becb0dc0",
-      "title": "Bocah 2 Tahun Tewas Terlindas Mobil di Parkiran Masjid Cimahi",
-      "description": "Seorang balita 2 tahun meninggal setelah terlindas mobil di parkiran Masjid Nurul Huda, Cimahi.",
-      "originalTitle": "Bocah 2 Tahun Tewas Terlindas Mobil di Parkiran Masjid Cimahi",
-      "originalDescription": "Seorang balita 2 tahun meninggal setelah terlindas mobil di parkiran Masjid Nurul Huda, Cimahi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2016/02/23/c3ad05bf-33ea-42ee-a74b-4d5dc3786f54_169.jpg?w=360&q=90",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T10:02:39+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796352/bocah-2-tahun-tewas-terlindas-mobil-di-parkiran-masjid-cimahi"
-    },
-    {
-      "id": "adbf597809f3a914",
-      "title": "Otoritas Properti Umum Mulai Pendaftaran 201.136 Bidang Tanah di Tiga Wilayah",
-      "description": "Otoritas Properti Umum Arab Saudi memulai pendaftaran properti untuk 201.136 bidang tanah di Riyadh, Mekkah, dan Madinah mulai 27 Desember 2026 hingga 1 April 2027.",
-      "originalTitle": "Otoritas Properti Umum Mulai Pendaftaran 201.136 Bidang Tanah di Tiga Wilayah",
-      "originalDescription": "Otoritas Properti Umum Arab Saudi memulai pendaftaran properti untuk 201.136 bidang tanah di Riyadh, Mekkah, dan Madinah mulai 27 Desember 2026 hingga 1 April 2027.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797155743145-h2FCm6kJ.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:56:07+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/hj6d7ik65"
-    },
-    {
-      "id": "db7c98c9b20b51a5",
-      "title": "Mayat Tertutup Daun Pisang Ditemukan di Perkebunan Pandeglang, Polisi Selidiki",
-      "description": "Mayat ditemukan di perkebunan Kampung Cilancar Satu, Pandeglang. Polisi menyelidiki luka-luka pada jenazah dan meminta masyarakat tidak berspekulasi.",
-      "originalTitle": "Mayat Tertutup Daun Pisang Ditemukan di Perkebunan Pandeglang, Polisi Selidiki",
-      "originalDescription": "Mayat ditemukan di perkebunan Kampung Cilancar Satu, Pandeglang. Polisi menyelidiki luka-luka pada jenazah dan meminta masyarakat tidak berspekulasi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/08/23/penemuan-mayat-perempuan-duduk-di-melaya_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:55:56+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796345/mayat-tertutup-daun-pisang-ditemukan-di-perkebunan-pandeglang-polisi-selidiki"
-    },
-    {
-      "id": "ca9f4f905cce83d1",
-      "title": "Kementerian Perdagangan: Barang Cacat dan Palsu Bisa Ditukar atau Dikembalikan",
-      "description": "Kementerian Perdagangan menegaskan setiap toko punya kebijakan sendiri soal penukaran dan pengembalian barang, namun wajib menerima jika barang cacat atau palsu.",
-      "originalTitle": "Kementerian Perdagangan: Barang Cacat dan Palsu Bisa Ditukar atau Dikembalikan",
-      "originalDescription": "Kementerian Perdagangan menegaskan setiap toko punya kebijakan sendiri soal penukaran dan pengembalian barang, namun wajib menerima jika barang cacat atau palsu.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797154831220-8chO36ct.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:46:34+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/w798a35bw"
-    },
-    {
-      "id": "5f64769f0c00b809",
-      "title": "Orang tua yang berduka menolak penjelasan sekolah terkait tragedi fatal di Riyadh",
-      "description": "RIYADH — Keluarga Ahmed Al-Dhaheri dan Sultan Al-Ahmari, dua siswa yang kehilangan nyawa setelah terjatuh ke dalam lubang lift di sebuah sekolah swasta di Riyadh, telah menantang dengan keras keterangan pihak administrasi sekolah mengenai tragedi tersebut, serta mengungkapkan kemarahan mendalam atas pernyataan resminya. Dalam komentar eksklusif kepada surat kabar Okaz, keluarga yang berduka menyatakan bahwa pernyataan tersebut sedikit pun tidak menyerupai keadaan sebenarnya dari insiden itu, dengan mempertanyakan kecukupan langkah-langkah keselamatan, penanganan tragedi oleh sekolah, cara orang tua diberitahu, serta keputusan untuk menerbitkan pernyataan sementara penyelidikan masih berlangsung. Abdulaziz Al-Ahmari, ayah Sultan, mengatakan bahwa permintaannya agar pernyataan sekolah ditarik kembali telah ditolak. Ia mengatakan para pejabat sekolah berusaha membenarkan penerbitan pernyataan tersebut dengan mengklaim bahwa institusi tersebut telah menerima kritik dari beberapa orang tua siswa lain yang gagal membayar biaya sekolah. Al-Ahmari mengatakan ia segera menghubungi kepala sekolah setelah melihat pernyataan tersebut, yang sangat menyebabkannya marah. Kepala sekolah kemudian memberinya nomor telepon pengawas umum sekolah-sekolah, yang ia minta untuk menghapus pernyataan tersebut. Namun, pengawas tersebut menolak untuk mematuhi. “Kuburan mereka bahkan belum kering” Ayah Sultan sangat mengecam upaya sekolah untuk membenarkan kritik yang diarahkan kepadanya dengan mengaitkan kontroversi tersebut dengan perselisihan keuangan dengan orang tua siswa lain, terutama setelah insiden yang merenggut nyawa dua anak. “Kami berbicara tentang korban yang kuburannya bahkan belum kering, dan Anda membenarkan serangan terhadap sekolah dengan mengklaim bahwa beberapa orang belum membayar biaya sekolah?” katanya. Ia mengungkapkan kekecewaannya terhadap apa yang ia anggap sebagai upaya untuk mengeksploitasi tragedi tersebut untuk melawan kritik terhadap sekolah, mengabaikan duka da",
-      "originalTitle": "Bereaved parents reject school’s account of fatal Riyadh tragedy",
-      "originalDescription": "RIYADH — The families of Ahmed Al-Dhaheri and Sultan Al-Ahmari, the two students who lost their lives after plunging into an elevator shaft at a private school in Riyadh, have strongly challenged the school administration’s account of the tragedy, expressing deep outrage over its official statement. In exclusive comments to Okaz newspaper, the bereaved families said the statement bore little resemblance to the actual circumstances of the incident, questioning the adequacy of safety measures, the school’s handling of the tragedy, the manner in which the parents were notified, and the decision to issue a statement while the investigation is still underway. Abdulaziz Al-Ahmari, Sultan’s father, said that his demand for the school’s statement to be withdrawn was rejected. He said school officials sought to justify its issuance by claiming that the institution had come under criticism from some parents of other students who had failed to pay their tuition fees. Al-Ahmari said he contacted the school principal immediately after coming across the statement, which had deeply angered him. The principal subsequently gave him the telephone number of the general supervisor of the schools, whom he asked to have the statement removed. However, the supervisor refused to comply. “Their graves haven’t even dried yet”Sultan’s father strongly condemned the school’s attempt to justify the criticism directed at it by linking the controversy to financial disputes with the parents of other students, particularly in the wake of an incident that claimed the lives of two children. “We are talking about victims whose graves haven’t even dried yet, and you are justifying the attack on the school by claiming that some people have not paid their tuition fees?” he said. He expressed dismay at what he regarded as an attempt to exploit the tragedy to counter criticism of the school, disregarding the grief and anguish of the two bereaved families. He also disclosed that the school’s owner had not co",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/13/2808648.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:46:28+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666920/saudi-arabia/bereaved-parents-reject-schools-account-of-fatal-riyadh-tragedy"
-    },
-    {
-      "id": "4f428c71a173b4ed",
-      "title": "Kolaborasi Dokter dan Apoteker Tingkatkan Mutu Layanan Kesehatan",
-      "description": "Ketua Komite Ilmiah Konferensi Farmasi dan Kedokteran di Madinah menegaskan pentingnya sinergi dokter dan apoteker untuk meningkatkan mutu layanan kesehatan.",
-      "originalTitle": "Kolaborasi Dokter dan Apoteker Tingkatkan Mutu Layanan Kesehatan",
-      "originalDescription": "Ketua Komite Ilmiah Konferensi Farmasi dan Kedokteran di Madinah menegaskan pentingnya sinergi dokter dan apoteker untuk meningkatkan mutu layanan kesehatan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797153034956-wiuXsY4v.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:46:24+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/sb7666zuf"
-    },
-    {
-      "id": "d1140cbba0a395fc",
-      "title": "Wajib Simak! #DemiIndonesia Setara Sejahtera Bahas Pendidikan dan Kesehatan",
-      "description": "Forum #DemiIndonesia 'Setara Sejahtera' akan digelar 14 Desember 2026. Diskusi tentang hak pendidikan dan kesehatan untuk kesejahteraan masyarakat.",
-      "originalTitle": "Wajib Simak! #DemiIndonesia Setara Sejahtera Bahas Pendidikan dan Kesehatan",
-      "originalDescription": "Forum #DemiIndonesia 'Setara Sejahtera' akan digelar 14 Desember 2026. Diskusi tentang hak pendidikan dan kesehatan untuk kesejahteraan masyarakat.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/demi-indonesia-1797066489212_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:26:59+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796319/wajib-simak-demiindonesia-setara-sejahtera-bahas-pendidikan-dan-kesehatan"
-    },
-    {
-      "id": "d5debd75644435fb",
-      "title": "3 Ayah di Pekanbaru Dapat Hadiah Umrah, 1.734 Pasangan Pecahkan Rekor",
-      "description": "Pemko Pekanbaru menghargai tiga ayah luar biasa dengan hadiah umrah. Peringatan Hari Ayah ini dorong peran ayah dalam pendidikan anak dan keluarga.",
-      "originalTitle": "3 Ayah di Pekanbaru Dapat Hadiah Umrah, 1.734 Pasangan Pecahkan Rekor",
-      "originalDescription": "Pemko Pekanbaru menghargai tiga ayah luar biasa dengan hadiah umrah. Peringatan Hari Ayah ini dorong peran ayah dalam pendidikan anak dan keluarga.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/pemko-pekanbaru-1797153823827_169.jpeg?w=360&q=90",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:24:02+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796316/3-ayah-di-pekanbaru-dapat-hadiah-umrah-1-734-pasangan-pecahkan-rekor"
-    },
-    {
-      "id": "474ac13f1295775b",
-      "title": "Penjelasan Musaned soal Cara Pembayaran Biaya Visa Pekerja Rumah Tangga",
-      "description": "Musaned memberikan penjelasan terkait tata cara pembayaran biaya penerbitan visa pekerja rumah tangga di Arab Saudi.",
-      "originalTitle": "Penjelasan Musaned soal Cara Pembayaran Biaya Visa Pekerja Rumah Tangga",
-      "originalDescription": "Musaned memberikan penjelasan terkait tata cara pembayaran biaya penerbitan visa pekerja rumah tangga di Arab Saudi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797152681147-EGqFO_z1.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:18:06+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/hr27isvby"
-    },
-    {
-      "id": "ca086a0795a3b76a",
-      "title": "TNI AD Selidiki Penyebab Heli Jatuh di Ciwidey Bandung",
-      "description": "Dua prajurit TNI gugur dalam insiden helikopter jatuh di Ciwidey, Bandung. Investigasi penyebab kecelakaan sedang dilakukan, evakuasi korban menjadi prioritas.",
-      "originalTitle": "TNI AD Selidiki Penyebab Heli Jatuh di Ciwidey Bandung",
-      "originalDescription": "Dua prajurit TNI gugur dalam insiden helikopter jatuh di Ciwidey, Bandung. Investigasi penyebab kecelakaan sedang dilakukan, evakuasi korban menjadi prioritas.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/helikopter-jatuh-di-ciwidey-kabupaten-bandung-1797150503895_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:10:47+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796286/tni-ad-selidiki-penyebab-heli-jatuh-di-ciwidey-bandung"
-    },
-    {
-      "id": "b873773a54a4a17e",
-      "title": "Psikolog Ungkap Tiga Tanda Anak Alami Tekanan Mental, Orang Tua Perlu Waspada",
-      "description": "Masyarakat perlu kenali tanda tekanan psikologis anak akibat perundungan. Pendampingan korban, pelaku, saksi perlu keterlibatan keluarga dan sekolah.",
-      "originalTitle": "Psikolog Ungkap Tiga Tanda Anak Alami Tekanan Mental, Orang Tua Perlu Waspada",
-      "originalDescription": "Masyarakat perlu kenali tanda tekanan psikologis anak akibat perundungan. Pendampingan korban, pelaku, saksi perlu keterlibatan keluarga dan sekolah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/psikologi-news-13122026_1797158304.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:00:37+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/psikolog-ungkap-tiga-tanda-anak-alami-tekanan-mental-orang-tua-perlu-waspada-K3SWq"
-    },
-    {
-      "id": "8c518b72aca794fd",
-      "title": "Hukuman Mati Dilaksanakan terhadap Warga Saudi Terpidana Terorisme di Dammam",
-      "description": "Kementerian Dalam Negeri Arab Saudi mengeksekusi seorang warga di Provinsi Timur setelah dinyatakan bersalah atas kejahatan terorisme, termasuk bergabung dengan organisasi teroris dan membunuh warga serta petugas keamanan.",
-      "originalTitle": "Hukuman Mati Dilaksanakan terhadap Warga Saudi Terpidana Terorisme di Dammam",
-      "originalDescription": "Kementerian Dalam Negeri Arab Saudi mengeksekusi seorang warga di Provinsi Timur setelah dinyatakan bersalah atas kejahatan terorisme, termasuk bergabung dengan organisasi teroris dan membunuh warga serta petugas keamanan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797152071703-K29lXRKS.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T08:54:51+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/r00km62o1"
-    },
-    {
-      "id": "befd0cd6fc945545",
-      "title": "Trabzonspor Tantang Rekor Fenerbahce di Istanbul dengan Lima Kemenangan Beruntun",
-      "description": "Trabzonspor datang ke markas Fenerbahce dengan catatan lima kemenangan dan lima laga tanpa kebobolan, sementara tuan rumah unggul dalam rekor pertemuan.",
-      "originalTitle": "Trabzonspor Tantang Rekor Fenerbahce di Istanbul dengan Lima Kemenangan Beruntun",
-      "originalDescription": "Trabzonspor datang ke markas Fenerbahce dengan catatan lima kemenangan dan lima laga tanpa kebobolan, sementara tuan rumah unggul dalam rekor pertemuan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1584497-pre-match-logo-2-1797150452275-x2IE43qE.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T08:53:53+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/olahraga/8as1xxi5m"
-    },
-    {
-      "id": "d2fa7ecac1be63a5",
-      "title": "Hujan Petir di 11 Wilayah, Prakiraan Cuaca Arab Saudi Hari Ini",
-      "description": "Cuaca di Arab Saudi hari Minggu ini diperkirakan masih akan diguyur hujan petir di sejumlah wilayah, termasuk Tabuk, Al Jouf, dan perbatasan utara.",
-      "originalTitle": "Hujan Petir di 11 Wilayah, Prakiraan Cuaca Arab Saudi Hari Ini",
-      "originalDescription": "Cuaca di Arab Saudi hari Minggu ini diperkirakan masih akan diguyur hujan petir di sejumlah wilayah, termasuk Tabuk, Al Jouf, dan perbatasan utara.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797149667960-oGO0tIOu.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T08:15:12+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/1k9jl1bai"
-    },
-    {
-      "id": "d676aeebe18178bb",
-      "title": "2026: Tahun dalam gambar",
-      "description": "Kehancuran di Gaza, Yaman, dan sekitarnya menandai tahun konflik yang semakin intensif dan protes melawan ketidaksetaraan di seluruh dunia.",
-      "originalTitle": "2026: The year in pictures",
-      "originalDescription": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-18T101806Z_803328523_RC20VIARIBVS_RTRMADP_3_YEAR-END-2026-PHOTOS-BEST-1796716235.jpg?resize=1906%2C1080",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T08:05:08+00:00",
-      "originalUrl": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures"
-    },
-    {
-      "id": "bdc0ab510b8317c7",
-      "title": "Rekap pagi",
-      "description": "Ringkasan Pagi\n\nSelamat pagi, para pembaca Middle East Eye.\n\nJika Anda baru bergabung dengan kami, berikut adalah perkembangan utama dari seluruh wilayah dan sekitarnya:\n\n* Beberapa orang tewas dalam pertempuran antara pasukan pemerintah Yaman dan Houthi, dengan pasukan pemerintah mengklaim telah menguasai posisi-posisi baru di front Sabr di Taiz.\n* Pasukan koalisi pimpinan Arab Saudi menyatakan bahwa pertahanan udara mereka berhasil mencegat dan menghancurkan sebuah drone yang ditembakkan oleh Houthi menuju Riyadh.\n* Korps Pengawal Revolusi Islam Iran (IRGC) menyatakan telah menembak jatuh sebuah drone MQ-9 milik Amerika Serikat yang terbang di atas Bushehr di bagian selatan negara tersebut.\n* Setidaknya 30 demonstran Israel ditangkap di tengah kerusuhan di Tel Aviv selama protes sayap kanan terhadap pemerintah baru yang dipimpin Gadi Eisenkot, dengan mantan perdana menteri Benjamin Netanyahu mengumumkan “kami baru saja memulai”. Daftar Gabungan (The Joint List) mengecam slogan-slogan rasis yang diteriakkan selama protes.\n* Otoritas Palestina siap memasuki diskusi dengan pemerintah Israel baru mengenai pemahaman-pemahaman yang berkaitan dengan keamanan dan stabilitas, kata Mahmoud al-Habbash, penasihat Presiden Otoritas Palestina Mahmoud Abbas.\n* Iran mengecam pernyataan Direktur Jenderal Badan Energi Atom Internasional (IAEA) Rafael Grossi yang menggambarkan serangan Amerika Serikat dan Israel terhadap situs-situs nuklir Iran sebagai “sukses, secara militer”.\n* Pemimpin Tertinggi Iran, Ayatollah Mojtaba Khamenei, telah menolak ajakan dari beberapa klerus untuk mengambil peran sebagai marja, atau otoritas Syiah tertinggi, dalam mengeluarkan dekrit-dekrit keagamaan, menurut kantor berita Mehr.\n* Divisi 91 militer Israel akan pada hari Minggu memulai latihan berskala besar yang akan berlangsung selama beberapa hari di Galilea Barat dan Galilea Timur serta di Lebanon selatan, menurut laporan media Israel.\n* Sebuah situs web baru, eisenkot.website, melacak setiap warga",
-      "originalTitle": "Morning recap",
-      "originalDescription": "Morning recap Good morning, Middle East Eye readers, If you are just joining us, here are the key developments from across the region and beyond: * Several people were killed in fighting between Yemeni government forces and Houthis, with government forces claiming they have taken control of new positions on the Sabr front in Taiz. * Saudi-led coalition forces say that their air defences intercepted and destroyed a drone fired by Houthis towards Riyadh. * Iran’s Islamic Revolutionary Guard Corps (IRGC) says it has shot down a US MQ-9 drone that was flying over Bushehr in the south of the country. * At least 30 Israeli protesters were arrested amid rioting in Tel Aviv during a right-wing protest against the new Gadi Eisenkot-led government, with former prime minister Benjamin Netanyahu announcing \"we have only begun\". The Joint List condemns racist slogans shouted during protests. * The Palestinian Authority is ready to enter into discussions with the new Israeli government on understandings related to security and stability, said Mahmoud al-Habbash, an adviser to Palestinian Authority President Mahmoud Abbas. * Iran has slammed International Atomic Energy Agency Director General Rafael Grossi's remarks describing the US and Israel's attacks on Iranian nuclear sites as a \"success, militarily\". * Iran's supreme leader, Ayatollah Mojtaba Khamenei, has declined calls from some clerics to assume the role of a marja, or top Shia authority, in issuing religious decrees, according to Mehr news agency. * The Israeli military's Division 91 will on Sunday begin a large-scale exercise that will last several days in the Western and Eastern Galilee and in southern Lebanon, Israeli media reported. * A new website, eisenkot.website, is tracking every Palestinian killed or injured by Israeli forces since 10:38 pm on 10 December 2026, when Gadi Eisenkot took office as prime minister of Israel.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/yemen-taiz-province-fighter-giants-october-2026-handout-afp.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina",
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T07:59:24+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-180"
-    },
-    {
-      "id": "4e25601505e543d9",
-      "title": "Akademisi: 20 Paten Medis dari Arab Saudi Terdaftar di AS",
-      "description": "Dekan Fakultas Kedokteran Universitas King Faisal menyatakan telah mendaftarkan 20 paten di Amerika Serikat dan 11 permohonan lainnya sedang diproses.",
-      "originalTitle": "Akademisi: 20 Paten Medis dari Arab Saudi Terdaftar di AS",
-      "originalDescription": "Dekan Fakultas Kedokteran Universitas King Faisal menyatakan telah mendaftarkan 20 paten di Amerika Serikat dan 11 permohonan lainnya sedang diproses.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797145973885-E5CCPfQ1.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T07:53:58+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/zd83q6g2i"
-    },
-    {
-      "id": "45ba463faaac530b",
-      "title": "PA siap membahas keamanan, stabilitas dengan pemerintah Eisenkot, kata seorang pejabat.",
-      "description": "PA siap membahas keamanan, stabilitas dengan pemerintah Eisenkot, kata pejabat\n\nOtoritas Palestina siap memasuki diskusi dengan pemerintah Israel yang baru mengenai pemahaman terkait keamanan dan stabilitas, kata Mahmoud al‑Habbash, penasihat Presiden Otoritas Palestina Mahmoud Abbas. “Pemerintah Netanyahu menutup pintu dialog dan komunikasi dengan pihak Palestina. Tangan kami terbuka untuk dialog dan negosiasi,” kata Habbash kepada Sky News Arabia, menurut Times of Israel. Habbash menambahkan bahwa ia berharap pemerintah yang dipimpin Gadi Eisenkot akan membuka lembaran baru dari kebijakan pendahulunya dan berkomitmen pada perjanjian internasional yang ditandatangani oleh Organisasi Pembebasan Palestina dengan koalisi sebelumnya, laporan tersebut menyatakan.",
-      "originalTitle": "PA ready to discuss security, stability with Eisenkot government, official says",
-      "originalDescription": "PA ready to discuss security, stability with Eisenkot government, official says The Palestinian Authority is ready to enter into discussions with the new Israeli government on understandings related to security and stability, said Mahmoud al-Habbash, an adviser to Palestinian Authority President Mahmoud Abbas. “Netanyahu’s government closed the doors to dialogue and communication with the Palestinian side. Our hand is extended for dialogue and negotiations,” Habbash told Sky News Arabia, according to the Times of Israel. Habbash added that he hopes the Gadi Eisenkot-led government will turn the page on its predecessor’s policies and commit to the international agreements signed by the Palestine Liberation Organisation with previous coalitions, the report said.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/yemen-taiz-province-fighter-giants-october-2026-handout-afp.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T07:38:19+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/pa-ready-discuss-security-stability-eisenkot-government-official-says"
-    },
-    {
-      "id": "89ebcc52b28868bf",
-      "title": "PM Irak dan utusan khusus AS Tom Barrack membahas perkembangan regional.",
-      "description": "Perdana Menteri Irak dan Utusan Khusus AS Tom Barrack Bahas Perkembangan Regional\n\nPerdana Menteri Irak Ali Faleh Al-Zaidi bertemu dengan Utusan Khusus AS Tom Barrack di Baghdad pada hari Sabtu untuk membahas hubungan bilateral, perkembangan regional, dan upaya untuk mempromosikan stabilitas, menurut kantor media perdana menteri. Al-Zaidi menyatakan bahwa pemerintahnya sedang mengejar reformasi untuk memerangi korupsi, melindungi dana publik, memperkuat kedaulatan nasional, dan menarik investasi, termasuk dari perusahaan-perusahaan AS, tambah pernyataan tersebut. Laporan oleh Reuters",
-      "originalTitle": "Iraqi PM and US special envoy Tom Barrack discuss regional developments",
-      "originalDescription": "Iraqi PM and US special envoy Tom Barrack discuss regional developments Iraqi Prime Minister Ali Faleh Al-Zaidi met US Special Envoy Tom Barrack in Baghdad on Saturday to discuss bilateral ties, regional developments and efforts to promote stability, the prime minister's media office said. Al-Zaidi said his government was pursuing reforms to combat corruption, protect public funds, bolster national sovereignty and attract investment, including from US companies, the statement added. Report by Reuters",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/yemen-taiz-province-fighter-giants-october-2026-handout-afp.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T07:24:28+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqi-pm-and-us-special-envoy-tom-barrack-discuss-regional-developments"
-    },
-    {
-      "id": "c2df7ee418a85f44",
-      "title": "Benarkah Bulan Rajab Tidak Baik untuk Menikah? Begini Penjelasan Ulama",
-      "description": "Benarkah menikah pada bulan Rajab dilarang? Simak penjelasan ulama fikih, dalil, dan hukum Islam tentang pernikahan di bulan mulia ini.",
-      "originalTitle": "Benarkah Bulan Rajab Tidak Baik untuk Menikah? Begini Penjelasan Ulama",
-      "originalDescription": "Benarkah menikah pada bulan Rajab dilarang? Simak penjelasan ulama fikih, dalil, dan hukum Islam tentang pernikahan di bulan mulia ini.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/2902-2_1797148141.webp",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T07:20:51+00:00",
-      "originalUrl": "https://islam.nu.or.id/syariah/benarkah-bulan-rajab-tidak-baik-untuk-menikah-begini-penjelasan-ulama-WXgxe"
-    },
-    {
-      "id": "867c64380b662c88",
-      "title": "Kingdom Holding tandatangani MoU dengan PIF untuk akuisisi 17% saham Bank Riyadh senilai 14,28 miliar riyal",
-      "description": "Kingdom Holding meneken nota kesepahaman dengan PIF untuk menjajaki akuisisi 17% saham Bank Riyadh senilai 14,28 miliar riyal Saudi.",
-      "originalTitle": "Kingdom Holding tandatangani MoU dengan PIF untuk akuisisi 17% saham Bank Riyadh senilai 14,28 miliar riyal",
-      "originalDescription": "Kingdom Holding meneken nota kesepahaman dengan PIF untuk menjajaki akuisisi 17% saham Bank Riyadh senilai 14,28 miliar riyal Saudi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797146812131-ZfIl9sxU.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T07:20:45+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/jsbb42nad"
-    },
-    {
-      "id": "9550f930b3939355",
-      "title": "Warga Palestina yang terluka akibat tembakan Israel di Gaza meninggal.",
-      "description": "Seorang warga Palestina yang terluka akibat tembakan Israel di wilayah al‑Mawasi, Gaza pada pagi hari Minggu meninggal karena luka‑lukaannya, lapor Al Jazeera, mengutip pejabat di Nasser Medical Complex. Secara terpisah, Al Aqsa Martyrs Hospital menyatakan dua orang lainnya telah terluka akibat tembakan Israel di Gaza tengah, kata laporan itu. Korban‑korban tersebut terjadi satu hari setelah 11 warga Palestina tewas dan beberapa lainnya terluka, termasuk seorang wanita hamil dan suaminya, dalam serangan Israel di Gaza.",
-      "originalTitle": "Palestinian injured in Israeli gunfire in Gaza succumbs",
-      "originalDescription": "Palestinian injured in Israeli gunfire in Gaza succumbs A Palestinian person injured in Israeli gunfire in al-Mawasi area of Gaza on Sunday morning succumbed to his wounds, Al Jazeera reported, citing officials at the Nasser Medical Complex. Separately, the Al Aqsa Martyrs Hospital says two others have been wounded by Israeli gunfire in central Gaza, the report said. The casualties came a day after 11 Palestinians were killed and several others injured, including a pregnant woman and her husband, in Israeli strikes on Gaza.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/yemen-taiz-province-fighter-giants-october-2026-handout-afp.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T07:12:18+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-injured-israeli-gunfire-gaza-succumbs"
-    },
-    {
-      "id": "70be3de320dd8b7b",
-      "title": "Nof Al-Dosari Masuk Daftar 50 Guru Terbaik Dunia, Ingin Bagikan Pengalaman ke Dunia",
-      "description": "Guru Nof Al-Dosari, yang terpilih sebagai salah satu dari 50 guru terbaik dunia, mengaku bangga dan ingin membawa pengalaman pendidikan Saudi ke tingkat global.",
-      "originalTitle": "Nof Al-Dosari Masuk Daftar 50 Guru Terbaik Dunia, Ingin Bagikan Pengalaman ke Dunia",
-      "originalDescription": "Guru Nof Al-Dosari, yang terpilih sebagai salah satu dari 50 guru terbaik dunia, mengaku bangga dan ingin membawa pengalaman pendidikan Saudi ke tingkat global.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1797140551365-OY7B66r0.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T07:05:57+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/k0kch6y3z"
-    },
-    {
-      "id": "593a5abc6f184bc6",
-      "title": "Serangan Israel melukai warga Palestina di Gaza, sementara delapan orang ditahan di Tepi Barat",
-      "description": "Api Israel melukai warga Palestina di Gaza, delapan orang ditahan di Tepi Barat. Pasukan Israel menembak dan melukai seorang warga Palestina di wilayah Khan Younis, Gaza, menurut laporan Al Jazeera yang mengutip keterangan para medis. Sementara itu, pasukan Israel menahan delapan warga Palestina pada awal hari Minggu selama penggerebekan di kota Qalqilia dan kota-kota terdekat Azzun serta Kafr Thulth di Tepi Barat yang diduduki, menurut laporan Wafa.",
-      "originalTitle": "Israeli fire wounds Palestinian in Gaza as eight detained in West Bank",
-      "originalDescription": "Israeli fire wounds Palestinian in Gaza as eight detained in West Bank Israeli forces have shot and wounded a Palestinian in Khan Younis area of Gaza, Al Jazeera reported, citing medics. Meanwhile, Israeli forces detained eight Palestinians on early Sunday during raids on Qalqilia city and the nearby towns of Azzun and Kafr Thulth in the occupied West Bank, Wafa reported.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/yemen-taiz-province-fighter-giants-october-2026-handout-afp.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T07:01:20+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-fire-wounds-palestinian-gaza-eight-detained-west-bank"
-    },
-    {
-      "id": "1d0149474033dbfa",
-      "title": "'Suasana berbahaya': Joint List mengutuk slogan rasis dalam protes Israel",
-      "description": "‘Suasana berbahaya’: Joint List mengutuk slogan rasis pada protes Israel\n\nJoint List Israel, sebuah aliansi yang dipimpin Palestina yang memainkan peran penting dalam mengakhiri masa jabatan Benjamin Netanyahu sebagai perdana menteri, mengutuk slogan rasis pada protes sayap kanan di Tel Aviv tadi malam, dengan menyatakan bahwa ada “suasana berbahaya, rasis”. Para demonstran meneriakkan “mati bagi orang Arab,” slogan anti‑Arab yang rasis “semoga desa Anda terbakar,” dan “Ahmad Tibi sudah mati,” yang merujuk pada pemimpin veteran Joint List. Selain itu, puluhan perusuh menyerang sebuah mobil setelah mengidentifikasi pengemudi dan penumpangnya sebagai orang Arab, kata Times of Israel. “Ini bukan insiden yang terisolasi dari realitas politik, melainkan sebuah ekspresi dari suasana rasis yang berbahaya, di mana hasutan kekerasan terhadap warga Arab semakin meningkat, dan upaya sedang dilakukan untuk menormalkan kebencian serta merusak kemitraan politik,” kata Joint List.",
-      "originalTitle": "'Dangerous atmosphere': Joint List condemns racist slogans at Israel protests",
-      "originalDescription": "'Dangerous atmosphere': Joint List condemns racist slogans at Israel protests Israel's Joint List, a Palestinian-led alliance that played a pivotal role in ending Benjamin Netanyahu's premiership, condemned racist slogans at the right-wing protest in Tel Aviv last night, saying there is a “dangerous, racist atmosphere”. The protesters shouted “death to Arabs,” the racist anti-Arab slogan “may your village burn,” and “Ahmad Tibi is dead,” a reference to the veteran Joint List leader. Also, dozens of rioters attacked a car after identifying the driver and a passenger as Arabs, the Times of Israel started. “This is not an incident that is isolated from the political reality, but rather an expression of a dangerous racist atmosphere, in which incitement to violence against Arab citizens is increasing, and attempts are being made to normalise hatred and harm political partnership,” the Joint List said.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/yemen-taiz-province-fighter-giants-october-2026-handout-afp.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T06:40:59+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/dangerous-atmosphere-joint-list-condemns-racist-slogans-israel-protests"
     }
   ]
 }
