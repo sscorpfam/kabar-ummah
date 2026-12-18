@@ -1,18 +1,18 @@
 {
-  "status": "partial",
-  "lastUpdated": "2026-12-17T23:42:14.218687+00:00",
+  "status": "success",
+  "lastUpdated": "2026-12-18T05:22:45.196244+00:00",
   "total": 500,
-  "newArticles": 249,
+  "newArticles": 270,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 20,
+  "sourcesFailed": 0,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
+      "accepted": 5,
+      "filtered": 20,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 7,
+      "accepted": 12,
+      "filtered": 38,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -86,17 +86,17 @@
       "accepted": 10,
       "filtered": 10,
       "filteredFootball": 1,
-      "translated": 14,
-      "translationPartial": 4,
-      "translationFailed": 2,
+      "translated": 19,
+      "translationPartial": 1,
+      "translationFailed": 0,
       "error": null
     },
     {
       "name": "Detik",
       "status": "success",
       "raw": 100,
-      "accepted": 8,
-      "filtered": 92,
+      "accepted": 9,
+      "filtered": 91,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 50,
-      "accepted": 21,
-      "filtered": 29,
+      "raw": 49,
+      "accepted": 22,
+      "filtered": 27,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -157,19 +157,19 @@
       "raw": 10,
       "accepted": 2,
       "filtered": 8,
-      "filteredFootball": 1,
-      "translated": 0,
-      "translationPartial": 2,
-      "translationFailed": 8,
+      "filteredFootball": 0,
+      "translated": 10,
+      "translationPartial": 0,
+      "translationFailed": 0,
       "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 9,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -218,9 +218,9 @@
       "accepted": 10,
       "filtered": 0,
       "filteredFootball": 0,
-      "translated": 8,
+      "translated": 10,
       "translationPartial": 0,
-      "translationFailed": 2,
+      "translationFailed": 0,
       "error": null
     },
     {
@@ -237,31 +237,932 @@
     },
     {
       "name": "Arab News",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
-      "translated": 0,
-      "translationPartial": 0,
-      "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
+      "status": "success",
+      "raw": 50,
+      "accepted": 13,
+      "filtered": 37,
+      "filteredFootball": 9,
+      "translated": 5,
+      "translationPartial": 4,
+      "translationFailed": 41,
+      "error": null
     }
   ],
   "translation": {
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 253,
-    "partialArticles": 9,
-    "failedArticles": 28,
-    "cacheEntries": 14100
+    "translatedArticles": 212,
+    "partialArticles": 11,
+    "failedArticles": 59,
+    "cacheEntries": 14186
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "faee73c280c0cbd6",
+      "title": "Marissa Dania mohon maaf secara terbuka, akui salah berdua-duaan",
+      "description": "KUALA LUMPUR: Pempengaruh media sosial, Marissa Dania Hakim, 21, memohon maaf secara terbuka atas tindakan berdua-duaan di dalam rumah bersama bekas adik iparnya, Ahmad Nahdan, 25, baru-baru ini.",
+      "originalTitle": "Marissa Dania mohon maaf secara terbuka, akui salah berdua-duaan",
+      "originalDescription": "KUALA LUMPUR: Pempengaruh media sosial, Marissa Dania Hakim, 21, memohon maaf secara terbuka atas tindakan berdua-duaan di dalam rumah bersama bekas adik iparnya, Ahmad Nahdan, 25, baru-baru ini.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/marisa-o_BHfield_image_listing_featured_v2.var_1797557576.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-18T09:32:57+00:00",
+      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1765474/marissa-dania-mohon-maaf-secara-terbuka-akui-salah-berdua-duaan"
+    },
+    {
+      "id": "4b8b888aadf24e48",
+      "title": "'Saya sanggup mati demi keamanan Selatan Thailand' - Wan Muhamad Noor Matha",
+      "description": "NARATHIWAT: “Saya sanggup mati demi memastikan wilayah Selatan Thailand mencapai keamanan. Itulah niat saya,” kata Pengerusi Jawatankuasa Penasihat Perdana Menteri Thailand, Wan Muhamad Noor Matha.",
+      "originalTitle": "'Saya sanggup mati demi keamanan Selatan Thailand' - Wan Muhamad Noor Matha",
+      "originalDescription": "NARATHIWAT: “Saya sanggup mati demi memastikan wilayah Selatan Thailand mencapai keamanan. Itulah niat saya,” kata Pengerusi Jawatankuasa Penasihat Perdana Menteri Thailand, Wan Muhamad Noor Matha.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bh18matha-o_BHfield_image_listing_featured_v2.var_1797556317.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-18T09:04:23+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1765422/saya-sanggup-mati-demi-keamanan-selatan-thailand-wan-muhamad-noor"
+    },
+    {
+      "id": "39db9119ce8293f9",
+      "title": "World : US Seeking To Contact Iran Through Multiple Channels, But No Serious Negotiations Underway: Araghchi",
+      "description": "ISTANBUL, Dec 18 (Bernama-Anadolu) -- Iranian Foreign Minister Abbas Araghchi said Thursday that Washington was seeking to establish contact with Tehran through multiple channels, although no serious negotiations were currently underway, Anadolu Ajansi reported.",
+      "originalTitle": "World : US Seeking To Contact Iran Through Multiple Channels, But No Serious Negotiations Underway: Araghchi",
+      "originalDescription": "ISTANBUL, Dec 18 (Bernama-Anadolu) -- Iranian Foreign Minister Abbas Araghchi said Thursday that Washington was seeking to establish contact with Tehran through multiple channels, although no serious negotiations were currently underway, Anadolu Ajansi reported.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/325c171e0439e31c2fdc36c7945ed7e66b24b9057139c-medium",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T05:20:24.073563+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2649538"
+    },
+    {
+      "id": "8958f7791d56ec79",
+      "title": "World : Â Bank Of Japan Raises Key Rate To 1.5 Pct In 3rd Hike Of Year, 1st Such Move In 37 Yrs",
+      "description": "TOKYO, Dec 18 (Bernama-Kyodo) -- The Bank of Japan on Friday raised its benchmark interest rate to 1.5 percent from 1.25 percent, marking its third rate hike this year and the first time in 37 years that it has raised rates three times in a single year, Kyodo News reported.",
+      "originalTitle": "World : Â Bank Of Japan Raises Key Rate To 1.5 Pct In 3rd Hike Of Year, 1st Such Move In 37 Yrs",
+      "originalDescription": "TOKYO, Dec 18 (Bernama-Kyodo) -- The Bank of Japan on Friday raised its benchmark interest rate to 1.5 percent from 1.25 percent, marking its third rate hike this year and the first time in 37 years that it has raised rates three times in a single year, Kyodo News reported.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/f9917015900d025c4cd11a9e422a45a86b24bd60bf65f-medium",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T05:20:21.371669+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2649541"
+    },
+    {
+      "id": "a59552e154a107ad",
+      "title": "Menkomdigi: Diplomasi di G20 buka peluang penguatan ekosistem AI RI",
+      "description": "Menteri Komunikasi dan Digital (Menkomdigi) Meutya Hafid mengatakan bahwa diplomasi di G20 menjadi salah satu sarana ...",
+      "originalTitle": "Menkomdigi: Diplomasi di G20 buka peluang penguatan ekosistem AI RI",
+      "originalDescription": "Menteri Komunikasi dan Digital (Menkomdigi) Meutya Hafid mengatakan bahwa diplomasi di G20 menjadi salah satu sarana ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/1001020738.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T05:17:12+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926883/menkomdigi-diplomasi-di-g20-buka-peluang-penguatan-ekosistem-ai-ri"
+    },
+    {
+      "id": "88944733f2da7d6f",
+      "title": "Wamenkop dorong kopontren libatkan pelaku UMKM sekitar pesantren",
+      "description": "Wakil Menteri Koperasi (Wamenkop) Farida Farichah mendorong koperasi pondok pesantren (kopontren) membuka ruang ...",
+      "originalTitle": "Wamenkop dorong kopontren libatkan pelaku UMKM sekitar pesantren",
+      "originalDescription": "Wakil Menteri Koperasi (Wamenkop) Farida Farichah mendorong koperasi pondok pesantren (kopontren) membuka ruang ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/1001719680.jpg",
+      "category": "Message trends and Madrassa",
+      "tags": [
+        "Message trends and Madrassa"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T05:13:46+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926877/wamenkop-dorong-kopontren-libatkan-pelaku-umkm-sekitar-pesantren"
+    },
+    {
+      "id": "aa5f5cfdc41530dd",
+      "title": "Pusat Meteorologi Prakirakan Penurunan Suhu Signifikan dan Angin Kencang di Sebagian Besar Wilayah Arab Saudi",
+      "description": "Pusat Meteorologi Nasional pada 18 Desember 2026 memprakirakan penurunan suhu signifikan berlanjut, angin kencang, dan jarak pandang berkurang di sebagian besar Arab Saudi, disertai peluang hujan ringan dan kabut di sejumlah wilayah.",
+      "originalTitle": "Pusat Meteorologi Prakirakan Penurunan Suhu Signifikan dan Angin Kencang di Sebagian Besar Wilayah Arab Saudi",
+      "originalDescription": "Pusat Meteorologi Nasional pada 18 Desember 2026 memprakirakan penurunan suhu signifikan berlanjut, angin kencang, dan jarak pandang berkurang di sebagian besar Arab Saudi, disertai peluang hujan ringan dan kabut di sejumlah wilayah.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797570333113-Cxaa8PZp.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T05:05:56+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/n58acwcas"
+    },
+    {
+      "id": "e63c2e32397ef310",
+      "title": "Brimob Polda Metro Jaya bantu korban kecelakaan di Bekasi",
+      "description": "Personel Batalyon D Pelopor Satuan Brimob Polda Metro Jaya membantu korban kecelakaan lalu lintas di Jalan Ahmad Yani, ...",
+      "originalTitle": "Brimob Polda Metro Jaya bantu korban kecelakaan di Bekasi",
+      "originalDescription": "Personel Batalyon D Pelopor Satuan Brimob Polda Metro Jaya membantu korban kecelakaan lalu lintas di Jalan Ahmad Yani, ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/112212.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:48:32+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926865/brimob-polda-metro-jaya-bantu-korban-kecelakaan-di-bekasi"
+    },
+    {
+      "id": "9c8341e48d4775ef",
+      "title": "SD Muhammadiyah 4 Pucang Surabaya Raih Rekor MURI Kategori Penerbitan Buku Terbanyak",
+      "description": "MUHAMMADIYAH.OR.ID, SURABAYA – SD Muhammadiyah 4 Pucang Surabaya meraih Rekor dari Museum Rekor-Dunia Indonesia (MURI) kategori Penerbitan Buku Terbanyak Karya Guru dan Murid dari Satu Sekolah, dengan menerbitkan 1.742 buku. Piagam Rekor MURI diberikan pada (15/12) di BG Junction Lantai 2 Surabaya diterima oleh Kepala Sekolah SD Muhammadiyah 4 Pucang Surabaya, Edy Susanto. Dia menjelaskan, […] The post SD Muhammadiyah 4 Pucang Surabaya Raih Rekor MURI Kategori Penerbitan Buku Terbanyak appeared first on Muhammadiyah .",
+      "originalTitle": "SD Muhammadiyah 4 Pucang Surabaya Raih Rekor MURI Kategori Penerbitan Buku Terbanyak",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, SURABAYA – SD Muhammadiyah 4 Pucang Surabaya meraih Rekor dari Museum Rekor-Dunia Indonesia (MURI) kategori Penerbitan Buku Terbanyak Karya Guru dan Murid dari Satu Sekolah, dengan menerbitkan 1.742 buku. Piagam Rekor MURI diberikan pada (15/12) di BG Junction Lantai 2 Surabaya diterima oleh Kepala Sekolah SD Muhammadiyah 4 Pucang Surabaya, Edy Susanto. Dia menjelaskan, […] The post SD Muhammadiyah 4 Pucang Surabaya Raih Rekor MURI Kategori Penerbitan Buku Terbanyak appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/SD-Muhammadiyah-4-Pucang-Surabaya-Raih-Rekor-MURI-Kategori-Penerbitan-Buku-Terbanyak.jpeg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:37:21+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/sd-muhammadiyah-4-pucang-surabaya-raih-rekor-muri-kategori-penerbitan-buku-terbanyak"
+    },
+    {
+      "id": "55fbbf8a80358bbb",
+      "title": "Soepinah Kasiyati, Keteguhan Perempuan di Balik Perjuangan Kasman Singodimedjo",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Tugas manusia hanya berikhtiar, istikama, dan berprasangka baik kepada Allah Swt atas segala kehendaknya. Sebab Allah Swt tidak akan membiarkan hamba yang sedemikian itu lapar. Hal itu dikutip Ketua Lembaga Resiliensi Bencana (LRB) Pimpinan Pusat (PP) Muhammadiyah, sekaligus sesepuh Kampung Kauman Jogja, Budi Setiawan mengutip kisah keteguhan hati Soepinah Isti Kasiyati atau […] The post Soepinah Kasiyati, Keteguhan Perempuan di Balik Perjuangan Kasman Singodimedjo appeared first on Muhammadiyah .",
+      "originalTitle": "Soepinah Kasiyati, Keteguhan Perempuan di Balik Perjuangan Kasman Singodimedjo",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Tugas manusia hanya berikhtiar, istikama, dan berprasangka baik kepada Allah Swt atas segala kehendaknya. Sebab Allah Swt tidak akan membiarkan hamba yang sedemikian itu lapar. Hal itu dikutip Ketua Lembaga Resiliensi Bencana (LRB) Pimpinan Pusat (PP) Muhammadiyah, sekaligus sesepuh Kampung Kauman Jogja, Budi Setiawan mengutip kisah keteguhan hati Soepinah Isti Kasiyati atau […] The post Soepinah Kasiyati, Keteguhan Perempuan di Balik Perjuangan Kasman Singodimedjo appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2024/11/Budi-Setiawan-scaled.jpeg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:29:37+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/soepinah-kasiyati-keteguhan-perempuan-di-balik-perjuangan-kasman-singodimedjo"
+    },
+    {
+      "id": "5ae0356db9801b0f",
+      "title": "Hukum Bernazar Puasa Setiap Hari Senin, Apakah Wajib Dilaksanakan?",
+      "description": "Hukum bernazar puasa setiap hari Senin, apakah wajib dilaksanakan? Simak penjelasan fiqih, dalil, dan ketentuannya menurut ulama.",
+      "originalTitle": "Hukum Bernazar Puasa Setiap Hari Senin, Apakah Wajib Dilaksanakan?",
+      "originalDescription": "Hukum bernazar puasa setiap hari Senin, apakah wajib dilaksanakan? Simak penjelasan fiqih, dalil, dan ketentuannya menurut ulama.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/images-44_1797568668.webp",
+      "category": "Charge and Ulama",
+      "tags": [
+        "Charge and Ulama"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:26:44+00:00",
+      "originalUrl": "https://islam.nu.or.id/bahtsul-masail/hukum-bernazar-puasa-setiap-hari-senin-apakah-wajib-dilaksanakan-O3kRp"
+    },
+    {
+      "id": "3ddc62e7ae443abd",
+      "title": "SAR Padang: Banjir di Sumbar telan satu korban jiwa",
+      "description": "Kantor Pencarian dan Pertolongan (SAR) Padang, Sumatera Barat merilis bencana banjir yang melanda provinsi setempat ...",
+      "originalTitle": "SAR Padang: Banjir di Sumbar telan satu korban jiwa",
+      "originalDescription": "Kantor Pencarian dan Pertolongan (SAR) Padang, Sumatera Barat merilis bencana banjir yang melanda provinsi setempat ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/1001465501.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:19:16+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926826/sar-padang-banjir-di-sumbar-telan-satu-korban-jiwa"
+    },
+    {
+      "id": "e3c91b14d49bb846",
+      "title": "RI dan Arab Saudi membahas persiapan haji 2027",
+      "description": "Wakil Menteri Haji dan Umrah RI Dahnil Anzar Simanjuntak menggelar pertemuan dengan Wakil Menteri Haji dan Umrah Arab ...",
+      "originalTitle": "RI dan Arab Saudi membahas persiapan haji 2027",
+      "originalDescription": "Wakil Menteri Haji dan Umrah RI Dahnil Anzar Simanjuntak menggelar pertemuan dengan Wakil Menteri Haji dan Umrah Arab ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/23427.jpg",
+      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
+      "tags": [
+        "and Haji with its suburbs, and Umrah with its suburbs,",
+        "Saudi Arabia"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:18:03+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926823/ri-dan-arab-saudi-membahas-persiapan-haji-2027"
+    },
+    {
+      "id": "ee2ad23465fc3d08",
+      "title": "Banjir Padang rendam Tunggul Hitam, 455 warga dievakuasi dan ratusan mengungsi",
+      "description": "Foto udara banjir yang merendam permukiman di kawasan Tunggul Hitam, Padang, Sumatera Barat, Jumat (18/12/2026). Badan ...",
+      "originalTitle": "Banjir Padang rendam Tunggul Hitam, 455 warga dievakuasi dan ratusan mengungsi",
+      "originalDescription": "Foto udara banjir yang merendam permukiman di kawasan Tunggul Hitam, Padang, Sumatera Barat, Jumat (18/12/2026). Badan ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/Banjir-rendam-kota-Padang-181226-Ief-1.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:16:55+00:00",
+      "originalUrl": "https://www.antaranews.com/foto/5926817/banjir-padang-rendam-tunggul-hitam-455-warga-dievakuasi-dan-ratusan-mengungsi"
+    },
+    {
+      "id": "a311f5301f4563ea",
+      "title": "Balita di Bali Diduga Diculik Saat Main Depan Rumah, 2 Pelaku Ditangkap",
+      "description": "Balita perempuan berinisial AIM diduga diculik ketika bermain di depan rumahnya di Jalan Teuku Umar Barat, Denpasar Barat, Kota Denpasar, Bali.",
+      "originalTitle": "Balita di Bali Diduga Diculik Saat Main Depan Rumah, 2 Pelaku Ditangkap",
+      "originalDescription": "Balita perempuan berinisial AIM diduga diculik ketika bermain di depan rumahnya di Jalan Teuku Umar Barat, Denpasar Barat, Kota Denpasar, Bali.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/dua-terduga-penculik-anak-di-denpasar-1797565303279_169.png?w=360&q=90",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:09:30+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8803388/balita-di-bali-diduga-diculik-saat-main-depan-rumah-2-pelaku-ditangkap"
+    },
+    {
+      "id": "dd47e171849ff0e2",
+      "title": "Emas Galeri24-UBS Rp2,3 jutaan, Antam Rp2,5 juta per gram di Pegadaian",
+      "description": "Harga emas di laman Pegadaian dikutip dari Jakarta, Jumat, pukul 10.40 WIB, untuk jenama Galeri24 dan UBS berada di ...",
+      "originalTitle": "Emas Galeri24-UBS Rp2,3 jutaan, Antam Rp2,5 juta per gram di Pegadaian",
+      "originalDescription": "Harga emas di laman Pegadaian dikutip dari Jakarta, Jumat, pukul 10.40 WIB, untuk jenama Galeri24 dan UBS berada di ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/01/05/emas-sumbang-inflasi-terbesar-sepanjang-2025-2700799.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:04:16+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926802/emas-galeri24-ubs-rp23-jutaan-antam-rp25-juta-per-gram-di-pegadaian"
+    },
+    {
+      "id": "c675e67949814198",
+      "title": "Syafiq A. Mughni Ungkap Tiga Kunci Pelindungan Pekerja Migran Indonesia",
+      "description": "MUHAMMADIYAH.OR.ID, JEPANG – Pelindungan Pekerja Migran Indonesia (PMI) perlu dibangun melalui tiga aspek utama, yakni kepastian legalitas dan pemenuhan hak pekerja, peningkatan kapasitas dan keterampilan, serta penguatan komunitas sebagai jaringan dukungan dan perlindungan bersama. Hal tersebut disampaikan Ketua Pimpinan Pusat (PP) Muhammadiyah yang juga merupakan Anggota Dewan Pertimbangan Presiden (Wantimpres) Republik Indonesia, Syafiq A. Mughni, […] The post Syafiq A. Mughni Ungkap Tiga Kunci Pelindungan Pekerja Migran Indonesia appeared first on Muhammadiyah .",
+      "originalTitle": "Syafiq A. Mughni Ungkap Tiga Kunci Pelindungan Pekerja Migran Indonesia",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JEPANG – Pelindungan Pekerja Migran Indonesia (PMI) perlu dibangun melalui tiga aspek utama, yakni kepastian legalitas dan pemenuhan hak pekerja, peningkatan kapasitas dan keterampilan, serta penguatan komunitas sebagai jaringan dukungan dan perlindungan bersama. Hal tersebut disampaikan Ketua Pimpinan Pusat (PP) Muhammadiyah yang juga merupakan Anggota Dewan Pertimbangan Presiden (Wantimpres) Republik Indonesia, Syafiq A. Mughni, […] The post Syafiq A. Mughni Ungkap Tiga Kunci Pelindungan Pekerja Migran Indonesia appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Syafiq-A.-Mughni-Ungkap-Tiga-Kunci-Pelindungan-Pekerja-Migran-Indonesia.jpeg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:04:00+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/syafiq-a-mughni-ungkap-tiga-kunci-pelindungan-pekerja-migran-indonesia"
+    },
+    {
+      "id": "755204d59c192552",
+      "title": "Menag minta pejabat Kemenag percepat penyelesaian urusan birokrasi",
+      "description": "Menteri Agama Nasaruddin Umar menginstruksikan jajaran pejabat Eselon I Kementerian Agama mempercepat penyelesaian ...",
+      "originalTitle": "Menag minta pejabat Kemenag percepat penyelesaian urusan birokrasi",
+      "originalDescription": "Menteri Agama Nasaruddin Umar menginstruksikan jajaran pejabat Eselon I Kementerian Agama mempercepat penyelesaian ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/23431.jpg",
+      "category": "Islamic National",
+      "tags": [
+        "Islamic National"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:01:07+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926796/menag-minta-pejabat-kemenag-percepat-penyelesaian-urusan-birokrasi"
+    },
+    {
+      "id": "27a0fb4cbc115365",
+      "title": "Jepang usulkan verifikasi usia pengguna medsos dan gim daring",
+      "description": "Panel pemerintah Jepang, Jumat, mengusulkan kewajiban verifikasi usia dan penilaian risiko bagi platform media sosial ...",
+      "originalTitle": "Jepang usulkan verifikasi usia pengguna medsos dan gim daring",
+      "originalDescription": "Panel pemerintah Jepang, Jumat, mengusulkan kewajiban verifikasi usia dan penilaian risiko bagi platform media sosial ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/bendera-Jepang.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:00:09+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926793/jepang-usulkan-verifikasi-usia-pengguna-medsos-dan-gim-daring"
+    },
+    {
+      "id": "fd56f8557ec96685",
+      "title": "HP Korban Hilang, Pembunuh Pasutri Bos Toko 175 Masih Misterius",
+      "description": "Pasangan suami istri (pasutri) tewas di dalam toko mereka di Jalan Suyudono, Bulustalan, Kota Semarang, Jawa Tengah. Pembunuh pasutri itu masih jadi misteri.",
+      "originalTitle": "HP Korban Hilang, Pembunuh Pasutri Bos Toko 175 Masih Misterius",
+      "originalDescription": "Pasangan suami istri (pasutri) tewas di dalam toko mereka di Jalan Suyudono, Bulustalan, Kota Semarang, Jawa Tengah. Pembunuh pasutri itu masih jadi misteri.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/pembunuhan-di-semarang-1797499478156_169.jpeg?w=360&q=90",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T03:54:16+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8803373/hp-korban-hilang-pembunuh-pasutri-bos-toko-175-masih-misterius"
+    },
+    {
+      "id": "3e16ccbbfe6a1b05",
+      "title": "Israelis block roads in violent anti-government protests",
+      "description": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+      "originalTitle": "Israelis block roads in violent anti-government protests",
+      "originalDescription": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-03.46.25-1797565749.png?resize=1200%2C675",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T03:53:14+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests"
+    },
+    {
+      "id": "6800deb4103d1db5",
+      "title": "Perkuat Pelindungan Pekerja Migran, Muhammadiyah Optimalkan Jaringan Diaspora di Jepang",
+      "description": "MUHAMMADIYAH.OR.ID, JEPANG – Ketua Pimpinan Pusat (PP) Muhammadiyah, Syafiq Abdul Mughni, mendorong penguatan peran Muhammadiyah dalam pelindungan dan pemberdayaan Pekerja Migran Indonesia (PMI) di luar negeri melalui jaringan organisasi dan komunitas diaspora. Hal tersebut disampaikan Syafiq dalam rangkaian kunjungan kerja dan dialog bersama komunitas PMI di Fukuoka dan Osaka, Jepang, pada 13–15 Desember 2026. Dalam […] The post Perkuat Pelindungan Pekerja Migran, Muhammadiyah Optimalkan Jaringan Diaspora di Jepang appeared first on Muhammadiyah .",
+      "originalTitle": "Perkuat Pelindungan Pekerja Migran, Muhammadiyah Optimalkan Jaringan Diaspora di Jepang",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JEPANG – Ketua Pimpinan Pusat (PP) Muhammadiyah, Syafiq Abdul Mughni, mendorong penguatan peran Muhammadiyah dalam pelindungan dan pemberdayaan Pekerja Migran Indonesia (PMI) di luar negeri melalui jaringan organisasi dan komunitas diaspora. Hal tersebut disampaikan Syafiq dalam rangkaian kunjungan kerja dan dialog bersama komunitas PMI di Fukuoka dan Osaka, Jepang, pada 13–15 Desember 2026. Dalam […] The post Perkuat Pelindungan Pekerja Migran, Muhammadiyah Optimalkan Jaringan Diaspora di Jepang appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Perkuat-Pelindungan-Pekerja-Migran-Muhammadiyah-Optimalkan-Jaringan-Diaspora-di-Jepang.jpeg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T03:48:40+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/perkuat-pelindungan-pekerja-migran-muhammadiyah-optimalkan-jaringan-diaspora-di-jepang"
+    },
+    {
+      "id": "9c4ee0543aca32f9",
+      "title": "Rupiah menguat didorong optimisme terhadap saham terkait AI",
+      "description": "Nilai tukar rupiah terhadap dolar AS pada pembukaan perdagangan Jumat, bergerak menguat 17 poin atau 0,09 persen ...",
+      "originalTitle": "Rupiah menguat didorong optimisme terhadap saham terkait AI",
+      "originalDescription": "Nilai tukar rupiah terhadap dolar AS pada pembukaan perdagangan Jumat, bergerak menguat 17 poin atau 0,09 persen ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/07/01/jumlah-peredaran-uang-pada-mei-2026-2815165.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T03:47:57+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926781/rupiah-menguat-didorong-optimisme-terhadap-saham-terkait-ai"
+    },
+    {
+      "id": "05c6cbf7e7029243",
+      "title": "Guru Besar UMJ soroti implementasi KUHP baru dalam penegakan hukum",
+      "description": "Guru Besar Bidang Ilmu Hukum Pidana Fakultas Hukum Universitas Muhammadiyah Jakarta (UMJ) Prof. Dr. Chairul Huda ...",
+      "originalTitle": "Guru Besar UMJ soroti implementasi KUHP baru dalam penegakan hukum",
+      "originalDescription": "Guru Besar Bidang Ilmu Hukum Pidana Fakultas Hukum Universitas Muhammadiyah Jakarta (UMJ) Prof. Dr. Chairul Huda ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/IMG-20261217-WA0039.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T03:30:49+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926769/guru-besar-umj-soroti-implementasi-kuhp-baru-dalam-penegakan-hukum"
+    },
+    {
+      "id": "b161996894082cdd",
+      "title": "Parlemen AS desak Israel bebaskan dokter anak Gaza",
+      "description": "Lima anggota parlemen Partai Demokrat Amerika Serikat (AS) pada Kamis (17/12) mengajukan resolusi yang mendesak ...",
+      "originalTitle": "Parlemen AS desak Israel bebaskan dokter anak Gaza",
+      "originalDescription": "Lima anggota parlemen Partai Demokrat Amerika Serikat (AS) pada Kamis (17/12) mengajukan resolusi yang mendesak ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/Gaza-luluh-lantak-setelah-2-tahun-diserbu-Israel.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T03:06:02+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926739/parlemen-as-desak-israel-bebaskan-dokter-anak-gaza"
+    },
+    {
+      "id": "7f60b722cc076b4c",
+      "title": "Cara Gus Dur Melipatgandakan Warisan",
+      "description": "Gus Dur tak sekadar mewarisi nama besar, melainkan melipatgandakannya. Haulnya jangan cuma jadi ritual doa, tapi ujian keberanian kita.",
+      "originalTitle": "Cara Gus Dur Melipatgandakan Warisan",
+      "originalDescription": "Gus Dur tak sekadar mewarisi nama besar, melainkan melipatgandakannya. Haulnya jangan cuma jadi ritual doa, tapi ujian keberanian kita.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/gus-dur-haul_1797562445.webp",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T03:00:47+00:00",
+      "originalUrl": "https://www.nu.or.id/opini/cara-gus-dur-melipatgandakan-warisan-hqPJw"
+    },
+    {
+      "id": "01df8be84aa4b579",
+      "title": "How Afghan women are resisting the medical school ban",
+      "description": "Afghan women, banned from medical education by the Taliban, are engaging in secretive learning or leaving the country. This has severely impacted health care services.",
+      "originalTitle": "How Afghan women are resisting the medical school ban",
+      "originalDescription": "Afghan women, banned from medical education by the Taliban, are engaging in secretive learning or leaving the country. This has severely impacted health care services.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797561166442-3e0606ea9d081642.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T02:36:56+00:00",
+      "originalUrl": "https://www.arabnews.com/world/how-afghan-women-are-resisting-the-medical-school-ban-3016933"
+    },
+    {
+      "id": "ee0a56cc89c5f9b7",
+      "title": "Rescue teams search for survivors after deadly landslide in Peru",
+      "description": "Emergency crews and volunteers are digging through the rubble after a landslide of mud and rocks.",
+      "originalTitle": "Rescue teams search for survivors after deadly landslide in Peru",
+      "originalDescription": "Emergency crews and volunteers are digging through the rubble after a landslide of mud and rocks.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797561195.jpg?resize=1920%2C1080&quality=80",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T02:33:21+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru"
+    },
+    {
+      "id": "5bbb8a4e3f8e850f",
+      "title": "Naskah Khutbah Jumat: Menyikapi Kehidupan Dunia",
+      "description": "اَلْحَمْدُ للهِ الَّذِيْ أَنْزَلَ الْفُرْقَانَ لِلْعَالَمِيْنَ بَشِيْرًا وَنَذَيِرًا. أَشْهَدُ أَنْ لَا إِلَهَ إِلاَّ اللهُ وَحْدَهُ لَا شَرِيْكَ لَهُ. وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُوْلُهُ الْمَبْعُوْثُ الَّذِيْ أَنْزَلَ عَلَيْنَا بِأَنْوَاعِ النِّعَمِ...",
+      "originalTitle": "Naskah Khutbah Jumat: Menyikapi Kehidupan Dunia",
+      "originalDescription": "اَلْحَمْدُ للهِ الَّذِيْ أَنْزَلَ الْفُرْقَانَ لِلْعَالَمِيْنَ بَشِيْرًا وَنَذَيِرًا. أَشْهَدُ أَنْ لَا إِلَهَ إِلاَّ اللهُ وَحْدَهُ لَا شَرِيْكَ لَهُ. وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُوْلُهُ الْمَبْعُوْثُ الَّذِيْ أَنْزَلَ عَلَيْنَا بِأَنْوَاعِ النِّعَمِ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/026212100-1753702668-830-556.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T02:25:54+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq7yr6366/naskah-khutbah-jumat-menyikapi-kehidupan-dunia"
+    },
+    {
+      "id": "88e8f5a685ab4437",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "originalTitle": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "originalDescription": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T02:02:10+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "1ff17281fa126068",
+      "title": "AS dan Mesir Sepakati Pelatihan Pasukan Polisi Baru untuk Gaza",
+      "description": "Dewan Perdamaian AS dan Palestina menandatangani perjanjian dengan Mesir untuk melatih pasukan kepolisian baru di Gaza, menggantikan kekuasaan Hamas.",
+      "originalTitle": "AS dan Mesir Sepakati Pelatihan Pasukan Polisi Baru untuk Gaza",
+      "originalDescription": "Dewan Perdamaian AS dan Palestina menandatangani perjanjian dengan Mesir untuk melatih pasukan kepolisian baru di Gaza, menggantikan kekuasaan Hamas.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/01/20/israel-palestiniansgaza-ceasefire-hamas-police-4_169.jpeg?w=360&q=90",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T01:55:47+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8803250/as-dan-mesir-sepakati-pelatihan-pasukan-polisi-baru-untuk-gaza"
+    },
+    {
+      "id": "4a9c2a06d3e8cd03",
+      "title": "Muhammadiyah itu Asy‘ariyah, Maturidiyah, atau Salafi? Ini Penjelasannya",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Muhammadiyah menjadikan Al-Qur’an dan Sunah sebagai sumber utama dalam membangun pemahaman akidah. Karena itu, Muhammadiyah tidak mengikatkan diri pada satu mazhab teologi tertentu, seperti Asy‘ariyah, Maturidiyah, atau Salafiyah. Pemikiran para ulama Ahlusunah dari berbagai tradisi tetap menjadi rujukan selama sejalan dengan Al-Qur’an dan Sunah. Penjelasan tersebut disampaikan Sekretaris Majelis Tarjih dan Tajdid […] The post Muhammadiyah itu Asy‘ariyah, Maturidiyah, atau Salafi? Ini Penjelasannya appeared first on Muhammadiyah .",
+      "originalTitle": "Muhammadiyah itu Asy‘ariyah, Maturidiyah, atau Salafi? Ini Penjelasannya",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Muhammadiyah menjadikan Al-Qur’an dan Sunah sebagai sumber utama dalam membangun pemahaman akidah. Karena itu, Muhammadiyah tidak mengikatkan diri pada satu mazhab teologi tertentu, seperti Asy‘ariyah, Maturidiyah, atau Salafiyah. Pemikiran para ulama Ahlusunah dari berbagai tradisi tetap menjadi rujukan selama sejalan dengan Al-Qur’an dan Sunah. Penjelasan tersebut disampaikan Sekretaris Majelis Tarjih dan Tajdid […] The post Muhammadiyah itu Asy‘ariyah, Maturidiyah, atau Salafi? Ini Penjelasannya appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2022/02/WhatsApp-Image-2022-02-14-at-12.45.00-1.jpeg",
+      "category": "Charge and Ulama",
+      "tags": [
+        "Charge and Ulama"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T01:51:43+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhammadiyah-itu-asyariyah-maturidiyah-atau-salafi-ini-penjelasannya"
+    },
+    {
+      "id": "4d400aac23e4b86d",
+      "title": "Dari Arsip De Sumatra Post 1928 Menuju Muktamar Medan 2027",
+      "description": "Menemukan kembali berita tentang Kongres Akbar Muhammadiyah di Yogyakarta melalui koran berbahasa Belanda yang terbit di Medan, hampir satu abad lalu. Saya sedang menelusuri arsip pemberitaan tentang Muktamar Muhammadiyah. Salah satu situs yang saya buka adalah Delpher (https://www.delpher.nl/), sebuah pangkalan arsip digital yang dikelola Perpustakaan Nasional Belanda (Koninklijke Bibliotheek). Situs ini menyimpan berbagai terbitan lama, […] The post Dari Arsip De Sumatra Post 1928 Menuju Muktamar Medan 2027 appeared first on Muhammadiyah .",
+      "originalTitle": "Dari Arsip De Sumatra Post 1928 Menuju Muktamar Medan 2027",
+      "originalDescription": "Menemukan kembali berita tentang Kongres Akbar Muhammadiyah di Yogyakarta melalui koran berbahasa Belanda yang terbit di Medan, hampir satu abad lalu. Saya sedang menelusuri arsip pemberitaan tentang Muktamar Muhammadiyah. Salah satu situs yang saya buka adalah Delpher (https://www.delpher.nl/), sebuah pangkalan arsip digital yang dikelola Perpustakaan Nasional Belanda (Koninklijke Bibliotheek). Situs ini menyimpan berbagai terbitan lama, […] The post Dari Arsip De Sumatra Post 1928 Menuju Muktamar Medan 2027 appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Dari-Arsip-De-Sumatra-Post-1928-Menuju-Muktamar-Medan-2027.jpeg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T01:42:36+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/dari-arsip-de-sumatra-post-1928-menuju-muktamar-medan-2027"
+    },
+    {
+      "id": "4d17718bc53fb9f7",
+      "title": "Temuan Ilmiah Dapat Menjadi Penguat, Bukan Penentu Tafsir Al-Qur’an",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Penemuan ilmiah dapat menjadi salah satu pintu untuk memahami tanda-tanda kebesaran Allah dalam Al-Qur’an. Namun, umat Islam perlu berhati-hati ketika menggunakan teori dan temuan sains sebagai penguat penafsiran ayat. Sebab, tidak semua hasil penelitian memiliki tingkat kepastian yang sama. Hal tersebut disampaikan Wakil Ketua Majelis Tarjih dan Tajdid Pimpinan Wilayah Muhammadiyah DKI […] The post Temuan Ilmiah Dapat Menjadi Penguat, Bukan Penentu Tafsir Al-Qur’an appeared first on Muhammadiyah .",
+      "originalTitle": "Temuan Ilmiah Dapat Menjadi Penguat, Bukan Penentu Tafsir Al-Qur’an",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Penemuan ilmiah dapat menjadi salah satu pintu untuk memahami tanda-tanda kebesaran Allah dalam Al-Qur’an. Namun, umat Islam perlu berhati-hati ketika menggunakan teori dan temuan sains sebagai penguat penafsiran ayat. Sebab, tidak semua hasil penelitian memiliki tingkat kepastian yang sama. Hal tersebut disampaikan Wakil Ketua Majelis Tarjih dan Tajdid Pimpinan Wilayah Muhammadiyah DKI […] The post Temuan Ilmiah Dapat Menjadi Penguat, Bukan Penentu Tafsir Al-Qur’an appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/10/al-quran.jpg",
+      "category": "Arabic and Hadis",
+      "tags": [
+        "Arabic and Hadis"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T01:38:57+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/temuan-ilmiah-dapat-menjadi-penguat-bukan-penentu-tafsir-al-quran"
+    },
+    {
+      "id": "7d1e794a82b036bb",
+      "title": "Islam dan Sains Tidak Seharusnya Dipertentangkan",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Hubungan antara Islam dan sains kerap digambarkan dalam kerangka pertentangan. Padahal, dalam perspektif Islam, keduanya memiliki hubungan yang saling melengkapi. Sains membantu manusia memahami hukum alam, sementara agama memberikan arah agar pengetahuan tersebut digunakan untuk kemaslahatan. Pandangan tersebut disampaikan Wakil Ketua Majelis Tarjih dan Tajdid Pimpinan Wilayah Muhammadiyah DKI Jakarta, Nur Fajri […] The post Islam dan Sains Tidak Seharusnya Dipertentangkan appeared first on Muhammadiyah .",
+      "originalTitle": "Islam dan Sains Tidak Seharusnya Dipertentangkan",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Hubungan antara Islam dan sains kerap digambarkan dalam kerangka pertentangan. Padahal, dalam perspektif Islam, keduanya memiliki hubungan yang saling melengkapi. Sains membantu manusia memahami hukum alam, sementara agama memberikan arah agar pengetahuan tersebut digunakan untuk kemaslahatan. Pandangan tersebut disampaikan Wakil Ketua Majelis Tarjih dan Tajdid Pimpinan Wilayah Muhammadiyah DKI Jakarta, Nur Fajri […] The post Islam dan Sains Tidak Seharusnya Dipertentangkan appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2025/09/Al-Quran-dan-Sains.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T01:32:03+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/islam-dan-sains-tidak-seharusnya-dipertentangkan"
+    },
+    {
+      "id": "07c0153f9353cedb",
+      "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+      "description": "WELLINGTON, New Zealand: A major independent inquiry into antisemitism in Australia said in its final report that there was no intelligence failure among the country’s security and law enforcement agencies that could have prevented the deadly 2025 shooting at a Hanukkah celebration at Sydney’s Bondi Beach. The royal commission, which is the most powerful form of inquiry that can be ordered by an Australian government, published the final report of more than 1,000 pages on Friday. The probe was e",
+      "originalTitle": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+      "originalDescription": "WELLINGTON, New Zealand: A major independent inquiry into antisemitism in Australia said in its final report that there was no intelligence failure among the country’s security and law enforcement agencies that could have prevented the deadly 2025 shooting at a Hanukkah celebration at Sydney’s Bondi Beach. The royal commission, which is the most powerful form of inquiry that can be ordered by an Australian government, published the final report of more than 1,000 pages on Friday. The probe was e",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797554526778-d81dcbefb45f9d4b.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T00:42:20+00:00",
+      "originalUrl": "https://www.arabnews.com/world/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-shooting-3016932"
+    },
     {
       "id": "9cf7bc5cd7637d6e",
       "title": "Penonton islam sertai pemujaan dalam konsert berdepan tindakan syariah",
@@ -286,6 +1187,81 @@
       "region": "",
       "publishedAt": "2026-12-18T00:29:34+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1765233/penonton-islam-sertai-pemujaan-dalam-konsert-berdepan-tindakan"
+    },
+    {
+      "id": "2cea287fc0a71444",
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "description": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+      "originalTitle": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "originalDescription": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2447d667501-1797539798.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T00:07:56+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training"
+    },
+    {
+      "id": "2d53f336bb0785df",
+      "title": "STPN dan PWNU DIY Jalin Kerja Sama Percepat Sertifikasi Tanah Wakaf",
+      "description": "STPN dan PWNU DIY menjalin kerja sama pengelolaan serta percepat sertifikasi tanah wakaf. Kolaborasi menyasar pendataan dan legalitas aset wakaf.",
+      "originalTitle": "STPN dan PWNU DIY Jalin Kerja Sama Percepat Sertifikasi Tanah Wakaf",
+      "originalDescription": "STPN dan PWNU DIY menjalin kerja sama pengelolaan serta percepat sertifikasi tanah wakaf. Kolaborasi menyasar pendataan dan legalitas aset wakaf.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ttd-kerja-sama-stpn-pwnu-diy-news-18122026_1797558615.webp",
+      "category": "Sharia Economics",
+      "tags": [
+        "Sharia Economics"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T00:00:30+00:00",
+      "originalUrl": "https://www.nu.or.id/daerah/stpn-dan-pwnu-diy-jalin-kerja-sama-percepat-sertifikasi-tanah-wakaf-BgVul"
+    },
+    {
+      "id": "66bf43ac19d66757",
+      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "description": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "originalTitle": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "originalDescription": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1-1796420952.jpg?resize=1920%2C1440",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
     },
     {
       "id": "9cddeadc84006ee5",
@@ -363,6 +1339,31 @@
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/un-vote-lebanon-peacekeeper-proposal-expected-friday-report-says"
     },
     {
+      "id": "5a3640a96484ba32",
+      "title": "KH Khoirul Hafidz dan KH Hamim Kholili Nahkodai PCNU Kabupaten Malang 2026-2031",
+      "description": "KH Khoirul Hafidz dan KH Hamim Kholili terpilih pimpin PCNU Kabupaten Malang periode 2026-2031. Keduanya berkomitmen memperkuat khidmah organisasi.",
+      "originalTitle": "KH Khoirul Hafidz dan KH Hamim Kholili Nahkodai PCNU Kabupaten Malang 2026-2031",
+      "originalDescription": "KH Khoirul Hafidz dan KH Hamim Kholili terpilih pimpin PCNU Kabupaten Malang periode 2026-2031. Keduanya berkomitmen memperkuat khidmah organisasi.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ketua-nu-malang-2026-2031-news-19-12-2026-noj_1797557247.webp",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T23:00:13+00:00",
+      "originalUrl": "https://www.nu.or.id/daerah/kh-khoirul-hafidz-dan-kh-hamim-kholili-nahkodai-pcnu-kabupaten-malang-2026-2031-3fNFa"
+    },
+    {
       "id": "4f11ce43f4feb150",
       "title": "Menteri Pertahanan Saudi bertemu Menteri Luar Negeri Inggris di London bahas hubungan dan kerja sama",
       "description": "Pangeran Khalid bin Salman dan Menteri Luar Negeri Inggris Ed Miliband hari ini di London membahas hubungan bilateral dan upaya perdamaian.",
@@ -438,6 +1439,31 @@
       "originalUrl": "https://www.antaranews.com/berita/5926571/jakarta-bakal-diguyur-hujan-pada-jumat-sore"
     },
     {
+      "id": "1b4b065f17b0337e",
+      "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation",
+      "description": "JERUSALEM: A week after being sworn in, Israel’s new government has already reversed some of former Prime Minister Benjamin Netanyahu ‘s most divisive policies, hoping to heal the country’s bitter divides and restore its international standing after three years of war. Prime Minister Gadi Eisenkot has delivered on two of his main campaign promises. He launched a state inquiry into the security and policy failures around the Oct. 7, 2023, attack, and he has largely undone Netanyahu’s judicial ove",
+      "originalTitle": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation",
+      "originalDescription": "JERUSALEM: A week after being sworn in, Israel’s new government has already reversed some of former Prime Minister Benjamin Netanyahu ‘s most divisive policies, hoping to heal the country’s bitter divides and restore its international standing after three years of war. Prime Minister Gadi Eisenkot has delivered on two of his main campaign promises. He launched a state inquiry into the security and policy failures around the Oct. 7, 2023, attack, and he has largely undone Netanyahu’s judicial ove",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797545349718-ae20ba525fa0785a.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T22:16:04+00:00",
+      "originalUrl": "https://www.arabnews.com/middle-east/israels-new-government-is-reversing-some-netanyahu-policies-hoping-to-ease-its-isolation-3016925"
+    },
+    {
       "id": "512dd25abbff751e",
       "title": "Wisma Putra investigates allegations of misconduct by diplomatic staff in Nepal",
       "description": "KUALA LUMPUR: The Ministry of Foreign Affairs (MOFA) establishes a special committee to investigate allegations of misconduct involving a Malaysian diplomatic staff member deployed at the Malaysian Embassy in Kathmandu, Nepal.",
@@ -461,6 +1487,31 @@
       "region": "",
       "publishedAt": "2026-12-17T22:10:40+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1765107/wisma-putra-siasat-dakwaan-salah-laku-pegawai-diplomatik-di-nepal"
+    },
+    {
+      "id": "e11354638180d1c7",
+      "title": "Saudi and UK defense ministers discuss regional security in London talks",
+      "description": "RIYADH: Saudi Arabia's Defense Minister Prince Khalid bin Salman held talks with his British counterpart Wes Streeting in London on Thursday. He also met with the British Foreign Secretary Ed Miliband and other UK officials. Prince Khalid arrived in the UK on an official visit earlier on Thursday ahead of his meeting with Streeting. \"We discussed aspects of our ongoing defense cooperation and future prospects within the framework of the Saudi-UK strategic partnership,\" Prince Khalid said in a po",
+      "originalTitle": "Saudi and UK defense ministers discuss regional security in London talks",
+      "originalDescription": "RIYADH: Saudi Arabia's Defense Minister Prince Khalid bin Salman held talks with his British counterpart Wes Streeting in London on Thursday. He also met with the British Foreign Secretary Ed Miliband and other UK officials. Prince Khalid arrived in the UK on an official visit earlier on Thursday ahead of his meeting with Streeting. \"We discussed aspects of our ongoing defense cooperation and future prospects within the framework of the Saudi-UK strategic partnership,\" Prince Khalid said in a po",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797543932268-44a56efbc1b937da.jpeg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T22:06:35+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/saudi-and-uk-defense-ministers-discuss-regional-security-in-london-talks-3016855"
     },
     {
       "id": "b90994959924a27e",
@@ -513,6 +1564,81 @@
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-signs-deal-train-gaza-police-force"
     },
     {
+      "id": "0f1b6cbf316f549c",
+      "title": "House of Hype",
+      "description": "Discover the Wonderverse, an immersive experience at the House of Hype where reality meets trippy worlds, outrageous style and wild games. You can find the theme park at Boulevard Riyadh City and learn more at riyadh.platinumlist.net.",
+      "originalTitle": "House of Hype",
+      "originalDescription": "Discover the Wonderverse, an immersive experience at the House of Hype where reality meets trippy worlds, outrageous style and wild games. You can find the theme park at Boulevard Riyadh City and learn more at riyadh.platinumlist.net.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794483790597-b5b3107e07397352.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T21:06:07+00:00",
+      "originalUrl": "https://www.arabnews.com/ksa-today/house-of-hype-3016917"
+    },
+    {
+      "id": "1a85e3e4a435ccf2",
+      "title": "Board games",
+      "description": "Level Up social hub invites people every Monday to enjoy a night of board and card games, laughter and fun. Anyone attending alone will be grouped with new people, so there is no need to worry about flying solo. For more information, check out riyadh.platinumlist.net.",
+      "originalTitle": "Board games",
+      "originalDescription": "Level Up social hub invites people every Monday to enjoy a night of board and card games, laughter and fun. Anyone attending alone will be grouped with new people, so there is no need to worry about flying solo. For more information, check out riyadh.platinumlist.net.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794483758650-bfc4b017363acc3c.png",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T21:05:06+00:00",
+      "originalUrl": "https://www.arabnews.com/ksa-today/board-games-3016916"
+    },
+    {
+      "id": "3f99e7b3693dd643",
+      "title": "Cowboy Town",
+      "description": "Explore a world of cowboy adventures, lively performances, and Western charm at Cowboy Town. It runs until Jan. 15. Tickets and more information are available on the jeddah.platinumlist.net website.",
+      "originalTitle": "Cowboy Town",
+      "originalDescription": "Explore a world of cowboy adventures, lively performances, and Western charm at Cowboy Town. It runs until Jan. 15. Tickets and more information are available on the jeddah.platinumlist.net website.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/arabnews-import/2026/06/1-_cowboy_town.jpeg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T21:02:32+00:00",
+      "originalUrl": "https://www.arabnews.com/ksa-today/cowboy-town-3016914"
+    },
+    {
       "id": "2966824a7e1ad86b",
       "title": "PB IPSI utamakan kualitas dalam membawa pencak silat mendunia",
       "description": "Pengurus Besar Ikatan Pencak Silat Indonesia (PB IPSI) mengutamakan peningkatan kualitas kepelatihan sebagai salah satu ...",
@@ -538,6 +1664,56 @@
       "originalUrl": "https://www.antaranews.com/berita/5926544/pb-ipsi-utamakan-kualitas-dalam-membawa-pencak-silat-mendunia"
     },
     {
+      "id": "8a1cd290d40a75bf",
+      "title": "Can an AI model developed in the US work for Saudi patients?",
+      "description": "ALKHOBAR: An artificial intelligence model that estimates a patient’s risk of ischemic stroke over the next decade is raising a question beyond its predictive capabilities: Can a system trained on patients in Boston work just as reliably in Saudi Arabia? Researchers at Mass General Brigham have developed ECG2Stroke, a deep-learning model that estimates a person’s 10-year risk of ischemic stroke using data extracted from an electrocardiogram, alongside age and sex. The approach could eventually t",
+      "originalTitle": "Can an AI model developed in the US work for Saudi patients?",
+      "originalDescription": "ALKHOBAR: An artificial intelligence model that estimates a patient’s risk of ischemic stroke over the next decade is raising a question beyond its predictive capabilities: Can a system trained on patients in Boston work just as reliably in Saudi Arabia? Researchers at Mass General Brigham have developed ECG2Stroke, a deep-learning model that estimates a person’s 10-year risk of ischemic stroke using data extracted from an electrocardiogram, alongside age and sex. The approach could eventually t",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797510759462-31ddf99f7a2c7608.jpeg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T20:47:01+00:00",
+      "originalUrl": "https://www.arabnews.com/eye-on-ai/can-an-ai-model-developed-in-the-us-work-for-saudi-patients-3015125"
+    },
+    {
+      "id": "375d717fcfecc41b",
+      "title": "West Bank settlement construction plans a ‘worrying signal’, says France",
+      "description": "PARIS: The approval of plans to build more than 3,000 new homes in Israeli settlements in the occupied West Bank is a “worrying signal,” the French foreign ministry spokesman said Thursday. While France has already “begun discussions” with Israel’s new government, “we will judge it by its actions,” Pascal Confavreux warned at a press briefing, adding: “We expect a change of course.” On Wednesday, an Israeli settlement planning committee approved the advancement of 3,028 housing units, according",
+      "originalTitle": "West Bank settlement construction plans a ‘worrying signal’, says France",
+      "originalDescription": "PARIS: The approval of plans to build more than 3,000 new homes in Israeli settlements in the occupied West Bank is a “worrying signal,” the French foreign ministry spokesman said Thursday. While France has already “begun discussions” with Israel’s new government, “we will judge it by its actions,” Pascal Confavreux warned at a press briefing, adding: “We expect a change of course.” On Wednesday, an Israeli settlement planning committee approved the advancement of 3,028 housing units, according",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797539024253-bb43aa8cd72c81d6.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T20:25:55+00:00",
+      "originalUrl": "https://www.arabnews.com/middle-east/west-bank-settlement-construction-plans-a-worrying-signal-says-france-3016907"
+    },
+    {
       "id": "5cdb27b8fcd9f11f",
       "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
       "description": "Dune draws heavily on Islamic history and Middle Eastern culture. But does the sci-fi franchise challenge colonialism?",
@@ -561,6 +1737,56 @@
       "region": "",
       "publishedAt": "2026-12-17T20:22:32+00:00",
       "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226"
+    },
+    {
+      "id": "2675cb5cd6566af1",
+      "title": "Trump’s Board of Peace signs deal with Egypt to train new Gaza police force",
+      "description": "The Board of Peace and a US-backed Palestinian administration have signed a deal with Egypt to train 3,000 Palestinians for a new Gaza police force. This agreement is part of efforts toward stabilizing the region.",
+      "originalTitle": "Trump’s Board of Peace signs deal with Egypt to train new Gaza police force",
+      "originalDescription": "The Board of Peace and a US-backed Palestinian administration have signed a deal with Egypt to train 3,000 Palestinians for a new Gaza police force. This agreement is part of efforts toward stabilizing the region.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261216/4135940ec6fb-2026-12-16T142957Z_959429970_RC219PAXIY2U_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.JPG",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T20:21:07+00:00",
+      "originalUrl": "https://www.arabnews.com/middle-east/trumps-board-of-peace-signs-deal-with-egypt-to-train-new-gaza-police-force-3016902"
+    },
+    {
+      "id": "a6ccf0149e3dd19d",
+      "title": "West Bank paramedics risk their lives trying to save others as settler violence rises",
+      "description": "QARYUT, West Bank: Palestinian paramedic Bashar Al-Qaryuti says he was treating a patient suffering from gunshot wounds in the Israeli-occupied West Bank when he heard the crackle of gunfire. It was only later that he realized that a bullet, which ​he says was fired by militant Israeli settlers, had passed through the window of the ambulance he was in, killing his friend and work colleague Mohammed Mussa, a paramedic and ambulance driver. That moment on April 20, 2024, near the city of Nablus st",
+      "originalTitle": "West Bank paramedics risk their lives trying to save others as settler violence rises",
+      "originalDescription": "QARYUT, West Bank: Palestinian paramedic Bashar Al-Qaryuti says he was treating a patient suffering from gunshot wounds in the Israeli-occupied West Bank when he heard the crackle of gunfire. It was only later that he realized that a bullet, which ​he says was fired by militant Israeli settlers, had passed through the window of the ambulance he was in, killing his friend and work colleague Mohammed Mussa, a paramedic and ambulance driver. That moment on April 20, 2024, near the city of Nablus st",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797538241780-a744cf3c7529658f.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T20:16:32+00:00",
+      "originalUrl": "https://www.arabnews.com/middle-east/west-bank-paramedics-risk-their-lives-trying-to-save-others-as-settler-violence-rises-3016903"
     },
     {
       "id": "4ead491e95b189e4",
@@ -611,6 +1837,31 @@
       "region": "",
       "publishedAt": "2026-12-17T20:11:10+00:00",
       "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy"
+    },
+    {
+      "id": "f082e4c5f44426e9",
+      "title": "Seeing the Kingdom: The iconology of the everyday",
+      "description": "There is something fascinating about watching people encounter photographs of places and objects they know. During my recent visit to Misk Art Week in Riyadh, I found myself paying as much attention to the people around me as I did to the artworks. Their reactions to photographs of palm trees, traditional garments, roadside petrol stations and communal celebrations were marked by a particular kind of affection. There was recognition, familiarity and, perhaps most strikingly, a sense of cultural",
+      "originalTitle": "Seeing the Kingdom: The iconology of the everyday",
+      "originalDescription": "There is something fascinating about watching people encounter photographs of places and objects they know. During my recent visit to Misk Art Week in Riyadh, I found myself paying as much attention to the people around me as I did to the artworks. Their reactions to photographs of palm trees, traditional garments, roadside petrol stations and communal celebrations were marked by a particular kind of affection. There was recognition, familiarity and, perhaps most strikingly, a sense of cultural",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797507121959-a32ca994b316b061.jpeg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T20:00:22+00:00",
+      "originalUrl": "https://www.arabnews.com/the-space/seeing-the-kingdom-the-iconology-of-the-everyday-3016830"
     },
     {
       "id": "431ca8f2d1114745",
@@ -689,10 +1940,10 @@
     },
     {
       "id": "c602e5a0d8ac4d5b",
-      "title": "China sought safe transit for Red Sea oil shipments from Houthis: Report",
-      "description": "China sought safe transit for Red Sea oil shipments from Houthis: Report Submitted by MEE staff on Thu, 12/17/2026 - 17:38 If the Houthis allowed Chinese oil shipments to transit the Red Sea, they would effectively have undermined their blockade on Saudi Arabia Yemeni supporters of the Houthis protest against the Saudi-led military intervention in the country, in Sanaa, Yemen, on 30 November 2026 (Mohammed Huwais/AFP) Off China has paid the Houthis for safe transit through the Red Sea by promising not to disrupt shipments of dual-use technology that the Houthis use to construct ballistic and cruise missiles, according to Bloomberg. The report on Thursday does not say what components the Houthis are receiving from China, but US officials have long complained in public that Chinese parts are used to manufacture drones and other armaments. Using Chinese parts in armaments would not be unusual, as China’s industrial sector dominates the globe. The Wall Street Journal reported recently that almost a third of all manufactured goods are now made in China. China has sent more direct military aid to Iran. Beijing sent surface-to-air missile systems to Iran in the summer of 2025, Middle East Eye revealed . It delivered armed drones just before the US and Israel attacked Iran. Bloomberg reported that the Chinese sought to purchase Houthi protection for their oil shipments during direct negotiations in the summer, after the group announced they would blockade Saudi shipping. Bloomberg’s report did not point out the obvious loophole in this arrangement. Almost all Chinese oil purchases shipped via the Red Sea originate in Saudi Arabia. China is the kingdom’s largest oil buyer. By exempting Chinese oil shipments, the Houthis would have effectively defeated their own blockade. But such an understanding could explain why Red Sea traffic did not drop as much as expected. Iran receives Chinese surface-to-air missile batteries after Israel ceasefire deal Read More » Lloyd’s List Intel",
-      "originalTitle": "China sought safe transit for Red Sea oil shipments from Houthis: Report",
-      "originalDescription": "China sought safe transit for Red Sea oil shipments from Houthis: Report Submitted by MEE staff on Thu, 12/17/2026 - 17:38 If the Houthis allowed Chinese oil shipments to transit the Red Sea, they would effectively have undermined their blockade on Saudi Arabia Yemeni supporters of the Houthis protest against the Saudi-led military intervention in the country, in Sanaa, Yemen, on 30 November 2026 (Mohammed Huwais/AFP) Off China has paid the Houthis for safe transit through the Red Sea by promising not to disrupt shipments of dual-use technology that the Houthis use to construct ballistic and cruise missiles, according to Bloomberg. The report on Thursday does not say what components the Houthis are receiving from China, but US officials have long complained in public that Chinese parts are used to manufacture drones and other armaments. Using Chinese parts in armaments would not be unusual, as China’s industrial sector dominates the globe. The Wall Street Journal reported recently that almost a third of all manufactured goods are now made in China. China has sent more direct military aid to Iran. Beijing sent surface-to-air missile systems to Iran in the summer of 2025, Middle East Eye revealed . It delivered armed drones just before the US and Israel attacked Iran. Bloomberg reported that the Chinese sought to purchase Houthi protection for their oil shipments during direct negotiations in the summer, after the group announced they would blockade Saudi shipping. Bloomberg’s report did not point out the obvious loophole in this arrangement. Almost all Chinese oil purchases shipped via the Red Sea originate in Saudi Arabia. China is the kingdom’s largest oil buyer. By exempting Chinese oil shipments, the Houthis would have effectively defeated their own blockade. But such an understanding could explain why Red Sea traffic did not drop as much as expected. Iran receives Chinese surface-to-air missile batteries after Israel ceasefire deal Read More » Lloyd’s List Intel",
+      "title": "China sought safe transit from Houthis for Red Sea oil shipments: Report",
+      "description": "China sought safe transit from Houthis for Red Sea oil shipments: Report Submitted by MEE staff on Thu, 12/17/2026 - 17:38 If the Houthis allowed Chinese oil shipments to transit the Red Sea, they would effectively have undermined their blockade on Saudi Arabia Yemeni supporters of the Houthis protest against the Saudi-led military intervention in the country, in Sanaa, Yemen, on 30 November 2026 (Mohammed Huwais/AFP) Off China has paid the Houthis for safe transit through the Red Sea by promising not to disrupt shipments of dual-use technology that the Houthis use to construct ballistic and cruise missiles, according to Bloomberg. The report on Thursday does not say what components the Houthis are receiving from China, but US officials have long complained in public that Chinese parts are used to manufacture drones and other armaments. Using Chinese parts in armaments would not be unusual, as China’s industrial sector dominates the globe. The Wall Street Journal reported recently that almost a third of all manufactured goods are now made in China. China has sent more direct military aid to Iran. Beijing sent surface-to-air missile systems to Iran in the summer of 2025, Middle East Eye revealed . It delivered armed drones just before the US and Israel attacked Iran. Bloomberg reported that the Chinese sought to purchase Houthi protection for their oil shipments during direct negotiations in the summer, after the group announced they would blockade Saudi shipping. Bloomberg’s report did not point out the obvious loophole in this arrangement. Almost all Chinese oil purchases shipped via the Red Sea originate in Saudi Arabia. China is the kingdom’s largest oil buyer. By exempting Chinese oil shipments, the Houthis would have effectively defeated their own blockade. But such an understanding could explain why Red Sea traffic did not drop as much as expected. Iran receives Chinese surface-to-air missile batteries after Israel ceasefire deal Read More » Lloyd’s List Intel",
+      "originalTitle": "China sought safe transit from Houthis for Red Sea oil shipments: Report",
+      "originalDescription": "China sought safe transit from Houthis for Red Sea oil shipments: Report Submitted by MEE staff on Thu, 12/17/2026 - 17:38 If the Houthis allowed Chinese oil shipments to transit the Red Sea, they would effectively have undermined their blockade on Saudi Arabia Yemeni supporters of the Houthis protest against the Saudi-led military intervention in the country, in Sanaa, Yemen, on 30 November 2026 (Mohammed Huwais/AFP) Off China has paid the Houthis for safe transit through the Red Sea by promising not to disrupt shipments of dual-use technology that the Houthis use to construct ballistic and cruise missiles, according to Bloomberg. The report on Thursday does not say what components the Houthis are receiving from China, but US officials have long complained in public that Chinese parts are used to manufacture drones and other armaments. Using Chinese parts in armaments would not be unusual, as China’s industrial sector dominates the globe. The Wall Street Journal reported recently that almost a third of all manufactured goods are now made in China. China has sent more direct military aid to Iran. Beijing sent surface-to-air missile systems to Iran in the summer of 2025, Middle East Eye revealed . It delivered armed drones just before the US and Israel attacked Iran. Bloomberg reported that the Chinese sought to purchase Houthi protection for their oil shipments during direct negotiations in the summer, after the group announced they would blockade Saudi shipping. Bloomberg’s report did not point out the obvious loophole in this arrangement. Almost all Chinese oil purchases shipped via the Red Sea originate in Saudi Arabia. China is the kingdom’s largest oil buyer. By exempting Chinese oil shipments, the Houthis would have effectively defeated their own blockade. But such an understanding could explain why Red Sea traffic did not drop as much as expected. Iran receives Chinese surface-to-air missile batteries after Israel ceasefire deal Read More » Lloyd’s List Intel",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
@@ -963,6 +2214,31 @@
       "region": "",
       "publishedAt": "2026-12-17T18:11:12+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8803093/bejat-pria-di-sampang-coba-perkosa-sejumlah-lansia-termasuk-eks-mertua"
+    },
+    {
+      "id": "1ba50a927a2785d9",
+      "title": "UAE’s foreign minister urges progress on Trump’s Gaza peace plan in meeting with new Israeli counterpart",
+      "description": "DUBAI: The UAE’s Foreign Minister Sheikh Abdullah bin Zayed Al-Nahyan on Thursday called for the implementation of US President Donald Trump’s Gaza peace plan and increased humanitarian aid to Palestinians during talks with his newly appointed Israeli counterpart, Yair Lapid, in Abu Dhabi. Sheikh Abdullah, who is also deputy prime minister, reaffirmed his country’s support for the US-backed plan and stressed on ensuring sufficient humanitarian aid reaches civilians in Gaza, the Emirates News Age",
+      "originalTitle": "UAE’s foreign minister urges progress on Trump’s Gaza peace plan in meeting with new Israeli counterpart",
+      "originalDescription": "DUBAI: The UAE’s Foreign Minister Sheikh Abdullah bin Zayed Al-Nahyan on Thursday called for the implementation of US President Donald Trump’s Gaza peace plan and increased humanitarian aid to Palestinians during talks with his newly appointed Israeli counterpart, Yair Lapid, in Abu Dhabi. Sheikh Abdullah, who is also deputy prime minister, reaffirmed his country’s support for the US-backed plan and stressed on ensuring sufficient humanitarian aid reaches civilians in Gaza, the Emirates News Age",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797530387044-fbca889e6e4b67c9.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T18:01:35+00:00",
+      "originalUrl": "https://www.arabnews.com/middle-east/uaes-foreign-minister-urges-progress-on-trumps-gaza-peace-plan-in-meeting-with-new-israeli-counterpart-3016889"
     },
     {
       "id": "1b5e9fb14553abb0",
@@ -2218,14 +3494,14 @@
     },
     {
       "id": "fcae932b3f01d2fd",
-      "title": "Political Writers: Saudi Support for The People of Taiz as Humanity Responsibility at the Center of the Houshi Blockade · Global Voices",
+      "title": "Penulis politik: Dukungan Saudi bagi warga Taiz mencerminkan tanggung jawab kemanusiaan Kerajaan di tengah blokade Houthi yang zalim",
       "description": "The political writer Mubarak Al-Ati confirmed Saudi Arabia's great help for Yemeni citizens, including the surrounded Taiz, reflecting the responsibility of royal humanity.",
-      "originalTitle": "Penulis Politik: Dukungan Saudi untuk Warga Taiz Wujud Tanggung Jawab Kemanusiaan di Tengah Blokade Houthi",
+      "originalTitle": "Penulis politik: Dukungan Saudi bagi warga Taiz mencerminkan tanggung jawab kemanusiaan Kerajaan di tengah blokade Houthi yang zalim",
       "originalDescription": "Penulis politik Mubarak Al-Ati menegaskan bantuan besar Arab Saudi untuk warga Yaman, termasuk Taiz yang terkepung, mencerminkan tanggung jawab kemanusiaan kerajaan.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "partial",
       "originalLanguage": "id",
-      "language": "en",
+      "language": "id",
       "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797512863730-Cx-emqPl.jpg",
       "category": "Saudi Arabia",
       "tags": [
@@ -2719,14 +3995,14 @@
     },
     {
       "id": "869f55b3594fc286",
-      "title": "King Faisal Hospital Transmitted Heart to Children After 4 years of Mechanical Support · Global Voices",
+      "title": "Rumah Sakit Spesialis King Faisal Lakukan Transplantasi Jantung pada Anak Perempuan Setelah 4 Tahun Dukungan Mekanis",
       "description": "King Faisal Hospital in Riyadh managed to perform a heart transplant on a daughter after over four years of mechanical heart aids.",
-      "originalTitle": "Rumah Sakit King Faisal Berhasil Transplantasi Jantung ke Anak Setelah 4 Tahun Dukungan Mekanis",
+      "originalTitle": "Rumah Sakit Spesialis King Faisal Lakukan Transplantasi Jantung pada Anak Perempuan Setelah 4 Tahun Dukungan Mekanis",
       "originalDescription": "Rumah Sakit King Faisal di Riyadh berhasil melakukan transplantasi jantung pada seorang anak perempuan setelah lebih dari empat tahun menggunakan alat bantu jantung mekanis.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "partial",
       "originalLanguage": "id",
-      "language": "en",
+      "language": "id",
       "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1797504542431-cKvtm-VL.jpg",
       "category": "Saudi Arabia",
       "tags": [
@@ -11519,1287 +12795,6 @@
       "region": "",
       "publishedAt": "2026-12-15T09:32:49+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/qvupuguim"
-    },
-    {
-      "id": "0c40dcfaf3ec8b3c",
-      "title": "Small sins can be great, big sins can be small",
-      "description": "Sins that humans consider minor are not necessarily light in the sight of Allah SWT. Conversely, major sins that are recognized as grave mistakes, then regretted and followed by repentance, can become...",
-      "originalTitle": "Dosa Kecil Bisa Menjadi Besar, Dosa Besar Bisa Menjadi Kecil",
-      "originalDescription": "Dosa yang dianggap kecil oleh manusia belum tentu ringan di sisi Allah SWT. Sebaliknya, dosa besar yang disadari sebagai kesalahan besar, kemudian disesali dan diikuti dengan taubat, dapat menjadi...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/merasakan-manisnya-iman-dengan-cara-mengingat-dosa-dosa_240604064405-324.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T09:23:47+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq2y3n483/dosa-kecil-bisa-menjadi-besar-dosa-besar-bisa-menjadi-kecil"
-    },
-    {
-      "id": "3108d557eaafb0a5",
-      "title": "The tradition of honoring dogs in Nepalese society during the Kukur Tihar festival.",
-      "description": "Nepal has a unique festival that pays special tribute to one of the closest animals to...",
-      "originalTitle": "Tradisi menghormati anjing masyarakat Nepal dalam festival Kukur Tihar",
-      "originalDescription": "Nepal memiliki festival unik yang memberikan penghormatan khusus kepada salah satu hewan yang paling dekat dengan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/03/02/XxjpbeE000389_20260302_PEPFN0A001.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Dunia",
-      "sources": [
-        "ANTARA Dunia"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T09:22:30+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5922014/tradisi-menghormati-anjing-masyarakat-nepal-dalam-festival-kukur-tihar"
-    },
-    {
-      "id": "fd6f2e4b6d5d8eb5",
-      "title": "_",
-      "description": "The Arab village of Ampel is one of the historic areas of Surabaya, East Java, known as the center...",
-      "originalTitle": "Sejarah Kampung Arab Ampel Surabaya, berawal dari dakwah Sunan Ampel",
-      "originalDescription": "Kampung Arab Ampel merupakan salah satu kawasan bersejarah di Kota Surabaya, Jawa Timur, yang dikenal sebagai pusat ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/06/01/Surabaya.jpg",
-      "category": "Charge and Ulama",
-      "tags": [
-        "Charge and Ulama"
-      ],
-      "source": "ANTARA Humaniora",
-      "sources": [
-        "ANTARA Humaniora"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T09:08:05+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5921981/sejarah-kampung-arab-ampel-surabaya-berawal-dari-dakwah-sunan-ampel"
-    },
-    {
-      "id": "c19a9d127f833944",
-      "title": "Probation of Riyadh Al-Chubara",
-      "description": "The Riyadh Al-Khubara Regency Government opens 13 investment opportunities on land of more than 64,000 square meters for the industrial, trade, and service sectors.",
-      "originalTitle": "Pemkab Riyadh Al-Khubara Tawarkan 13 Peluang Investasi di Lahan 64 Ribu Meter Persegi",
-      "originalDescription": "Pemerintah Kabupaten Riyadh Al-Khubara membuka 13 peluang investasi di lahan lebih dari 64 ribu meter persegi untuk sektor industri, perdagangan, dan jasa.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797324907068-2PNBNJ4H.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T09:07:59+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/rn5qfgevt"
-    },
-    {
-      "id": "a91502fabc420838",
-      "title": "Rafha Catat Highest Temperature in Saudi Arabia Today, One Celsius Degrees",
-      "description": "Rafha recorded the lowest temperature in Saudi Arabia today at one degree Celsius, according to a report from the National Meteorological Center.",
-      "originalTitle": "Rafha Catat Suhu Terendah di Arab Saudi Hari Ini, Satu Derajat Celsius",
-      "originalDescription": "Rafha mencatat suhu terendah di Arab Saudi hari ini dengan satu derajat Celsius, menurut laporan Pusat Meteorologi Nasional.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797318281122-hgVaaet4.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T09:01:22+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9xu6c3lus"
-    },
-    {
-      "id": "654f68de1cde023e",
-      "title": "The Ruling on Reading or Buying Illegal PDF Books",
-      "description": "The law regarding reading and purchasing illegal PDF books, as well as the Islamic perspective on copyright and intellectual property works.",
-      "originalTitle": "Hukum Membaca Atau Membeli Buku PDF Ilegal",
-      "originalDescription": "Hukum membaca dan membeli buku PDF ilegal dalam Islam, serta bagaimana pandangan fikih terhadap hak cipta dan karya intelektual.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/4971_1797347492.webp",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T09:00:13+00:00",
-      "originalUrl": "https://islam.nu.or.id/syariah/hukum-membaca-atau-membeli-buku-pdf-ilegal-TBW1u"
-    },
-    {
-      "id": "3f1451a39cc8bbb9",
-      "title": "_",
-      "description": "JAKARTA - former JKT48 personnel, Nabala Ayu, shared his experience during his 20-day training as candidate for the Haji Icelaner (PPH) Saudi 2027. During the crash at Haji House, the cottage...",
-      "originalTitle": "Nabilah Eks JKT48 Digembleng Jadi Petugas Haji: Bangun Dini Hari, Latihan Fisik Hingga Apel Malam",
-      "originalDescription": "JAKARTA — Mantan personel JKT48, Nabilah Ayu, membagikan pengalamannya saat menjalani pelatihan selama 20 hari sebagai calon Petugas Penyelenggara Ibadah Haji (PPIH) Arab Saudi 2027. Selama digembleng di Asrama Haji, Pondok...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261215205845-199.png",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T08:39:11+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq2w1b483/nabilah-eks-jkt48-digembleng-jadi-petugas-haji-bangun-dini-hari-latihan-fisik-hingga-apel-malam"
-    },
-    {
-      "id": "d29e36c91b347b18",
-      "title": "Absher platform explains the requirements for replacing old driver’s licenses for foreigners.",
-      "description": "Absher's platform states the service of old driver's replacement of foreign drivers only applies to those who have ever had a Saudi driver's license of a personal type, with the condition of a medical test still in effect.",
-      "originalTitle": "Platform Absher jelaskan syarat penggantian SIM lama bagi WNA",
-      "originalDescription": "Platform Absher menyatakan layanan penggantian SIM lama bagi warga asing hanya berlaku bagi yang pernah memiliki SIM Saudi jenis pribadi, dengan syarat tes medis masih berlaku.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797318225784-7evIdzgB.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T08:33:21+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/ak9ib7etk"
-    },
-    {
-      "id": "1556685859baa78b",
-      "title": "After a streak of five defeats, Al‑Bukayriyah challenges Jeddah at the bottom of the Yelo League.",
-      "description": "Al-Bukayriyah, currently in 18th place, will host Jeddah on Tuesday, aiming to halt a five-game losing streak, although the home side’s chances are only 45 percent.",
-      "originalTitle": "Berkahiri Rentetan 5 Kekalahan, Al-Bukayriyah Tantang Jeddah di Dasar Liga Yelo",
-      "originalDescription": "Al-Bukayriyah yang berada di posisi ke-18 akan menjamu Jeddah pada Selasa, berusaha menghentikan lima kekalahan beruntun meski peluang tuan rumah hanya 45 persen.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1604094-pre-match-logo-2-1797313915662-mpwoEG5q.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T08:26:27+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/olahraga/22fgwje8u"
-    },
-    {
-      "id": "e64826b5c5bc380f",
-      "title": "National Commission for Hajj (Komnas Haji) Requests Revision of Hajj Finance Law in Reference to MUI Fatwa",
-      "description": "JAKARTA - Haji National Commission (Haji Komnas) prompts the Thirty-three Year Act Revolutions on Haji Financial Management (UUPKH) in reference to the decision of Ijtima Ulama Fatwa Ulama Commission of the Ulama Assembly of Indonesia...",
-      "originalTitle": "Komnas Haji Minta Revisi UU Keuangan Haji Mengacu Fatwa MUI",
-      "originalDescription": "JAKARTA – Komisi Nasional Haji (Komnas Haji) mendorong revisi Undang-Undang Nomor 34 Tahun 2014 tentang Pengelolaan Keuangan Haji (UUPKH) mengacu pada keputusan Ijtima Ulama Komisi Fatwa Majelis Ulama Indonesia...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/190130130547-799.jpg",
-      "category": "Islamic National",
-      "tags": [
-        "Islamic National",
-        "Charge and Ulama",
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T08:24:58+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq2vdm320/komnas-haji-minta-revisi-uu-keuangan-haji-mengacu-fatwa-mui"
-    },
-    {
-      "id": "f49f6c70b8b4f974",
-      "title": "Hajj Officer Performance Index 2027 Rises to 93.13",
-      "description": "JACARTA - the Ministry of Haji and Urah (Ministry) noted the increase in the performance index of the Indonesian pilgrimage officer for pilgrimage 2027 to 93.13. The capalian was obtained based on the measurements made with the Agency...",
-      "originalTitle": "Indeks Performa Petugas Haji 2027 Naik Jadi 93,13",
-      "originalDescription": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) mencatat peningkatan indeks performa petugas haji Indonesia untuk musim haji 2027 menjadi 93,13. Capaian tersebut diperoleh berdasarkan pengukuran yang dilakukan bersama Badan...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261215091008-918.png",
-      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
-      "tags": [
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T08:24:20+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq2vck483/indeks-performa-petugas-haji-2027-naik-jadi-9313"
-    },
-    {
-      "id": "fb91e161c6758d5d",
-      "title": "Gold Price in Saudi Arabia Today Tuesday 6-7-1448",
-      "description": "The price of gold in Saudi Arabia went down on Tuesday 6-7-1448 instead of the previous day, with 21 carats of gold going down to 389.82 riyal Saudi per gram.",
-      "originalTitle": "Harga Emas di Arab Saudi Hari Ini Selasa 6-7-1448",
-      "originalDescription": "Harga emas di Arab Saudi turun pada Selasa 6-7-1448 dibandingkan hari sebelumnya, dengan emas 21 karat turun menjadi 389,82 riyal Saudi per gram.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797317964786-Z8i1x65q.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T08:19:25+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/uyjwyu90g"
-    },
-    {
-      "id": "86ec2c4febfc6282",
-      "title": "Coordinating Minister for People's Welfare Confirms 2,085 Pilgrims for 2027; Physical and Mental Fitness in Focus",
-      "description": "JAKARTA - Minister of Coordinating Human Development and Culture (Menko PMK), Sugiono, commends a total of 2,085 Indonesian Hajj officials for the 2027 Hajj season after completing training lasting about 20...",
-      "originalTitle": "Menko PMK Kukuhkan 2.085 Petugas Haji 2027, Fisik dan Mental Jadi Sorotan",
-      "originalDescription": "JAKARTA – Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Menko PMK), Sugiono mengukuhkan sebanyak 2.085 petugas haji Indonesia untuk musim haji 2027 setelah menyelesaikan pelatihan selama kurang lebih 20...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/petugas_261215151417-667.jpg",
-      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
-      "tags": [
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T08:14:39+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq2uwf320/menko-pmk-kukuhkan-2085-petugas-haji-2027-fisik-dan-mental-jadi-sorotan"
-    },
-    {
-      "id": "c5a284ac4a5fd1d6",
-      "title": "FMIPA UI Grandmaster Ready Peel Science Behind Haji Imam 2027",
-      "description": "JAKARTA — The Dean of the Department of Chemistry at the Faculty of Mathematics and Natural Sciences (FMIPA) of the University of Indonesia (UI), Prof. Agustino Zulys, will bring a scientific perspective into the educational content of the Hajj pilgrimage...",
-      "originalTitle": "Guru Besar FMIPA UI Siap Kupas Sains di Balik Ibadah Haji 2027",
-      "originalDescription": "JAKARTA — Guru Besar Departemen Kimia Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA) Universitas Indonesia (UI), Prof Agustino Zulys, akan menghadirkan perspektif sains dalam konten edukasi penyelenggaraan ibadah haji...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/penggagas-rumah-sains-indonesia-agustino-zulys-memberikan-materi-dasar-_170513142652-196.jpg",
-      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
-      "tags": [
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T08:10:20+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq2up8483/guru-besar-fmipa-ui-siap-kupas-sains-di-balik-ibadah-haji-2027"
-    },
-    {
-      "id": "74c9c31f3e6bb0fa",
-      "title": "Sustained, officer Haji 2027 is requested for Jamaah's safety",
-      "description": "Menko PMK Sugiono affirmed 2,085 Hajj officials for 2027 and asked them to prioritize the safety and health of pilgrims, especially the elderly.",
-      "originalTitle": "Dikukuhkan, Petugas Haji 2027 Diminta Utamakan Keselamatan Jamaah",
-      "originalDescription": "Menko PMK Sugiono mengukuhkan 2.085 petugas haji 2027 dan meminta mereka mengutamakan keselamatan serta kesehatan jamaah, terutama lansia.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002817767_1797328059.webp",
-      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
-      "tags": [
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T08:00:03+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/dikukuhkan-petugas-haji-2027-diminta-utamakan-keselamatan-jamaah-UnRw9"
-    },
-    {
-      "id": "28820fb2a3d84fdc",
-      "title": "Haji CommonName Propose Fatwa MUI",
-      "description": "JACARTA -- Revision of the 34 Year Act of Haji Financial Management (the PKH Act) continues to be discussed in the House with the government. As a matter of participation, the Haji Commissioner is encouraging....",
-      "originalTitle": "Komnas Haji Usulkan Fatwa MUI Jadi Landasan Revisi UU Pengelolaan Keuangan Haji",
-      "originalDescription": "JAKARTA -- Revisi Undang-Undang Nomor 34 Tahun 2014 tentang Pengelolaan Keuangan Haji (UU PKH) terus dibahas di DPR bersama pemerintah. Sebagai bentuk partisipasi bermakna (meaning participation) Komnas Haji mendorong...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/190130130547-799.jpg",
-      "category": "Islamic National",
-      "tags": [
-        "Islamic National",
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T08:00:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq2tzi430/komnas-haji-usulkan-fatwa-mui-jadi-landasan-revisi-uu-pengelolaan-keuangan-haji"
-    },
-    {
-      "id": "f86521cf7ec16a4f",
-      "title": "Why Was Prophet Adam's Repentance Accepted by Allah, While Iblis's Was Rejected?",
-      "description": "JAKARTA -- Admitting fault, regretting mistakes, and promptly repenting are crucial aspects of a servant's attitude who seeks Allah SWT's forgiveness. The story of Prophet Adam Alaihissalam and Iblis...",
-      "originalTitle": "Mengapa Taubat Nabi Adam Diterima Allah, Sedangkan Iblis Ditolak?",
-      "originalDescription": "JAKARTA -- Mengakui dosa, menyesali kesalahan, dan segera bertaubat merupakan bagian penting dari sikap seorang hamba yang ingin mendapatkan ampunan Allah SWT. Kisah taubat Nabi Adam Alaihissalam dan iblis...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi_200930084646-379.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T07:57:38+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq2u42430/mengapa-taubat-nabi-adam-diterima-allah-sedangkan-iblis-ditolak"
-    },
-    {
-      "id": "abf893d79d36c397",
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "description": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "originalTitle": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "originalDescription": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2ba/live/c1821410-f847-11f1-ac72-554f3b5b645a.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T07:53:08+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "a55eb9a3dc5febfc",
-      "title": "New Hajj Service Payment 2027 at 71 Percent, Gus Irfan Pursues End‑of‑Year Target",
-      "description": "JACARTA -- the Ministry of Haji and Urah (the Ministry) targeted the entire payment of pilgrimage services 1448 H / 2027 M in Saudi Arabia through December 31, 2026. Until Tuesday (15 / 12 / 2026),",
-      "originalTitle": "Pembayaran Layanan Haji 2027 Baru 71 Persen, Gus Irfan Kejar Target Akhir Tahun",
-      "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah (Kemenhaj) RI menargetkan seluruh pembayaran layanan penyelenggaraan ibadah haji 1448 H/2027 M di Arab Saudi rampung pada 31 Desember 2026. Hingga Selasa (15/12/2026),...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261214194852-858.png",
-      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
-      "tags": [
-        "and Haji with its suburbs, and Umrah with its suburbs,",
-        "Saudi Arabia"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T07:52:34+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq2tvm430/pembayaran-layanan-haji-2027-baru-71-persen-gus-irfan-kejar-target-akhir-tahun"
-    },
-    {
-      "id": "936cfbbafb171f19",
-      "title": "Saudi Arabia's inflation rate stable at 1.7% in November.",
-      "description": "Saudi Arabia's annual inflation rate remains stable at 1.7% by November 2026, marking the second month in succession without change.",
-      "originalTitle": "Tingkat inflasi Arab Saudi stabil di 1,7% pada November",
-      "originalDescription": "Tingkat inflasi tahunan Arab Saudi tetap stabil di 1,7% pada November 2026, menandai bulan kedua berturut-turut tanpa perubahan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797316799911-v-kKyrfZ.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T07:02:01+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/bq6830zhj"
-    },
-    {
-      "id": "594041c007906f8a",
-      "title": "Civil Defense issued an early warning in Jazan regarding potential danger",
-      "description": "The Saudi Arabian Civil Defense announced the launch of an early warning from the national platform in Jazan to anticipate potential hazards.",
-      "originalTitle": "Pertahanan Sipil keluarkan peringatan dini di Jazan terkait potensi bahaya",
-      "originalDescription": "Pertahanan Sipil Arab Saudi mengumumkan peluncuran peringatan dini dari platform nasional di Jazan untuk mengantisipasi potensi bahaya.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1797313604759-RA6KAxY5.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T05:48:28+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/co21pqupc"
-    },
-    {
-      "id": "3222190dc5958852",
-      "title": "{\\ cHFFFFFF} Five Pandavas and Two PBNU Agenda",
-      "description": "The KHAAS trends the future of Rakernas PBNU, continuing with the history of involvement in NU national agenda.",
-      "originalTitle": "Pesantren KHAS Kempek: Lima Pandawa dan Dua Agenda PBNU",
-      "originalDescription": "Pesantren KHAS Kempek tuan rumah Rakernas PBNU, lanjutkan sejarah keterlibatan dalam agenda nasional NU. Pesantren ini dikenal melalui Pandawa Lima.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/gerbang-pesantren-khas-kempek-cirebon-for-news-jelang-rakernas-syakir-15-des-2026_1797309852.webp",
-      "category": "Message trends and Madrassa",
-      "tags": [
-        "Message trends and Madrassa"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T05:00:32+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/pesantren-khas-kempek-lima-pandawa-dan-dua-agenda-pbnu-HZx9u"
-    },
-    {
-      "id": "71e40ab7484b706b",
-      "title": "The Important Role of Arab Saudi in Determining Global Economic Policy at the G20",
-      "description": "Saudi Arabia continues to strengthen its position as a global economic force through its membership in G20 and its active role in global economic stability.",
-      "originalTitle": "Peran Penting Arab Saudi dalam Penentuan Kebijakan Ekonomi Global di G20",
-      "originalDescription": "Arab Saudi terus memperkuat posisinya sebagai kekuatan ekonomi global melalui keanggotaannya di G20 dan peran aktifnya dalam stabilitas ekonomi dunia.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797284134919-8PbaY4ws.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T04:12:45+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/woclkiw8k"
-    },
-    {
-      "id": "5f14a59725d65e87",
-      "title": "Haedar Nashir Reminds That the Revision of the Hajj Finance Law Must Not Undermine the Independence of the BPKH",
-      "description": "Muhammadiyah leader Haedar Nashir requests a review of the Hajj Finance Law to maintain the independence of the Hajj Financial Supervisory Board. This is to ensure the management of continuous Hajj funds.",
-      "originalTitle": "Haedar Nashir Ingatkan Revisi UU Keuangan Haji Jangan Ganggu Independensi BPKH",
-      "originalDescription": "Ketua PP Muhammadiyah Haedar Nashir meminta revisi UU Keuangan Haji tetap menjaga independensi BPKH. Ini demi menjamin tata kelola dana haji berkelanjutan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/haedar-nashiir-bpkh-15122026_1797308245.webp",
-      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
-      "tags": [
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T04:00:16+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/haedar-nashir-ingatkan-revisi-uu-keuangan-haji-jangan-ganggu-independensi-bpkh-HWn7D"
-    },
-    {
-      "id": "b28a72d69d0af392",
-      "title": "Pondok Tremas Involves Santri in Sorting and Waste Processing",
-      "description": "Trits' cottage involves sorting and processing waste to reduce waste. It's growing awareness of the environment.",
-      "originalTitle": "Pondok Tremas Libatkan Santri Pilah dan Olah Sampah",
-      "originalDescription": "Pondok Tremas libatkan santri memilah dan mengolah sampah untuk mengurangi limbah. Program ini menumbuhkan kesadaran menjaga lingkungan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/santri-tremas-kelola-sampah-news-15122026_1797306329.webp",
-      "category": "Message trends and Madrassa",
-      "tags": [
-        "Message trends and Madrassa"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T03:00:42+00:00",
-      "originalUrl": "https://www.nu.or.id/daerah/pondok-tremas-libatkan-santri-pilah-dan-olah-sampah-QGwtJ"
-    },
-    {
-      "id": "956e6369469537f4",
-      "title": "Saudi Secretary of Defense met the President of the United States's primary advisor for Arab and African affairs.",
-      "description": "Saudi Arabia's Defense Minister, Prince Khalid bin Salman, met with the senior advisor to the US President for Arab and African affairs, Musad Boulos, in Miami.",
-      "originalTitle": "Menteri Pertahanan Arab Saudi bertemu penasihat utama Presiden AS untuk urusan Arab dan Afrika",
-      "originalDescription": "Menteri Pertahanan Arab Saudi, Pangeran Khalid bin Salman, bertemu penasihat utama Presiden AS untuk urusan Arab dan Afrika, Musad Boulos, di Miami.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797303343775-O2fe8tUT.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T02:57:19+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/bitpye4yx"
-    },
-    {
-      "id": "b5c0a8aabfbe6795",
-      "title": "Besides Thailand, these countries have also never been colonized",
-      "description": "Thailand is known as one of the countries in Southeast Asia that has successfully maintained its independence and is not...",
-      "originalTitle": "Selain Thailand, negara-negara ini ternyata juga tidak pernah dijajah",
-      "originalDescription": "Thailand dikenal sebagai salah satu negara di Asia Tenggara yang berhasil mempertahankan kemerdekaannya dan tidak ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2022/10/14/WhatsApp-Image-2022-10-14-at-6.38.29-PM-1.jpeg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Dunia",
-      "sources": [
-        "ANTARA Dunia"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T02:32:55+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5921264/selain-thailand-negara-negara-ini-ternyata-juga-tidak-pernah-dijajah"
-    },
-    {
-      "id": "a968a1e84263729b",
-      "title": "8 tips for choosing your homecoming timing to avoid traffic congestion",
-      "description": "Mudik becomes one of the traditions that is synonymous with long journeys to gather with family in the village...",
-      "originalTitle": "8 tips memilih waktu pulang mudik agar terhindar dari kemacetan",
-      "originalDescription": "Mudik menjadi salah satu tradisi yang identik dengan perjalanan panjang untuk berkumpul bersama keluarga di kampung ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/01/03/arus-balik-libur-tahun-baru-di-pelabuhan-dumai-2700058.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Humaniora",
-      "sources": [
-        "ANTARA Humaniora"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T02:16:55+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5921240/8-tips-memilih-waktu-pulang-mudik-agar-terhindar-dari-kemacetan"
-    },
-    {
-      "id": "a20a01aa52d01350",
-      "title": "Registration Open for the 2026 Saudi Arabian Kurash Championship",
-      "description": "Saudi Kurash Committee launched the 2026 Kurash Championship in Riyadh on December 1819, open to all age groups of both gender.",
-      "originalTitle": "Pendaftaran Dibuka untuk Kejuaraan Kurash Arab Saudi 2026",
-      "originalDescription": "Komite Kurash Arab Saudi membuka pendaftaran Kejuaraan Kurash 2026 di Riyadh pada 18-19 Desember, terbuka untuk semua kelompok usia dari kedua gender.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797282769369-7O-XTRKQ.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T01:52:48+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/olahraga/zmfvrxxik"
-    },
-    {
-      "id": "6fd81ffc8b5d7699",
-      "title": "The House of Services for BPKH Perfortions in Haji Fund Management.",
-      "description": "DPR member Maman Imanulhaq appreciates BPKH’s management of hajj funds based on sharia principles, transparency, and accountability. He disclosed five management principles.",
-      "originalTitle": "DPR Apresiasi Kinerja BPKH dalam Pengelolaan Dana Haji yang Dinilai Makin Profesional",
-      "originalDescription": "Anggota DPR Maman Imanulhaq apresiasi BPKH Kelola dana haji berdasarkan prinsip syariah, transparansi akuntabilitas. Dia ungkap 5 prinsip pengelolaan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/maman-dpr-news-15122026_1797300146.webp",
-      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
-      "tags": [
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T01:00:12+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/dpr-apresiasi-kinerja-bpkh-dalam-pengelolaan-dana-haji-yang-dinilai-makin-profesional-BUcr7"
-    },
-    {
-      "id": "4fc6b979258f3dd8",
-      "title": "Coalition Defeats the Houthi missile attack to Riyadh",
-      "description": "The Yemeni Legiitization Supporter Coalition successfully intercepted and destroyed ballistic missiles launched by the Houthi group toward Riyadh.",
-      "originalTitle": "Koalisi Gagalkan Serangan Rudal Houthi ke Riyadh",
-      "originalDescription": "Koalisi Pendukung Legitimasi di Yaman berhasil mencegat dan menghancurkan rudal balistik yang diluncurkan kelompok Houthi ke arah Riyadh.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797294893535-4C_Im84d.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T00:36:21+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/w7puoz2t6"
-    },
-    {
-      "id": "3cb1df9bc44a3098",
-      "title": "Saudi Arabia's army leadership claims to have thwarted a Houthi drone attack.",
-      "description": "RIYADH: The Saudi-led coalition fighting the Houthi group in Yemen claims to have thwarted a drone attack attempt by the Iran‑backed group on a public location here.",
-      "originalTitle": "Tentera pimpinan Arab Saudi dakwa gagalkan serangan dron Houthi",
-      "originalDescription": "RIYADH: Gabungan tentera pimpinan Arab Saudi yang memerangi kumpulan Houthi di Yaman, mendakwa menggagalkan cubaan serangan dron oleh kumpulan disokong Iran itu terhadap sebuah lokasi awam di sini.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH14DRON-O_BHfield_image_listing_featured_v2.var_1797265538.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-15T00:26:27+00:00",
-      "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1760620/tentera-pimpinan-arab-saudi-dakwa-gagalkan-serangan-dron-houthi"
-    },
-    {
-      "id": "b753c2f8b020925e",
-      "title": "BPKH Supervisory Board Calls on All Staff to Strengthen Oversight and Safeguard the Trust of Hajj Funds",
-      "description": "BPKH needs to strengthen supervision, integrity, and sustainability of hajj fund management. Accountable governance is prioritized to protect the pilgrims' trust.",
-      "originalTitle": "Dewas BPKH Ajak Seluruh Jajaran Perkuat Pengawasan dan Jaga Amanah Dana Haji",
-      "originalDescription": "BPKH perlu perkuat pengawasan, integritas, dan keberlanjutan pengelolaan dana haji. Tata kelola akuntabel demi melindungi amanah jamaah diutamakan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/firmansyah-news-15122026-bpkh_1797297932.webp",
-      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
-      "tags": [
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T00:00:20+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/dewas-bpkh-ajak-seluruh-jajaran-perkuat-pengawasan-dan-jaga-amanah-dana-haji-pVkZp"
-    },
-    {
-      "id": "38bca79295b2fdf6",
-      "title": "When is the beginning of Ramadan 2027? This is the government's and Muhammadiyah's estimation",
-      "description": "Muslims will once again welcome the holy month of Ramadan in 2027. As we approach the end of 2026, information regarding the early estimate ...",
-      "originalTitle": "Kapan awal puasa 2027? Ini perkiraan pemerintah dan Muhammadiyah",
-      "originalDescription": "Umat Islam akan kembali menyambut bulan suci Ramadan pada 2027. Memasuki akhir 2026, informasi mengenai perkiraan awal ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/03/11/ilustrai-puasa-2.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Humaniora",
-      "sources": [
-        "ANTARA Humaniora"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T23:05:07+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5921143/kapan-awal-puasa-2027-ini-perkiraan-pemerintah-dan-muhammadiyah"
-    },
-    {
-      "id": "9159f6f5ca85f5fc",
-      "title": "Business : Perak HIP Targets HALMAS Status Recognition By 1Q 2027",
-      "description": "KUALA LUMPUR, Dec 14 (Bernama) -- The Perak Halal Industrial Park (Perak HIP) is targeting to obtain the Halal Malaysia (HALMAS) status recognition in the first quarter of 2027 (1Q 2027).",
-      "originalTitle": "Business : Perak HIP Targets HALMAS Status Recognition By 1Q 2027",
-      "originalDescription": "KUALA LUMPUR, Dec 14 (Bernama) -- The Perak Halal Industrial Park (Perak HIP) is targeting to obtain the Halal Malaysia (HALMAS) status recognition in the first quarter of 2027 (1Q 2027).",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.bernama.com/storage/photos/65da60e6e35e2d50094248587e3fb1d3669e2e4a67671-medium",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T22:39:30.574016+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2648138"
-    },
-    {
-      "id": "2fbb95be00c4a3b2",
-      "title": "Israel strikes Lebanon's Bekaa for first time since September",
-      "description": "Israel strikes Lebanon's Bekaa for first time since September Israeli forces carried out an air strike on Bekaa in eastern Lebanon late on Monday, the first in the area since around mid-September. Casualties and damage were not immediately known. The Israeli army claimed in a statement that it had targeted underground Hezbollah infrastructure in the area. Israeli media reported that it was the first strike approved by the new Israeli government led by Prime Minister Gadi Eisenkot.",
-      "originalTitle": "Israel strikes Lebanon's Bekaa for first time since September",
-      "originalDescription": "Israel strikes Lebanon's Bekaa for first time since September Israeli forces carried out an air strike on Bekaa in eastern Lebanon late on Monday, the first in the area since around mid-September. Casualties and damage were not immediately known. The Israeli army claimed in a statement that it had targeted underground Hezbollah infrastructure in the area. Israeli media reported that it was the first strike approved by the new Israeli government led by Prime Minister Gadi Eisenkot.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72H__v1__MidRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T22:34:48+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-lebanons-bekaa-first-time-september"
-    },
-    {
-      "id": "a61d94726b6de61c",
-      "title": "David Alston’s sister remembers him as a hero after deadly mosque shooting",
-      "description": "‘He is my hero. That’s my baby brother.’ David Alston’s sister remembers the 21-year-old Milwaukee mosque victim.",
-      "originalTitle": "David Alston’s sister remembers him as a hero after deadly mosque shooting",
-      "originalDescription": "‘He is my hero. That’s my baby brother.’ David Alston’s sister remembers the 21-year-old Milwaukee mosque victim.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797285476.jpg?resize=1200%2C675",
-      "category": "Mosque and Civilization",
-      "tags": [
-        "Mosque and Civilization"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T21:58:15+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/14/david-alstons-sister-remembers-him-as-a-hero-after-deadly-mosque-shooting"
-    },
-    {
-      "id": "77a820eb9e9ce5b9",
-      "title": "Energy Minister awards the winner of the 2026 Energy Innovator Hackathon.",
-      "description": "Saudi Arabia's Energy Minister, Prince Abdulaziz bin Salman, presented awards to the three best teams in the 2026 Energy Innovator Hackathon in Riyadh.",
-      "originalTitle": "Menteri Energi anugerahi pemenang Hackathon Inovator Energi 2026",
-      "originalDescription": "Menteri Energi Arab Saudi, Pangeran Abdulaziz bin Salman, memberikan penghargaan kepada tiga tim terbaik dalam Hackathon Inovator Energi 2026 di Riyadh.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797284445234-TV9pEoTl.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T21:52:08+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/sfrkq0t8i"
-    },
-    {
-      "id": "67214a38d2574cae",
-      "title": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation",
-      "description": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation Submitted by Sean Mathews on Mon, 12/14/2026 - 20:04 Saudi Arabia has received few assurances of additional help against the Houthis from the Trump administration Saudi Defence Minister Khalid bin Salman Al Saud looks on during a meeting with US President Donald Trump at Trump National Doral Miami ahead of the G20 Leaders' Summit in Doral, Florida, on 13 December 2026 (Mandel Ngan/AFP) Off Saudi Arabia’s defence minister secured little in the way of support from the US to help stem Houthi attacks on the kingdom, as President Donald Trump reiterated his call for the Gulf state to join the Abraham Accords. The meeting between Saudi Defence Minister Khalid bin Salman and Trump on Sunday underscored what diplomats in the region tell Middle East Eye is an ongoing misalignment between Riyadh and Washington on key files. The kingdom has tried, to no avail, to convince the US to intervene against the Houthis even as it calls for a political solution to the war on Iran. Meanwhile, the Trump administration is pressing Saudi Arabia to join the Abraham Accords, a move the kingdom says is a non-starter without irreversible steps towards the creation of a Palestinian state. “Right now, all the chips seem to be stacked up against the Saudis on every front from Yemen to building the US relationship,” Joshua Yaphe, a senior fellow at the Center for the National Interest and former lead analyst on the Arabian Gulf at the State Department’s intelligence bureau, told MEE. “There aren’t a lot of good solutions in the short term, except to wait out the situation with strategic patience, ” Yaphe added. 'We have a good relationship with the Houthis' Crown Prince Mohammed bin Salman was expected to attend the G-20 conference in Miami but withdrew at the last minute amid ongoing Houthi strikes on Riyadh. He sent his brother, the minister of defence, to meet Trump. Diplomats in the region told MEE",
-      "originalTitle": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation",
-      "originalDescription": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation Submitted by Sean Mathews on Mon, 12/14/2026 - 20:04 Saudi Arabia has received few assurances of additional help against the Houthis from the Trump administration Saudi Defence Minister Khalid bin Salman Al Saud looks on during a meeting with US President Donald Trump at Trump National Doral Miami ahead of the G20 Leaders' Summit in Doral, Florida, on 13 December 2026 (Mandel Ngan/AFP) Off Saudi Arabia’s defence minister secured little in the way of support from the US to help stem Houthi attacks on the kingdom, as President Donald Trump reiterated his call for the Gulf state to join the Abraham Accords. The meeting between Saudi Defence Minister Khalid bin Salman and Trump on Sunday underscored what diplomats in the region tell Middle East Eye is an ongoing misalignment between Riyadh and Washington on key files. The kingdom has tried, to no avail, to convince the US to intervene against the Houthis even as it calls for a political solution to the war on Iran. Meanwhile, the Trump administration is pressing Saudi Arabia to join the Abraham Accords, a move the kingdom says is a non-starter without irreversible steps towards the creation of a Palestinian state. “Right now, all the chips seem to be stacked up against the Saudis on every front from Yemen to building the US relationship,” Joshua Yaphe, a senior fellow at the Center for the National Interest and former lead analyst on the Arabian Gulf at the State Department’s intelligence bureau, told MEE. “There aren’t a lot of good solutions in the short term, except to wait out the situation with strategic patience, ” Yaphe added. 'We have a good relationship with the Houthis' Crown Prince Mohammed bin Salman was expected to attend the G-20 conference in Miami but withdrew at the last minute amid ongoing Houthi strikes on Riyadh. He sent his brother, the minister of defence, to meet Trump. Diplomats in the region told MEE ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Saudi-defence-minister-AFP-2026.jpg.jpg?itok=NS9_2-kK",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T21:38:52+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/disappointment-saudi-arabia-wants-help-against-houthis-trump-presses-israel-normalisation"
-    },
-    {
-      "id": "8d599a5946b9db01",
-      "title": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
-      "description": "EU's chief diplomat calls first signs from new Israeli government on Gaza and occupied West Bank 'positive'.",
-      "originalTitle": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
-      "originalDescription": "EU's chief diplomat calls first signs from new Israeli government on Gaza and occupied West Bank 'positive'.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2049fd0e46-1797278205.jpg?resize=1920%2C1440",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T21:27:46+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset"
-    },
-    {
-      "id": "11bc4be0c3a522a7",
-      "title": "Bank Rakyat requests BNM to reconsider the proposal to buy 2 units of MNRB takaful worth RM1.64 billion.",
-      "description": "KUALA LUMPUR: Bank Kerjasama Rakyat Malaysia Bhd (Bank Rakyat) intends to request a reconsideration from Bank Negara Malaysia (BNM) regarding the proposal to sell two takaful subsidiaries owned by MNRB Holdings Bhd (MNRB) valued at RM1.64 billion.",
-      "originalTitle": "Bank Rakyat mohon pertimbangan semula BNM cadangan beli 2 unit takaful MNRB bernilai RM1.64 bilion",
-      "originalDescription": "KUALA LUMPUR: Bank Kerjasama Rakyat Malaysia Bhd (Bank Rakyat) berhasrat memohon pertimbangan semula Bank Negara Malaysia (BNM) berhubung cadangan penjualan dua anak syarikat takaful milik MNRB Holdings Bhd (MNRB) bernilai RM1.64 bilion.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/bankrakyat14dis_BHfield_image_listing_featured_v2.var_1797254816.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-14T21:26:57+00:00",
-      "originalUrl": "https://www.bharian.com.my/bisnes/korporat/2026/12/1760367/bank-rakyat-mohon-pertimbangan-semula-bnm-cadangan-beli-2-unit"
-    },
-    {
-      "id": "9dfa8dae2e22f84f",
-      "title": "How do the Houthis keep attacking Saudi Arabia?",
-      "description": "Yemen’s Houthis are attacking Saudi Arabia with increasing frequency and intensity.",
-      "originalTitle": "How do the Houthis keep attacking Saudi Arabia?",
-      "originalDescription": "Yemen’s Houthis are attacking Saudi Arabia with increasing frequency and intensity.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797283443.jpg?resize=1920%2C1080&quality=80",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T21:26:00+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia"
-    },
-    {
-      "id": "31d6d368025d13a2",
-      "title": "Saudi Arabia sets sights on smarter, more resilient power grid",
-      "description": "RIYADH — Minister of Energy and Minister of Industry and Mineral Resources Prince Abdulaziz bin Salman inaugurated the 14th Saudi Arabia Smart Grid Conference (SASG26) and its accompanying exhibition in Riyadh on Monday.In his opening address, Prince Abdulaziz emphasized that the Kingdom’s ambition goes beyond developing and expanding its electricity infrastructure to building a smarter, more efficient, reliable and resilient electricity system. This system will enhance security of supply and service quality, meet future needs, advance the objectives of Saudi Vision 2030, improve spending efficiency and expand investment across the sector.The minister outlined key advances in the electricity sector, including the full automation of transmission networks, a distribution network automation rate exceeding 40 percent, and the commissioning of five smart distribution network control centers during 2027. He also highlighted the implementation of 21 battery energy storage projects with a combined capacity of 42 gigawatt-hours (GWh), including 22 GWh of grid-connected capacity, as well as five high-voltage direct current (HVDC) transmission projects spanning more than 3,800 kilometers, with a combined transmission capacity of approximately 14.5 gigawatts (GW).Prince Abdulaziz underscored the importance of harnessing data and artificial intelligence to improve operational efficiency, maximize the use of existing assets, and advance grid planning and management. He also stressed the importance of localizing and developing technologies, increasing local content, strengthening supply chains, and investing in developing Saudi talent and innovation capacity. **media[2809698]**The opening ceremony included the recognition of the winners of the Energy Innovators Challenge, and the signing of several agreements and memoranda of understanding in technology localization, manufacturing, digital transformation, training, and research and development.The three-day conference brings toget",
-      "originalTitle": "Saudi Arabia sets sights on smarter, more resilient power grid",
-      "originalDescription": "RIYADH — Minister of Energy and Minister of Industry and Mineral Resources Prince Abdulaziz bin Salman inaugurated the 14th Saudi Arabia Smart Grid Conference (SASG26) and its accompanying exhibition in Riyadh on Monday.In his opening address, Prince Abdulaziz emphasized that the Kingdom’s ambition goes beyond developing and expanding its electricity infrastructure to building a smarter, more efficient, reliable and resilient electricity system. This system will enhance security of supply and service quality, meet future needs, advance the objectives of Saudi Vision 2030, improve spending efficiency and expand investment across the sector.The minister outlined key advances in the electricity sector, including the full automation of transmission networks, a distribution network automation rate exceeding 40 percent, and the commissioning of five smart distribution network control centers during 2027. He also highlighted the implementation of 21 battery energy storage projects with a combined capacity of 42 gigawatt-hours (GWh), including 22 GWh of grid-connected capacity, as well as five high-voltage direct current (HVDC) transmission projects spanning more than 3,800 kilometers, with a combined transmission capacity of approximately 14.5 gigawatts (GW).Prince Abdulaziz underscored the importance of harnessing data and artificial intelligence to improve operational efficiency, maximize the use of existing assets, and advance grid planning and management. He also stressed the importance of localizing and developing technologies, increasing local content, strengthening supply chains, and investing in developing Saudi talent and innovation capacity. **media[2809698]**The opening ceremony included the recognition of the winners of the Energy Innovators Challenge, and the signing of several agreements and memoranda of understanding in technology localization, manufacturing, digital transformation, training, and research and development.The three-day conference brings toget",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2809697.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T21:23:38+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666965/saudi-arabia/saudi-arabia-sets-sights-on-smarter-more-resilient-power-grid"
-    },
-    {
-      "id": "3dbf0280bca51869",
-      "title": "Israeli strike kills two, including child in Gaza",
-      "description": "Israeli strike kills two, including child in Gaza An Israeli drone strike on the Firas Market area in Gaza City killed two Palestinians, including a girl, and wounded several others. The strike raised the number of Palestinians killed in Gaza since Monday morning to seven.",
-      "originalTitle": "Israeli strike kills two, including child in Gaza",
-      "originalDescription": "Israeli strike kills two, including child in Gaza An Israeli drone strike on the Firas Market area in Gaza City killed two Palestinians, including a girl, and wounded several others. The strike raised the number of Palestinians killed in Gaza since Monday morning to seven.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72H__v1__MidRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T20:51:34+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-kills-two-including-child-gaza"
-    },
-    {
-      "id": "74b4726d7891e672",
-      "title": "Israel's incoming ambassador to US has called Palestinians 'bloodthirsty animals'",
-      "description": "Israel's incoming ambassador to US has called Palestinians 'bloodthirsty animals' Submitted by MEE staff on Mon, 12/14/2026 - 18:32 Ron Prosor succeeds Yechiel Leiter, who resigned from his post after the ousting of Benjamin Netanyahu Israel's ambassador to Germany Ron Prosor addresses guests during the inauguration of the Weill Synagogue in Dessau-Rosslau, eastern Germany, on 22 October 2023 (Hendrick Schmidt/AFP) Off Israel's new prime minister, Gadi Eisenkot, has appointed Israel's ambassador to Germany, Ron Prosor, as the next envoy to Washington, as he seeks to rebuild ties among both Democrats and Republicans after Israel's wars in the region have left it largely relying on right-wing US support. \"The strategic alliance with the United States is a central pillar of the state of Israel's national security,\" Eisenkot said on Saturday. \"Deepening our bonds with the American people, expanding regional partnerships through the Abraham Accords, and working together to advance peace, security and prosperity across the Middle East are national priorities of the highest order,\" he added of Prosor's appointment. The former ambassador to the US, Yechiel Leiter, submitted his resignation after Benjamin Netanyahu was ousted from government last week. Prosor has spent some 40 years in the Israeli foreign service and has been one of the most vocal proponents of turning Gaza into a wasteland, after the 7 October 2023 Hamas-led attacks on southern Israel. As international condemnation grew and South Africa launched its genocide case at the International Court of Justice in late 2023, Prosor insisted that \" all gloves are off \" in Gaza and that Palestinians are \"bloodthirsty animals\". \"The people that you saw out, raping, killing and shooting families, little children and burning people alive in their own homes - those are the people in Gaza. So in essence, trying to differentiate that is a real problem,\" Prosor said. The United Nations and Holocaust scholars have declared the",
-      "originalTitle": "Israel's incoming ambassador to US has called Palestinians 'bloodthirsty animals'",
-      "originalDescription": "Israel's incoming ambassador to US has called Palestinians 'bloodthirsty animals' Submitted by MEE staff on Mon, 12/14/2026 - 18:32 Ron Prosor succeeds Yechiel Leiter, who resigned from his post after the ousting of Benjamin Netanyahu Israel's ambassador to Germany Ron Prosor addresses guests during the inauguration of the Weill Synagogue in Dessau-Rosslau, eastern Germany, on 22 October 2023 (Hendrick Schmidt/AFP) Off Israel's new prime minister, Gadi Eisenkot, has appointed Israel's ambassador to Germany, Ron Prosor, as the next envoy to Washington, as he seeks to rebuild ties among both Democrats and Republicans after Israel's wars in the region have left it largely relying on right-wing US support. \"The strategic alliance with the United States is a central pillar of the state of Israel's national security,\" Eisenkot said on Saturday. \"Deepening our bonds with the American people, expanding regional partnerships through the Abraham Accords, and working together to advance peace, security and prosperity across the Middle East are national priorities of the highest order,\" he added of Prosor's appointment. The former ambassador to the US, Yechiel Leiter, submitted his resignation after Benjamin Netanyahu was ousted from government last week. Prosor has spent some 40 years in the Israeli foreign service and has been one of the most vocal proponents of turning Gaza into a wasteland, after the 7 October 2023 Hamas-led attacks on southern Israel. As international condemnation grew and South Africa launched its genocide case at the International Court of Justice in late 2023, Prosor insisted that \" all gloves are off \" in Gaza and that Palestinians are \"bloodthirsty animals\". \"The people that you saw out, raping, killing and shooting families, little children and burning people alive in their own homes - those are the people in Gaza. So in essence, trying to differentiate that is a real problem,\" Prosor said. The United Nations and Holocaust scholars have declared the ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261213__E2E28NQ__v1__HighRes-2.jpg.jpg?itok=PeKOsVMo",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T20:42:37+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/israels-incoming-ambassador-us-has-called-palestinians-bloodthirsty-animals"
-    },
-    {
-      "id": "35edb8b328aacef5",
-      "title": "Chairman of the Gulf Research Center: Trump Understands Saudi Arabia’s Ability to Face Houthi Attacks",
-      "description": "Chairman of the Gulf Research Center, Dr. Abdul Aziz bin Sager, stated that US President Donald Trump understands Saudi Arabia’s ability to defend itself from Houthi attacks.",
-      "originalTitle": "Ketua Pusat Riset Teluk: Trump Pahami Kemampuan Saudi Hadapi Serangan Houthi",
-      "originalDescription": "Ketua Pusat Riset Teluk, Dr. Abdul Aziz bin Sager, menyatakan Presiden AS Donald Trump memahami kemampuan Arab Saudi mempertahankan diri dari serangan Houthi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797279308080-a9REvS-w.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T20:19:26+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9612sqghl"
-    },
-    {
-      "id": "df54cc735b2ce81e",
-      "title": "HR Ministry calls on licensed service providers to register with personal data protection registry",
-      "description": "MIAMI — The Ministry of Human Resources and Social Development has called on licensed service providers to register with the National Registry of Personal Data Protection. This shall be through the National Data Governance Platform, operated by the Saudi Data and Artificial Intelligence Authority (SDAIA), pursuant to Article 2 of the Rules Governing the National Register of Controllers Within Saudi Arabia.The call comes as part of cooperation between the ministry and SDAIA to raise awareness of the importance of protecting personal data and help service providers comply with the Personal Data Protection Law and its executive regulations. This helps safeguard beneficiaries’ privacy and strengthen their trust in the services they receive.The platform offers electronic services to help entities meet regulatory requirements, including a compliance self-assessment tool, personal data breach notification, privacy impact assessment, and a service for submitting complaints arising from personal data processing.The ministry urged service providers subject to the registration requirements to complete the necessary procedures through the National Data Governance Platform and use its electronic services. It noted that failure to register where required constitutes a violation to which Article 36 of the Personal Data Protection Law applies. Service providers can register and access the platform’s services at: https://dgp.sdaia.gov.sa/wps/portal/pdp/Registration/private.",
-      "originalTitle": "HR Ministry calls on licensed service providers to register with personal data protection registry",
-      "originalDescription": "MIAMI — The Ministry of Human Resources and Social Development has called on licensed service providers to register with the National Registry of Personal Data Protection. This shall be through the National Data Governance Platform, operated by the Saudi Data and Artificial Intelligence Authority (SDAIA), pursuant to Article 2 of the Rules Governing the National Register of Controllers Within Saudi Arabia.The call comes as part of cooperation between the ministry and SDAIA to raise awareness of the importance of protecting personal data and help service providers comply with the Personal Data Protection Law and its executive regulations. This helps safeguard beneficiaries’ privacy and strengthen their trust in the services they receive.The platform offers electronic services to help entities meet regulatory requirements, including a compliance self-assessment tool, personal data breach notification, privacy impact assessment, and a service for submitting complaints arising from personal data processing.The ministry urged service providers subject to the registration requirements to complete the necessary procedures through the National Data Governance Platform and use its electronic services. It noted that failure to register where required constitutes a violation to which Article 36 of the Personal Data Protection Law applies. Service providers can register and access the platform’s services at: https://dgp.sdaia.gov.sa/wps/portal/pdp/Registration/private.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809648.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T20:18:18+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666964/saudi-arabia/hr-ministry-calls-on-licensed-service-providers-to-register-with-personal-data-protection-registry"
-    },
-    {
-      "id": "ca6fc3e5e2a4955d",
-      "title": "Chaos after marriage, Ismail Izzani will comment soon.",
-      "description": "KUALA LUMPUR: Singer Ismail Izzani will issue an official statement regarding the allegation that he has already married a woman of his choice who is said to be from Thailand.",
-      "originalTitle": "Kecoh dah nikah, Ismail Izzani akan ulas tidak lama lagi",
-      "originalDescription": "KUALA LUMPUR: Penyanyi Ismail Izzani akan mengeluarkan kenyataan rasmi berhubung dakwaan dirinya sudah bernikah dengan wanita pilihan hati yang dikatakan berasal dari Thailand.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/IzzaniStatementLiner_BHfield_image_listing_featured_v2.var_1797250891.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-14T20:16:23+00:00",
-      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1760284/kecoh-dah-nikah-ismail-izzani-akan-ulas-tidak-lama-lagi"
-    },
-    {
-      "id": "c221baa1a2d2b0a0",
-      "title": "On behalf of Crown Prince, Foreign Minister heads Saudi delegation to G20 Summit",
-      "description": "MIAMI — On behalf of Crown Prince and Prime Minister Mohammed bin Salman, Minister of Foreign Affairs Prince Faisal bin Farhan headed on Monday Saudi Arabia’s delegation to the G20 Leaders’ Summit, being held in Miami, Florida, the United States.The summit is scheduled to discuss key global economic and development issues, energy and food security, international trade, and ways to strengthen multilateral cooperation to address common challenges.Saudi Arabia’s delegation includes Saudi Ambassador to the United States Princess Reema bint Bandar, Minister of Finance Mohammed Al-Jadaan, and Deputy Minister of Finance and Saudi G20 Sherpa Abdulmuhsen Alkhalaf.",
-      "originalTitle": "On behalf of Crown Prince, Foreign Minister heads Saudi delegation to G20 Summit",
-      "originalDescription": "MIAMI — On behalf of Crown Prince and Prime Minister Mohammed bin Salman, Minister of Foreign Affairs Prince Faisal bin Farhan headed on Monday Saudi Arabia’s delegation to the G20 Leaders’ Summit, being held in Miami, Florida, the United States.The summit is scheduled to discuss key global economic and development issues, energy and food security, international trade, and ways to strengthen multilateral cooperation to address common challenges.Saudi Arabia’s delegation includes Saudi Ambassador to the United States Princess Reema bint Bandar, Minister of Finance Mohammed Al-Jadaan, and Deputy Minister of Finance and Saudi G20 Sherpa Abdulmuhsen Alkhalaf.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809642.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T20:12:58+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666963/saudi-arabia/on-behalf-of-crown-prince-foreign-minister-heads-saudi-delegation-to-g20-summit"
-    },
-    {
-      "id": "358f463bf07e8f1a",
-      "title": "Saudi Smart Grid Conference 2026: Energy Minister Highlights Automation and Electricity Storage Innovations",
-      "description": "The 14th Saudi Smart Grid Conference opened in Riyadh with the attendance of the Minister of Energy, highlighting the achievements of the electricity sector and digital transformation projects.",
-      "originalTitle": "Konferensi Jaringan Cerdas Saudi 2026: Menteri Energi Paparkan Inovasi Otomasi dan Penyimpanan Listrik",
-      "originalDescription": "Konferensi Jaringan Cerdas Saudi ke-14 dibuka di Riyadh dengan kehadiran Menteri Energi, menyoroti capaian sektor kelistrikan dan proyek transformasi digital.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1797278015838-NCSrPo5K.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T19:55:49+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/nbglorrix"
-    },
-    {
-      "id": "90141f416251be47",
-      "title": "Central Bank Governor: Saudi Arabia Continues to Support International Financial Cooperation at the 2026 G20 Summit",
-      "description": "The Governor of the Saudi Central Bank affirmed Saudi Arabia’s active role in supporting international economic and financial cooperation at the 2026 G20 Summit in the United States.",
-      "originalTitle": "Gubernur Bank Sentral: Arab Saudi Terus Dukung Kerja Sama Keuangan Internasional di KTT G20 2026",
-      "originalDescription": "Gubernur Bank Sentral Saudi menegaskan peran aktif Arab Saudi dalam mendukung kerja sama ekonomi dan keuangan internasional pada KTT G20 2026 di Amerika Serikat.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797278090907-DCRXhV6S.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T19:55:16+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/m32axzvtr"
     }
   ]
 }
