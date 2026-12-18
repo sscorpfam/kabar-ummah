@@ -1,19 +1,19 @@
 {
-  "status": "success",
-  "lastUpdated": "2026-12-18T05:22:45.196244+00:00",
+  "status": "partial",
+  "lastUpdated": "2026-12-18T11:32:53.322414+00:00",
   "total": 500,
-  "newArticles": 270,
+  "newArticles": 239,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 20,
-  "sourcesFailed": 0,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 5,
-      "filtered": 20,
-      "filteredFootball": 0,
+      "accepted": 4,
+      "filtered": 21,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,21 +22,21 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 29,
-      "accepted": 2,
-      "filtered": 27,
+      "raw": 22,
+      "accepted": 3,
+      "filtered": 19,
       "filteredFootball": 0,
-      "translated": 28,
-      "translationPartial": 1,
-      "translationFailed": 0,
+      "translated": 13,
+      "translationPartial": 6,
+      "translationFailed": 3,
       "error": null
     },
     {
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 14,
-      "filtered": 1,
+      "accepted": 15,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 12,
-      "filtered": 38,
+      "accepted": 3,
+      "filtered": 47,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -86,22 +86,22 @@
       "accepted": 10,
       "filtered": 10,
       "filteredFootball": 1,
-      "translated": 19,
-      "translationPartial": 1,
+      "translated": 20,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 9,
-      "filtered": 91,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 49,
-      "accepted": 22,
-      "filtered": 27,
+      "raw": 50,
+      "accepted": 19,
+      "filtered": 31,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 34,
-      "filtered": 16,
+      "accepted": 32,
+      "filtered": 18,
       "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 3,
+      "accepted": 7,
+      "filtered": 43,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -237,31 +237,581 @@
     },
     {
       "name": "Arab News",
-      "status": "success",
-      "raw": 50,
-      "accepted": 13,
-      "filtered": 37,
-      "filteredFootball": 9,
-      "translated": 5,
-      "translationPartial": 4,
-      "translationFailed": 41,
-      "error": null
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
+      "translated": 0,
+      "translationPartial": 0,
+      "translationFailed": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
     }
   ],
   "translation": {
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 212,
-    "partialArticles": 11,
-    "failedArticles": 59,
-    "cacheEntries": 14186
+    "translatedArticles": 193,
+    "partialArticles": 12,
+    "failedArticles": 84,
+    "cacheEntries": 14284
   },
   "images": {
-    "found": 500,
-    "missing": 0
+    "found": 499,
+    "missing": 1
   },
   "articles": [
+    {
+      "id": "1386b6e71f8d75fd",
+      "title": "Bursa Malaysia ends a 13-session متتالية loss streak today",
+      "description": "KUALA LUMPUR: Bursa Malaysia menamatkan rentetan kerugian selama 13 sesi berturut-turut apabila ditutup pada paras tertinggi intrahari pada Jumaat, disokong aktiviti pembelian saham terpilih berwajaran tinggi indeks pada minit-minit akhir dagangan.",
+      "originalTitle": "Bursa Malaysia tamatkan rentetan kerugian 13 sesi berturut-turut hari ini",
+      "originalDescription": "KUALA LUMPUR: Bursa Malaysia menamatkan rentetan kerugian selama 13 sesi berturut-turut apabila ditutup pada paras tertinggi intrahari pada Jumaat, disokong aktiviti pembelian saham terpilih berwajaran tinggi indeks pada minit-minit akhir dagangan.",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BIZH-bursa18_BHfield_image_listing_featured_v2.var_1797592151.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-18T19:10:05+00:00",
+      "originalUrl": "https://www.bharian.com.my/bisnes/pasaran/2026/12/1766267/bursa-malaysia-tamatkan-rentetan-kerugian-13-sesi-berturut-turut-hari"
+    },
+    {
+      "id": "c56d537973081047",
+      "title": "Bank Islam lanjut operasi cawangan hingga 7 malam susulan gangguan BIMB Web, Mobile",
+      "description": "KUALA LUMPUR: Bank Islam Malaysia Bhd (Bank Islam) melanjutkan waktu operasi cawangannya sehingga jam 7 malam hari ini bagi memudahkan pelanggan menjalankan urusan perbankan susulan gangguan sementara perkhidmatan BIMB Web dan aplikasi BIMB Mobile.",
+      "originalTitle": "Bank Islam lanjut operasi cawangan hingga 7 malam susulan gangguan BIMB Web, Mobile",
+      "originalDescription": "KUALA LUMPUR: Bank Islam Malaysia Bhd (Bank Islam) melanjutkan waktu operasi cawangannya sehingga jam 7 malam hari ini bagi memudahkan pelanggan menjalankan urusan perbankan susulan gangguan sementara perkhidmatan BIMB Web dan aplikasi BIMB Mobile.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bimb18dis_BHfield_image_listing_featured_v2.var_1797588593.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-18T18:10:45+00:00",
+      "originalUrl": "https://www.bharian.com.my/bisnes/korporat/2026/12/1766218/bank-islam-lanjut-operasi-cawangan-hingga-7-malam-susulan-gangguan"
+    },
+    {
+      "id": "b2c4a80763c2dbdf",
+      "title": "MBSP pertimbang tambah jek roda atasi kenderaan parkir secara haram",
+      "description": "SEBERANG PERAI: Majlis Bandaraya Seberang Perai (MBSP) mungkin memperoleh unit tambahan jek roda (wheel dolly jack) dan memperluas penggunaannya ke kawasan lain, bergantung kepada keperluan operasi, keberkesanan, peruntukan kewangan serta kesesuaian lokasi.",
+      "originalTitle": "MBSP pertimbang tambah jek roda atasi kenderaan parkir secara haram",
+      "originalDescription": "SEBERANG PERAI: Majlis Bandaraya Seberang Perai (MBSP) mungkin memperoleh unit tambahan jek roda (wheel dolly jack) dan memperluas penggunaannya ke kawasan lain, bergantung kepada keperluan operasi, keberkesanan, peruntukan kewangan serta kesesuaian lokasi.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH18TAMBOHH-O_BHfield_image_listing_featured_v2.var_1797585785.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-18T17:23:06+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/wilayah/2026/12/1766118/mbsp-pertimbang-tambah-jek-roda-atasi-kenderaan-parkir-secara-haram"
+    },
+    {
+      "id": "624b1ecf90efa262",
+      "title": "Pasangan remaja fail rayuan, hukuman sebatan di khalayak ramai tangguh",
+      "description": "KUALA TERENGGANU: Pelaksanaan hukuman sebatan di khalayak ramai ke atas pasangan remaja yang disabitkan kesalahan cuba berzina, ditangguhkan selepas mereka memfailkan rayuan di Mahkamah Rayuan Syariah Terengganu hari ini.",
+      "originalTitle": "Pasangan remaja fail rayuan, hukuman sebatan di khalayak ramai tangguh",
+      "originalDescription": "KUALA TERENGGANU: Pelaksanaan hukuman sebatan di khalayak ramai ke atas pasangan remaja yang disabitkan kesalahan cuba berzina, ditangguhkan selepas mereka memfailkan rayuan di Mahkamah Rayuan Syariah Terengganu hari ini.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BHTUNGGAH-O_BHfield_image_listing_featured_v2.var_1797585566.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-18T17:19:27+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1766116/pasangan-remaja-fail-rayuan-hukuman-sebatan-di-khalayak-ramai-tangguh"
+    },
+    {
+      "id": "5724ca4b23ab4656",
+      "title": "Lelaki 80 tahun mengaku kemuka maklumat sijil nikah palsu",
+      "description": "KUANTAN: Seorang warga emas berusia 80 tahun mengaku bersalah di Mahkamah Majistret di sini hari ini, atas pertuduhan mengemukakan maklumat sijil nikah palsu ketika membuat permohonan pembetulan daftar kelahiran anak lelakinya pada Mei tahun lalu.",
+      "originalTitle": "Lelaki 80 tahun mengaku kemuka maklumat sijil nikah palsu",
+      "originalDescription": "KUANTAN: Seorang warga emas berusia 80 tahun mengaku bersalah di Mahkamah Majistret di sini hari ini, atas pertuduhan mengemukakan maklumat sijil nikah palsu ketika membuat permohonan pembetulan daftar kelahiran anak lelakinya pada Mei tahun lalu.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BHEMASANA-O_BHfield_image_listing_featured_v2.var_1797584581.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-18T17:03:02+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1766089/lelaki-80-tahun-mengaku-kemuka-maklumat-sijil-nikah-palsu"
+    },
+    {
+      "id": "5dace287d88c1fa9",
+      "title": "Pasangan Malaysia berkahwin di Selatan Thailand wajib kemukakan dokumen perjalanan sah",
+      "description": "KOTA BHARU: Pasangan warga Malaysia yang berhasrat untuk berkahwin di Selatan Thailand diwajibkan mengemukakan dokumen perjalanan sah seperti pasport atau pas sempadan, bagi membuktikan mereka memasuki negara itu secara sah.",
+      "originalTitle": "Pasangan Malaysia berkahwin di Selatan Thailand wajib kemukakan dokumen perjalanan sah",
+      "originalDescription": "KOTA BHARU: Pasangan warga Malaysia yang berhasrat untuk berkahwin di Selatan Thailand diwajibkan mengemukakan dokumen perjalanan sah seperti pasport atau pas sempadan, bagi membuktikan mereka memasuki negara itu secara sah.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH18PASANGAN-O_BHfield_image_listing_featured_v2.var_1797579792.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-18T15:43:13+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1765937/pasangan-malaysia-berkahwin-di-selatan-thailand-wajib-kemukakan"
+    },
+    {
+      "id": "bbc9a164a4e285f6",
+      "title": "Lonjakan Islamofobia di X: Kongres AS gesa Musk beri keterangan",
+      "description": "WASHINGTON: Pemilik X, Elon Musk, digesa memberi keterangan di Kongres Amerika Syarikat (AS) mengenai lonjakan Islamofobia di platform media sosial miliknya itu.",
+      "originalTitle": "Lonjakan Islamofobia di X: Kongres AS gesa Musk beri keterangan",
+      "originalDescription": "WASHINGTON: Pemilik X, Elon Musk, digesa memberi keterangan di Kongres Amerika Syarikat (AS) mengenai lonjakan Islamofobia di platform media sosial miliknya itu.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bh18musk-o_BHfield_image_listing_featured_v2.var_1797578284.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-18T15:18:05+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/amerika/2026/12/1765897/lonjakan-islamofobia-di-x-kongres-gesa-musk-beri-keterangan"
+    },
+    {
+      "id": "4a56e745674a1c99",
+      "title": "General : Kampung Sungai Pas Residents' 20-Year Wait For Clean Water Supply Ends",
+      "description": "KUALA KRAI, Dec 18 (Bernama) -- After more than 20 years of waiting, about 3,000 residents of Kampung Sungai Pas can finally enjoy a safer, more sustainable clean water supply through a project jointly undertaken by Etiqa and Islamic Aid Malaysia (IAM).",
+      "originalTitle": "General : Kampung Sungai Pas Residents' 20-Year Wait For Clean Water Supply Ends",
+      "originalDescription": "KUALA KRAI, Dec 18 (Bernama) -- After more than 20 years of waiting, about 3,000 residents of Kampung Sungai Pas can finally enjoy a safer, more sustainable clean water supply through a project jointly undertaken by Etiqa and Islamic Aid Malaysia (IAM).",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/d51cc6317b8ccf5554951155e89fcac66b24e98c88f3d-medium",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T11:31:21.240484+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2649694"
+    },
+    {
+      "id": "8b13789dc264f885",
+      "title": "Nepal condemns Israeli killing of four nationals, protests erupt in Kathmandu",
+      "description": "Nepal condemns Israeli killing of four nationals, protests erupt in Kathmandu The Nepalese government has condemned Israel's killing of four of its nationals while serving as UN peacekeepers in Syria. Following the attacks, protests erupted outside the Israeli Embassy in Kathmandu, with demonstrators demanding action against those responsible. Nepal is expected to send a delegation, led by Foreign Minister Shishir Khanal, to leave for Israel on Friday to seek answers on the incident.",
+      "originalTitle": "Nepal condemns Israeli killing of four nationals, protests erupt in Kathmandu",
+      "originalDescription": "Nepal condemns Israeli killing of four nationals, protests erupt in Kathmandu The Nepalese government has condemned Israel's killing of four of its nationals while serving as UN peacekeepers in Syria. Following the attacks, protests erupted outside the Israeli Embassy in Kathmandu, with demonstrators demanding action against those responsible. Nepal is expected to send a delegation, led by Foreign Minister Shishir Khanal, to leave for Israel on Friday to seek answers on the incident.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T11:16:33+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/nepal-condemns-israeli-killing-four-nationals-protests-erupt"
+    },
+    {
+      "id": "a1b4950d0de2a789",
+      "title": "Kemenpar cek amenitas dan keamanan destinasi, pastikan nataru nyaman",
+      "description": "ANTARA - Kementerian Pariwisata memastikan telah mengecek amenitas, kebersihan, hingga keamanan destinasi sebagai salah ...",
+      "originalTitle": "Kemenpar cek amenitas dan keamanan destinasi, pastikan nataru nyaman",
+      "originalDescription": "ANTARA - Kementerian Pariwisata memastikan telah mengecek amenitas, kebersihan, hingga keamanan destinasi sebagai salah ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/Sequence-13.12_53_07_07.Still853.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T11:05:14+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5927627/kemenpar-cek-amenitas-dan-keamanan-destinasi-pastikan-nataru-nyaman"
+    },
+    {
+      "id": "c74dc1f77e5e227e",
+      "title": "Germany affirms full solidarity with Saudi Arabia in confronting Houthi attacks",
+      "description": "BERLIN — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan held talks with German Foreign Minister Johann Wadephul in Berlin on Thursday. The meeting was held ahead of the meeting of the foreign ministers of the Regional Quartet (R4) and the European Quartet (E4).During the meeting, the ministers discussed developments in Yemen and the attacks by the terrorist Houthi militia against civilians and civilian objects in the Kingdom. Wadephul reiterated Germany’s strong condemnation of these attacks and affirmed its full solidarity with Saudi Arabia in confronting the aggression.The ministers reviewed bilateral relations between Saudi Arabia and Germany. They discussed ways to further strengthen and develop them across various fields. The ministers reviewed the latest regional and international developments and efforts to promote security and stability.Prince Faisal and Wadephul stressed the importance of supporting political and diplomatic solutions, continuing joint efforts to ensure the security of waterways and freedom of navigation, and intensifying international coordination to address the security challenges facing the region.Director General of the Office of the Foreign Minister Waleed Al-Ismail and Chargé d'Affaires of the Kingdom’s Embassy in Germany Asya Baakdah attended the meeting.",
+      "originalTitle": "Germany affirms full solidarity with Saudi Arabia in confronting Houthi attacks",
+      "originalDescription": "BERLIN — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan held talks with German Foreign Minister Johann Wadephul in Berlin on Thursday. The meeting was held ahead of the meeting of the foreign ministers of the Regional Quartet (R4) and the European Quartet (E4).During the meeting, the ministers discussed developments in Yemen and the attacks by the terrorist Houthi militia against civilians and civilian objects in the Kingdom. Wadephul reiterated Germany’s strong condemnation of these attacks and affirmed its full solidarity with Saudi Arabia in confronting the aggression.The ministers reviewed bilateral relations between Saudi Arabia and Germany. They discussed ways to further strengthen and develop them across various fields. The ministers reviewed the latest regional and international developments and efforts to promote security and stability.Prince Faisal and Wadephul stressed the importance of supporting political and diplomatic solutions, continuing joint efforts to ensure the security of waterways and freedom of navigation, and intensifying international coordination to address the security challenges facing the region.Director General of the Office of the Foreign Minister Waleed Al-Ismail and Chargé d'Affaires of the Kingdom’s Embassy in Germany Asya Baakdah attended the meeting.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/18/2811494.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T11:03:55+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667061/saudi-arabia/germany-affirms-full-solidarity-with-saudi-arabia-in-confronting-houthi-attacks"
+    },
+    {
+      "id": "846a06e579fcf18f",
+      "title": "IHSG ditutup menguat seiring bursa global dan koreksi indeks dolar",
+      "description": "Indeks Harga Saham Gabungan (IHSG) Bursa Efek Indonesia (BEI) pada perdagangan Jumat (18/12) ditutup menguat, didorong ...",
+      "originalTitle": "IHSG ditutup menguat seiring bursa global dan koreksi indeks dolar",
+      "originalDescription": "Indeks Harga Saham Gabungan (IHSG) Bursa Efek Indonesia (BEI) pada perdagangan Jumat (18/12) ditutup menguat, didorong ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/12/ihsg-ditutup-menguat-13587-poin-2905831.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T11:02:34+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5927639/ihsg-ditutup-menguat-seiring-bursa-global-dan-koreksi-indeks-dolar"
+    },
+    {
+      "id": "e64a99b674e13ac6",
+      "title": "Arti Rajab dan Dua Nama Lainnya untuk Bulan Ketujuh Hijriah",
+      "description": "Rajab berarti mengagungkan atau memuliakan. Bulan ketujuh Hijriah ini juga disebut Fardu dan Asham karena memiliki keistimewaan tersendiri.",
+      "originalTitle": "Arti Rajab dan Dua Nama Lainnya untuk Bulan Ketujuh Hijriah",
+      "originalDescription": "Rajab berarti mengagungkan atau memuliakan. Bulan ketujuh Hijriah ini juga disebut Fardu dan Asham karena memiliki keistimewaan tersendiri.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/rajab5-nu-online_1797589653.webp",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T11:00:35+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/arti-rajab-dan-dua-nama-lainnya-untuk-bulan-ketujuh-hijriah-bXNoI"
+    },
+    {
+      "id": "e8e6d8e61079150e",
+      "title": "Watch: Palestinians in Gaza take shelter in damaged buildings that could collapse any moment",
+      "description": "Watch: Palestinians in Gaza take shelter in damaged buildings that could collapse any moment Palestinians in Gaza have taken shelter this winter inside buildings damaged by Israeli bombardment during the genocide, despite warnings from Civil Defence and municipal officials that these buildings could collapse at any moment. Gaza's Government Media Office said on Thursday that more than 160,000 displacement tents had been flooded or damaged since the winter season. Meanwhile, more than 2,000 buildings across the Gaza Strip are at risk of collapse. The Civil Defence director warned that the agency’s ability to respond to emergency calls was severely hampered by a critical shortage of rescue equipment amid the Israeli siege, as well as by harsh weather conditions. Palestinians in Gaza are sheltering in buildings damaged by Israeli bombardment despite warnings that they could collapse at any moment. More than 2,000 buildings are at risk of collapse amid heavy rain, flooding and strong winds. https://t.co/56bBRI5EsI — Middle East Eye (@MiddleEastEye) December 17, 2026",
+      "originalTitle": "Watch: Palestinians in Gaza take shelter in damaged buildings that could collapse any moment",
+      "originalDescription": "Watch: Palestinians in Gaza take shelter in damaged buildings that could collapse any moment Palestinians in Gaza have taken shelter this winter inside buildings damaged by Israeli bombardment during the genocide, despite warnings from Civil Defence and municipal officials that these buildings could collapse at any moment. Gaza's Government Media Office said on Thursday that more than 160,000 displacement tents had been flooded or damaged since the winter season. Meanwhile, more than 2,000 buildings across the Gaza Strip are at risk of collapse. The Civil Defence director warned that the agency’s ability to respond to emergency calls was severely hampered by a critical shortage of rescue equipment amid the Israeli siege, as well as by harsh weather conditions. Palestinians in Gaza are sheltering in buildings damaged by Israeli bombardment despite warnings that they could collapse at any moment. More than 2,000 buildings are at risk of collapse amid heavy rain, flooding and strong winds. https://t.co/56bBRI5EsI — Middle East Eye (@MiddleEastEye) December 17, 2026",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T10:56:56+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-palestinians-gaza-take-shelter-damaged-buildings-could-collapse"
+    },
+    {
+      "id": "44e9857f7f84dbc9",
+      "title": "Penasihat Khusus Presiden Dorong Jamaah Haji Salurkan Daging Dam di Indonesia",
+      "description": "REPUBLIKA.CO.ID, JAKARTA -- Pemerintah terus menyosialisaaiskan penyembelihan hadyu atau dam (denda) haji di Tanah Air. Calon jamaah haji yang memilih penyembelihan dan pendistribusian daging kambing atau domba dam di...",
+      "originalTitle": "Penasihat Khusus Presiden Dorong Jamaah Haji Salurkan Daging Dam di Indonesia",
+      "originalDescription": "REPUBLIKA.CO.ID, JAKARTA -- Pemerintah terus menyosialisaaiskan penyembelihan hadyu atau dam (denda) haji di Tanah Air. Calon jamaah haji yang memilih penyembelihan dan pendistribusian daging kambing atau domba dam di...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261218175138-963.png",
+      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
+      "tags": [
+        "and Haji with its suburbs, and Umrah with its suburbs,"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T10:53:42+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq8m9i484/penasihat-khusus-presiden-dorong-jamaah-haji-salurkan-daging-dam-di-indonesia"
+    },
+    {
+      "id": "0f90e2a62b34ebe6",
+      "title": "Bea Cukai Al-Haditha Gagalkan Penyelundupan Lebih dari 142 Ribu Pil Narkotika Amfetamin",
+      "description": "Bea Cukai Al-Haditha menggagalkan penyelundupan 142,309 pil narkotika amfetamin yang ditemukan tersembunyi dalam kendaraan yang masuk ke Arab Saudi melalui pos perbatasan tersebut.",
+      "originalTitle": "Bea Cukai Al-Haditha Gagalkan Penyelundupan Lebih dari 142 Ribu Pil Narkotika Amfetamin",
+      "originalDescription": "Bea Cukai Al-Haditha menggagalkan penyelundupan 142,309 pil narkotika amfetamin yang ditemukan tersembunyi dalam kendaraan yang masuk ke Arab Saudi melalui pos perbatasan tersebut.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797590970724-ta_g_nNL.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T10:53:32+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/2d1an4nck"
+    },
+    {
+      "id": "2c71ce8f48a9e97d",
+      "title": "Harga minyak turun setelah kenaikan mingguan, Brent di 88.47 dolar per barel",
+      "description": "Harga minyak turun pada Jumat setelah menguat selama sepekan. Brent turun 1.3% menjadi 88.47 dolar per barel dan West Texas Intermediate 1.4% menjadi 80.36 dolar.",
+      "originalTitle": "Harga minyak turun setelah kenaikan mingguan, Brent di 88.47 dolar per barel",
+      "originalDescription": "Harga minyak turun pada Jumat setelah menguat selama sepekan. Brent turun 1.3% menjadi 88.47 dolar per barel dan West Texas Intermediate 1.4% menjadi 80.36 dolar.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797591152742-zswkylJ0.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T10:53:18+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/ihwtaddce"
+    },
+    {
+      "id": "9ff472a5deaf235f",
+      "title": "Rupiah menguat ke Rp18.413 dipengaruhi pelemahan indeks dolar AS",
+      "description": "Nilai tukar rupiah terhadap dolar AS pada penutupan perdagangan Jumat, bergerak menguat 35 poin atau 0,19 persen ...",
+      "originalTitle": "Rupiah menguat ke Rp18.413 dipengaruhi pelemahan indeks dolar AS",
+      "originalDescription": "Nilai tukar rupiah terhadap dolar AS pada penutupan perdagangan Jumat, bergerak menguat 35 poin atau 0,19 persen ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/26/tekanan-terhadap-nilai-tukar-rupiah-2915379.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T10:51:27+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5927597/rupiah-menguat-ke-rp18413-dipengaruhi-pelemahan-indeks-dolar-as"
+    },
+    {
+      "id": "f2b30ae8061e8605",
+      "title": "‘I want my brother back’: Families of missing Indian coal miners despair",
+      "description": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
+      "originalTitle": "‘I want my brother back’: Families of missing Indian coal miners despair",
+      "originalDescription": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sunil-PrasadAnil-Prasads-brother-1797588394.jpg?resize=1920%2C1440",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T10:32:27+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair"
+    },
+    {
+      "id": "fdc738eb73bef767",
+      "title": "Penasihat hukum: Transformasi digital dalam sistem Kementerian Kehakiman Saudi capai lompatan kualitatif di tingkat global",
+      "description": "Pengacara dan penasihat hukum, Dr. Anwar Bakhraji, mengatakan transformasi digital dalam sistem Kementerian Kehakiman Saudi telah mencapai lompatan kualitatif di tingkat global.",
+      "originalTitle": "Penasihat hukum: Transformasi digital dalam sistem Kementerian Kehakiman Saudi capai lompatan kualitatif di tingkat global",
+      "originalDescription": "Pengacara dan penasihat hukum, Dr. Anwar Bakhraji, mengatakan transformasi digital dalam sistem Kementerian Kehakiman Saudi telah mencapai lompatan kualitatif di tingkat global.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797586028919-9PhhUqMr.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T10:30:28+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/zz3tq1ryk"
+    },
+    {
+      "id": "1717a0687c24407b",
+      "title": "Pusat Meteorologi: Jazan Terpanas dengan 31 Derajat Celsius, Tabuk Terendah",
+      "description": "Pusat Meteorologi Nasional memprakirakan suhu maksimum dan minimum di sejumlah kota Arab Saudi; Jazan mencatat suhu tertinggi 31 derajat Celsius, sementara Tabuk terendah 2 derajat Celsius.",
+      "originalTitle": "Pusat Meteorologi: Jazan Terpanas dengan 31 Derajat Celsius, Tabuk Terendah",
+      "originalDescription": "Pusat Meteorologi Nasional memprakirakan suhu maksimum dan minimum di sejumlah kota Arab Saudi; Jazan mencatat suhu tertinggi 31 derajat Celsius, sementara Tabuk terendah 2 derajat Celsius.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797586772504-hZK6THEX.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T09:54:58+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/0ttwwg114"
+    },
+    {
+      "id": "cddfdf67478e09ad",
+      "title": "India mine blast exposes safety lapses as death toll climbs",
+      "description": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
+      "originalTitle": "India mine blast exposes safety lapses as death toll climbs",
+      "originalDescription": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-1812-mine-update-india-1797587030.png?resize=1920%2C1080&quality=80",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T09:45:03+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs"
+    },
     {
       "id": "faee73c280c0cbd6",
       "title": "Marissa Dania mohon maaf secara terbuka, akui salah berdua-duaan",
@@ -288,6 +838,82 @@
       "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1765474/marissa-dania-mohon-maaf-secara-terbuka-akui-salah-berdua-duaan"
     },
     {
+      "id": "6379bac82f038308",
+      "title": "Unusa Gandeng Universiti Islam Selangor Malaysia Perkuat Jejaring Internasional",
+      "description": "Unusa terus memperluas jejaring akademik internasional melalui kerja sama dengan Universiti Islam Selangor (UIS), Malaysia.",
+      "originalTitle": "Unusa Gandeng Universiti Islam Selangor Malaysia Perkuat Jejaring Internasional",
+      "originalDescription": "Unusa terus memperluas jejaring akademik internasional melalui kerja sama dengan Universiti Islam Selangor (UIS), Malaysia.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/21_1797424419.webp",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T09:30:01+00:00",
+      "originalUrl": "https://www.nu.or.id/jatim/unusa-gandeng-universiti-islam-selangor-malaysia-perkuat-jejaring-internasional-pDsK3"
+    },
+    {
+      "id": "08a19dd93c25c73f",
+      "title": "Huruf Arab di Masjidil Haram Menjadi Saksi Sejarah Arsitektur",
+      "description": "Laporan Kantor Berita Saudi mengulas kehadiran huruf Arab pada kiswah Ka'bah dan inskripsi Masjidil Haram serta perannya mendokumentasikan pembangunan, pemugaran, dan perluasan lintas zaman dalam rangka Hari Bahasa Arab Sedunia.",
+      "originalTitle": "Huruf Arab di Masjidil Haram Menjadi Saksi Sejarah Arsitektur",
+      "originalDescription": "Laporan Kantor Berita Saudi mengulas kehadiran huruf Arab pada kiswah Ka'bah dan inskripsi Masjidil Haram serta perannya mendokumentasikan pembangunan, pemugaran, dan perluasan lintas zaman dalam rangka Hari Bahasa Arab Sedunia.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1797584738957-wYjCKMCc.jpg",
+      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
+      "tags": [
+        "and Haji with its suburbs, and Umrah with its suburbs,",
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T09:08:20+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/c47hfz1h5"
+    },
+    {
+      "id": "eab29ae62e98a1f4",
+      "title": "Kisah Salahuddin Al-Ayyubi Membebaskan Masjidil Aqsha pada Bulan Rajab",
+      "description": "Kisah perjuangan Salahuddin Al-Ayyubi membebaskan Masjidil Aqsha pada 27 Rajab 583 H, serta keteladanan iman dan kepemimpinannya.",
+      "originalTitle": "Kisah Salahuddin Al-Ayyubi Membebaskan Masjidil Aqsha pada Bulan Rajab",
+      "originalDescription": "Kisah perjuangan Salahuddin Al-Ayyubi membebaskan Masjidil Aqsha pada 27 Rajab 583 H, serta keteladanan iman dan kepemimpinannya.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/15_1797585445.webp",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T09:07:03+00:00",
+      "originalUrl": "https://islam.nu.or.id/sirah-nabawiyah/kisah-salahuddin-al-ayyubi-membebaskan-masjidil-aqsha-pada-bulan-rajab-4km6f"
+    },
+    {
       "id": "4b8b888aadf24e48",
       "title": "'Saya sanggup mati demi keamanan Selatan Thailand' - Wan Muhamad Noor Matha",
       "description": "NARATHIWAT: “Saya sanggup mati demi memastikan wilayah Selatan Thailand mencapai keamanan. Itulah niat saya,” kata Pengerusi Jawatankuasa Penasihat Perdana Menteri Thailand, Wan Muhamad Noor Matha.",
@@ -311,6 +937,231 @@
       "region": "",
       "publishedAt": "2026-12-18T09:04:23+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1765422/saya-sanggup-mati-demi-keamanan-selatan-thailand-wan-muhamad-noor"
+    },
+    {
+      "id": "12ff52bcdb5f7302",
+      "title": "Al-Faisaly hadapi Al-Taawoun di Buraidah dengan keunggulan 5 poin dan ganjalan sejarah",
+      "description": "Al-Taawoun di posisi 16 menjamu tetangganya, Al-Faisaly di peringkat 13, Jumat di Buraidah pada pekan 16 Roshn Saudi League, dengan tim tamu unggul 5 poin.",
+      "originalTitle": "Al-Faisaly hadapi Al-Taawoun di Buraidah dengan keunggulan 5 poin dan ganjalan sejarah",
+      "originalDescription": "Al-Taawoun di posisi 16 menjamu tetangganya, Al-Faisaly di peringkat 13, Jumat di Buraidah pada pekan 16 Roshn Saudi League, dengan tim tamu unggul 5 poin.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/football/cards/2026-12/pitch-1603115-h2h-battle-logo-2-1797580537112-AWBXfmvf.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T07:56:56+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/tgcx10cbz"
+    },
+    {
+      "id": "34e12cae70a0c464",
+      "title": "Museum “Dar Al-Qalam” di Madinah Dokumentasikan Sejarah Kaligrafi Arab melalui Lebih dari 56 Koleksi",
+      "description": "Museum Pusat Kaligrafi Arab Dunia Pangeran Mohammed bin Salman “Dar Al-Qalam” di Madinah memiliki lebih dari 56 koleksi, serta menawarkan pelatihan bagi peserta dari dalam dan luar Arab Saudi.",
+      "originalTitle": "Museum “Dar Al-Qalam” di Madinah Dokumentasikan Sejarah Kaligrafi Arab melalui Lebih dari 56 Koleksi",
+      "originalDescription": "Museum Pusat Kaligrafi Arab Dunia Pangeran Mohammed bin Salman “Dar Al-Qalam” di Madinah memiliki lebih dari 56 koleksi, serta menawarkan pelatihan bagi peserta dari dalam dan luar Arab Saudi.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1797580325949-ncYxp_Cb.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T07:53:58+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1w9wrd7k5"
+    },
+    {
+      "id": "ca60a223597e0e4f",
+      "title": "Harga emas di Arab Saudi turun, emas 21 karat tercatat 387 riyal",
+      "description": "Harga emas di Arab Saudi turun pada perdagangan hari ini, dengan emas 21 karat yang paling banyak diperdagangkan tercatat sekitar 387.48 riyal Saudi (103.33 dolar) per gram.",
+      "originalTitle": "Harga emas di Arab Saudi turun, emas 21 karat tercatat 387 riyal",
+      "originalDescription": "Harga emas di Arab Saudi turun pada perdagangan hari ini, dengan emas 21 karat yang paling banyak diperdagangkan tercatat sekitar 387.48 riyal Saudi (103.33 dolar) per gram.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797578991883-nW0xTg1l.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T07:50:58+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/u768e7vww"
+    },
+    {
+      "id": "a956e11454573674",
+      "title": "BPKH Dorong Dana Haji Jadi Trusted and Global Fund",
+      "description": "JAKARTA — Oleh: Assoc Prof Dr Indra Gunawan, FEB UIII Ada satu pertanyaan fundamental dalam pengelolaan dana haji yang seharusnya menjadi perhatian publik: bagaimana mengubah dana yang lahir dari...",
+      "originalTitle": "BPKH Dorong Dana Haji Jadi Trusted and Global Fund",
+      "originalDescription": "JAKARTA — Oleh: Assoc Prof Dr Indra Gunawan, FEB UIII Ada satu pertanyaan fundamental dalam pengelolaan dana haji yang seharusnya menjadi perhatian publik: bagaimana mengubah dana yang lahir dari...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261218143514-884.png",
+      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
+      "tags": [
+        "and Haji with its suburbs, and Umrah with its suburbs,"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T07:35:42+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq8d3i423/bpkh-dorong-dana-haji-jadi-trusted-and-global-fund"
+    },
+    {
+      "id": "e6be7bec5e326d39",
+      "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+      "description": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
+      "originalTitle": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+      "originalDescription": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b245935-1797544245.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T07:30:34+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go"
+    },
+    {
+      "id": "e65d9bbcd357a978",
+      "title": "Rumah Zakat Ajak Anak Ekspresikan Kreativitas dalam Peringatan Hari Disabilitas Internasional",
+      "description": "JAKARTA – Setiap anak memiliki imajinasi, kreativitas, dan cara tersendiri untuk mengekspresikan diri. Semangat inilah yang dihadirkan Rumah Zakat bersama Rumah Autis Cabang Tanjung Priok, Jakarta Utara, melalui kegiatan bertema...",
+      "originalTitle": "Rumah Zakat Ajak Anak Ekspresikan Kreativitas dalam Peringatan Hari Disabilitas Internasional",
+      "originalDescription": "JAKARTA – Setiap anak memiliki imajinasi, kreativitas, dan cara tersendiri untuk mengekspresikan diri. Semangat inilah yang dihadirkan Rumah Zakat bersama Rumah Autis Cabang Tanjung Priok, Jakarta Utara, melalui kegiatan bertema...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261218142732-723.png",
+      "category": "Sharia Economics",
+      "tags": [
+        "Sharia Economics"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T07:30:26+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq8cuq490/rumah-zakat-ajak-anak-ekspresikan-kreativitas-dalam-peringatan-hari-disabilitas-internasional"
+    },
+    {
+      "id": "411de8c763b0319c",
+      "title": "Pejabat Kementerian Sumber Daya Manusia Saudi: Tingkat lokalisasi mencapai 70%",
+      "description": "Direktur Lokalisasi Sektor Usaha Kementerian Sumber Daya Manusia, insinyur Ayman Shukr, mengatakan tingkat lokalisasi mencapai 70%.",
+      "originalTitle": "Pejabat Kementerian Sumber Daya Manusia Saudi: Tingkat lokalisasi mencapai 70%",
+      "originalDescription": "Direktur Lokalisasi Sektor Usaha Kementerian Sumber Daya Manusia, insinyur Ayman Shukr, mengatakan tingkat lokalisasi mencapai 70%.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797572951421-gDB4rDuR.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T06:52:39+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/4axkinql6"
+    },
+    {
+      "id": "3d98f7498fd9b62d",
+      "title": "JD Vance is wrong about the NHS",
+      "description": "The UK’s struggling healthcare system still has much to teach the US.",
+      "originalTitle": "JD Vance is wrong about the NHS",
+      "originalDescription": "The UK’s struggling healthcare system still has much to teach the US.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/02/getty_6996de2d83-1771494957.jpg?resize=1920%2C1440",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T06:05:51+00:00",
+      "originalUrl": "https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs"
+    },
+    {
+      "id": "2d567c0a21181f7c",
+      "title": "60 Ribu Anak Yatim di Gaza: Kehilangan Masa Kecil dan Memikul Beban Keluarga",
+      "description": "Perang Israel merenggut orang tua dan masa kecil anak-anak Gaza. Mereka kini memikul tanggung jawab keluarga di tengah pengungsian dan kemiskinan.",
+      "originalTitle": "60 Ribu Anak Yatim di Gaza: Kehilangan Masa Kecil dan Memikul Beban Keluarga",
+      "originalDescription": "Perang Israel merenggut orang tua dan masa kecil anak-anak Gaza. Mereka kini memikul tanggung jawab keluarga di tengah pengungsian dan kemiskinan.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T06:00:54+00:00",
+      "originalUrl": "https://www.nu.or.id/internasional/60-ribu-anak-yatim-di-gaza-kehilangan-masa-kecil-dan-memikul-beban-keluarga-W32ng"
     },
     {
       "id": "39db9119ce8293f9",
@@ -864,6 +1715,31 @@
       "originalUrl": "https://www.antaranews.com/berita/5926769/guru-besar-umj-soroti-implementasi-kuhp-baru-dalam-penegakan-hukum"
     },
     {
+      "id": "9b1d14035da61b05",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "description": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "originalTitle": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "originalDescription": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f411/live/d4d5ac80-fa8a-11f1-bcc1-a7cb12f72d56.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T03:13:59+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_campaign=rss&at_medium=RSS"
+    },
+    {
       "id": "b161996894082cdd",
       "title": "Parlemen AS desak Israel bebaskan dokter anak Gaza",
       "description": "Lima anggota parlemen Partai Demokrat Amerika Serikat (AS) pada Kamis (17/12) mengajukan resolusi yang mendesak ...",
@@ -1137,6 +2013,31 @@
       "region": "",
       "publishedAt": "2026-12-18T01:32:03+00:00",
       "originalUrl": "https://muhammadiyah.or.id/2026/12/islam-dan-sains-tidak-seharusnya-dipertentangkan"
+    },
+    {
+      "id": "ff4e9682af0df29c",
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "description": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "originalTitle": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "originalDescription": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1828/live/998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T01:30:09+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "07c0153f9353cedb",
@@ -11889,912 +12790,6 @@
       "region": "",
       "publishedAt": "2026-12-15T14:32:11+00:00",
       "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-jangan-jadikan-rajab-sebagai-momentum-kesalehan-sesaat-3ROGU"
-    },
-    {
-      "id": "eaa7971496e09e09",
-      "title": "Israeli soldiers beat 41-year-old man to death in occupied West Bank",
-      "description": "Israeli soldiers beat 41-year-old man to death in occupied West Bank A group of Israeli soldiers beat a 41-year-old man to death in the occupied West Bank on Tuesday, according to Haaretz. According to the Palestinian Health Ministry, Abdel Karim Ibrahim Khalil Saqqa was rushed to a hospital from the Balata refugee camp near Nablus in critical condition, his body covered in bruises. The Israeli military said the man had \"suddenly collapsed\" after they arrested him, adding there would be an investigation.",
-      "originalTitle": "Israeli soldiers beat 41-year-old man to death in occupied West Bank",
-      "originalDescription": "Israeli soldiers beat 41-year-old man to death in occupied West Bank A group of Israeli soldiers beat a 41-year-old man to death in the occupied West Bank on Tuesday, according to Haaretz. According to the Palestinian Health Ministry, Abdel Karim Ibrahim Khalil Saqqa was rushed to a hospital from the Balata refugee camp near Nablus in critical condition, his body covered in bruises. The Israeli military said the man had \"suddenly collapsed\" after they arrested him, adding there would be an investigation.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T14:24:07+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-beat-41-year-old-man-death-occupied-west-bank"
-    },
-    {
-      "id": "ae1648044a8bc9de",
-      "title": "Saudi Arabia’s annual inflation rate remains stable at 1.7% in November",
-      "description": "RIYADH — Saudi Arabia’s annual inflation rate remained stable at 1.7 percent in November 2026 for the second consecutive month, marking its lowest level since April. The rate rose to 1.9 percent in September, after remaining unchanged at 1.8 percent throughout the May-August period, according to the report of the General Authority for Statistics (GASTAT).The authority attributed the annual inflation rate primarily to a 3.4 percent increase in the costs of housing, water, electricity, gas, and other fuels, alongside a 1.5 percent rise in food and beverage prices and a 2.3 percent increase in transport costs, Okaz newspaper reported.Actual housing rents climbed by 3.3 percent while prices of insurance and financial services surged by 4.3 percent, largely driven by an 8.1 percent increase in insurance service costs.Prices in the recreation, sports, and culture category rose by 3.9 percent, propelled by a 7.3 percent increase in holiday package costs. Passenger transport service prices also recorded a significant increase of 9 percent.In contrast, prices of furniture, household appliances, and routine household maintenance declined by 0.5 percent, while costs of personal care, social protection, and other miscellaneous goods and services dropped by 0.6 percent.The housing, water, electricity, gas, and other fuels category made the largest contribution to annual inflation, accounting for approximately 0.7 percentage points, or around 41percent of the overall rate. The food and beverages and transport categories each contributed 0.3 percentage points, while all remaining categories collectively accounted for 0.4 percentage points.On a month-on-month basis, the Consumer Price Index (CPI) or inflation edged up by 0.1 percent in November compared to October. The increase was primarily driven by a 1.1 percent rise in recreation, sports, and culture prices and a 0.8 percent increase in insurance and financial services. Housing, food and beverages, transport, and health each re",
-      "originalTitle": "Saudi Arabia’s annual inflation rate remains stable at 1.7% in November",
-      "originalDescription": "RIYADH — Saudi Arabia’s annual inflation rate remained stable at 1.7 percent in November 2026 for the second consecutive month, marking its lowest level since April. The rate rose to 1.9 percent in September, after remaining unchanged at 1.8 percent throughout the May-August period, according to the report of the General Authority for Statistics (GASTAT).The authority attributed the annual inflation rate primarily to a 3.4 percent increase in the costs of housing, water, electricity, gas, and other fuels, alongside a 1.5 percent rise in food and beverage prices and a 2.3 percent increase in transport costs, Okaz newspaper reported.Actual housing rents climbed by 3.3 percent while prices of insurance and financial services surged by 4.3 percent, largely driven by an 8.1 percent increase in insurance service costs.Prices in the recreation, sports, and culture category rose by 3.9 percent, propelled by a 7.3 percent increase in holiday package costs. Passenger transport service prices also recorded a significant increase of 9 percent.In contrast, prices of furniture, household appliances, and routine household maintenance declined by 0.5 percent, while costs of personal care, social protection, and other miscellaneous goods and services dropped by 0.6 percent.The housing, water, electricity, gas, and other fuels category made the largest contribution to annual inflation, accounting for approximately 0.7 percentage points, or around 41percent of the overall rate. The food and beverages and transport categories each contributed 0.3 percentage points, while all remaining categories collectively accounted for 0.4 percentage points.On a month-on-month basis, the Consumer Price Index (CPI) or inflation edged up by 0.1 percent in November compared to October. The increase was primarily driven by a 1.1 percent rise in recreation, sports, and culture prices and a 0.8 percent increase in insurance and financial services. Housing, food and beverages, transport, and health each re",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2810051.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T14:23:23+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666983/saudi-arabia/saudi-arabias-annual-inflation-rate-remains-stable-at-17-in-november"
-    },
-    {
-      "id": "b6055df7ed5256df",
-      "title": "SAMA Issues License for Tasheelat Al-Ijabiyah Company in Financing UMKM",
-      "description": "The Saudi Central Bank (SAMA) announced the granting of a license to Tasheelat Al‑Ijabiyah to finance small and medium enterprises, bringing the total number of licensed financing companies to 82.",
-      "originalTitle": "SAMA Terbitkan Izin untuk Perusahaan Tasheelat Al-Ijabiyah dalam Pembiayaan UMKM",
-      "originalDescription": "Bank Sentral Arab Saudi (SAMA) mengumumkan pemberian izin kepada Tasheelat Al-Ijabiyah untuk membiayai usaha kecil dan menengah, sehingga total perusahaan pembiayaan berizin menjadi 82.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797342239386-zLtvRoNI.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T14:17:24+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/at0sdmuej"
-    },
-    {
-      "id": "bf864e735441345e",
-      "title": "Palestinians launch ‘Week of Loyalty to Gaza’ in bid to lift Israel's aid restrictions",
-      "description": "Palestinians launch ‘Week of Loyalty to Gaza’ in bid to lift Israel's aid restrictions Submitted by Hannah. Smith on Tue, 12/15/2026 - 11:22 Effort comes after Palestinian journalist launched ‘100 million voices’ campaign encouraging international solidarity to pressure Israeli authorities Palestinians in Gaza spread the message on social media about the campaign (Screengrab/Instagram L to R: @aymanalhesi, @hebas_azzam, @sh20am12) Off Palestinians in Gaza have launched a campaign calling on social media users across the world to spend a week posting about Israel’s genocidal war and its dire consequences for those who live in the besieged enclave. The \"Week of loyalty to Gaza\" campaign began on Sunday evening, with tens of Palestinian content creators and journalists sharing videos with the hashtag. They encouraged followers to like, re-share and comment on the videos, as well as make their own, using the hashtag and writing “let caravans into Gaza”. “All we’re asking is just one week,” said Mariam Abu Taha, a Palestinian content creator and producer, in a video expressing her exhaustion. “While the rest of the world is living a normal life, we’re struggling to secure the most basic necessities,” she added. Winter emergency The movement began after Palestinian journalist Wadeaa Abu al-Saoud launched a different hashtag in early December called “100 million voices”. His aim was to get people across the world to raise their voices for the besieged enclave and increase the pressure on Israel to let vital winter aid supplies in by commenting “let caravans into Gaza”.“ Tents are no longer an adequate solution for the people of Gaza,” he told MEE in a message. “Temporary housing units offer a much better and more dignified alternative.” After rallying behind the \"week of loyalty\", Palestinians in Gaza began sharing videos asking their followers to talk about the need for safe mobile homes, food, medical supplies, ambulances, education materials and reconstruction materials",
-      "originalTitle": "Palestinians launch ‘Week of Loyalty to Gaza’ in bid to lift Israel's aid restrictions",
-      "originalDescription": "Palestinians launch ‘Week of Loyalty to Gaza’ in bid to lift Israel's aid restrictions Submitted by Hannah. Smith on Tue, 12/15/2026 - 11:22 Effort comes after Palestinian journalist launched ‘100 million voices’ campaign encouraging international solidarity to pressure Israeli authorities Palestinians in Gaza spread the message on social media about the campaign (Screengrab/Instagram L to R: @aymanalhesi, @hebas_azzam, @sh20am12) Off Palestinians in Gaza have launched a campaign calling on social media users across the world to spend a week posting about Israel’s genocidal war and its dire consequences for those who live in the besieged enclave. The \"Week of loyalty to Gaza\" campaign began on Sunday evening, with tens of Palestinian content creators and journalists sharing videos with the hashtag. They encouraged followers to like, re-share and comment on the videos, as well as make their own, using the hashtag and writing “let caravans into Gaza”. “All we’re asking is just one week,” said Mariam Abu Taha, a Palestinian content creator and producer, in a video expressing her exhaustion. “While the rest of the world is living a normal life, we’re struggling to secure the most basic necessities,” she added. Winter emergency The movement began after Palestinian journalist Wadeaa Abu al-Saoud launched a different hashtag in early December called “100 million voices”. His aim was to get people across the world to raise their voices for the besieged enclave and increase the pressure on Israel to let vital winter aid supplies in by commenting “let caravans into Gaza”.“ Tents are no longer an adequate solution for the people of Gaza,” he told MEE in a message. “Temporary housing units offer a much better and more dignified alternative.” After rallying behind the \"week of loyalty\", Palestinians in Gaza began sharing videos asking their followers to talk about the need for safe mobile homes, food, medical supplies, ambulances, education materials and reconstruction materials",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Week%20of%20loyalty%20to%20Gaza%20campaign.png.jpg?itok=jPClAEav",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T14:01:26+00:00",
-      "originalUrl": "https://www.middleeasteye.net/trending/palestinians-launch-week-loyalty-gaza-bid-pressure-israel-aid"
-    },
-    {
-      "id": "b6fa34d49e4cd7de",
-      "title": "Yemeni president visits Joint Forces Command in Riyadh",
-      "description": "RIYADH — President of the Yemeni Presidential Leadership Council Dr. Rashad Al-Alimi visited the Joint Forces Command in Riyadh on Monday. Chief of the Saudi General Staff and Acting Commander of the Joint Forces Gen. Fayyad Al-Ruwaili welcomed him a the command headquarters. During the visit, Al-Alimi was briefed on Saudi-led Coalition efforts supporting Yemen, its people, and its leadership, as well as ongoing operations and the current situation. Al-Alimi expressed deep gratitude and appreciation to Custodian of the Two Holy Mosques King Salman, Crown Prince and Prime Minister Mohammed bin Salman, and Minister of Defense Prince Khalid bin Salman for their support to Yemen across various fields. He also commended the Joint Forces Command's efforts to restore security and stability to Yemen and its people.",
-      "originalTitle": "Yemeni president visits Joint Forces Command in Riyadh",
-      "originalDescription": "RIYADH — President of the Yemeni Presidential Leadership Council Dr. Rashad Al-Alimi visited the Joint Forces Command in Riyadh on Monday. Chief of the Saudi General Staff and Acting Commander of the Joint Forces Gen. Fayyad Al-Ruwaili welcomed him a the command headquarters. During the visit, Al-Alimi was briefed on Saudi-led Coalition efforts supporting Yemen, its people, and its leadership, as well as ongoing operations and the current situation. Al-Alimi expressed deep gratitude and appreciation to Custodian of the Two Holy Mosques King Salman, Crown Prince and Prime Minister Mohammed bin Salman, and Minister of Defense Prince Khalid bin Salman for their support to Yemen across various fields. He also commended the Joint Forces Command's efforts to restore security and stability to Yemen and its people.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2810031.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "and Haji with its suburbs, and Umrah with its suburbs,",
-        "Mosque and Civilization"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T13:43:40+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666979/saudi-arabia/yemeni-president-visits-joint-forces-command-in-riyadh"
-    },
-    {
-      "id": "96cb0bd7e3131391",
-      "title": "Saudi Stock Index Falls 86 Points, Trading Volume Reaches 2.8 Billion Riyals",
-      "description": "The main Saudi stock index closed down 86.36 points to a level of 9,906.55 today, with a transaction value reaching 2.8 billion Saudi riyals.",
-      "originalTitle": "Indeks Saham Saudi Turun 86 Poin, Transaksi Capai 2,8 Miliar Riyal",
-      "originalDescription": "Indeks saham utama Arab Saudi ditutup turun 86,36 poin ke level 9.906,55 pada hari ini, dengan nilai transaksi mencapai 2,8 miliar riyal Saudi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797341154659-Q9J1vkkW.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T13:31:07+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/2d5wyt3u0"
-    },
-    {
-      "id": "a8c71167a5a7b698",
-      "title": "Yemen's Houthis target Aden coastguard: police source",
-      "description": "Yemen's Houthis target Aden coastguard: police source Yemen's Houthis targeted a coastguard base in Aden, the government's interim seat, for the second time in days on Tuesday, a police source told AFP. Three residents told AFP they heard a blast in the Al-Tawahi district, where the base was hit by drones on Saturday leaving four people dead. The police source said the Houthis targeted the coastguard base on Tuesday with an explosives-laden drone, but the attack \"did not result in any casualties\". Reporting by AFP",
-      "originalTitle": "Yemen's Houthis target Aden coastguard: police source",
-      "originalDescription": "Yemen's Houthis target Aden coastguard: police source Yemen's Houthis targeted a coastguard base in Aden, the government's interim seat, for the second time in days on Tuesday, a police source told AFP. Three residents told AFP they heard a blast in the Al-Tawahi district, where the base was hit by drones on Saturday leaving four people dead. The police source said the Houthis targeted the coastguard base on Tuesday with an explosives-laden drone, but the attack \"did not result in any casualties\". Reporting by AFP",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T13:23:32+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-target-aden-coastguard-police-source"
-    },
-    {
-      "id": "2d0a725e58b40f1a",
-      "title": "EU parliament sanctions Rima Hassan for removing Israeli flag at 7 October event",
-      "description": "EU parliament sanctions Rima Hassan for removing Israeli flag at 7 October event Submitted by MEE staff on Tue, 12/15/2026 - 12:13 The French-Palestinian MEP said that her gesture was 'one of protest against the normalisation of the crimes committed by Israel against the Palestinian people' French-Palestinian MEP Rima Hassan speaks with reporters after being released from police custody in Paris on 2 April 2026 (Nassim Gomri/AFP) Off The European Parliament on Monday sanctioned French - Palestinian MEP Rima Hassan after she removed an Israel i flag from an exhibition commemorating the victims of the Hamas-led attacks on 7 October. In October, at the event in Strasbourg, Hassan allegedly threw the Israeli flag to the floor, accidentally causing a European flag - which was attached to the same base - to topple down with it. The parliament confirmed in a statement that its president, Roberta Metsola, imposed a penalty on Hassan for \"compromising the maintenance of security and order\" on the assembly's premises. The sanction will bar her from representing the parliament for two months and docked her daily stipend for two weeks, which amounts to approximately 5,000 euros. “By throwing to the ground the Israeli flag and letting the European flag fall, she undermined the dignity and reputation of the European Parliament,” Metsola said. Refuting this claim, Hassan wrote in a post on X that her removal of the flag “was not an act of 'degradation' but one of protest against the normalisation of the crimes committed by Israel against the Palestinian people”. \"Protesting against a genocide is not a crime; it is a duty. To penalise those who dare to do so is to choose the side of impunity. Ultimately, it was not just a flag that was taken down - it was the complicity of this institution that was laid bare,\" she added. Last month, a French court handed Hassan a six-month suspended prison sentence for “apology for terrorism”, over a social media post about Palestinian resistance.",
-      "originalTitle": "EU parliament sanctions Rima Hassan for removing Israeli flag at 7 October event",
-      "originalDescription": "EU parliament sanctions Rima Hassan for removing Israeli flag at 7 October event Submitted by MEE staff on Tue, 12/15/2026 - 12:13 The French-Palestinian MEP said that her gesture was 'one of protest against the normalisation of the crimes committed by Israel against the Palestinian people' French-Palestinian MEP Rima Hassan speaks with reporters after being released from police custody in Paris on 2 April 2026 (Nassim Gomri/AFP) Off The European Parliament on Monday sanctioned French - Palestinian MEP Rima Hassan after she removed an Israel i flag from an exhibition commemorating the victims of the Hamas-led attacks on 7 October. In October, at the event in Strasbourg, Hassan allegedly threw the Israeli flag to the floor, accidentally causing a European flag - which was attached to the same base - to topple down with it. The parliament confirmed in a statement that its president, Roberta Metsola, imposed a penalty on Hassan for \"compromising the maintenance of security and order\" on the assembly's premises. The sanction will bar her from representing the parliament for two months and docked her daily stipend for two weeks, which amounts to approximately 5,000 euros. “By throwing to the ground the Israeli flag and letting the European flag fall, she undermined the dignity and reputation of the European Parliament,” Metsola said. Refuting this claim, Hassan wrote in a post on X that her removal of the flag “was not an act of 'degradation' but one of protest against the normalisation of the crimes committed by Israel against the Palestinian people”. \"Protesting against a genocide is not a crime; it is a duty. To penalise those who dare to do so is to choose the side of impunity. Ultimately, it was not just a flag that was taken down - it was the complicity of this institution that was laid bare,\" she added. Last month, a French court handed Hassan a six-month suspended prison sentence for “apology for terrorism”, over a social media post about Palestinian resistance. ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/000_A6MG8T4_0.jpg.jpg?itok=1nnKk7-j",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T13:23:18+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/eu-parliament-sanctions-rima-hassan-removing-israeli-flag-7-october-commemoration-event"
-    },
-    {
-      "id": "4b68c9fb9478435b",
-      "title": "Israel extends prison state of emergency, allowing continued detention in overcrowded jails",
-      "description": "Israel extends prison state of emergency, allowing continued detention in overcrowded jails Submitted by Mera Aladam on Tue, 12/15/2026 - 09:43 The measure waives minimum standards for prisoners as rights groups report widespread torture, starvation, medical neglect and disease among Palestinian detainees A Red Cross vehicle is seen near the Ofer Israeli military prison, in the occupied West Bank, 19 January 2025 (Sinan Abu Mayzer/Reuters) Off The Israeli government on Monday extended the state of emergency in its prisons, allowing authorities to continue holding Palestinians in severely overcrowded and inhumane conditions. The decision, approved by Prime Minister Gadi Eisenkot's government, permits prison authorities to exceed capacity limits despite persistent reports of human rights violations, including torture, beatings, starvation and sexual abuse. In October 2023, following the start of Israel's genocide in Gaza , the Knesset passed temporary legislation declaring a state of emergency in the prison system. The measure has since been repeatedly extended. Under Article 19 of Israel's Prisons Act, the emergency provisions allow authorities to waive certain legal requirements, including prisoners' rights to adequate living space and a bed. This enables the Israel Prison Service (IPS) to continue holding detainees despite severe overcrowding. In July, the Knesset further amended the law, changing the stated justification for the emergency. It is now linked to a \"significant increase in the number of prisoners resulting from large-scale military operations\", rather than the original justification of maintaining Israel's security during the genocide in Gaza. The latest recommendation to extend the emergency was submitted on 7 December, one day before the measure was due to expire. According to Palestinian prisoners' rights groups, Israel is holding around 9,100 Palestinian detainees, including 79 women and more than 300 children. The actual figure is likely higher,",
-      "originalTitle": "Israel extends prison state of emergency, allowing continued detention in overcrowded jails",
-      "originalDescription": "Israel extends prison state of emergency, allowing continued detention in overcrowded jails Submitted by Mera Aladam on Tue, 12/15/2026 - 09:43 The measure waives minimum standards for prisoners as rights groups report widespread torture, starvation, medical neglect and disease among Palestinian detainees A Red Cross vehicle is seen near the Ofer Israeli military prison, in the occupied West Bank, 19 January 2025 (Sinan Abu Mayzer/Reuters) Off The Israeli government on Monday extended the state of emergency in its prisons, allowing authorities to continue holding Palestinians in severely overcrowded and inhumane conditions. The decision, approved by Prime Minister Gadi Eisenkot's government, permits prison authorities to exceed capacity limits despite persistent reports of human rights violations, including torture, beatings, starvation and sexual abuse. In October 2023, following the start of Israel's genocide in Gaza , the Knesset passed temporary legislation declaring a state of emergency in the prison system. The measure has since been repeatedly extended. Under Article 19 of Israel's Prisons Act, the emergency provisions allow authorities to waive certain legal requirements, including prisoners' rights to adequate living space and a bed. This enables the Israel Prison Service (IPS) to continue holding detainees despite severe overcrowding. In July, the Knesset further amended the law, changing the stated justification for the emergency. It is now linked to a \"significant increase in the number of prisoners resulting from large-scale military operations\", rather than the original justification of maintaining Israel's security during the genocide in Gaza. The latest recommendation to extend the emergency was submitted on 7 December, one day before the measure was due to expire. According to Palestinian prisoners' rights groups, Israel is holding around 9,100 Palestinian detainees, including 79 women and more than 300 children. The actual figure is likely higher, ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/israel-ofer-prison-palestinian-detainees-january-2026-reuters.jpg.jpg?itok=7O9vxSW2",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T13:13:10+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/israels-renewed-state-emergency-prisons-leaves-thousands-palestinians-overcrowded-cells"
-    },
-    {
-      "id": "9faf01506676c4b3",
-      "title": "I’m ready to translate the article, but I need the full Indonesian text to provide an accurate translation. Could you please provide the complete article?",
-      "description": "JAKARTA -- In early December 2026, the Vice Chairman of Majelis Ulama Indonesia (MUI), Buya Anwar Abbas, urged the government to take decisive action against online loan practices (pinjol), especially those that are illegal.",
-      "originalTitle": "Pakar Ekonomi Syariah Dukung Desakan MUI agar Pemerintah Tindak Tegas Pinjol Ilegal",
-      "originalDescription": "JAKARTA -- Pada awal Desember 2026, Wakil Ketua Umum Majelis Ulama Indonesia (MUI), Buya Anwar Abbas, Mendesak pemerintah untuk menindak tegas praktik pinjaman online (pinjol), khususnya yang bersifat ilegal...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/dekan-fakultas-syariah-dan-ekonomi-islam-fsei-institut-ilmu_261215200555-338.jpg",
-      "category": "Islamic National",
-      "tags": [
-        "Islamic National",
-        "Sharia Economics",
-        "Charge and Ulama"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T13:08:44+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq38ik430/pakar-ekonomi-syariah-dukung-desakan-mui-agar-pemerintah-tindak-tegas-pinjol-ilegal"
-    },
-    {
-      "id": "1832d65b1724470d",
-      "title": "Eight Indian and Yemeni nationals were caught due to the exploitation of natural resources in the Eastern Region",
-      "description": "Eight Indian and Yemeni citizens were caught in the Eastern Arabian Saudi Arabia region for illegally exploiting natural resources.",
-      "originalTitle": "Delapan Warga India dan Yaman Ditangkap karena Eksploitasi Material Alam di Wilayah Timur",
-      "originalDescription": "Delapan warga negara India dan Yaman ditangkap di wilayah Timur Arab Saudi karena mengeksploitasi material alam secara ilegal.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797329383374-cQZsf7AA.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T13:01:08+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/t3f707p5p"
-    },
-    {
-      "id": "6d2a36d822b1ea62",
-      "title": "Ministry of Trade: Note on Agricultural Sector Business Growth in 2026",
-      "description": "The Saudi Arabian Ministry of Commerce reported record growth in agricultural sector businesses in 2026, driven by private sector interest and industrial expansion to ensure food security.",
-      "originalTitle": "Kementerian Perdagangan: Pertumbuhan Catatan Usaha Sektor Pertanian pada 2026",
-      "originalDescription": "Kementerian Perdagangan Arab Saudi melaporkan pertumbuhan catatan usaha sektor pertanian pada 2026, didorong minat swasta dan perluasan industri demi ketahanan pangan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797329791539-iONKtF-I.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T13:01:05+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/xilud78ep"
-    },
-    {
-      "id": "fb589328ca94a9ce",
-      "title": "Expert Explains Why Winter in Jeddah is Hotter Than Dammam\n\nExpert explains the reason behind the hotter winter temperatures in Jeddah compared to Dammam. \n\nIn the context of regional weather conditions, Jeddah and Dammam are two coastal cities in Saudi Arabia, located on the eastern coast of the Red Sea. Despite their shared coastal location, there are noticeable differences in their climates, particularly during the winter season.\n\nTo shed light on these differences, we can refer to the expertise of meteorologists and climatologists who study the factors influencing local weather patterns. These experts can provide insights into the various factors contributing to the hotter winters in Jeddah compared to Dammam.\n\nOne of the primary factors contributing to this difference is the geographical location and topography of the two cities. Jeddah is situated closer to the equator, which results in warmer temperatures throughout the year, including the winter season. On the other hand, Dammam is located slightly further north, resulting in cooler temperatures during winter.\n\nAnother important factor is the local wind patterns and ocean currents. The Red Sea, where Jeddah is located, experiences warmer waters due to the influence of the Arabian Gulf and the Indian Ocean. This warm water mass contributes to the warmer temperatures in Jeddah during winter. In contrast, the waters surrounding Dammam are influenced by the colder waters of the Persian Gulf, which results in cooler temperatures in the city during the winter season.\n\nAdditionally, the urban heat island effect can also play a role in the temperature differences between Jeddah and Dammam. Urban areas tend to absorb and retain more heat, leading to warmer temperatures compared to surrounding rural areas. Jeddah, being a larger and more developed city, may experience a stronger urban heat island effect, contributing to its warmer winters.\n\nIn conclusion, the hotter winters in Jeddah compared to Dammam can be attributed to a combination of factors, including its closer proximity to the equator, the influence of warm Red Sea waters, and the urban heat island effect resulting from its larger size and development.",
-      "description": "Dr Abdullah Al-Misnad explained the scientific and climatic factors that make Jeddah warmer in winter than Dammam, even though both are coastal cities.",
-      "originalTitle": "Pakar Jelaskan Mengapa Musim Dingin di Jeddah Lebih Hangat Dibanding Dammam",
-      "originalDescription": "Dr Abdullah Al-Misnad memaparkan faktor ilmiah dan iklim yang membuat Jeddah lebih hangat saat musim dingin dibanding Dammam, meski keduanya kota pesisir.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797327108225-4gNE9k75.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T13:01:03+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/colmpn6ik"
-    },
-    {
-      "id": "ce0171cf410fae1b",
-      "title": "Saudi Cybersecurity Center Issues Warning About Apple Product Updates",
-      "description": "The Saudi Arabian National Cyber Security Center issues a high-level warning regarding Apple product updates aimed at closing security gaps.",
-      "originalTitle": "Pusat Keamanan Siber Saudi Keluarkan Peringatan soal Pembaruan Produk Apple",
-      "originalDescription": "Pusat Nasional Keamanan Siber Arab Saudi mengeluarkan peringatan tingkat tinggi terkait pembaruan produk Apple yang bertujuan menutup celah keamanan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797324431513-6dNqTgNY.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T13:00:58+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/kc680t3ob"
-    },
-    {
-      "id": "9e1a8d378386a131",
-      "title": "Morocco appoints first ambassador to Israel despite Gaza genocide and public opposition",
-      "description": "Morocco appoints first ambassador to Israel despite Gaza genocide and public opposition Submitted by Alex MacDonald on Tue, 12/15/2026 - 10:35 Appointment of Zineb Bentahila marks a new stage in relations established under the 2020 normalisation deal, which remains deeply unpopular among Moroccans Protesters gather for a pro-Palestinian demonstration organised by the 'Moroccan Front for the Support of Palestine and Against Normalisation with Israel' outside Morocco's parliament headquarters in Rabat, 7 October 2026 (Abdel Majid Bziouat/AFP) Off Morocco has appointed its first-ever ambassador to Israel in the wake of the new government coming to power. On Monday, King Mohammed VI appointed diplomat Zineb Bentahila as the kingdom’s first ambassador to Israel. The move upgrades relations from simple liaison offices to full-fledged diplomatic representation. Israeli Prime Minister Gadi Eisenkot , whose new government was approved last week, hailed the decision as \"historic\". Morocco - along with the United Arab Emirates and Bahrain - normalised relations with Israel in 2020, in part in exchange for Israel and the US recognising the kingdom's sovereignty over the occupied Western Sahara. However, Morocco had yet to establish full diplomatic relations as tensions rose with former Prime Minister Benjamin Netanyahu over the ongoing genocide in Gaza. The Moroccan government has also had to contend with widespread public hostility to the move. A 2025 survey by the Doha-based Arab Center for Research and Policy Studies found that 89 percent of Moroccans opposed normalisation with Israel. The Moroccan Front for the Support of Palestine and Against Normalisation - a coalition of civil society groups, left-wing parties and Islamists founded in 2021 - has fiercely criticised increasing normalisation with Israel and staged numerous demonstrations across Morocco. 'The alternative to diplomacy is war': Polisario warns of risks after collapse of Western Sahara UN mission Read More » D",
-      "originalTitle": "Morocco appoints first ambassador to Israel despite Gaza genocide and public opposition",
-      "originalDescription": "Morocco appoints first ambassador to Israel despite Gaza genocide and public opposition Submitted by Alex MacDonald on Tue, 12/15/2026 - 10:35 Appointment of Zineb Bentahila marks a new stage in relations established under the 2020 normalisation deal, which remains deeply unpopular among Moroccans Protesters gather for a pro-Palestinian demonstration organised by the 'Moroccan Front for the Support of Palestine and Against Normalisation with Israel' outside Morocco's parliament headquarters in Rabat, 7 October 2026 (Abdel Majid Bziouat/AFP) Off Morocco has appointed its first-ever ambassador to Israel in the wake of the new government coming to power. On Monday, King Mohammed VI appointed diplomat Zineb Bentahila as the kingdom’s first ambassador to Israel. The move upgrades relations from simple liaison offices to full-fledged diplomatic representation. Israeli Prime Minister Gadi Eisenkot , whose new government was approved last week, hailed the decision as \"historic\". Morocco - along with the United Arab Emirates and Bahrain - normalised relations with Israel in 2020, in part in exchange for Israel and the US recognising the kingdom's sovereignty over the occupied Western Sahara. However, Morocco had yet to establish full diplomatic relations as tensions rose with former Prime Minister Benjamin Netanyahu over the ongoing genocide in Gaza. The Moroccan government has also had to contend with widespread public hostility to the move. A 2025 survey by the Doha-based Arab Center for Research and Policy Studies found that 89 percent of Moroccans opposed normalisation with Israel. The Moroccan Front for the Support of Palestine and Against Normalisation - a coalition of civil society groups, left-wing parties and Islamists founded in 2021 - has fiercely criticised increasing normalisation with Israel and staged numerous demonstrations across Morocco. 'The alternative to diplomacy is war': Polisario warns of risks after collapse of Western Sahara UN mission Read More » D",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261007__D2JR8RB__v1__MidRes__MoroccoPalestinianIsraelConflictProtestAnniversa.jpg.jpg?itok=k690ptic",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T12:56:16+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/morocco-appoints-first-ambassador-israel"
-    },
-    {
-      "id": "11e6c082ddcdbb6d",
-      "title": "Nine Pakistan and India citizens were caught for smuggling incense in Al-Mukhwah, Al-Baha",
-      "description": "The General Directorate of Narcotics, Saudi Arabia, has arrested nine Pakistani citizens and one Indian citizen in Al-Mukhwah, Al-Baha, on suspicion of smuggling hashish.",
-      "originalTitle": "9 Warga Pakistan dan India Ditangkap karena Edarkan Sabu di Al-Mukhwah, Al-Baha",
-      "originalDescription": "Direktorat Jenderal Narkotika Arab Saudi menangkap sembilan warga Pakistan dan satu warga India di Al-Mukhwah, Al-Baha, atas dugaan peredaran sabu.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797338067220-6MiPhQPZ.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T12:54:08+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/64qtu8qmq"
-    },
-    {
-      "id": "a6edb1ee3aa55863",
-      "title": "Exclusive: 'Eisenkot has overseen Gaza killings - UK must act', Zack Polanski tells Andy Burnham",
-      "description": "Exclusive: 'Eisenkot has overseen Gaza killings - UK must act', Zack Polanski tells Andy Burnham Submitted by Imran Mulla on Tue, 12/15/2026 - 10:27 Green Party leader urges UK prime minister and foreign secretary to increase pressure on Israel's new government Zack Polanski, London Assembly member, photographed on 1 October 2022 (Wikimedia Commons, Bristol Green Party) Off Green Party leader Zack Polanski has sent a letter to the British prime minister and foreign secretary warning that the new Israeli prime minister \"is not markedly different to [Benjamin] Netanyahu\" and urging them to ramp up pressure on Israel . The letter, sent to Andy Burnham and Ed Miliband on Tuesday morning and shared exclusively with Middle East Eye, comes after Burnham congratulated Gadi Eisenkot over the weekend on his appointment as Israel's prime minister, replacing Netanyahu. In his letter Polanski says: \"The formation of a new government in Israel, led by Prime Minister Gadi Eisenkot, offers an opportunity for a reset of the United Kingdom’s relationship with Israel.\" But the Green Party leader warns that \"Eisenkot is not markedly different to Netanyahu. As head of Israel’s Northern Command, he originated the Dahiya doctrine, which advocates for the disproportionate use of force to create disproportionate destruction, including the deliberate targeting of civilians in violation of international humanitarian law.\" Polanski adds: \"Since Eisenkot assumed power, we have seen a series of airstrikes on Gaza killing at least 15 people including a pregnant mother, a six year old girl and a seven year old girl, an international basketball player and a recently married couple. \"We can't continue the same approach, which has failed to rein in Israel. We need a reset, and we need to set the terms.\" Polanski argues that the \"limited sanctions on trade with companies operating in the West Bank that your government recently announced do not go far enough.\" From Great March of Return to present day:",
-      "originalTitle": "Exclusive: 'Eisenkot has overseen Gaza killings - UK must act', Zack Polanski tells Andy Burnham",
-      "originalDescription": "Exclusive: 'Eisenkot has overseen Gaza killings - UK must act', Zack Polanski tells Andy Burnham Submitted by Imran Mulla on Tue, 12/15/2026 - 10:27 Green Party leader urges UK prime minister and foreign secretary to increase pressure on Israel's new government Zack Polanski, London Assembly member, photographed on 1 October 2022 (Wikimedia Commons, Bristol Green Party) Off Green Party leader Zack Polanski has sent a letter to the British prime minister and foreign secretary warning that the new Israeli prime minister \"is not markedly different to [Benjamin] Netanyahu\" and urging them to ramp up pressure on Israel . The letter, sent to Andy Burnham and Ed Miliband on Tuesday morning and shared exclusively with Middle East Eye, comes after Burnham congratulated Gadi Eisenkot over the weekend on his appointment as Israel's prime minister, replacing Netanyahu. In his letter Polanski says: \"The formation of a new government in Israel, led by Prime Minister Gadi Eisenkot, offers an opportunity for a reset of the United Kingdom’s relationship with Israel.\" But the Green Party leader warns that \"Eisenkot is not markedly different to Netanyahu. As head of Israel’s Northern Command, he originated the Dahiya doctrine, which advocates for the disproportionate use of force to create disproportionate destruction, including the deliberate targeting of civilians in violation of international humanitarian law.\" Polanski adds: \"Since Eisenkot assumed power, we have seen a series of airstrikes on Gaza killing at least 15 people including a pregnant mother, a six year old girl and a seven year old girl, an international basketball player and a recently married couple. \"We can't continue the same approach, which has failed to rein in Israel. We need a reset, and we need to set the terms.\" Polanski argues that the \"limited sanctions on trade with companies operating in the West Bank that your government recently announced do not go far enough.\" From Great March of Return to present day:",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/960px-Zack_Polanski_%28cropped%29%20%281%29.jpg.jpg?itok=LJiuJGOq",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T12:49:58+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/eisenkot-has-overseen-gaza-killings-uk-must-act-zack-polanski-tells-andy-burnham"
-    },
-    {
-      "id": "93f6c66ca2bcaf8d",
-      "title": "Forgiveness, the Key to Opening the Path of Assistance and Victory from Allah SWT",
-      "description": "JAKARTA -- Every Muslim undoubtedly hopes for Allah SWT's forgiveness and assistance in conducting their lives. However, efforts to obtain His assistance require caution in repenting, cleansing oneself from sins, and improving relationships...",
-      "originalTitle": "Taubat, Kunci Membuka Jalan Pertolongan dan Kemenangan dari Allah SWT",
-      "originalDescription": "JAKARTA -- Setiap Muslim tentu mengharapkan ampunan dan pertolongan Allah SWT dalam menjalani kehidupan. Namun, upaya meraih pertolongan-Nya perlu diiringi kesungguhan bertaubat, membersihkan diri dari dosa, dan memperbaiki hubungan...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/bertaubat_200820224451-166.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T12:49:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq37lo430/taubat-kunci-membuka-jalan-pertolongan-dan-kemenangan-dari-allah-swt"
-    },
-    {
-      "id": "f966ff8c80c920d1",
-      "title": "Interior minister inaugurates Investigations and Criminal Search Operations Center in Riyadh",
-      "description": "RIYADH — Minister of Interior Prince Abdulaziz bin Saud bin Naif inaugurated the Public Security's Investigations and Criminal Search Operations Center at the General Directorate of Investigations and Criminal Search headquarters in Riyadh on Monday. The minister toured the facilities and inspected the technical systems. Public Security Director Lt. Gen. Mohammed Al-Bassami briefed the minister on the center's functions, including technical and informational support for criminal investigations, tracking money-laundering reports, data analysis, evidence examination, field surveillance and inquiries, technical monitoring, and developing performance indicators. The center employs qualified personnel and advanced technology to strengthen investigation and criminal search, detect unsolved crimes, and track perpetrators. It also integrates with technical units at police stations across Saudi Arabia's regions to support arrest, evidentiary, and Public Prosecution referral procedures under established laws and regulations. Its inauguration supports the ministry's ongoing efforts to develop the criminal justice system, strengthen human and technical capabilities, analyze evidence accurately, and expand integration and information exchange with relevant authorities to improve security operations. Advanced operational systems launched Also on Monday, Minister of Interior Prince Abdulaziz bin Saud bin Naif reviewed the operations of the Facilities Security Forces in Riyadh region. **media[2810017]**During the visit, the minister launched several advanced operational systems at the Command and Control Center. The systems help monitor the implementation of regulations and directives, detect and analyze risks, manage and follow up on incident reports, measure performance indicators, and support and verify the effectiveness of field exercises.These systems advance the forces' security framework, enhance digital transformation, improve operational management efficiency, accelerate r",
-      "originalTitle": "Interior minister inaugurates Investigations and Criminal Search Operations Center in Riyadh",
-      "originalDescription": "RIYADH — Minister of Interior Prince Abdulaziz bin Saud bin Naif inaugurated the Public Security's Investigations and Criminal Search Operations Center at the General Directorate of Investigations and Criminal Search headquarters in Riyadh on Monday. The minister toured the facilities and inspected the technical systems. Public Security Director Lt. Gen. Mohammed Al-Bassami briefed the minister on the center's functions, including technical and informational support for criminal investigations, tracking money-laundering reports, data analysis, evidence examination, field surveillance and inquiries, technical monitoring, and developing performance indicators. The center employs qualified personnel and advanced technology to strengthen investigation and criminal search, detect unsolved crimes, and track perpetrators. It also integrates with technical units at police stations across Saudi Arabia's regions to support arrest, evidentiary, and Public Prosecution referral procedures under established laws and regulations. Its inauguration supports the ministry's ongoing efforts to develop the criminal justice system, strengthen human and technical capabilities, analyze evidence accurately, and expand integration and information exchange with relevant authorities to improve security operations. Advanced operational systems launched Also on Monday, Minister of Interior Prince Abdulaziz bin Saud bin Naif reviewed the operations of the Facilities Security Forces in Riyadh region. **media[2810017]**During the visit, the minister launched several advanced operational systems at the Command and Control Center. The systems help monitor the implementation of regulations and directives, detect and analyze risks, manage and follow up on incident reports, measure performance indicators, and support and verify the effectiveness of field exercises.These systems advance the forces' security framework, enhance digital transformation, improve operational management efficiency, accelerate r",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2809997.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T12:42:23+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666976/saudi-arabia/interior-minister-inaugurates-investigations-and-criminal-search-operations-center-in-riyadh"
-    },
-    {
-      "id": "7fb6defc413507bf",
-      "title": "Saudi, Jordanian FMs discuss regional developments in phone call",
-      "description": "MIAMI — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan received a phone call from Deputy Prime Minister and Minister of Foreign Affairs and Expatriates of Jordan Ayman Safadi. During the call, the ministers reviewed the latest developments in the region. They discussed strengthening efforts to restore security and stability and consolidate the foundations of peace in the region.",
-      "originalTitle": "Saudi, Jordanian FMs discuss regional developments in phone call",
-      "originalDescription": "MIAMI — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan received a phone call from Deputy Prime Minister and Minister of Foreign Affairs and Expatriates of Jordan Ayman Safadi. During the call, the ministers reviewed the latest developments in the region. They discussed strengthening efforts to restore security and stability and consolidate the foundations of peace in the region.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2809956.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T12:21:47+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666975/saudi-arabia/saudi-jordanian-fms-discuss-regional-developments-in-phone-call"
-    },
-    {
-      "id": "7150ec2bc47f7f77",
-      "title": "Saudi air defenses intercept Houthi missile, 6 drones launched toward Riyadh, western region",
-      "description": "RIYADH — Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, said that the Saudi air defenses intercepted and destroyed a ballistic missile launched by the terrorist Houthi militia toward Riyadh. Al-Maliki also stated that the Saudi air defenses intercepted three drones launched by the Houthi militia toward the Riyadh region and another three toward the western region of Saudi Arabia.",
-      "originalTitle": "Saudi air defenses intercept Houthi missile, 6 drones launched toward Riyadh, western region",
-      "originalDescription": "RIYADH — Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, said that the Saudi air defenses intercepted and destroyed a ballistic missile launched by the terrorist Houthi militia toward Riyadh. Al-Maliki also stated that the Saudi air defenses intercepted three drones launched by the Houthi militia toward the Riyadh region and another three toward the western region of Saudi Arabia.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2809941.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T12:05:40+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666973/saudi-arabia/saudi-air-defenses-intercept-houthi-missile-6-drones-launched-toward-riyadh-western-region"
-    },
-    {
-      "id": "3ec18be15ea5273e",
-      "title": "Photographer tells stories of children’s realities in Gaza",
-      "description": "A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.",
-      "originalTitle": "Photographer tells stories of children’s realities in Gaza",
-      "originalDescription": "A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797335864.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T11:58:16+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza"
-    },
-    {
-      "id": "e71c8b53a8cb9c8f",
-      "title": "Two Muslim Students and Quran Memorizers in India Found Dead",
-      "description": "NEW DELHI - - The death of two 14‑year‑old students, Mohammad Zaid Shaheedi and Mohammad Ashraf Ali, after disappearing near a sugarcane field in Gopalganj, Bihar state, India,...",
-      "originalTitle": "Dua Pelajar Muslim sekaligus Penghafal Alquran di India Ditemukan Meninggal Dunia",
-      "originalDescription": "NEW DELHI - - Kematian dua pelajar berusia 14 tahun, Mohammad Zaid Shaheedi dan Mohammad Ashraf Ali, setelah menghilang di dekat ladang tebu di Gopalganj, negara bagian Bihar, India,...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/islamofobia-ilustrasi-_120501141404-460.jpg",
-      "category": "Arabic and Hadis",
-      "tags": [
-        "Arabic and Hadis"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T11:57:54+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq358i430/dua-pelajar-muslim-sekaligus-penghafal-alquran-di-india-ditemukan-meninggal-dunia"
-    },
-    {
-      "id": "c1b7ffbbc94a4dc1",
-      "title": "Hadith Study: Why Is the Month of Rajab So Special?",
-      "description": "Research on Hadith concerning the uniqueness of the month of Rajab, its importance in Islam, and Prophet Muhammad's message to enhance worship quality.",
-      "originalTitle": "Kajian Hadits: Mengapa Bulan Rajab Begitu Istimewa?",
-      "originalDescription": "Kajian Hadits tentang keistimewaan bulan Rajab, keutamaannya dalam Islam, serta pesan Rasulullah untuk meningkatkan kualitas ibadah.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/images-37_1797349964.webp",
-      "category": "Mosque and Civilization",
-      "tags": [
-        "Mosque and Civilization"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T11:47:51+00:00",
-      "originalUrl": "https://islam.nu.or.id/ilmu-hadits/kajian-hadits-mengapa-bulan-rajab-begitu-istimewa-LviLi"
-    },
-    {
-      "id": "25a84deb31007414",
-      "title": "Saudi-led coalition says forces intercept six drones fired by Houthis",
-      "description": "Saudi-led coalition says forces intercept six drones fired by Houthis The Saudi-led coalition fighting Yemen's Houthis on Tuesday said its forces intercepted six drones fired by the group, including three that were targeting the capital Riyadh. \"Air defences intercepted 3 drones launched by the terrorist Houthi militia toward the Riyadh area,\" coalition spokesman Turki al-Malki posted on X, adding that three drones were also downed targeting the kingdom's western region. Reporting by AFP",
-      "originalTitle": "Saudi-led coalition says forces intercept six drones fired by Houthis",
-      "originalDescription": "Saudi-led coalition says forces intercept six drones fired by Houthis The Saudi-led coalition fighting Yemen's Houthis on Tuesday said its forces intercepted six drones fired by the group, including three that were targeting the capital Riyadh. \"Air defences intercepted 3 drones launched by the terrorist Houthi militia toward the Riyadh area,\" coalition spokesman Turki al-Malki posted on X, adding that three drones were also downed targeting the kingdom's western region. Reporting by AFP",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T11:16:37+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-forces-intercept-six-drones-fired-houthis"
-    },
-    {
-      "id": "3dd6b8281f8fb4dc",
-      "title": "Two Yemeni were arrested for Easing Amphetamines in Khulais",
-      "description": "The General Directorate of Narcotics of Saudi Arabia arrested two Yemeni citizens in Khulais on suspicion of distributing 25,775 amphetamine tablets and restricted drugs.",
-      "originalTitle": "Dua Warga Yaman Ditangkap karena Edarkan Amfetamin di Khulais",
-      "originalDescription": "Direktorat Jenderal Narkotika Arab Saudi menangkap dua warga Yaman di Khulais atas dugaan peredaran 25.775 butir amfetamin dan obat terbatas.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797332126197-BzIzofLM.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T10:59:42+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ih52usaxb"
-    },
-    {
-      "id": "7a097a4810c80225",
-      "title": "Israeli forces kill two in Gaza, brining death toll to 74,905",
-      "description": "Israeli forces kill two in Gaza, brining death toll to 74,905 Israeli forces have killed at least two Palestinians in the Gaza Strip in the past 24 hours, the health ministry has said. This brings the death toll since the October 2025 ceasefire to 1,785, and the total since the genocide began in 2023 to 74,905. At least 176,000 people have been wounded over the past three years.",
-      "originalTitle": "Israeli forces kill two in Gaza, brining death toll to 74,905",
-      "originalDescription": "Israeli forces kill two in Gaza, brining death toll to 74,905 Israeli forces have killed at least two Palestinians in the Gaza Strip in the past 24 hours, the health ministry has said. This brings the death toll since the October 2025 ceasefire to 1,785, and the total since the genocide began in 2023 to 74,905. At least 176,000 people have been wounded over the past three years.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T10:48:38+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-two-gaza-brining-death-toll-74905"
-    },
-    {
-      "id": "99eeda988189fc0e",
-      "title": "Saudi defense minister meets senior advisor to US president",
-      "description": "MIAMI — Saudi Minister of Defense Prince Khalid bin Salman met with Senior Advisor to the U.S. President for Arab and African Affairs Massad Boulos in Miami, United States on Tuesday. During the meeting, they reviewed bilateral relations between the two countries. They discussed regional developments, as well as joint efforts to support regional and international security and stability.Saudi Ambassador to the United States Princess Reema bint Bandar and Advisor to Minister of Defense for Intelligence Affairs Hisham bin Abdulaziz bin Saif attended the meeting.",
-      "originalTitle": "Saudi defense minister meets senior advisor to US president",
-      "originalDescription": "MIAMI — Saudi Minister of Defense Prince Khalid bin Salman met with Senior Advisor to the U.S. President for Arab and African Affairs Massad Boulos in Miami, United States on Tuesday. During the meeting, they reviewed bilateral relations between the two countries. They discussed regional developments, as well as joint efforts to support regional and international security and stability.Saudi Ambassador to the United States Princess Reema bint Bandar and Advisor to Minister of Defense for Intelligence Affairs Hisham bin Abdulaziz bin Saif attended the meeting.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2809783.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T10:22:45+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666972/saudi-arabia/saudi-defense-minister-meets-senior-advisor-to-us-president"
-    },
-    {
-      "id": "80553a8a46dd4269",
-      "title": "NU's Da'wah Needs New Packaging to Be Accepted by Gen Z",
-      "description": "NU dawah needs to be packaged attractively so that it is close to the younger generation. The substance of Islamic teachings must remain preserved and be conveyed across generations in its entirety.",
-      "originalTitle": "Dakwah NU Perlu Kemasan Baru agar Diterima Kalangan Gen Z",
-      "originalDescription": "Dakwah NU perlu dikemas menarik agar dekat dengan generasi muda. Substansi ajaran Islam tetap dijaga dan disampaikan lintas generasi secara utuh.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ismail-kholili_1797329954.webp",
-      "category": "Charge and Ulama",
-      "tags": [
-        "Charge and Ulama"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T10:15:51+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/dakwah-nu-perlu-kemasan-baru-agar-diterima-kalangan-gen-z-6JWx9"
-    },
-    {
-      "id": "1e0fa9c8cdcd865a",
-      "title": "Coalition: Air Defense Stops 6 Houthi Drones from reaching Riyadh and Western Region",
-      "description": "Saudi Coalition spokesperson has declared air defense successfully intercepted three Houthi drones leading to Riyadh.",
-      "originalTitle": "Koalisi: Pertahanan Udara Gagalkan 6 Drone Houthi Menuju Riyadh dan Wilayah Barat",
-      "originalDescription": "Juru bicara Koalisi Arab Saudi menyatakan pertahanan udara berhasil mencegat tiga drone Houthi yang mengarah ke Riyadh.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797328705932-5lmaKkYM.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T10:01:58+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ntn5te5hm"
-    },
-    {
-      "id": "39afabd15f07afca",
-      "title": "KHAAS Sentence",
-      "description": "The KHAAS KHAS Rite is 90% ready for rakernas and gas inaugural 15- 17 December 2026; Nanny wishes to be born a program for the nation.",
-      "originalTitle": "Pesantren KHAS Kempek Sambut Rakernas PBNU, Pengasuh Harap Hasilkan Program untuk Bangsa",
-      "originalDescription": "Pesantren KHAS Kempek Cirebon siap 90% gelar Rakernas dan pelantikan PBNU 15–17 Desember 2026; Pengasuh harap lahir program bagi bangsa.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002817834_1797329032.webp",
-      "category": "Message trends and Madrassa",
-      "tags": [
-        "Message trends and Madrassa"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T10:00:37+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/pesantren-khas-kempek-sambut-rakernas-pbnu-pengasuh-harap-hasilkan-program-untuk-bangsa-2PGKg"
-    },
-    {
-      "id": "21aa5a5dd231ee41",
-      "title": "History of Liberia, a country that was originally a settlement for former US slaves",
-      "description": "Liberia is one of the countries in West Africa that has quite a close history with the United States....",
-      "originalTitle": "Sejarah Liberia, negara yang awalnya jadi pemukiman mantan budak AS",
-      "originalDescription": "Liberia merupakan salah satu negara di Afrika Barat yang memiliki hubungan sejarah cukup erat dengan Amerika Serikat. ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/Ilustrasi-Liberia.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Dunia",
-      "sources": [
-        "ANTARA Dunia"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T09:48:17+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5922119/sejarah-liberia-negara-yang-awalnya-jadi-pemukiman-mantan-budak-as"
-    },
-    {
-      "id": "c46f51cd414e2806",
-      "title": "Sewing Training for the Garmen Apparel Scheme Held at SMK Muhammadiyah",
-      "description": "KENDAR -- Ruang Amal Indonesia together with ParagonCorp through the Paradaya Movement 3.0 program organized a Sewing Training for the Apparel Garment Scheme for 80 participants from Kendal Regency, Batang Regency, Semarang Regency, and...",
-      "originalTitle": "Pelatihan Menjahit Skema Garmen Apparel Digelar di SMK Muhammadiyah",
-      "originalDescription": "KENDAL -- Ruang Amal Indonesia bersama ParagonCorp melalui program Paradaya Movement 3.0 menyelenggarakan Pelatihan Menjahit Skema Garmen Apparel bagi 80 peserta dari Kabupaten Kendal, Kabupaten Batang, Kabupaten Semarang, dan...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/ruang-amal-indonesia-dan-paragoncorp-gelar-pelatihan-di_261215164314-654.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T09:47:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq2z12430/pelatihan-menjahit-skema-garmen-apparel-digelar-di-smk-muhammadiyah"
-    },
-    {
-      "id": "ab390851172d941b",
-      "title": "King Salman and Crown Prince offer condolences over earthquake victims in Gansu, China",
-      "description": "RIYADH — Custodian of the Two Holy Mosques King Salman and Crown Prince and Prime Minister Mohammed bin Salman offered their condolences over the victims of the earthquake that struck Gansu Province in northwestern China. In separate cables sent to Chinese President Xi Jinping, King Salman and the Crown Prince extended their deepest condolences and sincere sympathy to the president, the families of the deceased, and the people of China. They wished for the safe return of the missing persons to their families and a speedy recovery for the injured. At least 62 people have died and more than 100 others injured after a magnitude 5.8 earthquake struck the mountainous province of Gansu in China's north-west. The quake hit Huining county in Baiyin city at 05:13 local time on Monday (21:13 GMT on Sunday) at a depth of 10km. Thousands of buildings and homes in the rural region have been damaged and a number have collapsed, leaving dozens of people trapped, authorities said.",
-      "originalTitle": "King Salman and Crown Prince offer condolences over earthquake victims in Gansu, China",
-      "originalDescription": "RIYADH — Custodian of the Two Holy Mosques King Salman and Crown Prince and Prime Minister Mohammed bin Salman offered their condolences over the victims of the earthquake that struck Gansu Province in northwestern China. In separate cables sent to Chinese President Xi Jinping, King Salman and the Crown Prince extended their deepest condolences and sincere sympathy to the president, the families of the deceased, and the people of China. They wished for the safe return of the missing persons to their families and a speedy recovery for the injured. At least 62 people have died and more than 100 others injured after a magnitude 5.8 earthquake struck the mountainous province of Gansu in China's north-west. The quake hit Huining county in Baiyin city at 05:13 local time on Monday (21:13 GMT on Sunday) at a depth of 10km. Thousands of buildings and homes in the rural region have been damaged and a number have collapsed, leaving dozens of people trapped, authorities said.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2809776.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "and Haji with its suburbs, and Umrah with its suburbs,",
-        "Mosque and Civilization"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T09:43:34+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666971/saudi-arabia/king-salman-and-crown-prince-offer-condolences-over-earthquake-victims-in-gansu-china"
-    },
-    {
-      "id": "30265bc7eca1c440",
-      "title": "Almost 3 Years Running, The Vocational House of Zakat Continues to Produce Independent Entrepreneurs",
-      "description": "The skill of sewing is now one of the opportunities for the Sululium Powerful Village Society, the Enforcement of the Warnyard, the Attack Regency, to build an independent business. Through the House of Vocation...",
-      "originalTitle": "Hampir 3 Tahun Berjalan, Rumah Vokasi Rumah Zakat Terus Cetak Wirausaha Mandiri",
-      "originalDescription": "SERANG – Keterampilan menjahit kini menjadi salah satu peluang bagi masyarakat Desa Berdaya Sukadalem, Kecamatan Waringinkurung, Kabupaten Serang, untuk membangun usaha mandiri. Melalui Rumah Vokasi binaan Rumah Zakat, warga,...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261215164239-209.png",
-      "category": "Sharia Economics",
-      "tags": [
-        "Sharia Economics"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T09:43:32+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq2z0k490/hampir-3-tahun-berjalan-rumah-vokasi-rumah-zakat-terus-cetak-wirausaha-mandiri"
-    },
-    {
-      "id": "05371c09314e8857",
-      "title": "President of the Yemeni Board of Honor of Saudi Support.",
-      "description": "The President of the Yemeni Leadership Council, Rashad Al‑Alimi, visited the joint forces headquarters in Riyadh and expressed gratitude for Saudi Arabia's support.",
-      "originalTitle": "Presiden Dewan Kepemimpinan Yaman Apresiasi Dukungan Arab Saudi",
-      "originalDescription": "Presiden Dewan Kepemimpinan Yaman, Rashad Al-Alimi, mengunjungi markas pasukan gabungan di Riyadh dan menyampaikan terima kasih atas dukungan Arab Saudi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797324854986-Y5Jfuc23.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T09:32:49+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/qvupuguim"
     }
   ]
 }
