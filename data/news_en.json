@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-19T20:20:20.817375+00:00",
+  "lastUpdated": "2026-12-19T23:08:16.056907+00:00",
   "total": 500,
-  "newArticles": 242,
+  "newArticles": 218,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
-      "filteredFootball": 2,
+      "accepted": 8,
+      "filtered": 17,
+      "filteredFootball": 3,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 23,
+      "raw": 22,
       "accepted": 1,
-      "filtered": 22,
+      "filtered": 21,
       "filteredFootball": 0,
-      "translated": 23,
+      "translated": 22,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 1,
       "filtered": 49,
-      "filteredFootball": 6,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 50,
-      "accepted": 24,
-      "filtered": 26,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 16,
       "filtered": 34,
-      "filteredFootball": 22,
+      "filteredFootball": 24,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 3,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,10 +252,10 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 85,
-    "partialArticles": 14,
-    "failedArticles": 197,
-    "cacheEntries": 14793
+    "translatedArticles": 82,
+    "partialArticles": 15,
+    "failedArticles": 198,
+    "cacheEntries": 14836
   },
   "images": {
     "found": 500,
@@ -264,14 +264,14 @@
   "articles": [
     {
       "id": "897b64db13a94d5b",
-      "title": "Aliff sasar rampas semula gelaran dunia",
-      "description": "KUALA LUMPUR: Petarung Muay Thai negara, Ahmad Nor Iman Aliff Rakib bertekad merampas semula gelaran dunia strawweight ONE Championship tahun depan selepas kehilangan takhta itu kepada petarung Lubnan, Abdallah Ondash di Bangkok, semalam.",
+      "title": "Aliff, a well-known rapper, once again revived the world championship event.",
+      "description": "KUALA LUMPUR: Malaysia's Muay Thai champion, Ahmad Nor Iman Aliff Rakib, resolves to regain the ONE World Strawweight Championship title next year after losing it to Lebanese fighter, Abdallah Ondash, in Bangkok yesterday.",
       "originalTitle": "Aliff sasar rampas semula gelaran dunia",
       "originalDescription": "KUALA LUMPUR: Petarung Muay Thai negara, Ahmad Nor Iman Aliff Rakib bertekad merampas semula gelaran dunia strawweight ONE Championship tahun depan selepas kehilangan takhta itu kepada petarung Lubnan, Abdallah Ondash di Bangkok, semalam.",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "ms",
-      "language": "ms",
+      "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/lit1912_BHfield_image_listing_featured_v2.var_1797692364.jpg",
       "category": "Islamic International",
       "tags": [
@@ -286,6 +286,31 @@
       "region": "",
       "publishedAt": "2026-12-19T22:59:25+00:00",
       "originalUrl": "https://www.bharian.com.my/sukan/lain-lain/2026/12/1767891/aliff-sasar-rampas-semula-gelaran-dunia"
+    },
+    {
+      "id": "ba1540d1212daa52",
+      "title": "Turaif County Records Lowest Temperature in Saudi Arabia",
+      "description": "Kabupaten Turaif di Wilayah Perbatasan Utara hari ini mencatat suhu satu derajat Celsius di bawah nol, terendah di Arab Saudi, menurut Pusat Meteorologi Nasional.",
+      "originalTitle": "Kabupaten Turaif Catat Suhu Terendah di Arab Saudi",
+      "originalDescription": "Kabupaten Turaif di Wilayah Perbatasan Utara hari ini mencatat suhu satu derajat Celsius di bawah nol, terendah di Arab Saudi, menurut Pusat Meteorologi Nasional.",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797716668614-MQjxWOj9.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-19T22:09:57+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/aduxzeshj"
     },
     {
       "id": "f1d30e50d3748b97",
@@ -313,6 +338,31 @@
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1767794/alasan-bantu-masak-jaga-teman-lelaki-patah-kaki-pasangan-dicekup-khalwat"
     },
     {
+      "id": "16c14e1b75c316d4",
+      "title": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
+      "description": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide Submitted by Elis Gjevori on Sat, 12/19/2026 - 20:55 France launches inquiry after Jewish schools sent pupils to help repair tanks, handle weapons and visit an illegal Israeli settlement in the occupied West Bank Palestinian children cry during the funeral of the Faojo family, killed in Israeli bombing on Rafah in the southern Gaza Strip on November 11, 2023. (Said Khatib/AFP) Off French Education Minister Edouard Geffray announced an inquiry after an investigation by the media outlet Disclose revealed that private Jewish schools had sent more than 150 French pupils to volunteer on Israeli military bases since October 2023. \"I launched an investigation by the general inspectorate of the Ministry of Education yesterday [Thursday],\" Geffray told Franceinfo on Friday. The inspectors will have the task of \"discerning the truth from the falsehood\" and establishing \"whether there was something one-off or lasting\", whether \"it was during school time or not\" and whether \"the teachers were there or not\". Disclose found that French pupils helped repair parts of Israeli tanks returning from the front, while others folded military uniforms and sorted military equipment. The French investigative outlet uncovered images the pupils themselves had posted on Instagram and Facebook. They attended Jewish religious secondary schools in the Paris suburbs. Disclose did not name the schools. As part of the programme, Jewish pupils from France also met Israeli soldiers returning from Gaza. In one Facebook post uncovered by Disclose, pupils described meeting an Israeli soldier “who came to share his experiences and his courage”. Other pupils donned Israeli military uniforms before beginning their volunteer work on military bases. In an Instagram story from late 2025, a pupil at a Jewish secondary school in Paris calls out to one of the soldiers accompanying the group: \"Take care in Gaza! Ma",
+      "originalTitle": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
+      "originalDescription": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide Submitted by Elis Gjevori on Sat, 12/19/2026 - 20:55 France launches inquiry after Jewish schools sent pupils to help repair tanks, handle weapons and visit an illegal Israeli settlement in the occupied West Bank Palestinian children cry during the funeral of the Faojo family, killed in Israeli bombing on Rafah in the southern Gaza Strip on November 11, 2023. (Said Khatib/AFP) Off French Education Minister Edouard Geffray announced an inquiry after an investigation by the media outlet Disclose revealed that private Jewish schools had sent more than 150 French pupils to volunteer on Israeli military bases since October 2023. \"I launched an investigation by the general inspectorate of the Ministry of Education yesterday [Thursday],\" Geffray told Franceinfo on Friday. The inspectors will have the task of \"discerning the truth from the falsehood\" and establishing \"whether there was something one-off or lasting\", whether \"it was during school time or not\" and whether \"the teachers were there or not\". Disclose found that French pupils helped repair parts of Israeli tanks returning from the front, while others folded military uniforms and sorted military equipment. The French investigative outlet uncovered images the pupils themselves had posted on Instagram and Facebook. They attended Jewish religious secondary schools in the Paris suburbs. Disclose did not name the schools. As part of the programme, Jewish pupils from France also met Israeli soldiers returning from Gaza. In one Facebook post uncovered by Disclose, pupils described meeting an Israeli soldier “who came to share his experiences and his courage”. Other pupils donned Israeli military uniforms before beginning their volunteer work on military bases. In an Instagram story from late 2025, a pupil at a Jewish secondary school in Paris calls out to one of the soldiers accompanying the group: \"Take care in Gaza! Ma",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20231111__34382H2__v3__HighRes__TopshotPalestinianIsraelConflict.jpg.jpg?itok=kppAfrid",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T21:21:59+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/massacre-them-all-we-want-videos-french-pupils-jewish-schools-sent-help-israeli-army-during"
+    },
+    {
       "id": "4ecf1ae5e9e1b8c0",
       "title": "Serangan Israel ragut nyawa ibu, anak Palestin",
       "description": "BANDARAYA GAZA/ISTANBUL: Serangan Israel mengorbankan wanita Palestin dan anak perempuannya, manakala empat lagi cedera di seluruh Semenanjung Gaza, menurut sumber perubatan, lapor Anadolu Ajansi (AA).",
@@ -338,6 +388,56 @@
       "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1767754/serangan-israel-ragut-nyawa-ibu-anak-palestin"
     },
     {
+      "id": "1bd2f0d43270856a",
+      "title": "Universitas Hafr Al-Batin terus memimpin kategori kepemimpinan dalam lisensi profesi farmasi dan keperawatan",
+      "description": "Universitas Hafr Al-Batin melalui Fakultas Farmasi meraih peringkat ketujuh dari 30 universitas dan perguruan tinggi Saudi dalam ujian lisensi praktik profesi farmasi Saudi 2026.",
+      "originalTitle": "Universitas Hafr Al-Batin terus memimpin kategori kepemimpinan dalam lisensi profesi farmasi dan keperawatan",
+      "originalDescription": "Universitas Hafr Al-Batin melalui Fakultas Farmasi meraih peringkat ketujuh dari 30 universitas dan perguruan tinggi Saudi dalam ujian lisensi praktik profesi farmasi Saudi 2026.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797712311710-qEMitoSe.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-19T20:57:10+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/hetnwm2sj"
+    },
+    {
+      "id": "470ebc8c95f61c8b",
+      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "description": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+      "originalTitle": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "originalDescription": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=1920%2C1440",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T20:56:48+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
+    },
+    {
       "id": "6fc2faa0fb20c6e5",
       "title": "Bank Islam pulihkan sebahagian perkhidmatan BIMB Mobile, pelanggan boleh semak baki akaun",
       "description": "KUALA LUMPUR: Bank Islam Malaysia Bhd (Bank Islam) memulihkan sebahagian perkhidmatan perbankan digital menerusi aplikasi BIMB Mobile, yang kini membolehkan pelanggan menyemak baki akaun masing-masing.",
@@ -361,6 +461,56 @@
       "region": "",
       "publishedAt": "2026-12-19T20:53:45+00:00",
       "originalUrl": "https://www.bharian.com.my/bisnes/korporat/2026/12/1767752/bank-islam-pulihkan-sebahagian-perkhidmatan-bimb-mobile-pelanggan"
+    },
+    {
+      "id": "fc78d318acf7598c",
+      "title": "Israel imposes sweeping movement restrictions across West Bank",
+      "description": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+      "originalTitle": "Israel imposes sweeping movement restrictions across West Bank",
+      "originalDescription": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T20:52:16+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226"
+    },
+    {
+      "id": "9707ae819aef5fd7",
+      "title": "Denda hingga 6000 riyal.. Polisi Lalu Lintas Saudi peringatkan truk berat yang tidak mematuhi jalur kanan",
+      "description": "Polisi Lalu Lintas Saudi memperingatkan bahwa truk dan alat berat yang tidak melaju di jalur kanan pada jalan berlajur banyak melakukan pelanggaran lalu lintas.",
+      "originalTitle": "Denda hingga 6000 riyal.. Polisi Lalu Lintas Saudi peringatkan truk berat yang tidak mematuhi jalur kanan",
+      "originalDescription": "Polisi Lalu Lintas Saudi memperingatkan bahwa truk dan alat berat yang tidak melaju di jalur kanan pada jalan berlajur banyak melakukan pelanggaran lalu lintas.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797712717485-D3Ep8L5-.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-19T20:45:08+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/s4d5kztlv"
     },
     {
       "id": "8959045369669d73",
@@ -436,6 +586,31 @@
       "region": "",
       "publishedAt": "2026-12-19T20:13:13+00:00",
       "originalUrl": "https://indonesian.ajel.sa/dunia/a31o1sw23"
+    },
+    {
+      "id": "318da72b447dcb3f",
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "description": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+      "originalTitle": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "originalDescription": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T20:02:06+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
     },
     {
       "id": "86d0c8af830b8137",
@@ -5324,32 +5499,6 @@
       "originalUrl": "https://saudigazette.com.sa/article/667063/saudi-arabia/khalid-bin-salman-miliband-underscore-saudi-british-strategic-ties"
     },
     {
-      "id": "1804a3e3466315b6",
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "originalTitle": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "originalDescription": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Untitled_103.jpg.jpg?itok=Vw35t7t6",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye",
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-18T12:12:45+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/trumps-board-peace-egypt-sign-deal-train-gaza-police-force"
-    },
-    {
       "id": "467eb881550d69db",
       "title": "Pejabat Kementerian Haji dan Umrah: Video “Cara Menunaikan Umrah” Raih 11 Juta Tayangan dalam 6 Hari sejak Diunggah",
       "description": "Direktur Pusat Edukasi Tamu Allah Kementerian Haji dan Umrah, Dr. Hana Al-Dhahwi, mengatakan video “Cara Menunaikan Umrah” melibatkan 7 pemengaruh dari berbagai negara untuk menyesuaikan kebutuhan jemaah umrah.",
@@ -7893,7 +8042,9 @@
       ],
       "source": "Arab News",
       "sources": [
-        "Arab News"
+        "Arab News",
+        "Middle East Eye",
+        "BBC World"
       ],
       "country": "Saudi Arabia",
       "sourceCountry": "Saudi Arabia",
@@ -12635,156 +12786,6 @@
       "region": "",
       "publishedAt": "2026-12-17T01:10:00+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tq60ch430/tantangan-petugas-haji-2027-di-tengah-perubahan-aturan-saudi"
-    },
-    {
-      "id": "14d1309b053ddf9f",
-      "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-      "description": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-      "originalTitle": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-      "originalDescription": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6ad175ddeb-1792112093-1797469328.jpg?resize=1200%2C630&quality=80",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T01:02:48+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants"
-    },
-    {
-      "id": "f94f9c5c436679d8",
-      "title": "Komnas Haji Remind Officer of Jamaah Lassia Physical and Patience",
-      "description": "JACARTA -- the services of the elderly (elderly) became one of the challenges of the Indonesian pilgrimage officers to the 2027 campaign. Chairman of the Haji and Usura National Commission (Haji Komnas), Mustarangan Siradj, called...",
-      "originalTitle": "Komnas Haji Ingatkan Petugas Siapkan Fisik dan Kesabaran Layani Jamaah Lansia",
-      "originalDescription": "JAKARTA -- Pelayanan terhadap jamaah lanjut usia (lansia) menjadi salah satu tantangan petugas haji Indonesia pada penyelenggaraan 2027. Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, menyebut...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/komnas-haji-dan-umrah-mustolih-siradj-memberikan-keterangan-kepada-_170524185705-549.jpg",
-      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
-      "tags": [
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T01:02:36+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq608c430/komnas-haji-ingatkan-petugas-siapkan-fisik-dan-kesabaran-layani-jamaah-lansia"
-    },
-    {
-      "id": "9b35e34514f09c33",
-      "title": "Civil Defense Declares Eastern Region Is Safe",
-      "description": "The Saudi Arabian Directorate General of Civil Defense states that the danger in the Eastern Region has passed after an emergency early warning had previously been issued.",
-      "originalTitle": "Pertahanan Sipil Nyatakan Wilayah Timur Sudah Aman",
-      "originalDescription": "Direktorat Jenderal Pertahanan Sipil Arab Saudi menyatakan bahaya di Wilayah Timur telah berlalu setelah sebelumnya dikeluarkan peringatan dini darurat.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797468343484-kz_uAsGt.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T00:47:55+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/8x27noe5t"
-    },
-    {
-      "id": "9fd8774968ad279c",
-      "title": "PBNU National Working Meeting Highlights Hajj Financing from Management of Funds Belonging to Other Congregants",
-      "description": "PBNU encourages a more equitable management of hajj funds. The hajj cost needs to be adjusted to the pilgrims' ability without burdening other pilgrims.",
-      "originalTitle": "Rakernas PBNU Soroti Pembiayaan Haji dari Pengelolaan Dana Milik Jamaah Lain",
-      "originalDescription": "PBNU mendorong pengelolaan dana haji yang lebih adil. Biaya haji perlu disesuaikan dengan kemampuan jamaah tanpa membebani jamaah lain.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/rakernas-pbnu-witno_1797467561.webp",
-      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
-      "tags": [
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T00:30:17+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/rakernas-pbnu-soroti-pembiayaan-haji-dari-pengelolaan-dana-milik-jamaah-lain-EiW46"
-    },
-    {
-      "id": "17c0887f426b31d6",
-      "title": "Another miserable night in Gaza",
-      "description": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
-      "originalTitle": "Another miserable night in Gaza",
-      "originalDescription": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797465988.jpg?resize=1746%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T00:07:52+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza"
-    },
-    {
-      "id": "a266e2f3e9bc6975",
-      "title": "Katib Aam of PBNU Asks Officials Not to Get Trapped in Meetings, Programs Must Impact the Community",
-      "description": "The Katib Aam of PBNU, Mohammad Nuh, asked the administrators to align the work program. He emphasized that all programs must culminate in the welfare of the ummah.",
-      "originalTitle": "Katib Aam PBNU Minta Pengurus Tak Terjebak Rapat, Program Harus Berdampak ke Masyarakat",
-      "originalDescription": "Katib Aam PBNU Mohammad Nuh meminta pengurus menyelaraskan program kerja. Ia menegaskan, seluruh program harus berujung pada kemaslahatan umat.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/m-nuh-aji_1797465894.webp",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T00:00:05+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/katib-aam-pbnu-minta-pengurus-tak-terjebak-rapat-program-harus-berdampak-ke-masyarakat-jhgyI"
     }
   ]
 }

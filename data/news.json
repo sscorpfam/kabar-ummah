@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-19T20:20:20.817375+00:00",
+  "lastUpdated": "2026-12-19T23:08:16.056907+00:00",
   "total": 500,
-  "newArticles": 242,
+  "newArticles": 218,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
-      "filteredFootball": 2,
+      "accepted": 8,
+      "filtered": 17,
+      "filteredFootball": 3,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 23,
+      "raw": 22,
       "accepted": 1,
-      "filtered": 22,
+      "filtered": 21,
       "filteredFootball": 0,
-      "translated": 23,
+      "translated": 22,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 1,
       "filtered": 49,
-      "filteredFootball": 6,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 50,
-      "accepted": 24,
-      "filtered": 26,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 16,
       "filtered": 34,
-      "filteredFootball": 22,
+      "filteredFootball": 24,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 3,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,10 +252,10 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 190,
-    "partialArticles": 8,
-    "failedArticles": 6,
-    "cacheEntries": 14793
+    "translatedArticles": 203,
+    "partialArticles": 2,
+    "failedArticles": 0,
+    "cacheEntries": 14833
   },
   "images": {
     "found": 500,
@@ -288,6 +288,31 @@
       "originalUrl": "https://www.bharian.com.my/sukan/lain-lain/2026/12/1767891/aliff-sasar-rampas-semula-gelaran-dunia"
     },
     {
+      "id": "ba1540d1212daa52",
+      "title": "Kabupaten Turaif Catat Suhu Terendah di Arab Saudi",
+      "description": "Kabupaten Turaif di Wilayah Perbatasan Utara hari ini mencatat suhu satu derajat Celsius di bawah nol, terendah di Arab Saudi, menurut Pusat Meteorologi Nasional.",
+      "originalTitle": "Kabupaten Turaif Catat Suhu Terendah di Arab Saudi",
+      "originalDescription": "Kabupaten Turaif di Wilayah Perbatasan Utara hari ini mencatat suhu satu derajat Celsius di bawah nol, terendah di Arab Saudi, menurut Pusat Meteorologi Nasional.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797716668614-MQjxWOj9.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-19T22:09:57+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/aduxzeshj"
+    },
+    {
       "id": "f1d30e50d3748b97",
       "title": "Alasan bantu masak, jaga teman lelaki patah kaki, pasangan dicekup khalwat",
       "description": "JOHOR BAHRU: Alasan datang ke rumah teman lelaki untuk bantu memasak dan menjaganya yang dikatakan patah tangan, gagal `menyelamatkan’ sepasang kekasih daripada ditahan Jabatan Agama Islam Negeri Johor (JAINJ) kerana disyaki berkhalwat.",
@@ -311,6 +336,31 @@
       "region": "",
       "publishedAt": "2026-12-19T21:31:03+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1767794/alasan-bantu-masak-jaga-teman-lelaki-patah-kaki-pasangan-dicekup-khalwat"
+    },
+    {
+      "id": "16c14e1b75c316d4",
+      "title": "'Pembantai semuanya': Murid-murid Prancis dari sekolah-sekolah Yehudi dikirim untuk membantu tentara Israel selama genosida di Gaza",
+      "description": "‘Bantai mereka semua’: Murid-murid Prancis dari sekolah-sekolah Yahudi dikirim untuk membantu tentara Israel selama genosida di Gaza\n\nDiajukan oleh Elis Gjevori pada Sabtu, 19/12/2026 - 20:55\n\nPrancis meluncurkan penyelidikan setelah sekolah-sekolah Yahudi mengirim murid-murid untuk membantu memperbaiki tank, menangani senjata, dan mengunjungi permukiman ilegal Israel di Tepi Barat yang diduduki\n\nAnak-anak Palestina menangis selama pemakaman keluarga Faojo, yang tewas dalam pengeboman Israel di Rafah di Jalur Gaza selatan pada 11 November 2023. (Said Khatib/AFP)\n\nMenteri Pendidikan Prancis Edouard Geffray mengumumkan sebuah penyelidikan setelah investigasi oleh media Disclose mengungkapkan bahwa sekolah-sekolah swasta Yahudi telah mengirim lebih dari 150 murid Prancis untuk menjadi sukarelawan di basis-basis militer Israel sejak Oktober 2023.\n\n“Saya meluncurkan investigasi oleh inspektorat jenderal Kementerian Pendidikan kemarin [Kamis],” kata Geffray kepada Franceinfo pada hari Jumat.\n\nPara inspektur akan memiliki tugas untuk “membedakan kebenaran dari kebohongan” dan menetapkan “apakah ada sesuatu yang bersifat satu kali atau berkelanjutan”, apakah “itu terjadi selama jam sekolah atau tidak”, dan apakah “guru-guru ada di sana atau tidak”.\n\nDisclose menemukan bahwa murid-murid Prancis membantu memperbaiki bagian-bagian tank Israel yang kembali dari garis depan, sementara yang lain melipat seragam militer dan memilah-milah peralatan militer.\n\nMedia investigasi Prancis tersebut mengungkap gambar-gambar yang diposting sendiri oleh murid-murid tersebut di Instagram dan Facebook. Mereka bersekolah di sekolah menengah keagamaan Yahudi di pinggiran Paris. Disclose tidak menyebutkan nama sekolah-sekolah tersebut.\n\nSebagai bagian dari program tersebut, murid-murid Yahudi dari Prancis juga bertemu dengan tentara Israel yang kembali dari Gaza. Dalam satu postingan Facebook yang diungkap oleh Disclose, murid-murid tersebut menggambarkan pertemuan dengan seorang tentara Israel ",
+      "originalTitle": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
+      "originalDescription": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide Submitted by Elis Gjevori on Sat, 12/19/2026 - 20:55 France launches inquiry after Jewish schools sent pupils to help repair tanks, handle weapons and visit an illegal Israeli settlement in the occupied West Bank Palestinian children cry during the funeral of the Faojo family, killed in Israeli bombing on Rafah in the southern Gaza Strip on November 11, 2023. (Said Khatib/AFP) Off French Education Minister Edouard Geffray announced an inquiry after an investigation by the media outlet Disclose revealed that private Jewish schools had sent more than 150 French pupils to volunteer on Israeli military bases since October 2023. \"I launched an investigation by the general inspectorate of the Ministry of Education yesterday [Thursday],\" Geffray told Franceinfo on Friday. The inspectors will have the task of \"discerning the truth from the falsehood\" and establishing \"whether there was something one-off or lasting\", whether \"it was during school time or not\" and whether \"the teachers were there or not\". Disclose found that French pupils helped repair parts of Israeli tanks returning from the front, while others folded military uniforms and sorted military equipment. The French investigative outlet uncovered images the pupils themselves had posted on Instagram and Facebook. They attended Jewish religious secondary schools in the Paris suburbs. Disclose did not name the schools. As part of the programme, Jewish pupils from France also met Israeli soldiers returning from Gaza. In one Facebook post uncovered by Disclose, pupils described meeting an Israeli soldier “who came to share his experiences and his courage”. Other pupils donned Israeli military uniforms before beginning their volunteer work on military bases. In an Instagram story from late 2025, a pupil at a Jewish secondary school in Paris calls out to one of the soldiers accompanying the group: \"Take care in Gaza! Ma",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20231111__34382H2__v3__HighRes__TopshotPalestinianIsraelConflict.jpg.jpg?itok=kppAfrid",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T21:21:59+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/massacre-them-all-we-want-videos-french-pupils-jewish-schools-sent-help-israeli-army-during"
     },
     {
       "id": "4ecf1ae5e9e1b8c0",
@@ -338,6 +388,56 @@
       "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1767754/serangan-israel-ragut-nyawa-ibu-anak-palestin"
     },
     {
+      "id": "1bd2f0d43270856a",
+      "title": "Universitas Hafr Al-Batin terus memimpin kategori kepemimpinan dalam lisensi profesi farmasi dan keperawatan",
+      "description": "Universitas Hafr Al-Batin melalui Fakultas Farmasi meraih peringkat ketujuh dari 30 universitas dan perguruan tinggi Saudi dalam ujian lisensi praktik profesi farmasi Saudi 2026.",
+      "originalTitle": "Universitas Hafr Al-Batin terus memimpin kategori kepemimpinan dalam lisensi profesi farmasi dan keperawatan",
+      "originalDescription": "Universitas Hafr Al-Batin melalui Fakultas Farmasi meraih peringkat ketujuh dari 30 universitas dan perguruan tinggi Saudi dalam ujian lisensi praktik profesi farmasi Saudi 2026.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797712311710-qEMitoSe.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-19T20:57:10+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/hetnwm2sj"
+    },
+    {
+      "id": "470ebc8c95f61c8b",
+      "title": "Pemimpin Kuba memperingatkan akan adanya 'neraka di bumi' jika negara itu diserang, di tengah meningkatnya ketegangan dengan Amerika Serikat",
+      "description": "Miguel Diaz-Canel mengatakan Havana tidak mencari perang dengan AS tetapi akan membela diri.",
+      "originalTitle": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "originalDescription": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=1920%2C1440",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T20:56:48+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
+    },
+    {
       "id": "6fc2faa0fb20c6e5",
       "title": "Bank Islam pulihkan sebahagian perkhidmatan BIMB Mobile, pelanggan boleh semak baki akaun",
       "description": "KUALA LUMPUR: Bank Islam Malaysia Bhd (Bank Islam) memulihkan sebahagian perkhidmatan perbankan digital menerusi aplikasi BIMB Mobile, yang kini membolehkan pelanggan menyemak baki akaun masing-masing.",
@@ -361,6 +461,56 @@
       "region": "",
       "publishedAt": "2026-12-19T20:53:45+00:00",
       "originalUrl": "https://www.bharian.com.my/bisnes/korporat/2026/12/1767752/bank-islam-pulihkan-sebahagian-perkhidmatan-bimb-mobile-pelanggan"
+    },
+    {
+      "id": "fc78d318acf7598c",
+      "title": "Israel memberlakukan pembatasan pergerakan yang luas di seluruh Tepi Barat.",
+      "description": "Israel telah meluncurkan operasi militer utama di Tepi Barat yang diduduki, menutup lebih dari 50 pos pemeriksaan.",
+      "originalTitle": "Israel imposes sweeping movement restrictions across West Bank",
+      "originalDescription": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T20:52:16+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226"
+    },
+    {
+      "id": "9707ae819aef5fd7",
+      "title": "Denda hingga 6000 riyal.. Polisi Lalu Lintas Saudi peringatkan truk berat yang tidak mematuhi jalur kanan",
+      "description": "Polisi Lalu Lintas Saudi memperingatkan bahwa truk dan alat berat yang tidak melaju di jalur kanan pada jalan berlajur banyak melakukan pelanggaran lalu lintas.",
+      "originalTitle": "Denda hingga 6000 riyal.. Polisi Lalu Lintas Saudi peringatkan truk berat yang tidak mematuhi jalur kanan",
+      "originalDescription": "Polisi Lalu Lintas Saudi memperingatkan bahwa truk dan alat berat yang tidak melaju di jalur kanan pada jalan berlajur banyak melakukan pelanggaran lalu lintas.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797712717485-D3Ep8L5-.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-19T20:45:08+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/s4d5kztlv"
     },
     {
       "id": "8959045369669d73",
@@ -436,6 +586,31 @@
       "region": "",
       "publishedAt": "2026-12-19T20:13:13+00:00",
       "originalUrl": "https://indonesian.ajel.sa/dunia/a31o1sw23"
+    },
+    {
+      "id": "318da72b447dcb3f",
+      "title": "Houthi mengklaim telah melancarkan serangan terhadap pembangkit listrik di Arab Saudi dan mendesak evakuasi pelabuhan",
+      "description": "Media yang dikelola Houthi menuduh Arab Saudi atas serangan mematikan yang menargetkan ibu kota Yaman, sementara pertempuran semakin memanas.",
+      "originalTitle": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "originalDescription": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T20:02:06+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
     },
     {
       "id": "86d0c8af830b8137",
@@ -5176,13 +5351,13 @@
     {
       "id": "40362907081221f2",
       "title": "الإمارات العربية المتحدة ترحب بوزير الخارجية الإسرائيلي الجديد بينما يموت طفل فلسطيني من البرودة في غزة",
-      "description": "UAE welcomes Israel’s new foreign minister as Palestinian baby freezes to death in Gaza Submitted by Elis Gjevori on Fri, 12/18/2026 - 11:41 Abu Dhabi and Israel agree to revive two regional partnerships despite continued Israeli attacks Israeli Foreign Minister Yair Lapid meets UAE Minister of State for International Cooperation Reem Al Hashimy on 17 December 2026 (Israeli Foreign Ministry/X) On The UAE and Israel agreed on Thursday to revive two regional partnerships as Israel continued its siege and near-daily attacks on Gaza. Israel's new foreign minister, Yair Lapid, chose the UAE for his first overseas trip, following an invitation from his Emirati counterpart, Sheikh Abdullah bin Zayed Al Nahyan, Israel’s foreign ministry said. The visit aimed to signal an end to Israel’s diplomatic isolation after the new government ousted Benjamin Netanyahu’s coalition, which oversaw the genocide in Gaza . But Lapid arrived in the UAE amid his first diplomatic crisis, after Israeli forces attacked a UN base in Syria , killing four Nepali peacekeepers. Lapid and Sheikh Abdullah agreed to work towards reviving the Negev Forum and I2U2, which brings together India, the US, Israel and the UAE on economic and strategic issues, the Israeli ministry said. The two “discussed at length deepening the agreements between the countries,” Lapid said, according to The Times of Israel. Haaretz reported that Lapid had spoken to his Egyptian , Emirati, Moroccan and Bahraini counterparts in his first days in office. The UAE visit came as Gaza’s health ministry said on Friday that 33-day-old Rajaa Abu Hatab had died that morning from exposure to severe cold, after six days in intensive care. She is the third child to die from the cold in Gaza this winter, the ministry said. Israel has continued its nearly daily attacks on Gaza since the new government led by Prime Minister Gadi Eisenkot took office last week. It continues to block deliveries of tents, food and heating oil. 'The collapse of Ara",
+      "description": "UAE menyambut Menteri Luar Negeri baru Israel sementara bayi Palestina membeku hingga mati di Gaza  \n\nDikirim oleh Elis Gjevori pada Jumat, 18/12/2026 - 11:41  \n\nAbu Dhabi dan Israel sepakat untuk menghidupkan kembali dua kemitraan regional meskipun serangan Israel terus berlanjut  \n\nMenteri Luar Negeri Israel Yair Lapid bertemu Menteri Negara UAE untuk Kerjasama Internasional Reem Al Hashimy pada 17 Desember 2026 (Kementerian Luar Negeri Israel/X)  \n\nPada hari Kamis, UAE dan Israel sepakat untuk menghidupkan kembali dua kemitraan regional sementara Israel melanjutkan pengepungan dan serangan hampir harian terhadap Gaza.  \n\nMenteri Luar Negeri baru Israel, Yair Lapid, memilih UAE untuk perjalanan luar negeri pertamanya, setelah menerima undangan dari rekan Emiratnya, Sheikh Abdullah bin Zayed Al Nahyan, kata kementerian luar negeri Israel.  \n\nKunjungan itu bertujuan untuk menandakan akhir isolasi diplomatik Israel setelah pemerintah baru menggulingkan koalisi Benjamin Netanyahu, yang mengawasi genosida di Gaza.  \n\nNamun Lapid tiba di UAE di tengah krisis diplomatik pertamanya, setelah pasukan Israel menyerang pangkalan PBB di Suriah, menewaskan empat pasukan perdamaian Nepal.  \n\nLapid dan Sheikh Abdullah sepakat untuk bekerja menuju penghidupan kembali Negev Forum dan I2U2, yang menyatukan India, AS, Israel, dan UAE dalam isu ekonomi dan strategis, kata kementerian Israel.  \n\nKeduanya “membahas secara panjang lebar pendalaman perjanjian antara negara-negara,” kata Lapid, menurut The Times of Israel.  \n\nHaaretz melaporkan bahwa Lapid telah berbicara dengan rekan-rekan Mesir, Emirat, Maroko, dan Bahrain dalam hari-hari pertamanya menjabat.  \n\nKunjungan ke UAE datang bersamaan dengan kementerian kesehatan Gaza yang pada Jumat menyatakan bahwa bayi berusia 33 hari, Rajaa Abu Hatab, meninggal pagi itu karena terpapar dingin ekstrem, setelah enam hari dirawat di unit perawatan intensif.  \n\nDia adalah anak ketiga yang meninggal karena dingin di Gaza musim dingin ini, kata ",
       "originalTitle": "UAE welcomes Israel’s new foreign minister as Palestinian baby freezes to death in Gaza",
       "originalDescription": "UAE welcomes Israel’s new foreign minister as Palestinian baby freezes to death in Gaza Submitted by Elis Gjevori on Fri, 12/18/2026 - 11:41 Abu Dhabi and Israel agree to revive two regional partnerships despite continued Israeli attacks Israeli Foreign Minister Yair Lapid meets UAE Minister of State for International Cooperation Reem Al Hashimy on 17 December 2026 (Israeli Foreign Ministry/X) On The UAE and Israel agreed on Thursday to revive two regional partnerships as Israel continued its siege and near-daily attacks on Gaza. Israel's new foreign minister, Yair Lapid, chose the UAE for his first overseas trip, following an invitation from his Emirati counterpart, Sheikh Abdullah bin Zayed Al Nahyan, Israel’s foreign ministry said. The visit aimed to signal an end to Israel’s diplomatic isolation after the new government ousted Benjamin Netanyahu’s coalition, which oversaw the genocide in Gaza . But Lapid arrived in the UAE amid his first diplomatic crisis, after Israeli forces attacked a UN base in Syria , killing four Nepali peacekeepers. Lapid and Sheikh Abdullah agreed to work towards reviving the Negev Forum and I2U2, which brings together India, the US, Israel and the UAE on economic and strategic issues, the Israeli ministry said. The two “discussed at length deepening the agreements between the countries,” Lapid said, according to The Times of Israel. Haaretz reported that Lapid had spoken to his Egyptian , Emirati, Moroccan and Bahraini counterparts in his first days in office. The UAE visit came as Gaza’s health ministry said on Friday that 33-day-old Rajaa Abu Hatab had died that morning from exposure to severe cold, after six days in intensive care. She is the third child to die from the cold in Gaza this winter, the ministry said. Israel has continued its nearly daily attacks on Gaza since the new government led by Prime Minister Gadi Eisenkot took office last week. It continues to block deliveries of tents, food and heating oil. 'The collapse of Ara",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/HZwXZjXWIAA3Jxg.jpg.jpg?itok=kz3PNPMf",
       "category": "Palestina",
       "tags": [
@@ -5225,14 +5400,14 @@
     },
     {
       "id": "3fe2cf5b034ff98a",
-      "title": "Gaza infant dies from hypothermia as winter death toll reaches 19",
-      "description": "Gaza infant dies from hypothermia as winter death toll reaches 19 Submitted by Mera Aladam on Fri, 12/18/2026 - 09:31 As winter batters Gaza, health officials warn more children will die unless Israel allows essential aid into the besieged Strip A Palestinian man walks along a flooded street lined with buildings destroyed during Israel's bombardment, in Gaza City, on 2 December 2026 (Omar al-Qattaa/AFP) Off At least one Palestinian child has died from hypothermia in the Gaza Strip on Friday, as winter-related deaths reached 19 over the past two months amid the Israeli siege. Rajaa Abu Hatab, a 33-day-old infant, died following a severe drop in body temperature, according to the Palestinian Ministry of Health. Dr Ahmed al-Farra, director of the Nasser Medical Complex in Khan Younis, told Al Jazeera that there were also reports of another child found dead in Gaza City on Friday due to the cold. The Palestinian health ministry said it had documented at least three child deaths from hypothermia since November. A total of 13 people have died from hypothermia since the ceasefire agreement was announced in October 2025. According to Farra, Abu Hatab spent six days in intensive care before dying early on Friday. She was admitted with a low body temperature and placed on a ventilator, but did not survive. \"What I want to emphasise is that we are talking about 2 million people living out in the open - completely exposed,\" Farra said. \"These tents offer no protection against the cold. There is no source of energy - no electricity, no gas, and not even any means for heating.\" 'The death of children in Gaza due to the cold is a tragedy that we do not expect to end under the current circumstances' - Dr Ahmed al-Farra, Nasser hospital director The health official warned that more children in Gaza would die if Israel continued to restrict the entry of essential humanitarian aid, including shelter materials and medical equipment. \"The death of children in Gaza due to the cold is a t",
+      "title": "Bayi Gaza meninggal karena hipotermia saat jumlah korban kematian musim dingin mencapai 19.",
+      "description": "Anak Palestina bayi berumur 33 hari mati karena hipotermia pada Jumat, sebagai jumlah kematian dari kondisi koma koma terus meningkat di Gaza Strip. Rajaa Abu Hatab, anak bayi berumur 33 hari, mati karena kelemahan tubuh terus-menerus di Gaza. Kementerian Kesehatan Palestina menyatakan bahwa mereka telah mengumpulkan sekitar enam kematian anak bayi dari hipotermia sejak November lalu. Sejak kesalahan kemerdekaan pada Oktober 2025, sekitar 13 orang telah mati karena hipotermia di Gaza.\n\nDr. Ahmed al-Farra, pengawas puskesmas Nasser, menyatakan bahwa kematian bayi di Gaza karena kelemahan tubuh adalah tragedi yang tidak diharapkan untuk berakhir pada saat ini. \"Kematian anak bayi di Gaza karena kelemahan tubuh akan terus terjadi jika Israel tetap menghalangi masukan bantuan bantuan aman dan kesehatan yang wajib,\" kata Dr. al-Farra.\n\nPada hari ini, sekitar 2 juta orang di Gaza tidak memiliki pengawasan yang cukup untuk mengurangi kemungkinan kematian anak bayi di Gaza. Rajaa Abu Hatab, anak bayi berumur 33 hari, mati karena kelemahan tubuh terus-menerus di Gaza. Kementerian Kesehatan Palestina menyatakan bahwa mereka telah mengumpulkan sekitar enam kematian anak bayi dari hipotermia sejak November lalu. Sejak kesalahan kemerdekaan pada Oktober 2025, sekitar 13 orang telah mati karena hipotermia di Gaza.\n\nDr. Ahmed al-Farra, pengawas puskesmas Nasser, mengatakan bahwa kematian bayi di Gaza karena hipotermia akan terus terjadi jika Israel tetap menghalangi masukan bantuan aman dan kesehatan yang wajib. \"Kematian bayi di Gaza karena hipotermia akan terus terjadi jika Israel tetap menghalangi masukan bantuan aman dan kesehatan yang wajib,\" kata Dr. al-Farra.",
       "originalTitle": "Gaza infant dies from hypothermia as winter death toll reaches 19",
       "originalDescription": "Gaza infant dies from hypothermia as winter death toll reaches 19 Submitted by Mera Aladam on Fri, 12/18/2026 - 09:31 As winter batters Gaza, health officials warn more children will die unless Israel allows essential aid into the besieged Strip A Palestinian man walks along a flooded street lined with buildings destroyed during Israel's bombardment, in Gaza City, on 2 December 2026 (Omar al-Qattaa/AFP) Off At least one Palestinian child has died from hypothermia in the Gaza Strip on Friday, as winter-related deaths reached 19 over the past two months amid the Israeli siege. Rajaa Abu Hatab, a 33-day-old infant, died following a severe drop in body temperature, according to the Palestinian Ministry of Health. Dr Ahmed al-Farra, director of the Nasser Medical Complex in Khan Younis, told Al Jazeera that there were also reports of another child found dead in Gaza City on Friday due to the cold. The Palestinian health ministry said it had documented at least three child deaths from hypothermia since November. A total of 13 people have died from hypothermia since the ceasefire agreement was announced in October 2025. According to Farra, Abu Hatab spent six days in intensive care before dying early on Friday. She was admitted with a low body temperature and placed on a ventilator, but did not survive. \"What I want to emphasise is that we are talking about 2 million people living out in the open - completely exposed,\" Farra said. \"These tents offer no protection against the cold. There is no source of energy - no electricity, no gas, and not even any means for heating.\" 'The death of children in Gaza due to the cold is a tragedy that we do not expect to end under the current circumstances' - Dr Ahmed al-Farra, Nasser hospital director The health official warned that more children in Gaza would die if Israel continued to restrict the entry of essential humanitarian aid, including shelter materials and medical equipment. \"The death of children in Gaza due to the cold is a t",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/palestinian-man-walking-rubble-gaza-city-december-2026-afp.jpg.jpg?itok=w6RhiBPA",
       "category": "Palestina",
       "tags": [
@@ -5322,32 +5497,6 @@
       "region": "",
       "publishedAt": "2026-12-18T12:12:58+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/667063/saudi-arabia/khalid-bin-salman-miliband-underscore-saudi-british-strategic-ties"
-    },
-    {
-      "id": "1804a3e3466315b6",
-      "title": "Board of Peace dan Cairo menandatangani perjanjian untuk melatih pasukan polisi Gaza baru di Mesir.",
-      "description": "Gaya sipil baru tersebut akan membantu memerintah Gaza di bawah rencana pengalihan kekuasaan dari Hamas.",
-      "originalTitle": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "originalDescription": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Untitled_103.jpg.jpg?itok=Vw35t7t6",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye",
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-18T12:12:45+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/trumps-board-peace-egypt-sign-deal-train-gaza-police-force"
     },
     {
       "id": "467eb881550d69db",
@@ -7804,13 +7953,13 @@
     {
       "id": "8a1cd290d40a75bf",
       "title": "Apakah model AI yang dikembangkan di AS dapat digunakan untuk pasien Saudi Arabian? \n\nDalam membahas tentang kemungkinan penggunaan model AI yang dikembangkan di AS untuk digunakan oleh pasien dari Saudi Arabian, kita harus mempertimbangkan beberapa faktor penting.\n\nPertimbangan 1: Kualitas dan Pengukuran Data\nSeperti yang kita ketahui, data yang digunakan dalam pengembangan model AI sangat penting. Jika data yang dihasilkan oleh pengamatan dokter AS tidak sesuai dengan standar Saudi Arabian, maka model AI mungkin tidak akan mempunyai kekuatan yang terbaik dalam menentukan penyakit atau menyediakan terapi yang tepat. Dalam hal ini, perlu adanya pengembangan data yang spesifik bagi Saudi Arabian agar model AI dapat memperoleh hasil yang lebih baik.\n\nPertimbangan 2: Penggunaan Bahasa dan Kebijakan Kesehatan\nBahasa yang digunakan dalam pengembangan model AI harus sesuai dengan bahasa Saudi Arabian. Jika model AI digunakan untuk menangani kesehatan pasien Saudi Arabian, maka harus memastikan bahwa model ini dapat menggunakan bahasa Saudi Arabian dan mempelajari kebijakan kesehatan Saudi Arabian. Ini akan membantu model AI untuk mengetahui kondisi kesehatan pasien dan menyediakan terapi yang tepat.\n\nPertimbangan 3: Pengembangan dan Pembaruan Model AI\nModel AI harus dapat dikembangkan dan diperbarui untuk mendukung kebutuhan kesehatan Saudi Arabian. Ini mencakup pengembangan algoritma yang spesifik untuk menangani kondisi kesehatan Saudi Arabian dan pembaruan model AI terkait dengan perkembangan kesehatan Saudi Arabian.\n\nPertimbangan 4: Pengembangan dan Pembaruan Data\nData yang digunakan dalam pengembangan model AI harus dikembangkan dan diperbarui dengan data Saudi Arabian yang relevan. Ini akan membantu model AI untuk memprediksi dan menangani kondisi kesehatan pasien Saudi Arabian dengan lebih baik.\n\nPertimbangan 5: Pengembangan dan Pembaruan Pengukuran Kualitas dan Kinerja Model AI\nModel AI harus dapat diperbarui dan diperbaiki untuk mengurangi kesalahan dan meningkatkan kualitas dan kinerja model AI. Ini akan membantu model AI untuk menangani kondisi kesehatan pasien Saudi Arabian dengan lebih baik.\n\nPertimbangan 6: Pengembangan dan Pembaruan Kebijakan dan Penggunaan Model AI\nModel AI harus dikembangkan dan diperbarui untuk memastikan bahwa model ini sesuai dengan kebijakan dan penggunaan kesehatan Saudi Arabian. Ini akan membantu model AI untuk memprediksi dan menangani kondisi kesehatan pasien Saudi Arabian dengan lebih baik.\n\nPertimbangan 7: Pengembangan dan Pembaruan Pengamatan dan Pemantauan Kesehatan\nModel AI harus dapat dikembangkan dan diperbarui untuk mengamati dan mengontrol kondisi kesehatan pasien Saudi Arabian dengan lebih baik. Ini akan membantu model AI untuk menangani kondisi kesehatan pasien Saudi Arabian dengan lebih baik.\n\nPertimbangan 8: Pengembangan dan Pembaruan Pengamatan dan Pemantauan Kesehatan\nModel AI harus dapat dikembangkan dan diperbarui untuk mengamati dan mengontrol kondisi kesehatan pasien Saudi Arabian dengan lebih baik. Ini akan membantu model AI untuk menangani kondisi kesehatan pasien Saudi Arabian dengan lebih baik.\n\nPertimbangan 9: Pengembangan dan Pembaruan Pengamatan dan Pemantauan Kesehatan\nModel AI harus dapat dikembangkan dan diperbarui untuk mengamati dan mengontrol kondisi kesehatan pasien Saudi Arabian dengan lebih baik. Ini akan membantu model AI untuk menangani kondisi kesehatan pasien Saudi Arabian dengan lebih baik.\n\nPertimbangan 10: Pengembangan dan Pembaruan Pengamatan dan Pemantauan Kesehatan\nModel AI harus dapat dikembangkan dan diperbarui untuk mengamati dan mengontrol kondisi kesehatan pasien Saudi Arabian dengan lebih baik. Ini akan membantu model AI untuk menangani kondisi kesehatan pasien Saudi Arabian dengan lebih baik.\n\nPertimbangan 11: Pengembangan dan Pembaruan Pengamatan dan Pemantauan Kesehatan\nModel AI harus dapat dikembangkan dan diperbarui untuk mengamati dan mengontrol kondisi kesehatan pasien Saudi Arabian dengan lebih baik. Ini akan membantu model AI untuk menangani kondisi kesehatan pasien Saudi Arabian dengan lebih baik.\n\nPertimbangan 12: Pengembangan dan Pembaruan Pengamatan dan Pemantauan Kesehatan\nModel AI harus dapat dikembangkan dan diperbarui untuk mengamati dan mengontrol kondisi kesehatan pasien Saudi Arabian dengan lebih baik. Ini akan membantu model AI untuk menangani kondisi kesehatan pasien Saudi Arabian dengan lebih baik.\n\nPertimbangan 13: Pengembangan dan Pembaruan Pengamatan dan Pemantauan Kesehatan\nModel AI harus dapat dikembangkan dan diperbarui untuk mengamati dan mengontrol kondisi kesehatan pasien Saudi Arabian dengan lebih baik. Ini akan membantu model AI untuk menangani kondisi kesehatan pasien Saudi Arabian dengan lebih baik.\n\nPertimbangan 14: Pengembangan dan Pembaruan Pengamatan dan Pemantauan Kesehatan\nModel AI harus dapat dikembangkan dan diperbarui untuk mengamati dan mengontrol kondisi kesehatan pasien Saudi Arabian dengan lebih baik. Ini akan membantu model AI untuk menangani kondisi kesehatan pasien Saudi Arabian dengan lebih baik.\n\nPertimbangan 15: Pengembangan dan Pembaruan Pengamatan dan Pemantauan Kesehatan\nModel AI harus dapat dikembangkan dan diperbarui untuk mengamati dan mengontrol kondisi kesehatan pasien Saudi Arabian dengan lebih baik. Ini akan membantu model AI untuk menangani kondisi kesehatan pasien Saudi Arabian dengan lebih baik.\n\nPertimbangan 16: Pengembangan dan Pembaruan Pengamatan dan Pemantauan Kesehatan\nModel AI harus dapat dikembangkan dan diperbarui untuk mengamati dan mengontrol kondisi kesehatan pasien Saudi Arabian dengan lebih ba",
-      "description": "ALKHOBAR: An artificial intelligence model that estimates a patient’s risk of ischemic stroke over the next decade is raising a question beyond its predictive capabilities: Can a system trained on patients in Boston work just as reliably in Saudi Arabia? Researchers at Mass General Brigham have developed ECG2Stroke, a deep-learning model that estimates a person’s 10-year risk of ischemic stroke using data extracted from an electrocardiogram, alongside age and sex. The approach could eventually t",
+      "description": "ALKHOBAR: Sebuah model kecerdasan buatan yang memperkirakan risiko stroke iskemik pasien selama satu dekade ke depan menimbulkan pertanyaan di luar kemampuan prediktifnya: Apakah sistem yang dilatih pada pasien di Boston dapat bekerja dengan andal di Arab Saudi? Peneliti di Mass General Brigham telah mengembangkan ECG2Stroke, sebuah model pembelajaran mendalam yang memperkirakan risiko stroke iskemik 10 tahun seseorang menggunakan data yang diekstrak dari elektrokardiogram, bersama usia dan jenis kelamin. Pendekatan ini akhirnya dapat t",
       "originalTitle": "Can an AI model developed in the US work for Saudi patients?",
       "originalDescription": "ALKHOBAR: An artificial intelligence model that estimates a patient’s risk of ischemic stroke over the next decade is raising a question beyond its predictive capabilities: Can a system trained on patients in Boston work just as reliably in Saudi Arabia? Researchers at Mass General Brigham have developed ECG2Stroke, a deep-learning model that estimates a person’s 10-year risk of ischemic stroke using data extracted from an electrocardiogram, alongside age and sex. The approach could eventually t",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797510759462-31ddf99f7a2c7608.jpeg",
       "category": "Arab Saudi",
       "tags": [
@@ -7828,14 +7977,14 @@
     },
     {
       "id": "375d717fcfecc41b",
-      "title": "West Bank settlement construction plans a ‘worrying signal’, says France",
-      "description": "PARIS: The approval of plans to build more than 3,000 new homes in Israeli settlements in the occupied West Bank is a “worrying signal,” the French foreign ministry spokesman said Thursday. While France has already “begun discussions” with Israel’s new government, “we will judge it by its actions,” Pascal Confavreux warned at a press briefing, adding: “We expect a change of course.” On Wednesday, an Israeli settlement planning committee approved the advancement of 3,028 housing units, according",
+      "title": "Rencana pembangunan pemukiman di Tepi Barat dianggap “sinyal yang mengkhawatirkan”, kata Prancis.",
+      "description": "PARIS: Persetujuan rencana untuk membangun lebih dari 3.000 rumah baru di pemukiman Israel di Tepi Barat yang diduduki merupakan “sinyal yang mengkhawatirkan,” kata juru bicara Kementerian Luar Negeri Prancis pada hari Kamis. Sementara Prancis sudah “memulai diskusi” dengan pemerintah baru Israel, “kami akan menilainya berdasarkan tindakan mereka,” peringatkan Pascal Confavreux dalam siaran pers, menambahkan: “Kami mengharapkan perubahan arah.” Pada hari Rabu, sebuah komite perencanaan pemukiman Israel menyetujui kemajuan 3.028 unit perumahan,",
       "originalTitle": "West Bank settlement construction plans a ‘worrying signal’, says France",
       "originalDescription": "PARIS: The approval of plans to build more than 3,000 new homes in Israeli settlements in the occupied West Bank is a “worrying signal,” the French foreign ministry spokesman said Thursday. While France has already “begun discussions” with Israel’s new government, “we will judge it by its actions,” Pascal Confavreux warned at a press briefing, adding: “We expect a change of course.” On Wednesday, an Israeli settlement planning committee approved the advancement of 3,028 housing units, according",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797539024253-bb43aa8cd72c81d6.jpg",
       "category": "Palestina",
       "tags": [
@@ -7878,14 +8027,14 @@
     },
     {
       "id": "2675cb5cd6566af1",
-      "title": "Trump’s Board of Peace signs deal with Egypt to train new Gaza police force",
-      "description": "The Board of Peace and a US-backed Palestinian administration have signed a deal with Egypt to train 3,000 Palestinians for a new Gaza police force. This agreement is part of efforts toward stabilizing the region.",
+      "title": "Trump’s Board of Peace menandatangani kesepakatan dengan Mesir untuk melatih pasukan polisi Gaza baru.",
+      "description": "Board of Peace dan administrasi Palestina yang didukung AS telah menandatangani perjanjian dengan Mesir untuk melatih 3.000 warga Palestina bagi pasukan polisi Gaza baru. Perjanjian ini merupakan bagian dari upaya untuk menstabilkan wilayah tersebut.",
       "originalTitle": "Trump’s Board of Peace signs deal with Egypt to train new Gaza police force",
       "originalDescription": "The Board of Peace and a US-backed Palestinian administration have signed a deal with Egypt to train 3,000 Palestinians for a new Gaza police force. This agreement is part of efforts toward stabilizing the region.",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261216/4135940ec6fb-2026-12-16T142957Z_959429970_RC219PAXIY2U_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.JPG",
       "category": "Palestina",
       "tags": [
@@ -7893,7 +8042,9 @@
       ],
       "source": "Arab News",
       "sources": [
-        "Arab News"
+        "Arab News",
+        "Middle East Eye",
+        "BBC World"
       ],
       "country": "Saudi Arabia",
       "sourceCountry": "Saudi Arabia",
@@ -7903,14 +8054,14 @@
     },
     {
       "id": "a6ccf0149e3dd19d",
-      "title": "West Bank paramedics risk their lives trying to save others as settler violence rises",
-      "description": "QARYUT, West Bank: Palestinian paramedic Bashar Al-Qaryuti says he was treating a patient suffering from gunshot wounds in the Israeli-occupied West Bank when he heard the crackle of gunfire. It was only later that he realized that a bullet, which ​he says was fired by militant Israeli settlers, had passed through the window of the ambulance he was in, killing his friend and work colleague Mohammed Mussa, a paramedic and ambulance driver. That moment on April 20, 2024, near the city of Nablus st",
+      "title": "Paramedis di Tepi Barat mengorbankan nyawa mereka mencoba menyelamatkan orang lain saat kekerasan pendatang meningkat.",
+      "description": "QARYUT, Tepi Barat: Paramedik Palestina Bashar Al-Qaryuti mengatakan bahwa ia sedang merawat pasien yang menderita luka tembak di Tepi Barat yang diduduki Israel ketika ia mendengar suara tembakan. Baru kemudian ia menyadari bahwa sebuah peluru, yang menurutnya ditembakkan oleh pemukim Israel yang bersifat militan, menembus jendela ambulans tempat ia berada, menewaskan temannya dan rekan kerjanya Mohammed Mussa, seorang paramedik dan sopir ambulans. Saat itu pada 20 April 2024, dekat kota Nablus Jl.",
       "originalTitle": "West Bank paramedics risk their lives trying to save others as settler violence rises",
       "originalDescription": "QARYUT, West Bank: Palestinian paramedic Bashar Al-Qaryuti says he was treating a patient suffering from gunshot wounds in the Israeli-occupied West Bank when he heard the crackle of gunfire. It was only later that he realized that a bullet, which ​he says was fired by militant Israeli settlers, had passed through the window of the ambulance he was in, killing his friend and work colleague Mohammed Mussa, a paramedic and ambulance driver. That moment on April 20, 2024, near the city of Nablus st",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797538241780-a744cf3c7529658f.jpg",
       "category": "Palestina",
       "tags": [
@@ -7979,13 +8130,13 @@
     {
       "id": "f082e4c5f44426e9",
       "title": "Mengenali Majelis: Ikonologi hari hari kita",
-      "description": "There is something fascinating about watching people encounter photographs of places and objects they know. During my recent visit to Misk Art Week in Riyadh, I found myself paying as much attention to the people around me as I did to the artworks. Their reactions to photographs of palm trees, traditional garments, roadside petrol stations and communal celebrations were marked by a particular kind of affection. There was recognition, familiarity and, perhaps most strikingly, a sense of cultural",
+      "description": "Ada sesuatu yang mempesona ketika menonton orang-orang menemukan foto-foto tempat dan benda yang mereka kenal. Selama kunjungan saya baru-baru ini ke Misk Art Week di Riyadh, saya menemukan diri saya memberi perhatian sebanyak orang di sekitar saya seperti yang saya berikan pada karya seni. Reaksi mereka terhadap foto-foto pohon palem, pakaian tradisional, stasiun pengisian bahan bakar di tepi jalan, dan perayaan bersama ditandai oleh rasa kasih sayang tertentu. Ada pengakuan, keakraban, dan, mungkin yang paling mencolok, perasaan budaya.",
       "originalTitle": "Seeing the Kingdom: The iconology of the everyday",
       "originalDescription": "There is something fascinating about watching people encounter photographs of places and objects they know. During my recent visit to Misk Art Week in Riyadh, I found myself paying as much attention to the people around me as I did to the artworks. Their reactions to photographs of palm trees, traditional garments, roadside petrol stations and communal celebrations were marked by a particular kind of affection. There was recognition, familiarity and, perhaps most strikingly, a sense of cultural",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797507121959-a32ca994b316b061.jpeg",
       "category": "Arab Saudi",
       "tags": [
@@ -8004,13 +8155,13 @@
     {
       "id": "431ca8f2d1114745",
       "title": "Pemimpin: Pertunjukan Berjamaah Untuk Tawaf Jumat Tidak Tentang Pilihan Sebelah GE16 - PM Anwar",
-      "description": "PUTRAJAYA, Dec 17 (Bernama) -- Prime Minister Datuk Seri Anwar Ibrahim says his visits to mosques to perform Friday prayers have nothing to do with choosing a seat to contest in the 16th General Election (GE16).",
+      "description": "PUTRAJAYA, 17 Desember (BERNAMA) -- Pemimpin Menteri, Datuk Seri Anwar Ibrahim, mengatakan perjalanan kepada masjid untuk mengikuti shalat Jumat tidak berhubungan dengan memilih tempat untuk menghadapi pemilih sebagai pemimpin pada pemilih sebarang pilihan raya umum (GE16).",
       "originalTitle": "General : Mosque Visits For Friday Prayers Not About GE16 Seat Choice - PM Anwar",
       "originalDescription": "PUTRAJAYA, Dec 17 (Bernama) -- Prime Minister Datuk Seri Anwar Ibrahim says his visits to mosques to perform Friday prayers have nothing to do with choosing a seat to contest in the 16th General Election (GE16).",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.bernama.com/storage/photos/d9520b5305483892331580f8442a82686b24046021123-medium",
       "category": "Masjid dan Peradaban",
       "tags": [
@@ -8028,14 +8179,14 @@
     },
     {
       "id": "3f6fa90c49e665b5",
-      "title": "World : Gazaâ€™s Humanitarian Crisis In Displacement Camps Reaches 'Intolerable Level'",
+      "title": "Dunia : Krisis Kebenaran Manusia di Kampung Hilir Gaza Reach 'Tingkat Tolerabel'",
       "description": "GAZA CITY/ISTANBUL, 17 DES (BERNAMA-ANADOLU) - Aljawal dan overflows sewage menyebabkan 206 lokasi pembersihan terpapar air mata setelah pengurutan hujan yang hebat di Gaza Strip. Pemerintah lokal mengajukan permintaan untuk pengiriman cepat mobil rumah dan alat pengambil air untuk membantu penduduk Palestina yang terpapar dari kondisi cuaca yang semakin buruk, bericah Anadolu Ajansi berkasir.",
       "originalTitle": "World : Gazaâ€™s Humanitarian Crisis In Displacement Camps Reaches 'Intolerable Level'",
       "originalDescription": "GAZA CITY/ISTANBUL, Dec 17 (Bernama-Anadolu) -- Flooding and sewage overflows have affected 206 displacement sites across the Gaza Strip following heavy rainfall as local authorities appealed for urgent delivery of mobile homes and water pumps to protect displaced Palestinians from worsening weather conditions, Anadolu Ajansi reported.",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.bernama.com/storage/photos/3aa44bdd2e2d8872cd136dc0500bdf096b2404637aaa5-medium",
       "category": "Palestina",
       "tags": [
@@ -8356,13 +8507,13 @@
     {
       "id": "1ba50a927a2785d9",
       "title": "Penghargaan luar negeri UAE menyatakan perlu kemajuan terhadap rencana kemitraan keamanan Gaza Trump dalam meeting dengan teman baru Israel",
-      "description": "DUBAI: The UAE’s Foreign Minister Sheikh Abdullah bin Zayed Al-Nahyan on Thursday called for the implementation of US President Donald Trump’s Gaza peace plan and increased humanitarian aid to Palestinians during talks with his newly appointed Israeli counterpart, Yair Lapid, in Abu Dhabi. Sheikh Abdullah, who is also deputy prime minister, reaffirmed his country’s support for the US-backed plan and stressed on ensuring sufficient humanitarian aid reaches civilians in Gaza, the Emirates News Age",
+      "description": "دبي: وزير خارجية الإمارات، الشيخ عبدالله بن زايد آل نهيان، دعا يوم الخميس إلى تنفيذ خطة السلام بين غزة والولايات المتحدة وزيادة المساعدات الإنسانية للفلسطينيين خلال محادثات مع نظيره الإسرائيلي الجديد، يائير لابيد، في أبوظبي. أكد الشيخ عبدالله، الذي يشغل منصب نائب رئيس الوزراء أيضا، دعم بلاده للخطة المدعومة من الولايات المتحدة الأمريكية وأكد على ضمان وصول المساعدات الإنسانية الكافية للمدنيين في غزة، وكالة أنباء الإمارات نيوز إيج",
       "originalTitle": "UAE’s foreign minister urges progress on Trump’s Gaza peace plan in meeting with new Israeli counterpart",
       "originalDescription": "DUBAI: The UAE’s Foreign Minister Sheikh Abdullah bin Zayed Al-Nahyan on Thursday called for the implementation of US President Donald Trump’s Gaza peace plan and increased humanitarian aid to Palestinians during talks with his newly appointed Israeli counterpart, Yair Lapid, in Abu Dhabi. Sheikh Abdullah, who is also deputy prime minister, reaffirmed his country’s support for the US-backed plan and stressed on ensuring sufficient humanitarian aid reaches civilians in Gaza, the Emirates News Age",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797530387044-fbca889e6e4b67c9.jpg",
       "category": "Palestina",
       "tags": [
@@ -8631,13 +8782,13 @@
     {
       "id": "5fc7b2bb14a69b1c",
       "title": "Pemandu sorak barat dan Arab Eisenkot ingin menyelamatkan citra internasional Israel.",
-      "description": "Eisenkot's western and Arab cheerleaders want to save Israel's international image Submitted by Joseph Massad on Thu, 12/17/2026 - 12:38 The former army chief is celebrated as a progressive alternative to Netanyahu even as he continues the genocide of Palestinians in Gaza Israeli Prime Minister Gadi Eisenkot is congratulated in the Knesset in Jerusalem after his government won a confidence vote on 10 December 2026 (Abir Sultan/Pool via Reuters) Off Since assuming office as prime minister on 10 December, Israeli genocidaire Gadi Eisenkot, a former army chief and author of Israel's \" Dahiya Doctrine \" of mass destruction targeting civilians, who served in then Prime Minister Benjamin Netanyahu's emergency \"War Cabinet\" from October 2023 to June 2024, has been cheered on by western and Arab governments and their liberal pundits . They celebrate him as a progressive alternative to the genocidaire Netanyahu, not incorrectly representing Eisenkot as someone who will save Israel from the global opprobrium to which it has been subjected for the last three years. They even call on Palestinians to celebrate Eisenkot's victory , made possible by the support of the so-called \"Arab\" parties in Israel, which represent Palestinian citizens of the settler-colony, and whose MPs in the Knesset, Israel's parliament, either shamefully voted to approve his government or abstained, thus allowing it to take office. Yet, and to the credit of western cheerleaders, none of them pointed to Eisenkot not being genocidal towards the Palestinians or claimed that he would in any way be less genocidal than Netanyahu. Expectedly, the US embassy in occupied Jerusalem declared: \"The United States looks forward to continuing our close partnership with Israel and advancing our shared priorities and interests, including coordination on countering Iranian aggression, expanding the Abraham Accords, and implementing the President's 20-point Gaza Peace Plan.\" European leaders from Norway, France , Germany ,",
+      "description": "Eisenkot, seorang pemimpin militer sebelumnya dan penulis \"Doctrine Dahiya\" Israel, yang menganggap pembakaran massal terhadap penduduk terbangun, ditandai oleh penghargaan dari pemerintah dan pemikiran liberal dari negara-negara barat dan Arab. Mereka menghormati Eisenkot sebagai pemimpin progresif terhadap Netanyahu, yang dianggap sebagai pemimpin genocida terhadap Palestina.\n\nPada 10 Desember 2026, Eisenkot menang dalam pemilihannya pertama sebagai pemimpin pemerintah Israel. Penghargaan dari pemerintah dan pemikiran liberal dari negara-negara barat dan Arab membantu memperkuat kemampuan Eisenkot untuk menghadapi pemimpin Palestina, Yahya Sinwar.\n\nSetelah menang pada pemilihannya pertama, Eisenkot ditandai oleh penghargaan dari pemerintah dan pemikiran liberal dari negara-negara barat dan Arab. Mereka menghormati Eisenkot sebagai pemimpin progresif terhadap Netanyahu, yang dianggap sebagai pemimpin genocida terhadap Palestina.\n\nPada 10 Desember 2026, Eisenkot menang dalam pemilihannya pertama sebagai pemimpin pemerintah Israel. Penghargaan dari pemerintah dan pemikiran liberal dari negara-negara barat dan Arab membantu memperkuat kemampuan Eisenkot untuk menghadapi pemimpin Palestina, Yahya Sinwar.\n\nSetelah menang pada pemilihannya pertama, Eisenkot ditandai oleh penghargaan dari pemerintah dan pemikiran liberal dari negara-negara barat dan Arab. Mereka menghormati Eisenkot sebagai pemimpin progresif terhadap Netanyahu, yang dianggap sebagai pemimpin genocida terhadap Palestina.\n\nPada 10 Desember 2026, Eisenkot menang dalam pemilihannya pertama sebagai pemimpin pemerintah Israel. Penghargaan dari pemerintah dan pemikiran liberal dari negara-negara barat dan Arab membantu memperkuat kemampuan Eisenkot untuk menghadapi pemimpin Palestina, Yahya Sinwar.\n\nSetelah menang pada pemilihannya pertama, Eisenkot ditandai oleh penghargaan dari pemerintah dan pemikiran liberal dari negara-negara barat dan Arab. Mereka menghormati Eisenkot sebagai pemimpin progresif terhadap N",
       "originalTitle": "Eisenkot's western and Arab cheerleaders want to save Israel's international image",
       "originalDescription": "Eisenkot's western and Arab cheerleaders want to save Israel's international image Submitted by Joseph Massad on Thu, 12/17/2026 - 12:38 The former army chief is celebrated as a progressive alternative to Netanyahu even as he continues the genocide of Palestinians in Gaza Israeli Prime Minister Gadi Eisenkot is congratulated in the Knesset in Jerusalem after his government won a confidence vote on 10 December 2026 (Abir Sultan/Pool via Reuters) Off Since assuming office as prime minister on 10 December, Israeli genocidaire Gadi Eisenkot, a former army chief and author of Israel's \" Dahiya Doctrine \" of mass destruction targeting civilians, who served in then Prime Minister Benjamin Netanyahu's emergency \"War Cabinet\" from October 2023 to June 2024, has been cheered on by western and Arab governments and their liberal pundits . They celebrate him as a progressive alternative to the genocidaire Netanyahu, not incorrectly representing Eisenkot as someone who will save Israel from the global opprobrium to which it has been subjected for the last three years. They even call on Palestinians to celebrate Eisenkot's victory , made possible by the support of the so-called \"Arab\" parties in Israel, which represent Palestinian citizens of the settler-colony, and whose MPs in the Knesset, Israel's parliament, either shamefully voted to approve his government or abstained, thus allowing it to take office. Yet, and to the credit of western cheerleaders, none of them pointed to Eisenkot not being genocidal towards the Palestinians or claimed that he would in any way be less genocidal than Netanyahu. Expectedly, the US embassy in occupied Jerusalem declared: \"The United States looks forward to continuing our close partnership with Israel and advancing our shared priorities and interests, including coordination on countering Iranian aggression, expanding the Abraham Accords, and implementing the President's 20-point Gaza Peace Plan.\" European leaders from Norway, France , Germany ,",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/2026-12-10T205848Z_652767332_RC275PATOE9S_RTRMADP_3_ISRAEL-POLITICS%281%29.jpg.jpg?itok=lmFd7Y1t",
       "category": "Palestina",
       "tags": [
@@ -9031,14 +9182,14 @@
     },
     {
       "id": "aa2e219fae60d53d",
-      "title": "Settlements and genocide: Will Eisenkot be any different from Netanyahu on international law?",
-      "description": "Settlements and genocide: Will Eisenkot be any different from Netanyahu on international law? Submitted by Sondos Asem on Thu, 12/17/2026 - 10:15 New Israeli government inherits binding orders by the UN's highest court over genocide in Gaza and a legal obligation to end occupation of Palestine Palestinian boys walk at a flooded tent camp for people displaced during the genocide, in Khan Younis in the southern Gaza Strip, 17 December 2026. (Reuters/Ramadan Abed) Off As he prepared to take office last week, Israel's new Prime Minister Gadi Eisenkot had a message for his country's increasingly disillusioned allies. “We hear your concerns. I ask that you judge us by our actions,” he told the Israeli parliament on Thursday, pledging to rehabilitate Israel's international standing. Yet within the first 100 hours of Eisenkot’s government, 33 Palestinians had been killed as a result of Israeli attacks in Gaza, including five children, according to the Palestinian government media office. Among them was a six-year-old girl killed in a drone strike on a tent sheltering displaced people on Eisenkot’s first full day in office. By Wednesday, Israeli authorities had advanced plans for more than 3,000 new settlement homes in the occupied West Bank. For two international law scholars who served as counsel in proceedings related to Israel's obligations before the International Court of Justice (ICJ), the first days of Eisenkot's government have offered little indication that Israel intends to comply with the court's findings on the occupation or its binding orders in the genocide case brought by South Africa. 'The new Israeli government’s prospects of abiding by international law are nil' - Ardi Imseis, professor of international law “The new Israeli government’s prospects of abiding by international law are nil,” Ardi Imseis , a professor of international law at Queen's University in Canada who has represented Palestine before the ICJ , told Middle East Eye. “Any doubt about this i",
+      "title": "Pengembangan dan kebencian: Akan ada perbedaan antara Eisenkot dan Netanyahu dalam persaingan internasional hukum?",
+      "description": "Pembangunan dan kebencian: Apakah Eisenkot akan berbeda dari Netanyahu di bidang hukum internasional? Dikirim oleh Sondos Asem pada Jumat, 17 Disember 2026 - 10:15\n\nPada saat membuka pengawasan, baru-baru ini, baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru ini baru-baru in",
       "originalTitle": "Settlements and genocide: Will Eisenkot be any different from Netanyahu on international law?",
       "originalDescription": "Settlements and genocide: Will Eisenkot be any different from Netanyahu on international law? Submitted by Sondos Asem on Thu, 12/17/2026 - 10:15 New Israeli government inherits binding orders by the UN's highest court over genocide in Gaza and a legal obligation to end occupation of Palestine Palestinian boys walk at a flooded tent camp for people displaced during the genocide, in Khan Younis in the southern Gaza Strip, 17 December 2026. (Reuters/Ramadan Abed) Off As he prepared to take office last week, Israel's new Prime Minister Gadi Eisenkot had a message for his country's increasingly disillusioned allies. “We hear your concerns. I ask that you judge us by our actions,” he told the Israeli parliament on Thursday, pledging to rehabilitate Israel's international standing. Yet within the first 100 hours of Eisenkot’s government, 33 Palestinians had been killed as a result of Israeli attacks in Gaza, including five children, according to the Palestinian government media office. Among them was a six-year-old girl killed in a drone strike on a tent sheltering displaced people on Eisenkot’s first full day in office. By Wednesday, Israeli authorities had advanced plans for more than 3,000 new settlement homes in the occupied West Bank. For two international law scholars who served as counsel in proceedings related to Israel's obligations before the International Court of Justice (ICJ), the first days of Eisenkot's government have offered little indication that Israel intends to comply with the court's findings on the occupation or its binding orders in the genocide case brought by South Africa. 'The new Israeli government’s prospects of abiding by international law are nil' - Ardi Imseis, professor of international law “The new Israeli government’s prospects of abiding by international law are nil,” Ardi Imseis , a professor of international law at Queen's University in Canada who has represented Palestine before the ICJ , told Middle East Eye. “Any doubt about this i",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/palestinian-children-gaza-flooding-17-dec-2026-reuters.jpg.jpg?itok=af3b3bgq",
       "category": "Palestina",
       "tags": [
@@ -9056,12 +9207,12 @@
     },
     {
       "id": "2bedb68f2d6ae468",
-      "title": "UN chief hopeful vows to be 'fair' to Israel despite UN genocide findings and West Bank apartheid",
+      "title": "رئيس الأمم المتحدة متفائل ويعد بأن يكون 'عادل' لإسرائيل رغم نتائج جرائم الحرب التابعة للأمم المتحدة ونظام الأبارتهايد في الضفة الغربية",
       "description": "UN chief hopeful vows to be 'fair' to Israel despite UN genocide findings and West Bank apartheid Rebeca Grynspan, who hopes to become the next United Nations secretary-general, has promised \"to be fair\" to Israel while refusing to describe its actions in Gaza as genocide. Her comments come despite a UN commission of inquiry concluding in September 2025 that Israel had committed genocide against Palestinians in Gaza. “I don’t use that word, because it’s a legal term that will have to be determined by the appropriate institutions,” she told the New York Sun on Saturday. Grynspan, the first Jewish woman to seek the UN’s highest office, said the International Court of Justice should determine whether Israel had breached the Genocide Convention. She also accused outgoing UN chief Antonio Guterres of bias against Israel. “Mr Guterres’s constant one-sided criticism of Israel in the aftermath of October 7, 2023, has led Jerusalem to declare him persona non grata.” Grynspan argued that Israel, which maintains an apartheid system against Palestinians in the occupied West Bank, attracts disproportionate scrutiny at the UN. “That’s why the Israeli ambassador and several partners have been putting together a strategic plan against antisemitism,” she said. “It won’t happen only because of good words. We need to work on it in a persistent and organized way.”",
       "originalTitle": "UN chief hopeful vows to be 'fair' to Israel despite UN genocide findings and West Bank apartheid",
       "originalDescription": "UN chief hopeful vows to be 'fair' to Israel despite UN genocide findings and West Bank apartheid Rebeca Grynspan, who hopes to become the next United Nations secretary-general, has promised \"to be fair\" to Israel while refusing to describe its actions in Gaza as genocide. Her comments come despite a UN commission of inquiry concluding in September 2025 that Israel had committed genocide against Palestinians in Gaza. “I don’t use that word, because it’s a legal term that will have to be determined by the appropriate institutions,” she told the New York Sun on Saturday. Grynspan, the first Jewish woman to seek the UN’s highest office, said the International Court of Justice should determine whether Israel had breached the Genocide Convention. She also accused outgoing UN chief Antonio Guterres of bias against Israel. “Mr Guterres’s constant one-sided criticism of Israel in the aftermath of October 7, 2023, has led Jerusalem to declare him persona non grata.” Grynspan argued that Israel, which maintains an apartheid system against Palestinians in the occupied West Bank, attracts disproportionate scrutiny at the UN. “That’s why the Israeli ambassador and several partners have been putting together a strategic plan against antisemitism,” she said. “It won’t happen only because of good words. We need to work on it in a persistent and organized way.”",
       "translated": false,
-      "translationStatus": "failed",
+      "translationStatus": "partial",
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
@@ -12635,156 +12786,6 @@
       "region": "",
       "publishedAt": "2026-12-17T01:10:00+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tq60ch430/tantangan-petugas-haji-2027-di-tengah-perubahan-aturan-saudi"
-    },
-    {
-      "id": "14d1309b053ddf9f",
-      "title": "Actuasi Bagdad: Tujuan Irak adalah grup terbangun, mencari kontrak oleh kebangkitan minyak AS",
-      "description": "بغداد تقوي الترابط الاقتصادي مع الولايات المتحدة الأمريكية مع محاولة الحد من نفوذ المجموعات المسلحة المدعومة من إيران.",
-      "originalTitle": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-      "originalDescription": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6ad175ddeb-1792112093-1797469328.jpg?resize=1200%2C630&quality=80",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T01:02:48+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants"
-    },
-    {
-      "id": "f94f9c5c436679d8",
-      "title": "Komnas Haji Ingatkan Petugas Siapkan Fisik dan Kesabaran Layani Jamaah Lansia",
-      "description": "JAKARTA -- Pelayanan terhadap jamaah lanjut usia (lansia) menjadi salah satu tantangan petugas haji Indonesia pada penyelenggaraan 2027. Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, menyebut...",
-      "originalTitle": "Komnas Haji Ingatkan Petugas Siapkan Fisik dan Kesabaran Layani Jamaah Lansia",
-      "originalDescription": "JAKARTA -- Pelayanan terhadap jamaah lanjut usia (lansia) menjadi salah satu tantangan petugas haji Indonesia pada penyelenggaraan 2027. Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, menyebut...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/komnas-haji-dan-umrah-mustolih-siradj-memberikan-keterangan-kepada-_170524185705-549.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T01:02:36+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq608c430/komnas-haji-ingatkan-petugas-siapkan-fisik-dan-kesabaran-layani-jamaah-lansia"
-    },
-    {
-      "id": "9b35e34514f09c33",
-      "title": "Pertahanan Sipil Nyatakan Wilayah Timur Sudah Aman",
-      "description": "Direktorat Jenderal Pertahanan Sipil Arab Saudi menyatakan bahaya di Wilayah Timur telah berlalu setelah sebelumnya dikeluarkan peringatan dini darurat.",
-      "originalTitle": "Pertahanan Sipil Nyatakan Wilayah Timur Sudah Aman",
-      "originalDescription": "Direktorat Jenderal Pertahanan Sipil Arab Saudi menyatakan bahaya di Wilayah Timur telah berlalu setelah sebelumnya dikeluarkan peringatan dini darurat.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797468343484-kz_uAsGt.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T00:47:55+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/8x27noe5t"
-    },
-    {
-      "id": "9fd8774968ad279c",
-      "title": "Rakernas PBNU Soroti Pembiayaan Haji dari Pengelolaan Dana Milik Jamaah Lain",
-      "description": "PBNU mendorong pengelolaan dana haji yang lebih adil. Biaya haji perlu disesuaikan dengan kemampuan jamaah tanpa membebani jamaah lain.",
-      "originalTitle": "Rakernas PBNU Soroti Pembiayaan Haji dari Pengelolaan Dana Milik Jamaah Lain",
-      "originalDescription": "PBNU mendorong pengelolaan dana haji yang lebih adil. Biaya haji perlu disesuaikan dengan kemampuan jamaah tanpa membebani jamaah lain.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/rakernas-pbnu-witno_1797467561.webp",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T00:30:17+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/rakernas-pbnu-soroti-pembiayaan-haji-dari-pengelolaan-dana-milik-jamaah-lain-EiW46"
-    },
-    {
-      "id": "17c0887f426b31d6",
-      "title": "Malam yang menyedihkan lainnya di Gaza",
-      "description": "Guntur, kilat, dan hujan deras melanda Gaza, membuat malam musim dingin yang menyedihkan menjadi semakin buruk.",
-      "originalTitle": "Another miserable night in Gaza",
-      "originalDescription": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797465988.jpg?resize=1746%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T00:07:52+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza"
-    },
-    {
-      "id": "a266e2f3e9bc6975",
-      "title": "Katib Aam PBNU Minta Pengurus Tak Terjebak Rapat, Program Harus Berdampak ke Masyarakat",
-      "description": "Katib Aam PBNU Mohammad Nuh meminta pengurus menyelaraskan program kerja. Ia menegaskan, seluruh program harus berujung pada kemaslahatan umat.",
-      "originalTitle": "Katib Aam PBNU Minta Pengurus Tak Terjebak Rapat, Program Harus Berdampak ke Masyarakat",
-      "originalDescription": "Katib Aam PBNU Mohammad Nuh meminta pengurus menyelaraskan program kerja. Ia menegaskan, seluruh program harus berujung pada kemaslahatan umat.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/m-nuh-aji_1797465894.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T00:00:05+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/katib-aam-pbnu-minta-pengurus-tak-terjebak-rapat-program-harus-berdampak-ke-masyarakat-jhgyI"
     }
   ]
 }
