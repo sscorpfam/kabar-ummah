@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-19T01:21:09.798859+00:00",
+  "lastUpdated": "2026-12-19T06:21:08.772599+00:00",
   "total": 500,
-  "newArticles": 240,
+  "newArticles": 211,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
-      "filteredFootball": 0,
+      "accepted": 3,
+      "filtered": 22,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 8,
-      "filtered": 42,
-      "filteredFootball": 8,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,11 +83,11 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 12,
-      "filtered": 8,
+      "accepted": 14,
+      "filtered": 6,
       "filteredFootball": 1,
-      "translated": 12,
-      "translationPartial": 8,
+      "translated": 17,
+      "translationPartial": 3,
       "translationFailed": 0,
       "error": null
     },
@@ -117,22 +117,22 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 50,
-      "accepted": 18,
-      "filtered": 32,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 27,
-      "filtered": 23,
+      "accepted": 25,
+      "filtered": 25,
       "filteredFootball": 4,
       "translated": 0,
       "translationPartial": 0,
@@ -146,9 +146,9 @@
       "accepted": 49,
       "filtered": 1,
       "filteredFootball": 0,
-      "translated": 48,
-      "translationPartial": 1,
-      "translationFailed": 1,
+      "translated": 50,
+      "translationPartial": 0,
+      "translationFailed": 0,
       "error": null
     },
     {
@@ -157,19 +157,19 @@
       "raw": 10,
       "accepted": 2,
       "filtered": 8,
-      "filteredFootball": 1,
-      "translated": 2,
-      "translationPartial": 0,
-      "translationFailed": 8,
+      "filteredFootball": 0,
+      "translated": 7,
+      "translationPartial": 1,
+      "translationFailed": 2,
       "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 9,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,466 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 138,
+    "translatedArticles": 122,
     "partialArticles": 12,
-    "failedArticles": 134,
-    "cacheEntries": 14496
+    "failedArticles": 144,
+    "cacheEntries": 14574
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "f3395403dac16348",
+      "title": "Lemak sihat pemakanan baik untuk sokong kesihatan tubuh",
+      "description": "LEMAK salah satu nutrien penting yang diperlukan oleh tubuh untuk menjalankan pelbagai fungsi.",
+      "originalTitle": "Lemak sihat pemakanan baik untuk sokong kesihatan tubuh",
+      "originalDescription": "LEMAK salah satu nutrien penting yang diperlukan oleh tubuh untuk menjalankan pelbagai fungsi.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/SIHATLEMAK_BHfield_image_listing_featured_v2.var_1797656392.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-19T12:59:53+00:00",
+      "originalUrl": "https://www.bharian.com.my/sihat/2026/12/1767097/lemak-sihat-pemakanan-baik-untuk-sokong-kesihatan-tubuh"
+    },
+    {
+      "id": "93fe80263c40a89d",
+      "title": "Polis cari lelaki disyaki curi duit tabung masjid di Pontian",
+      "description": "PONTIAN: Polis sedang mengesan seorang lelaki yang disyaki mencuri duit sebuah tabung di Masjid Bandar Pontian, pada 12 Disember lalu.",
+      "originalTitle": "Polis cari lelaki disyaki curi duit tabung masjid di Pontian",
+      "originalDescription": "PONTIAN: Polis sedang mengesan seorang lelaki yang disyaki mencuri duit sebuah tabung di Masjid Bandar Pontian, pada 12 Disember lalu.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH19PECAHTABUNG_BHfield_image_listing_featured_v2.var_1797653731.jpg",
+      "category": "Mosque and Civilization",
+      "tags": [
+        "Mosque and Civilization"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-19T12:15:32+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1767028/polis-cari-lelaki-disyaki-curi-duit-tabung-masjid-di-pontian"
+    },
+    {
+      "id": "de8a3c44aa35091c",
+      "title": "Skim pelaburan emas: Tiga tangkapan baharu dibuat AMLA",
+      "description": "KUALA LUMPUR: Tiga lagi lelaki ditahan Pasukan Siasatan Jenayah Pengubahan Wang Haram (AMLA) Bukit Aman berhubung kes skim pelaburan emas, menjadikan jumlah keseluruhan tangkapan meningkat kepada 30 individu.",
+      "originalTitle": "Skim pelaburan emas: Tiga tangkapan baharu dibuat AMLA",
+      "originalDescription": "KUALA LUMPUR: Tiga lagi lelaki ditahan Pasukan Siasatan Jenayah Pengubahan Wang Haram (AMLA) Bukit Aman berhubung kes skim pelaburan emas, menjadikan jumlah keseluruhan tangkapan meningkat kepada 30 individu.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BHTAHANLAGI-O_BHfield_image_listing_featured_v2.var_1797652157.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-19T11:49:17+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1766988/skim-pelaburan-emas-tiga-tangkapan-baharu-dibuat-amla"
+    },
+    {
+      "id": "07363039e9ceb3ae",
+      "title": "Politics : Demographic Shifts, Perceived Outcome Influence Sarawak State Election Turnout",
+      "description": "By Mohd Fharkhan Abdul Ghapar KUCHING, Dec 19 (Bernama) -- A week after the 13th Sarawak State Election was held, voter turnout in the polls appeared to have been influenced by several factors, including perceptions that the outcome was predictable, demographic shifts among voters, the level of local political contestation, as well as geographical and socioeconomic constraints.",
+      "originalTitle": "Politics : Demographic Shifts, Perceived Outcome Influence Sarawak State Election Turnout",
+      "originalDescription": "By Mohd Fharkhan Abdul Ghapar KUCHING, Dec 19 (Bernama) -- A week after the 13th Sarawak State Election was held, voter turnout in the polls appeared to have been influenced by several factors, including perceptions that the outcome was predictable, demographic shifts among voters, the level of local political contestation, as well as geographical and socioeconomic constraints.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/99f9af49b2bc0757efbff76769d6adab6b1cc20259c1f-medium",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T06:19:44.694618+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2649864"
+    },
+    {
+      "id": "eca4119c16325dc6",
+      "title": "World : Japan Warns Of Possible Major Earthquake After Magnitude 7.4 Quake Off Hokkaido",
+      "description": "TOKYO, Dec 19 (Bernama-AP) -- A powerful offshore quake registering a magnitude of 7.4 struck near Japan’s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country's meteorological agency said.",
+      "originalTitle": "World : Japan Warns Of Possible Major Earthquake After Magnitude 7.4 Quake Off Hokkaido",
+      "originalDescription": "TOKYO, Dec 19 (Bernama-AP) -- A powerful offshore quake registering a magnitude of 7.4 struck near Japan’s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country's meteorological agency said.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/d1dec4d76226c75aed6c30d185cfc38c6b2607a48aaea-medium",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T06:19:35.091822+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2649885"
+    },
+    {
+      "id": "76a06dab1dd9b746",
+      "title": "IESF WEC 2026 momentum promosikan produk kreatif Indonesia",
+      "description": "Wakil Menteri Ekonomi Kreatif Irene Umar mengatakan penyelenggaraan International Esports Federation (IESF) World ...",
+      "originalTitle": "IESF WEC 2026 momentum promosikan produk kreatif Indonesia",
+      "originalDescription": "Wakil Menteri Ekonomi Kreatif Irene Umar mengatakan penyelenggaraan International Esports Federation (IESF) World ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/1000631909.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T06:10:32+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928641/iesf-wec-2026-momentum-promosikan-produk-kreatif-indonesia"
+    },
+    {
+      "id": "958dcc7a57f90df8",
+      "title": "Large number of Israeli soldiers deployed across West Bank, Israeli media reports",
+      "description": "Large number of Israeli soldiers deployed across West Bank, Israeli media reports The Israeli military has deployed a large number of soldiers across the occupied West Bank, including the settlements, Israeli media reported. The military has instructed residents in some communities not to leave them, according to Ynet. During the night, Palestinian media reported that a closure had been imposed on Nablus and surrounding villages, according to Ynet. On Friday, the Israeli military claimed that it conducted dozens of operations across the occupied Palestinian territory in cooperation with the Israel Police, ISA and Civil Administration \"to prevent extremist violence and combat nationalist crime\". It also claimed that \"hundreds of operations were carried out against Hamas and Islamic Jihad\" throughout the West Bank and Jordan Valley, in which nearly \"1,000 suspects affiliated with Hamas and Islamic Jihad were questioned\" and \"230 terrorists were arrested\". Meanwhile, Quds News Network reported that Israeli settlers attacked the home of 92-year-old Hilala Umm al-Amin in the town of Qaryut, Nablus, beating \"her brutally before expelling her\". The settlers now occupy her home and the land around it, QNN said. Yesterday, Israeli settler terrorists attacked the home of 92-year-old Hilala Umm al-Amin in the town of Qaryut, Nablus, beating her brutally before expelling her. The settlers now occupy her home and the land around it. This comes as the new Israeli government claims it will detain and prosecute settlers for their attacks in the occupied West Bank. Since it took office, settler terrorism and attacks on Palestinians have continued at the same level. — Quds News Network (@QudsNen) December 17, 2026",
+      "originalTitle": "Large number of Israeli soldiers deployed across West Bank, Israeli media reports",
+      "originalDescription": "Large number of Israeli soldiers deployed across West Bank, Israeli media reports The Israeli military has deployed a large number of soldiers across the occupied West Bank, including the settlements, Israeli media reported. The military has instructed residents in some communities not to leave them, according to Ynet. During the night, Palestinian media reported that a closure had been imposed on Nablus and surrounding villages, according to Ynet. On Friday, the Israeli military claimed that it conducted dozens of operations across the occupied Palestinian territory in cooperation with the Israel Police, ISA and Civil Administration \"to prevent extremist violence and combat nationalist crime\". It also claimed that \"hundreds of operations were carried out against Hamas and Islamic Jihad\" throughout the West Bank and Jordan Valley, in which nearly \"1,000 suspects affiliated with Hamas and Islamic Jihad were questioned\" and \"230 terrorists were arrested\". Meanwhile, Quds News Network reported that Israeli settlers attacked the home of 92-year-old Hilala Umm al-Amin in the town of Qaryut, Nablus, beating \"her brutally before expelling her\". The settlers now occupy her home and the land around it, QNN said. Yesterday, Israeli settler terrorists attacked the home of 92-year-old Hilala Umm al-Amin in the town of Qaryut, Nablus, beating her brutally before expelling her. The settlers now occupy her home and the land around it. This comes as the new Israeli government claims it will detain and prosecute settlers for their attacks in the occupied West Bank. Since it took office, settler terrorism and attacks on Palestinians have continued at the same level. — Quds News Network (@QudsNen) December 17, 2026",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T05:57:02+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/large-number-israeli-soldiers-deployed-across-west-bank-israeli-media"
+    },
+    {
+      "id": "7a12d691b5bdbd5f",
+      "title": "Ribuan Guru dan Tendik Doa Bersama untuk Siswa Sekolah Rakyat yang Wafat di Banyuwangi",
+      "description": "Kementerian Sosial menggelar doa bersama untuk ananda Rasqi Aqila Pranaja (11), siswa Sekolah Rakyat Terintegrasi 1 ...",
+      "originalTitle": "Ribuan Guru dan Tendik Doa Bersama untuk Siswa Sekolah Rakyat yang Wafat di Banyuwangi",
+      "originalDescription": "Kementerian Sosial menggelar doa bersama untuk ananda Rasqi Aqila Pranaja (11), siswa Sekolah Rakyat Terintegrasi 1 ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/WhatsApp-Image-2026-12-19-at-10.55.18.jpeg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T05:25:38+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928608/ribuan-guru-dan-tendik-doa-bersama-untuk-siswa-sekolah-rakyat-yang-wafat-di-banyuwangi"
+    },
+    {
+      "id": "1ffc4a32c028feb9",
+      "title": "Ekonom: Swasta harus jadi motor pertumbuhan ekonomi RI 2027",
+      "description": "Ekonom senior Raden Pardede memperkirakan pertumbuhan ekonomi Indonesia pada 2027 berpotensi stagnan, salah satu ...",
+      "originalTitle": "Ekonom: Swasta harus jadi motor pertumbuhan ekonomi RI 2027",
+      "originalDescription": "Ekonom senior Raden Pardede memperkirakan pertumbuhan ekonomi Indonesia pada 2027 berpotensi stagnan, salah satu ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/marielka.jpeg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T05:20:58+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928602/ekonom-swasta-harus-jadi-motor-pertumbuhan-ekonomi-ri-2027"
+    },
+    {
+      "id": "abc73460073bcff1",
+      "title": "Muhammadiyah Perkuat Dakwah Akar Rumput melalui Pemberdayaan dan Kemandirian Ekonomi",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Muhammadiyah terus memperkuat gerakan dakwah berkemajuan dengan mengembangkan pendekatan yang inklusif, adaptif, dan sesuai karakter masyarakat di setiap daerah. Di tengah keberagaman sosial dan budaya Indonesia, dakwah tidak cukup hanya disampaikan melalui ceramah, tetapi harus diwujudkan melalui pelayanan, pemberdayaan, serta kehadiran nyata yang memberikan manfaat bagi masyarakat. Hal tersebut mengemuka dalam Pengajian […] The post Muhammadiyah Perkuat Dakwah Akar Rumput melalui Pemberdayaan dan Kemandirian Ekonomi appeared first on Muhammadiyah .",
+      "originalTitle": "Muhammadiyah Perkuat Dakwah Akar Rumput melalui Pemberdayaan dan Kemandirian Ekonomi",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Muhammadiyah terus memperkuat gerakan dakwah berkemajuan dengan mengembangkan pendekatan yang inklusif, adaptif, dan sesuai karakter masyarakat di setiap daerah. Di tengah keberagaman sosial dan budaya Indonesia, dakwah tidak cukup hanya disampaikan melalui ceramah, tetapi harus diwujudkan melalui pelayanan, pemberdayaan, serta kehadiran nyata yang memberikan manfaat bagi masyarakat. Hal tersebut mengemuka dalam Pengajian […] The post Muhammadiyah Perkuat Dakwah Akar Rumput melalui Pemberdayaan dan Kemandirian Ekonomi appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Muhammadiyah-Perkuat-Dakwah-Akar-Rumput-melalui-Pemberdayaan-dan-Kemandirian-Ekonomi.jpeg",
+      "category": "Charge and Ulama",
+      "tags": [
+        "Charge and Ulama"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T05:19:46+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhammadiyah-perkuat-dakwah-akar-rumput-melalui-pemberdayaan-dan-kemandirian-ekonomi"
+    },
+    {
+      "id": "138afb6069d24467",
+      "title": "Pesantren Muhammadiyah Harus Lahirkan Kader Berilmu dan Berintegritas",
+      "description": "MUHAMMADIYAH.OR.ID, BATANG — Lembaga Pengembangan Pesantren Pimpinan Pusat Muhammadiyah (LP2 PPM) menyelenggarakan agenda Konsolidasi Nasional dan Evaluasi Program Lembaga Pengembangan Pesantren Muhammadiyah (LP2M) di Pondok Modern Tazakka, Kabupaten Batang, pada 19–20 Desember 2026. Kegiatan strategis ini diikuti oleh 127 peserta dari unsur LP2 Pimpinan Pusat, Pimpinan Wilayah, serta Pimpinan Daerah Muhammadiyah se-Indonesia. Dalam amanat pembukaannya, […] The post Pesantren Muhammadiyah Harus Lahirkan Kader Berilmu dan Berintegritas appeared first on Muhammadiyah .",
+      "originalTitle": "Pesantren Muhammadiyah Harus Lahirkan Kader Berilmu dan Berintegritas",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, BATANG — Lembaga Pengembangan Pesantren Pimpinan Pusat Muhammadiyah (LP2 PPM) menyelenggarakan agenda Konsolidasi Nasional dan Evaluasi Program Lembaga Pengembangan Pesantren Muhammadiyah (LP2M) di Pondok Modern Tazakka, Kabupaten Batang, pada 19–20 Desember 2026. Kegiatan strategis ini diikuti oleh 127 peserta dari unsur LP2 Pimpinan Pusat, Pimpinan Wilayah, serta Pimpinan Daerah Muhammadiyah se-Indonesia. Dalam amanat pembukaannya, […] The post Pesantren Muhammadiyah Harus Lahirkan Kader Berilmu dan Berintegritas appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Agung-Danarto-Pesantren-Muhammadiyah-Harus-Lahirkan-Kader-Berilmu-dan-Berintegritas.jpeg",
+      "category": "Message trends and Madrassa",
+      "tags": [
+        "Message trends and Madrassa"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T05:08:17+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/pesantren-muhammadiyah-harus-lahirkan-kader-berilmu-dan-berintegritas"
+    },
+    {
+      "id": "6c96b14a9b65a067",
+      "title": "Abdul Mu’ti Jelaskan Tiga Peran Muhammadiyah dalam Politik Kebangsaan",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Sekretaris Umum Pimpinan Pusat (PP) Muhammadiyah sekaligus Menteri Pendidikan Dasar dan Menengah (Mendikdasmen), Abdul Mu’ti, menjelaskan tiga peran strategis yang dapat dilakukan Muhammadiyah dalam kehidupan politik kebangsaan. Ketiganya meliputi opinion maker, political lobby, dan political pressure. Hal tersebut disampaikan Abdul Mu’ti dalam Seminar Pra-Muktamar ke-49 Muhammadiyah Seri I bertema “Muhammadiyah dan Politik: […] The post Abdul Mu’ti Jelaskan Tiga Peran Muhammadiyah dalam Politik Kebangsaan appeared first on Muhammadiyah .",
+      "originalTitle": "Abdul Mu’ti Jelaskan Tiga Peran Muhammadiyah dalam Politik Kebangsaan",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Sekretaris Umum Pimpinan Pusat (PP) Muhammadiyah sekaligus Menteri Pendidikan Dasar dan Menengah (Mendikdasmen), Abdul Mu’ti, menjelaskan tiga peran strategis yang dapat dilakukan Muhammadiyah dalam kehidupan politik kebangsaan. Ketiganya meliputi opinion maker, political lobby, dan political pressure. Hal tersebut disampaikan Abdul Mu’ti dalam Seminar Pra-Muktamar ke-49 Muhammadiyah Seri I bertema “Muhammadiyah dan Politik: […] The post Abdul Mu’ti Jelaskan Tiga Peran Muhammadiyah dalam Politik Kebangsaan appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Abdul-Muti-Jelaskan-Tiga-Peran-Muhammadiyah-dalam-Politik-Kebangsaan.jpeg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T05:03:04+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/abdul-muti-jelaskan-tiga-peran-muhammadiyah-dalam-politik-kebangsaan"
+    },
+    {
+      "id": "428feaa2d6e6876c",
+      "title": "'Number of mines equals the number of fish': Iran releases video of Hormuz mines",
+      "description": "'Number of mines equals the number of fish': Iran releases video of Hormuz mines Iran's state broadcaster, Islamic Republic of Iran Broadcasting (Irib), says that, for the first time, it ran a video of the naval mines used by Iranian forces in the Strait of Hormuz. In a post on X, Irib said the military commander for the Strait of Hormuz sector, who is under 40 years of age, stated: \"The number of naval mines laid in the Strait of Hormuz might be equal to the number of fish in that part of the sea!\" The military commander for the Strait of Hormuz sector—who is under 40 years of age—stated: \"The number of naval mines laid in the Strait of Hormuz might be equal to the number of fish in that part of the sea!\" https://t.co/O3a3UG4zny — IRIB (Islamic Republic of Iran Broadcasting) (@iribnews_irib) December 18, 2026",
+      "originalTitle": "'Number of mines equals the number of fish': Iran releases video of Hormuz mines",
+      "originalDescription": "'Number of mines equals the number of fish': Iran releases video of Hormuz mines Iran's state broadcaster, Islamic Republic of Iran Broadcasting (Irib), says that, for the first time, it ran a video of the naval mines used by Iranian forces in the Strait of Hormuz. In a post on X, Irib said the military commander for the Strait of Hormuz sector, who is under 40 years of age, stated: \"The number of naval mines laid in the Strait of Hormuz might be equal to the number of fish in that part of the sea!\" The military commander for the Strait of Hormuz sector—who is under 40 years of age—stated: \"The number of naval mines laid in the Strait of Hormuz might be equal to the number of fish in that part of the sea!\" https://t.co/O3a3UG4zny — IRIB (Islamic Republic of Iran Broadcasting) (@iribnews_irib) December 18, 2026",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T05:00:56+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/number-mines-equals-number-fish-iran-releases-video-hormuz-mines"
+    },
+    {
+      "id": "e63c1c5ffcca2f79",
+      "title": "Wahai Petugas Haji, Jamaah Mabrur adalah Tujuan Kita",
+      "description": "JAKARTA -- Pertama kali menginjakkan kaki di Asrama Haji Pondok Gede, Jakarta Timur, pada Sabtu (28/11/2026) lalu, saya disambut sejumlah Prajurit TNI dan Polri yang ramah menyapa. Mereka membantu...",
+      "originalTitle": "Wahai Petugas Haji, Jamaah Mabrur adalah Tujuan Kita",
+      "originalDescription": "JAKARTA -- Pertama kali menginjakkan kaki di Asrama Haji Pondok Gede, Jakarta Timur, pada Sabtu (28/11/2026) lalu, saya disambut sejumlah Prajurit TNI dan Polri yang ramah menyapa. Mereka membantu...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261215090950-329.png",
+      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
+      "tags": [
+        "and Haji with its suburbs, and Umrah with its suburbs,"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T04:23:26+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq9yv2502/wahai-petugas-haji-jamaah-mabrur-adalah-tujuan-kita"
+    },
+    {
+      "id": "e0bbe3471a914988",
+      "title": "US senator condemns State Department's 'disregard' for Israel arms sale concerns",
+      "description": "US senator condemns State Department's 'disregard' for Israel arms sale concerns US Senator Jeanne Shaheen, a Ranking Member of the Senate Foreign Relations Committee, has condemned the State Department’s \"decision to disregard\" her concerns over a $6 billion sale of offensive weapons to Israel. \"While I welcome the new Israeli government’s indications that it will take a different approach to Gaza, the West Bank and regional security, delivering tens of thousands of pounds of offensive bombs is premature,\" Shaheen said in a statement. \"It is imperative that Israel fully respect the ceasefire in Gaza, halt West Bank settler violence and settlement expansion, work with Lebanon and Syria to withdraw from their territories, avoid re-escalation with Iran and pursue a credible path to a Palestinian state,\" she added. The New York Times reported on Friday that the State Department had formally notified Congress of proposed arms transfers to Israel worth nearly $7bn, including $6bn in offensive weapons and $1bn in interceptor missiles. Shaheen said \"waiting until the end of this Congress to blow through the longstanding holds that I have placed on these sales is the antithesis of transparency\". \"I urge the Administration to immediately reverse course,” she said. BREAKING: @SenatorShaheen issued the following statement after it was reported that the State Department is authorizing the sale of $6 billion in offensive weapons to Israel. 🔗 Full release: https://t.co/RIYDJF1TF4 https://t.co/0F5BK0c5jl — Senate Foreign Relations Committee (@SFRCdems) December 19, 2026",
+      "originalTitle": "US senator condemns State Department's 'disregard' for Israel arms sale concerns",
+      "originalDescription": "US senator condemns State Department's 'disregard' for Israel arms sale concerns US Senator Jeanne Shaheen, a Ranking Member of the Senate Foreign Relations Committee, has condemned the State Department’s \"decision to disregard\" her concerns over a $6 billion sale of offensive weapons to Israel. \"While I welcome the new Israeli government’s indications that it will take a different approach to Gaza, the West Bank and regional security, delivering tens of thousands of pounds of offensive bombs is premature,\" Shaheen said in a statement. \"It is imperative that Israel fully respect the ceasefire in Gaza, halt West Bank settler violence and settlement expansion, work with Lebanon and Syria to withdraw from their territories, avoid re-escalation with Iran and pursue a credible path to a Palestinian state,\" she added. The New York Times reported on Friday that the State Department had formally notified Congress of proposed arms transfers to Israel worth nearly $7bn, including $6bn in offensive weapons and $1bn in interceptor missiles. Shaheen said \"waiting until the end of this Congress to blow through the longstanding holds that I have placed on these sales is the antithesis of transparency\". \"I urge the Administration to immediately reverse course,” she said. BREAKING: @SenatorShaheen issued the following statement after it was reported that the State Department is authorizing the sale of $6 billion in offensive weapons to Israel. 🔗 Full release: https://t.co/RIYDJF1TF4 https://t.co/0F5BK0c5jl — Senate Foreign Relations Committee (@SFRCdems) December 19, 2026",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T04:04:13+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/us-senator-condemns-state-departments-disregard-israel-arms-sale"
+    },
+    {
+      "id": "9f2f36d6e5d0ec06",
+      "title": "US Representative accuses Trump of bypassing Congress over Israel, UAE arms sales",
+      "description": "US Representative accuses Trump of bypassing Congress over Israel, UAE arms sales US Representative and chair-elect of the House Foreign Affairs Committee Gregory Meeks has accused the Trump administration of bypassing congressional oversight to push through billions of dollars in offensive weapons sales to Israel and the United Arab Emirates (UAE). The administration is advancing nearly $7 billion in arms transfers, notifying Congress during its holiday recess as review deadlines approach. In a statement on 18 December, Meeks said: \"I'm outraged that the Trump administration is again bypassing Congressional review to push through billions of dollars in large-warhead bombs for Israel and several small-arms cases for the UAE. Of course Trump and Rubio are using the holiday season to slip deadly bombs out the door while keeping Congress in the dark.\" Meeks also said he was \"concerned about whether these weapons will be used in violation of US and international law in Lebanon and Gaza\". The lawmaker said he has placed a hold on major US offensive arms sales to countries that \"fuel the war in Sudan\". \"Credible evidence shows the UAE is arming the RSF,\" Meeks said. Statement from Chair-elect @RepGregoryMeeks on the Trump administration again bypassing Congress to push through billions in offensive weapons to Israel and the UAE. https://t.co/nblWsyCTgq — House Foreign Affairs Committee Dems (@HouseForeign) December 19, 2026",
+      "originalTitle": "US Representative accuses Trump of bypassing Congress over Israel, UAE arms sales",
+      "originalDescription": "US Representative accuses Trump of bypassing Congress over Israel, UAE arms sales US Representative and chair-elect of the House Foreign Affairs Committee Gregory Meeks has accused the Trump administration of bypassing congressional oversight to push through billions of dollars in offensive weapons sales to Israel and the United Arab Emirates (UAE). The administration is advancing nearly $7 billion in arms transfers, notifying Congress during its holiday recess as review deadlines approach. In a statement on 18 December, Meeks said: \"I'm outraged that the Trump administration is again bypassing Congressional review to push through billions of dollars in large-warhead bombs for Israel and several small-arms cases for the UAE. Of course Trump and Rubio are using the holiday season to slip deadly bombs out the door while keeping Congress in the dark.\" Meeks also said he was \"concerned about whether these weapons will be used in violation of US and international law in Lebanon and Gaza\". The lawmaker said he has placed a hold on major US offensive arms sales to countries that \"fuel the war in Sudan\". \"Credible evidence shows the UAE is arming the RSF,\" Meeks said. Statement from Chair-elect @RepGregoryMeeks on the Trump administration again bypassing Congress to push through billions in offensive weapons to Israel and the UAE. https://t.co/nblWsyCTgq — House Foreign Affairs Committee Dems (@HouseForeign) December 19, 2026",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T03:26:17+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/us-representative-accuses-trump-bypassing-congress-over-israel-uae-arms"
+    },
+    {
+      "id": "74238f0e533eed62",
+      "title": "Two Palestinians killed in Israeli airstrike on Gaza's Maghazi refugee camp",
+      "description": "Two Palestinians killed in Israeli airstrike on Gaza's Maghazi refugee camp Two people were killed and several others wounded in an Israeli air attack that targeted a house in the Maghazi refugee camp in central Gaza, sources at al-Aqsa hospital have confirmed to Al Jazeera.",
+      "originalTitle": "Two Palestinians killed in Israeli airstrike on Gaza's Maghazi refugee camp",
+      "originalDescription": "Two Palestinians killed in Israeli airstrike on Gaza's Maghazi refugee camp Two people were killed and several others wounded in an Israeli air attack that targeted a house in the Maghazi refugee camp in central Gaza, sources at al-Aqsa hospital have confirmed to Al Jazeera.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T01:35:00+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-israeli-airstrike-gazas-maghazi-refugee-camp"
+    },
+    {
+      "id": "6d64b819be413145",
+      "title": "IRGC says ship-to-ship transfers to face 'decisive measures', two tankers hit mines",
+      "description": "IRGC says ship-to-ship transfers to face 'decisive measures', two tankers hit mines The Islamic Revolutionary Guard Corps (IRGC) Navy has warned that vessels engaging in ship-to-ship transfers of crude oil would face \"intensified intelligence surveillance and decisive measures, without restriction\", according to Irna. The IRGC seeks to achieve this with a \"new phase of smart monitoring” of vessels violating its maritime regulations. Earlier, IRGC claimed that two tankers had suffered massive explosions and caught fire after hitting naval mines east of the Strait of Hormuz and north of the Omani port of Khasab. It said the two tankers had attempted to secretly transit the Strait of Hormuz, but failed despite receiving US air support, Irna reported.",
+      "originalTitle": "IRGC says ship-to-ship transfers to face 'decisive measures', two tankers hit mines",
+      "originalDescription": "IRGC says ship-to-ship transfers to face 'decisive measures', two tankers hit mines The Islamic Revolutionary Guard Corps (IRGC) Navy has warned that vessels engaging in ship-to-ship transfers of crude oil would face \"intensified intelligence surveillance and decisive measures, without restriction\", according to Irna. The IRGC seeks to achieve this with a \"new phase of smart monitoring” of vessels violating its maritime regulations. Earlier, IRGC claimed that two tankers had suffered massive explosions and caught fire after hitting naval mines east of the Strait of Hormuz and north of the Omani port of Khasab. It said the two tankers had attempted to secretly transit the Strait of Hormuz, but failed despite receiving US air support, Irna reported.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T01:30:54+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-ship-ship-transfers-face-decisive-measures-two-tankers-hit"
+    },
     {
       "id": "5e7df389d394af92",
       "title": "Kemarin, amplop nikah disetor ke bupati hingga tersangka baru makar",
@@ -311,6 +761,31 @@
       "region": "",
       "publishedAt": "2026-12-19T01:09:10+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-us-continues-arm-insurgents-500-weapons-seized"
+    },
+    {
+      "id": "b74eff8bade666c4",
+      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "description": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+      "originalTitle": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "originalDescription": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261218__E2YQ4HW__v1__HighRes__PeruMudslideAftermath-1797638614.jpg?resize=1920%2C1440",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T01:08:07+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
     },
     {
       "id": "1568d76869d3e68a",
@@ -1064,6 +1539,32 @@
       "originalUrl": "https://www.bharian.com.my/bisnes/pasaran/2026/12/1766267/bursa-malaysia-tamatkan-rentetan-kerugian-13-sesi-berturut-turut-hari"
     },
     {
+      "id": "d736e2ebaafb3caa",
+      "title": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand",
+      "description": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand Israeli Prime Minister Gadi Eisenkot has been in office for one week. In that time, at least 37 Palestinians have been killed in Gaza , four United Nations peacekeepers have been killed in Syria, and the construction of thousands of settlements in the occupied West Bank has been approved. The tally underscores how Israel’s expansionist interests remain entrenched despite Eisenkot preparing to visit the US next week, where he is being billed as a “reset” from his predecessor’s far-right government. Experts tell Middle East Eye that observers should be prepared for a sleight of hand when Eisenkot meets US President Donald Trump. “This whole reset narrative is public relations by the Israelis. They want to wipe away all the ill-will with Netanyahu and start fresh,” Rosemary Kelanic, the director of the Middle East programme at Defense Priorities, told MEE. There is a rich irony to this public diplomacy, experts say. Read more: 'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand Gadi Eisenkot attends a conference at the Knesset in Jerusalem, on 25 November 2026 (Ilia Yefimovich/AFP)",
+      "originalTitle": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand",
+      "originalDescription": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand Israeli Prime Minister Gadi Eisenkot has been in office for one week. In that time, at least 37 Palestinians have been killed in Gaza , four United Nations peacekeepers have been killed in Syria, and the construction of thousands of settlements in the occupied West Bank has been approved. The tally underscores how Israel’s expansionist interests remain entrenched despite Eisenkot preparing to visit the US next week, where he is being billed as a “reset” from his predecessor’s far-right government. Experts tell Middle East Eye that observers should be prepared for a sleight of hand when Eisenkot meets US President Donald Trump. “This whole reset narrative is public relations by the Israelis. They want to wipe away all the ill-will with Netanyahu and start fresh,” Rosemary Kelanic, the director of the Middle East programme at Defense Priorities, told MEE. There is a rich irony to this public diplomacy, experts say. Read more: 'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand Gadi Eisenkot attends a conference at the Knesset in Jerusalem, on 25 November 2026 (Ilia Yefimovich/AFP)",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/images-story/Eisenkot-December-2026-AFP.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine",
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T19:07:31+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/no-difference-gadi-eisenkot-coming-us-prepare-diplomatic-sleight-hand"
+    },
+    {
       "id": "9403cc39216a74bb",
       "title": "Hezbollah says UN resolution ignores Israeli occupation of south Lebanon",
       "description": "Hezbollah says UN resolution ignores Israeli occupation of south Lebanon Hezbollah said a Security Council decision on Friday allowing United Nations peacekeepers in Lebanon to continue some work during their phased withdrawal disregarded Israel's occupation of parts of the country's south. The resolution \"marks an extremely dangerous turning point in the international approach to Israel's aggression against Lebanon\", the group said in a statement. It added that the positions the decision adopts \"disregard the root of the crisis: Israel's continued occupation of parts of Lebanese territory and its ongoing attacks and violations of Lebanon’s sovereignty.\" It said any foreign force in southern Lebanon must have a UN mandate, warning that one deployed without national consent would be treated as an \"occupation force\".",
@@ -1137,6 +1638,31 @@
       "region": "",
       "publishedAt": "2026-12-18T18:42:32+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/jifjzo5si"
+    },
+    {
+      "id": "5df62915993829f7",
+      "title": "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade",
+      "description": "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade The United States issued new Iran-related sanctions on Friday targeting Tehran's petroleum and petrochemical products trade, the State Department said. Sanctions are aimed at cutting off Iran's access to funds generated from such trade, the department said. The announced actions included sanctioning a customs broker, a shipping agent, two vessel management companies and three individuals for enabling trade in Iranian petroleum products. Indian, Pakistani and Turkish entities were among those sanctioned, as well as eight entities and another individual for trade in Iranian-origin petroleum and petrochemical products.",
+      "originalTitle": "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade",
+      "originalDescription": "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade The United States issued new Iran-related sanctions on Friday targeting Tehran's petroleum and petrochemical products trade, the State Department said. Sanctions are aimed at cutting off Iran's access to funds generated from such trade, the department said. The announced actions included sanctioning a customs broker, a shipping agent, two vessel management companies and three individuals for enabling trade in Iranian petroleum products. Indian, Pakistani and Turkish entities were among those sanctioned, as well as eight entities and another individual for trade in Iranian-origin petroleum and petrochemical products.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T18:36:59+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/us-issues-new-iran-related-sanctions-targeting-petroleum-and"
     },
     {
       "id": "a716deefdf956f28",
@@ -1237,32 +1763,6 @@
       "region": "",
       "publishedAt": "2026-12-18T17:48:00.230542+00:00",
       "originalUrl": "http://www.bernama.com/en/news.php?id=2649807"
-    },
-    {
-      "id": "6946a6c8156b7701",
-      "title": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand",
-      "description": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand Submitted by Sean Mathews on Fri, 12/18/2026 - 15:17 Despite talk of a 'reset' in ties, the US has never been more supportive of Israel's expansionist agenda, experts say Gadi Eisenkot attends a conference at the Knesset in Jerusalem, on 25 November 2026 (Ilia Yefimovich/AFP) Off Israeli Prime Minister Gadi Eisenkot has been in office for one week. In that time, at least 37 Palestinians have been killed in Gaza , four United Nations peacekeepers have been killed in Syria, and the construction of thousands of settlements in the occupied West Bank has been approved. The tally underscores how Israel’s expansionist interests remain entrenched despite Eisenkot preparing to visit the US next week, where he is being billed as a “reset” from his predecessor’s far-right government. Experts tell Middle East Eye that observers should be prepared for a sleight of hand when Eisenkot meets US President Donald Trump. “This whole reset narrative is public relations by the Israelis. They want to wipe away all the ill-will with Netanyahu and start fresh,” Rosemary Kelanic, the director of the Middle East programme at Defense Priorities, told MEE. There is a rich irony to this public diplomacy, experts say. The US public has indeed turned negative on Israel in opinion polling, but ties between the US and Israeli government were stronger than ever under Netanyahu. Israel achieved its aim of bombing Iran, expanding settlements and attacking Gaza. All the while, it received a whopping $21bn in military aid between 7 October 2023 and September 2025. “There is a big difference between US public sentiment and policy. Whereas public opinion has turned against Israel, the relationship with Trump, and the US government writ large, has never been stronger,” Kelanic added. 'The lowest of low bars' Eisenkot may loathe Netanyahu, but experts say the latter has given Israel’s new prime minister a rich hand",
-      "originalTitle": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand",
-      "originalDescription": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand Submitted by Sean Mathews on Fri, 12/18/2026 - 15:17 Despite talk of a 'reset' in ties, the US has never been more supportive of Israel's expansionist agenda, experts say Gadi Eisenkot attends a conference at the Knesset in Jerusalem, on 25 November 2026 (Ilia Yefimovich/AFP) Off Israeli Prime Minister Gadi Eisenkot has been in office for one week. In that time, at least 37 Palestinians have been killed in Gaza , four United Nations peacekeepers have been killed in Syria, and the construction of thousands of settlements in the occupied West Bank has been approved. The tally underscores how Israel’s expansionist interests remain entrenched despite Eisenkot preparing to visit the US next week, where he is being billed as a “reset” from his predecessor’s far-right government. Experts tell Middle East Eye that observers should be prepared for a sleight of hand when Eisenkot meets US President Donald Trump. “This whole reset narrative is public relations by the Israelis. They want to wipe away all the ill-will with Netanyahu and start fresh,” Rosemary Kelanic, the director of the Middle East programme at Defense Priorities, told MEE. There is a rich irony to this public diplomacy, experts say. The US public has indeed turned negative on Israel in opinion polling, but ties between the US and Israeli government were stronger than ever under Netanyahu. Israel achieved its aim of bombing Iran, expanding settlements and attacking Gaza. All the while, it received a whopping $21bn in military aid between 7 October 2023 and September 2025. “There is a big difference between US public sentiment and policy. Whereas public opinion has turned against Israel, the relationship with Trump, and the US government writ large, has never been stronger,” Kelanic added. 'The lowest of low bars' Eisenkot may loathe Netanyahu, but experts say the latter has given Israel’s new prime minister a rich hand",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Eisenkot-December-2026-AFP.jpg.jpg?itok=g86T5AIB",
-      "category": "Palestine",
-      "tags": [
-        "Palestine",
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-18T17:46:44+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/no-difference-gadi-eisenkot-coming-us-prepare-diplomatic-sleight-hand"
     },
     {
       "id": "bc1e1c3a7baba664",
@@ -12286,506 +12786,6 @@
       "region": "",
       "publishedAt": "2026-12-16T13:25:27+00:00",
       "originalUrl": "https://muhammadiyah.or.id/2026/12/rajab-menjadi-momentum-menanam-amal-saleh-sebagai-persiapan-menuju-ramadan"
-    },
-    {
-      "id": "a25ad0d666731752",
-      "title": "Commerce ministry recalls 878 Ford and Lincoln vehicles due to seat mechanism defect",
-      "description": "RIYADH — The Ministry of Commerce has announced the recall of 878 Ford Explorer and Lincoln Aviator vehicles—model years 2020 through 2027—due to a defect in the second-row seat mechanism.The ministry stated that this defect could cause the second-row seats to shift unexpectedly while the vehicle is in motion, increasing the risk of injury in the event of an accident.The ministry has urged owners of the affected vehicles to verify whether their specific vehicle is included in the recall by checking their vehicle identification number (VIN) on the official recall center website.",
-      "originalTitle": "Commerce ministry recalls 878 Ford and Lincoln vehicles due to seat mechanism defect",
-      "originalDescription": "RIYADH — The Ministry of Commerce has announced the recall of 878 Ford Explorer and Lincoln Aviator vehicles—model years 2020 through 2027—due to a defect in the second-row seat mechanism.The ministry stated that this defect could cause the second-row seats to shift unexpectedly while the vehicle is in motion, increasing the risk of injury in the event of an accident.The ministry has urged owners of the affected vehicles to verify whether their specific vehicle is included in the recall by checking their vehicle identification number (VIN) on the official recall center website.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810597.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T13:23:25+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667009/saudi-arabia/commerce-ministry-recalls-878-ford-and-lincoln-vehicles-due-to-seat-mechanism-defect"
-    },
-    {
-      "id": "9700f93c448df2a0",
-      "title": "Muslims are reminded that Selective Spreading Hadis and Information on Social Media",
-      "description": "YOGYAKARTA - Slowly sharing information through social media needs to be balanced with critical and careful attitudes. It is likely to cause a misunderstanding if it is disseminated. Muslims need to check the truth of information before sharing it to others. The message was sent by the vice president of the Mukmadiyah County Special Area [...]",
-      "originalTitle": "Umat Islam Diingatkan Selektif Menyebarkan Hadis dan Informasi di Media Sosial",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Kemudahan berbagi informasi melalui media sosial perlu diimbangi dengan sikap kritis dan kehati-hatian. Informasi keagamaan yang belum jelas sumbernya, terutama hadis tentang keutamaan ibadah tertentu, berpotensi menimbulkan kesalahpahaman apabila langsung disebarluaskan. Umat Islam perlu memeriksa kebenaran informasi sebelum membagikannya kepada orang lain. Pesan tersebut disampaikan Wakil Ketua Pimpinan Wilayah Muhammadiyah Daerah Istimewa […]",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
-      "category": "Arabic and Hadis",
-      "tags": [
-        "Arabic and Hadis"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T13:21:57+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/umat-islam-diingatkan-selektif-menyebarkan-hadis-dan-informasi-di-media-sosial"
-    },
-    {
-      "id": "5f70eeb6fc7de96b",
-      "title": "Entering the Month of Rajab, Here Are Three Forms of Oppression That Muslims Must Avoid",
-      "description": "Muhammadiyah.org, Yogyakarta - The month of Rajab becomes a momentum for the Islamic community to strengthen faith and resist all forms of injustice. That message was delivered by an Anggota Majelis Tarjih and Tajdid Pimpinan Pusat Muhammadiyah member, Qaem Aulassyahied, in the Friday sermon at the Islamic Center Mosque of Ahmad Dahlan University (UAD), on Friday (11/12). Starting his sermon, Qaem reminded that Rajab is one of the four […]",
-      "originalTitle": "Memasuki Bulan Rajab, Berikut Tiga Bentuk Kezaliman yang Harus Dihindari Umat Islam",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Bulan Rajab menjadi momentum bagi umat Islam untuk memperkuat ketakwaan dan menjauhi segala bentuk kezaliman. Pesan tersebut disampaikan Anggota Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah, Qaem Aulassyahied, dalam khutbah Jumat di Masjid Islamic Center Universitas Ahmad Dahlan (UAD), Jumat (11/12). Mengawali khutbahnya, Qaem mengingatkan bahwa Rajab merupakan salah satu dari empat […]",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
-      "category": "Mosque and Civilization",
-      "tags": [
-        "Mosque and Civilization"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T13:20:19+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/memasuki-bulan-rajab-berikut-tiga-bentuk-kezaliman-yang-harus-dihindari-umat-islam"
-    },
-    {
-      "id": "a5e39298dc352860",
-      "title": "Irwan Akib Outlines Five Strategic Roles of Madrasah Principals to Achieve Excellent Education",
-      "description": "MUHAMMADIYAH.OR.ID, MAKASSAR – Opening the Special Education agenda for Madrasah Principals (Diksuskamad) South Sulawesi Region held at the South Sulawesi Teachers and Educational Personnel Grand Hall (BBGTK), Makassar, Sunday (13/12), Chairman of the Central Board of Muhammadiyah Irwan Akib outlined five strategic roles of madrasah principals. In a forum themed “Strengthening Quality to Realize an Excellent Muhammadiyah Madrasah with a Global Vision”, Irwan Akib continued, leadership …",
-      "originalTitle": "Irwan Akib Uraikan Lima Peran Strategis Kepala Madrasah untuk Wujudkan Pendidikan Unggul",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, MAKASSAR – Membuka agenda Pendidikan Khusus Kepala Madrasah (Diksuskamad) Region Sulawesi Selatan bertempat di Balai Besar Guru dan Tenaga Kependidikan (BBGTK) Sulawesi Selatan, Makassar, Ahad, (13/12), Ketua Pimpinan Pusat Muhammadiyah Irwan Akib menguraikan lima peran strategis kepala madrasah. Dalam forum bertemakan “Menguatkan Mutu untuk Mewujudkan Madrasah Muhammadiyah Unggul Berwawasan Global”, Irwan Akib melanjutkan, kepemimpinan […]",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
-      "category": "Islamic Education",
-      "tags": [
-        "Islamic Education"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T13:18:39+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/irwan-akib-uraikan-lima-peran-strategis-kepala-madrasah-untuk-wujudkan-pendidikan-unggul"
-    },
-    {
-      "id": "bcc42646bab4b7df",
-      "title": "Johor requires proof of attempts at reconciliation for divorce applications.",
-      "description": "JOHOR BAHRU: Couples who apply for divorce through Mahkamah Syariah Johor must prove that they have attempted to reconcile before their application can be registered starting 1 January next year.",
-      "originalTitle": "Johor wajibkan bukti usaha perdamaian bagi permohonan perceraian",
-      "originalDescription": "JOHOR BAHRU: Pasangan yang memohon perceraian melalui Mahkamah Syariah Johor perlu membuktikan bahawa mereka berusaha untuk berdamai sebelum permohonan mereka boleh didaftarkan bermula 1 Januari depan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH16DAMAI_BHfield_image_listing_featured_v2.var_1797398210.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-16T13:16:51+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/wilayah/2026/12/1762886/johor-wajibkan-bukti-usaha-perdamaian-bagi-permohonan-perceraian"
-    },
-    {
-      "id": "cb6231e701d9053f",
-      "title": "\"Salvation is an Unforgettable Religion\"",
-      "description": "Muhahave Effendy, says that prayer is a duty of Muslims, This is from the Prefect of Mudahiyah. According to Muhajeen, Prayer has a special place compared to the company of Islam [...]",
-      "originalTitle": "Muhadjir Effendy: Salat Merupakan Tiang Agama yang Tidak Boleh Ditinggalkan",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Pimpinan Pusat (PP) Muhammadiyah, Muhadjir Effendy, menegaskan bahwa salat merupakan kewajiban utama seorang muslim yang tidak boleh ditinggalkan dalam kondisi apa pun. Hal tersebut disampaikan Muhadjir dalam Kultum Ba’da Zuhur di Masjid At-Tanwir, Pimpinan Pusat Muhammadiyah, Menteng, Jakarta Pusat, Senin (14/12). Menurut Muhadjir, salat memiliki kedudukan istimewa dibandingkan rukun Islam lainnya […]",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
-      "category": "Mosque and Civilization",
-      "tags": [
-        "Mosque and Civilization"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T13:15:31+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhadjir-effendy-salat-merupakan-tiang-agama-yang-tidak-boleh-ditinggalkan"
-    },
-    {
-      "id": "79e0d9d1baff09cc",
-      "title": "Undergo Health Examination at Muhammadiyah Hospital, Gus Kikin Emphasizes Unity of the Faithful",
-      "description": "Muhammadiyah.org.id, Jakarta - Important messages about unity and brotherhood among the Islamic community were delivered by the General Chairman of the Supreme Council of Nahdlatul Ulama (PBNU), Abdul Hakim Mahfudz, also known as Gus Kikin, after undergoing a Medical Check-Up (MCU) at the Islamic Hospital Jakarta (RSIJ) Cempaka Putih on Monday (12/14). The hospital is one of the health business ventures under the […]",
-      "originalTitle": "Jalani Pemeriksaan Kesehatan di RS Muhammadiyah, Gus Kikin Pesankan Persatuan Umat",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Pesan penting tentang persatuan dan persaudaraan umat Islam disampaikan Ketua Umum Pengurus Besar Nahdlatul Ulama (PBNU), Abdul Hakim Mahfudz atau yang akrab disapa Gus Kikin, seusai menjalani Medical Check-Up (MCU) di Rumah Sakit Islam Jakarta (RSIJ) Cempaka Putih, Senin (14/12). Rumah sakit tersebut merupakan salah satu amal usaha kesehatan di bawah naungan […]",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
-      "category": "Charge and Ulama",
-      "tags": [
-        "Charge and Ulama"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T13:13:04+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/jalani-pemeriksaan-kesehatan-di-rs-muhammadiyah-gus-kikin-pesankan-persatuan-umat"
-    },
-    {
-      "id": "74b838fe0f1a14a7",
-      "title": "Deputy Minister Fajar Urges Muhammadiyah to Bring Back 2.6 Million Out-of-School Children",
-      "description": "- Vice Minister of Elementary Education, Dawn Riza Ul Haq, urging education to reach children who lost their chance to go to school, especially because of economic, social and geographical constraints. The command was delivered by the Wamen Dawn at the reception of Milad to -114 Mukmadiyah in the Nanjuk District, which was assembled by the inscription of the Revitalization Program [...]",
-      "originalTitle": "Wamen Fajar Ajak Muhammadiyah Jemput Kembali 2,6 Juta Anak Tidak Sekolah",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, NGANJUK – Wakil Menteri Pendidikan Dasar dan Menengah (Wamendikdasmen), Fajar Riza Ul Haq, mengajak Muhammadiyah memperluas kiprah dakwah pendidikan dengan menjangkau anak-anak yang kehilangan kesempatan bersekolah, terutama karena kendala ekonomi, sosial, dan geografis. Ajakan tersebut disampaikan Wamen Fajar dalam resepsi Milad ke-114 Muhammadiyah di Kabupaten Nganjuk, yang dirangkaikan dengan penyerahan prasasti Program Revitalisasi Satuan […]",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
-      "category": "Charge and Ulama",
-      "tags": [
-        "Charge and Ulama"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T13:10:35+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/wamen-fajar-ajak-muhammadiyah-jemput-kembali-26-juta-anak-tidak-sekolah"
-    },
-    {
-      "id": "1c7dc76496da73f7",
-      "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-      "description": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
-      "originalTitle": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-      "originalDescription": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2266154837-1797427493.jpg?resize=1920%2C1440",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T13:09:47+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders"
-    },
-    {
-      "id": "65c63d87c79a9175",
-      "title": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
-      "description": "One of the largest US packaged bakery companies recalls multiple products after finding the metal fragments.",
-      "originalTitle": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
-      "originalDescription": "One of the largest US packaged bakery companies recalls multiple products after finding the metal fragments.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20160226__512325520__v2__MidRes__EditorShowcaseHealthNutrition-1797421602.jpg?resize=1200%2C675",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T13:06:20+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us"
-    },
-    {
-      "id": "8a6e72f58182135f",
-      "title": "Iqamah Card Issuance Path for Domestic Workers Explained by the Directorate General of Passports",
-      "description": "Saudi Passport General Directorate made it easier to publish iqamah cards for household workers online via the Absher Individu platform.",
-      "originalTitle": "Jalur Penerbitan Kartu Iqamah untuk PRT Dijelaskan Direktorat Jenderal Paspor",
-      "originalDescription": "Direktorat Jenderal Paspor Arab Saudi memudahkan penerbitan kartu iqamah bagi pekerja rumah tangga secara daring melalui platform Absher Individu.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797424940586-akWFG2oR.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T13:00:34+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/63inb5m4h"
-    },
-    {
-      "id": "4ea8f1084900e3a3",
-      "title": "Arabic Parliament: Command G20 2030 by Saudi Security World Trust · Global Voices",
-      "description": "The Arab Parliament welcomes Saudi Arabia's appointment as Chairman of G20 and host the G20 2030 Summit, judging this reflect international confidence in Saudi roles.",
-      "originalTitle": "Parlemen Arab: Kepemimpinan G20 2030 oleh Saudi Cerminkan Kepercayaan Dunia",
-      "originalDescription": "Parlemen Arab menyambut penunjukan Arab Saudi sebagai Ketua G20 dan tuan rumah KTT G20 2030, menilai hal ini mencerminkan kepercayaan internasional pada peran Saudi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797423738912-Dqj6KSQg.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T13:00:12+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/7jmmdrwia"
-    },
-    {
-      "id": "a255919586de8ea4",
-      "title": "Why Are There Rich and Poor People if Allah is Just?",
-      "description": "Why do many people still struggle with economics despite working hard?",
-      "originalTitle": "Mengapa Ada Orang Kaya dan Miskin jika Allah Mahaadil?",
-      "originalDescription": "Mengapa banyak orang tetap kesulitan ekonomi meski telah bekerja keras?",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-16t190625563_1797423503.webp",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T13:00:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/hikmah/mengapa-ada-orang-kaya-dan-miskin-jika-allah-mahaadil-pIcXg"
-    },
-    {
-      "id": "8c5b5cde91046280",
-      "title": "Dense fog to hit 10 regions tonight, frost warning issued for Tabuk",
-      "description": "RIYADH — Dense fog is expected to blanket 10 regions across Saudi Arabia on Wednesday night, sharply reducing visibility, according to the National Center for Meteorology (NCM). Dense fog has blanketed Arar in Northern Borders Region since early morning Wednesday, reducing visibility as temperatures dropped. The fog has created picturesque scenes across the city, enveloping its landmarks and parks in a beautiful winter atmosphere typical of this time of year.The weather conditions are also expected to include active, dust-stirring winds and a possibility of light rain. The NCM further warned of the potential formation of frost in parts of the highlands of Tabuk.In its daily weather bulletin, the NCM said dense fog is expected in the regions of Al-Jouf, Northern Borders, and Eastern Province, as well as in the eastern parts of the Riyadh, Qassim, and Hail regions. Fog is also likely in parts of the Tabuk region and the highlands of Madinah, Makkah, and Al-Baha.Some of these areas are also expected to experience active winds that could stir up dust, along with a chance of light rainfall.In the Red Sea, surface wind speeds are forecast to range from 10 to 40 km/h, increasing to 45 km/h toward the Bab al-Mandeb Strait. Wave heights are expected to range between 0.5 and 1.5 meters, reaching up to 2 meters near the strait, while sea conditions will range from calm to moderate.In the Arabian Gulf, surface wind speeds are expected to range from 10 to 35 km/h, with wave heights of 0.5 to 1 meter and generally calm sea conditions.",
-      "originalTitle": "Dense fog to hit 10 regions tonight, frost warning issued for Tabuk",
-      "originalDescription": "RIYADH — Dense fog is expected to blanket 10 regions across Saudi Arabia on Wednesday night, sharply reducing visibility, according to the National Center for Meteorology (NCM). Dense fog has blanketed Arar in Northern Borders Region since early morning Wednesday, reducing visibility as temperatures dropped. The fog has created picturesque scenes across the city, enveloping its landmarks and parks in a beautiful winter atmosphere typical of this time of year.The weather conditions are also expected to include active, dust-stirring winds and a possibility of light rain. The NCM further warned of the potential formation of frost in parts of the highlands of Tabuk.In its daily weather bulletin, the NCM said dense fog is expected in the regions of Al-Jouf, Northern Borders, and Eastern Province, as well as in the eastern parts of the Riyadh, Qassim, and Hail regions. Fog is also likely in parts of the Tabuk region and the highlands of Madinah, Makkah, and Al-Baha.Some of these areas are also expected to experience active winds that could stir up dust, along with a chance of light rainfall.In the Red Sea, surface wind speeds are forecast to range from 10 to 40 km/h, increasing to 45 km/h toward the Bab al-Mandeb Strait. Wave heights are expected to range between 0.5 and 1.5 meters, reaching up to 2 meters near the strait, while sea conditions will range from calm to moderate.In the Arabian Gulf, surface wind speeds are expected to range from 10 to 35 km/h, with wave heights of 0.5 to 1 meter and generally calm sea conditions.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810562.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T12:44:18+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667008/saudi-arabia/dense-fog-to-hit-10-regions-tonight-frost-warning-issued-for-tabuk"
-    },
-    {
-      "id": "9f5a98ed737f1144",
-      "title": "Yemeni Health Minister appreciates Saudi support for the health sector",
-      "description": "Yemen’s Minister of Health, Dr. Qasim Buhaibeh, expressed appreciation for Saudi Arabia’s sustained support for the health sector in his country.",
-      "originalTitle": "Menteri Kesehatan Yaman apresiasi dukungan Saudi untuk sektor kesehatan",
-      "originalDescription": "Menteri Kesehatan Yaman, Dr. Qasim Buhaibeh, mengapresiasi dukungan berkelanjutan Arab Saudi terhadap sektor kesehatan di negaranya.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797420084022-aHoGhAiH.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T12:26:41+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ojru54nzz"
-    },
-    {
-      "id": "46c7e6fb1b1711c8",
-      "title": "The first quarter phase of the Moon was seen in the Japanese sky tonight",
-      "description": "The moon is approaching its first quarter phase tonight, with its surface half bright, according to Astronomer Jeddah.",
-      "originalTitle": "Fase Kuartal Pertama Bulan Terlihat di Langit Jeddah Malam Ini",
-      "originalDescription": "Bulan mendekati fase kuartal pertama malam ini, dengan setengah permukaannya tampak terang, menurut keterangan Astronom Jeddah.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797423009741-d6oePOnx.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T12:19:30+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/bvwh5khqd"
-    },
-    {
-      "id": "d14763b2f7811101",
-      "title": "Penalty of 6 months imprisonment and a fine of 50,000 Riyal for newcomers who work independently.",
-      "description": "Saudi General Security has sanctioned prisons, fines, and deportation for independent workers.",
-      "originalTitle": "Sanksi 6 Bulan Penjara dan Denda 50.000 Riyal bagi Pendatang yang Bekerja Mandiri",
-      "originalDescription": "Keamanan Umum Arab Saudi menetapkan sanksi penjara, denda, dan deportasi bagi pendatang yang bekerja mandiri tanpa izin.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797417727421-y0AfWCK2.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T12:16:18+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/u6ifb7l08"
-    },
-    {
-      "id": "fa1fb37834997f11",
-      "title": "Saudi Riyal Kurds Today is Wednesday 7-7-1448 against Dollar and Foreign Money",
-      "description": "Saudi rigorous exchange value on Wednesday 7-7-1448 is stable against various foreign currency, with euro at 4,0310 riyal and US dollars staying at 3,7500 riyal.",
-      "originalTitle": "Kurs Riyal Saudi Hari Ini Rabu 7-7-1448 terhadap Dolar dan Mata Uang Asing",
-      "originalDescription": "Nilai tukar riyal Saudi pada Rabu 7-7-1448 stabil terhadap berbagai mata uang asing, dengan euro di 4,0310 riyal dan dolar AS tetap di 3,7500 riyal.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797416966697-6IptzTiQ.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T12:00:41+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/tjwgb8c7m"
-    },
-    {
-      "id": "8a0a58b118cf63ae",
-      "title": "Two Exemplars of Abu Bakar in the Month of Rajab: Firmness of Faith and Generosity",
-      "description": "The story of Abu Bakar in the Isra' Mi'raj event and the Battle of Tabuk teaches the strength of faith, the importance of perseverance, and wisdom in life.",
-      "originalTitle": "Dua Keteladanan Abu Bakar di Bulan Rajab: Keteguhan Iman dan Kedermawanan",
-      "originalDescription": "Kisah Abu Bakar dalam peristiwa Isra’ Mi’raj dan Perang Tabuk mengajarkan keteguhan iman, pentingnya tabayun, serta kedermawanan dalam kehidupan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-fjlmdl_1797422143.webp",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T11:55:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/sirah-nabawiyah/dua-keteladanan-abu-bakar-di-bulan-rajab-keteguhan-iman-dan-kedermawanan-avmUK"
-    },
-    {
-      "id": "112931597e68fb41",
-      "title": "In 15 days, infrastructure contractor at Riyadh Wajib meets Technical Certification",
-      "description": "The Riyadh Infrastructure Projects Center announced the implementation of mandatory technical certification for infrastructure contractors starting January 1, 2027, with 15 days remaining.",
-      "originalTitle": "15 Hari Lagi, Kontraktor Infrastruktur di Riyadh Wajib Penuhi Sertifikasi Teknis",
-      "originalDescription": "Pusat Proyek Infrastruktur Riyadh mengumumkan penerapan sertifikasi teknis wajib bagi kontraktor infrastruktur mulai 1 Januari 2027, tersisa 15 hari lagi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797415936524-bAMitIK6.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T11:22:14+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/i5kcrcr25"
     }
   ]
 }
