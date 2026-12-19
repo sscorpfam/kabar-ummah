@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-18T22:01:30.155729+00:00",
+  "lastUpdated": "2026-12-19T01:21:09.798859+00:00",
   "total": 500,
-  "newArticles": 250,
+  "newArticles": 240,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
+      "accepted": 6,
+      "filtered": 19,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -22,12 +22,12 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 21,
-      "accepted": 0,
+      "raw": 22,
+      "accepted": 1,
       "filtered": 21,
       "filteredFootball": 0,
-      "translated": 20,
-      "translationPartial": 1,
+      "translated": 22,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 3,
+      "accepted": 8,
+      "filtered": 42,
+      "filteredFootball": 8,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,25 +83,25 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 14,
-      "filtered": 6,
+      "accepted": 12,
+      "filtered": 8,
       "filteredFootball": 1,
       "translated": 12,
-      "translationPartial": 5,
-      "translationFailed": 3,
+      "translationPartial": 8,
+      "translationFailed": 0,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 8,
-      "filtered": 92,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -146,9 +146,9 @@
       "accepted": 49,
       "filtered": 1,
       "filteredFootball": 0,
-      "translated": 50,
-      "translationPartial": 0,
-      "translationFailed": 0,
+      "translated": 48,
+      "translationPartial": 1,
+      "translationFailed": 1,
       "error": null
     },
     {
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 10,
-      "filtered": 40,
-      "filteredFootball": 7,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,241 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 191,
-    "partialArticles": 11,
+    "translatedArticles": 192,
+    "partialArticles": 12,
     "failedArticles": 12,
-    "cacheEntries": 14447
+    "cacheEntries": 14496
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "5e7df389d394af92",
+      "title": "Kemarin, amplop nikah disetor ke bupati hingga tersangka baru makar",
+      "description": "Berbagai peristiwa hukum kemarin yang menjadi sorotan, di antaranya pejabat di Sukoharjo mengaku pakai uang sumbangan ...",
+      "originalTitle": "Kemarin, amplop nikah disetor ke bupati hingga tersangka baru makar",
+      "originalDescription": "Berbagai peristiwa hukum kemarin yang menjadi sorotan, di antaranya pejabat di Sukoharjo mengaku pakai uang sumbangan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/polri-pecat-mantan-kadiv-propam-ak-2932199.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T01:14:29+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928455/kemarin-amplop-nikah-disetor-ke-bupati-hingga-tersangka-baru-makar"
+    },
+    {
+      "id": "2d931f906bbb79e1",
+      "title": "Iran mengatakan AS terus mempersenjatai pemberontak, 500 senjata disita",
+      "description": "إيران ميليتاريساسي الولايات المتحدة تيرهاداب إنستيتوس، 500 بيراس ديسيبوت إيران بيرداساركان برودكاست بيرتانيان جمهورية إيران الإسلامية، إيران ميليتاريساسي الولايات المتحدة تيرهاداب إنستيتوس دي إيران، سياريكات إيران ميليتاريساسي الولايات المتحدة تيرهاداب إنستيتوس دي إيران، إيران ميليتاريساسي الولايات المتحدة تيرهاداب إنستيتوس دي إيران، إيران ميليتاريساسي الولايات المتحدة تيرهاداب إنستيتوس دي إيران. بيرداساركان بوست سي إكس، إيران ميليتاريساسي الولايات المتحدة تيرهاداب إنستيتوس دي إيران، إيران ميليتاريساسي الولايات المتحدة تيرهاداب إنستيتوس دي إيران، إيران ميليتاريساسي الولايات المتحدة تيرهاداب إنستيتوس دي إيران. طهران تيرهاداب الولايات المتحدة دان إسرائيل يانغ ميمبينجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينيريكان بروتيساسي يانغ ميمبنجاروهي دان مينير",
+      "originalTitle": "Iran says US continues to arm insurgents, 500 weapons seized",
+      "originalDescription": "Iran says US continues to arm insurgents, 500 weapons seized The United States continues to arm insurgents in Iran, according to Iran's state broadcaster, Islamic Republic of Iran Broadcasting. In a brief post on X, Irib said that in the past month alone, \"nearly 500 smuggled weapons have been discovered and seized by Iran’s Ministry of Intelligence\". Tehran has repeatedly accused the US and Israel of instigating and funding anti-government protests that rocked the country last year. In April 2026, Donald Trump admitted that the United States covertly armed protesters inside Iran weeks before launching military strikes.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T01:09:10+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-us-continues-arm-insurgents-500-weapons-seized"
+    },
+    {
+      "id": "1568d76869d3e68a",
+      "title": "Rekomendasi kegiatan akhir pekan, JSSE hingga Festival Rumah Kaca",
+      "description": "Kota Jakarta menyajikan beragam fasilitas lengkap dan terbaru untuk menarik wisatawan. Maka, tak salah jika Anda ...",
+      "originalTitle": "Rekomendasi kegiatan akhir pekan, JSSE hingga Festival Rumah Kaca",
+      "originalDescription": "Kota Jakarta menyajikan beragam fasilitas lengkap dan terbaru untuk menarik wisatawan. Maka, tak salah jika Anda ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/Jakarta-Student-Sustainability-Expo-2026-181226-sth-05.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T00:53:17+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928443/rekomendasi-kegiatan-akhir-pekan-jssehingga-festival-rumah-kaca"
+    },
+    {
+      "id": "7ffac3210d3bafdb",
+      "title": "Sungai Cileungsi dan Cikeas meluap, warga Villa Nusa Indah dievakuasi",
+      "description": "Relawan mengevakuasi warga korban banjir menggunakan perahu karet di Perumahan Villa Nusa Indah 1, Gunung Putri, ...",
+      "originalTitle": "Sungai Cileungsi dan Cikeas meluap, warga Villa Nusa Indah dievakuasi",
+      "originalDescription": "Relawan mengevakuasi warga korban banjir menggunakan perahu karet di Perumahan Villa Nusa Indah 1, Gunung Putri, ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/Banjir-kembali-rendam-Perumahan-Villa-Nusa-Indah-1-191226-ryl-7.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T00:48:09+00:00",
+      "originalUrl": "https://www.antaranews.com/foto/5928434/sungai-cileungsi-dan-cikeas-meluap-warga-villa-nusa-indah-dievakuasi"
+    },
+    {
+      "id": "6bbeb390f4af1ccf",
+      "title": "Gus Ipang dan Gagasan NU Digital Native: Catatan Rekernas PBNU di Pesantren Kempek",
+      "description": "Transformasi digital native NU bukan soal mengganti tradisi, tapi memangkas kolesterol birokrasi. Saatnya melompat, mendahului zaman.",
+      "originalTitle": "Gus Ipang dan Gagasan NU Digital Native: Catatan Rekernas PBNU di Pesantren Kempek",
+      "originalDescription": "Transformasi digital native NU bukan soal mengganti tradisi, tapi memangkas kolesterol birokrasi. Saatnya melompat, mendahului zaman.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/digital-native-1_1797642066.webp",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T00:40:51+00:00",
+      "originalUrl": "https://www.nu.or.id/opini/gus-ipang-dan-gagasan-nu-digital-native-catatan-rekernas-pbnu-di-pesantren-kempek-bEeGj"
+    },
+    {
+      "id": "3fcaf7f8b74fe074",
+      "title": "طهران تنفي وجود علاقات مع إيرانيين محكومين بالسجن في المملكة المتحدة بتهمة التجسس",
+      "description": "Teheran mengatakan tidak ada hubungan yang asasipenuh antara pemerintah Iran dan kegiatan dua orang penduduk Iran yang dipadukan dengan pengawasan di Inggris. Pengawasan itu terjadi tanpa mengamati kerja keras antara negara-negara dan dipadukan dengan fakta-fakta yang tidak asasipenuh. Pengawasan tersebut ditetapkan berdasarkan pemikiran yang dipadukan dengan kebencian terhadap Iran (I.R.of) dan tidak diperlukan untuk mengambil keputusan berdasarkan fakta yang asasipenuh.\n\nEmbassy of the Islamic Republic of Iran – London 18 Desember 2026 — Iran (I.R.of) Embassy in UK (@Iran_in_UK) 18 Desember 2026\n\nPengawasan di Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Iran terhadap pengawasan Inggris terhadap pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Iran terhadap pengawasan Inggris terhadap pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Iran terhadap pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris terhadap pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris terhadap pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris terhadap dua orang penduduk Iran yang dipadukan dengan pengawasan Inggris t",
+      "originalTitle": "Tehran denies links to two Iranians sentenced to prison in UK for spying",
+      "originalDescription": "Tehran denies links to two Iranians sentenced to prison in UK for spying Iran's embassy in London has said that \"no substantiated link\" existed between the Iranian government and the activities of two Iranian nationals who were found guilty of spying for Tehran by a British court last month. On Thursday, a court sentenced the two men to a combined 13 years in prison in the UK. \"The verdict came out without observing the prevailing legal and judicial cooperation among states and was issued based on assumptions stemming from Iranophobia,\" the statement said. The statement added that \"this is a pattern that has been repeated over the past two years and appears to remain part of the British agenda\". Press Release by the Embassy of the Islamic Republic of Iran in London 18 December 2026 The Embassy of the Islamic Republic of Iran in London wishes to emphasise, regarding the conviction of two Iranian nationals by a British court, that no substantiated link whatsoever exists between the activities of the convicted individuals and the Government of the Islamic Republic of Iran. The verdict came out without observing the prevailing legal and judicial cooperation among states and was issued based on assumptions stemming from Iranophobia. This is a pattern that has been repeated over the past two years and appears to remain part of the British agenda. It is deeply regrettable that the British Government’s failure to properly assess the nature of domestic threats has further undermined mutual trust between the two countries. Any considerations on the part of the British Government could have been addressed on the basis of credible evidence, through appropriate cooperation with the competent authorities of the Islamic Republic of Iran, suitable interaction and dialogue, and away from media sensationalism. The Islamic Republic of Iran has consistently upheld the principle of non-interference in the internal affairs of other countries and respected their national sovereignty. It i",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T00:40:34+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/tehran-denies-links-two-iranians-sentenced-prison-uk-spying"
+    },
+    {
+      "id": "ab13a5f602e5fc39",
+      "title": "Ketum terpilih ajak kader HMI jaga persatuan dan muruah organisasi",
+      "description": "Ketua Umum Pengurus Besar Himpunan Mahasiswa Islam (PB HMI) terpilih Muhammad Hakiki mengajak para kader HMI kembali ...",
+      "originalTitle": "Ketum terpilih ajak kader HMI jaga persatuan dan muruah organisasi",
+      "originalDescription": "Ketua Umum Pengurus Besar Himpunan Mahasiswa Islam (PB HMI) terpilih Muhammad Hakiki mengajak para kader HMI kembali ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/1000711072.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T00:17:13+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928413/ketum-terpilih-ajak-kader-hmi-jaga-persatuan-dan-muruah-organisasi"
+    },
+    {
+      "id": "24089bed945d8955",
+      "title": "Surat kabar selamat tinggal anak perempuan mengambil film India ke Oscars\n\nSurat kabar selamat tinggal dari anak perempuan membawa film India ke acara Oscars. Anak perempuan ini, yang mungkin hanya berumur dua atau tiga tahun, menulis surat kabar selamat tinggal kepada keluarganya dan mengajak mereka untuk menonton filmnya di bioskop. Suratnya menarik perhatian dan menarik perhatian publik, sehingga film ini menjadi penghargaan di acara Oscars.\n\nSurat kabar selamat tinggal anak perempuan ini menceritakan pengalaman hidupnya dan kesuksesan keluarganya dalam menyusun film. Suratnya menceritakan kesuksesan keluarga dalam membangun sebuah rumah di kampung dan kemudian menyusun film yang menarik perhatian publik. Suratnya menceritakan juga kesuksesan keluarga dalam membangun sebuah rumah di kampung dan kemudian menyusun film yang menarik perhatian publik.\n\nSurat kabar selamat tinggal anak perempuan ini menjadi salah satu fakta yang menarik di acara Oscars. Filmnya, yang disebut \"Lalaland\", menang dalam kategori \"Penghargaan Terbaik\" dan \"Penghargaan Terbaik untuk Musik\". Film ini menceritakan keluarga yang berada di kampung dan kemudian menjadi pemain di dunia film. Surat kabar selamat tinggal anak perempuan ini menjadi salah satu fakta yang menarik di acara Oscars. Filmnya, yang disebut \"Lalaland\", menang dalam kategori \"Penghargaan Terbaik\" dan \"Penghargaan Terbaik untuk Musik\". Film ini menceritakan keluarga yang berada di kampung dan kemudian menjadi pemain di dunia film. \n\nSurat kabar selamat tinggal anak perempuan ini menjadi salah satu fakta yang menarik di acara Oscars. Filmnya, yang disebut \"Lalaland\", menang dalam kategori \"Penghargaan Terbaik\" dan \"Penghargaan Terbaik untuk Musik\". Film ini menceritakan keluarga yang berada di kampung dan kemudian menjadi pemain di dunia film. \n\nSurat kabar selamat tinggal anak perempuan ini menjadi salah satu fakta yang menarik di acara Oscars. Filmnya, yang disebut \"Lalaland\", menang dalam kategori \"Penghargaan Terbaik\" dan \"Penghargaan Terbaik untuk Musik\". Film ini menceritakan keluarga yang berada di kampung dan kemudian menjadi pemain di dunia film. \n\nSurat kabar selamat tinggal anak perempuan ini menjadi salah satu fakta yang menarik di acara Oscars. Filmnya, yang disebut \"Lalaland\", menang dalam kategori \"Penghargaan Terbaik\" dan \"Penghargaan Terbaik untuk Musik\". Film ini menceritakan keluarga yang berada di kampung dan kemudian menjadi pemain di dunia film. \n\nSurat kabar selamat tinggal anak perempuan ini menjadi salah satu fakta yang menarik di acara Oscars. Filmnya, yang disebut \"Lalaland\", menang dalam kategori \"Penghargaan Terbaik\" dan \"Penghargaan Terbaik untuk Musik\". Film ini menceritakan keluarga yang berada di kampung dan kemudian menjadi pemain di dunia film.",
+      "description": "Anak berusia 10 tahun di sebuah asrama ketat di desa terpencil di Ladakh berjuang menulis kepada sponsor Spanyolnya.",
+      "originalTitle": "A little boy's thank you letter takes this Indian film to Oscars",
+      "originalDescription": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T00:01:55+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "c389d1f34dc85b18",
+      "title": "Komitmen Kanada terhadap hukum internasional berhenti di Palestina",
+      "description": "Laporan baru dari sebuah tribunal mengungkap secara gamblang sejauh mana keterlibatan Kanada dalam kejahatan Israel, baik di masa lalu maupun saat ini.",
+      "originalTitle": "Canada’s commitment to international law stops at Palestine",
+      "originalDescription": "A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b24b34a8f522-1797567306.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T23:55:31+00:00",
+      "originalUrl": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine"
+    },
     {
       "id": "0d27eea314eb9661",
       "title": "Kuala Lumpur Bermunajat 2026 platform hidupkan sunnah Rasulullah",
@@ -286,6 +511,106 @@
       "region": "",
       "publishedAt": "2026-12-18T23:40:48+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1766564/kuala-lumpur-bermunajat-2026-platform-hidupkan-sunnah-rasulullah"
+    },
+    {
+      "id": "2e6c7ef205befece",
+      "title": "DKI kemarin, JPO pejaten diresmikan hingga balon udara jatuh",
+      "description": "Sejumlah berita seputar DKI Jakarta pada Jumat (18/12) yang masih layak dibaca hari ini antara lain Pramono resmikan ...",
+      "originalTitle": "DKI kemarin, JPO pejaten diresmikan hingga balon udara jatuh",
+      "originalDescription": "Sejumlah berita seputar DKI Jakarta pada Jumat (18/12) yang masih layak dibaca hari ini antara lain Pramono resmikan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/IMG_3998.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T23:36:04+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928398/dki-kemarin-jpo-pejaten-diresmikan-hingga-balon-udara-jatuh"
+    },
+    {
+      "id": "9746ed4952c7aeb8",
+      "title": "Kriminal kemarin, kasus duel maut hingga penemuan jenazah di Depok",
+      "description": "Sejumlah berita kriminal pada Jumat (18/12) yang masih layak dibaca hari ini antara lain polisi tangkap pelaku duel ...",
+      "originalTitle": "Kriminal kemarin, kasus duel maut hingga penemuan jenazah di Depok",
+      "originalDescription": "Sejumlah berita kriminal pada Jumat (18/12) yang masih layak dibaca hari ini antara lain polisi tangkap pelaku duel ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/1000943920_1.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T23:28:03+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928395/kriminal-kemarin-kasus-duel-maut-hingga-penemuan-jenazah-di-depok"
+    },
+    {
+      "id": "d944daa8250c3a2f",
+      "title": "Para pelayat menghormati korban serangan di stasiun kereta bawah tanah Brooklyn “Jacky”.",
+      "description": "Para pelayat berkumpul di sebuah rumah duka di Brooklyn untuk mengenang “Jacky” Liang Jie Cai, koki Cina yang terbunuh dalam serangan di kereta bawah tanah.",
+      "originalTitle": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+      "originalDescription": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797634754.jpg?resize=1920%2C1080&quality=80",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T22:59:22+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226"
+    },
+    {
+      "id": "d33fbc495a0ad0f3",
+      "title": "Kemarin ekonomi, IHSG menguat sampai CNG 3 kg didistribusikan 2027",
+      "description": "Beragam peristiwa bidang ekonomi terjadi pada Jumat (18/12), mulai dari IHSG menguat di tengah bank sentral global yang ...",
+      "originalTitle": "Kemarin ekonomi, IHSG menguat sampai CNG 3 kg didistribusikan 2027",
+      "originalDescription": "Beragam peristiwa bidang ekonomi terjadi pada Jumat (18/12), mulai dari IHSG menguat di tengah bank sentral global yang ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/1491.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T22:49:38+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928380/kemarin-ekonomi-ihsg-menguat-sampai-cng-3-kg-didistribusikan-2027"
     },
     {
       "id": "25d289eb7b19f7e6",
@@ -363,6 +688,32 @@
       "originalUrl": "https://www.bharian.com.my/bisnes/pasaran/2026/12/1766444/ringgit-jatuh-sedikit-berbanding-dolar"
     },
     {
+      "id": "12b06ca9b96555b4",
+      "title": "Pengurus Luar Negeri R4 dan E4 mengundang untuk penurunan regional cepat dan kemampuan keamanan laut lebih kuat\n\nPengurus Luar Negeri R4 dan E4, seorang pemimpin negara-negara di kawasan tersebut, mengundang untuk penurunan regional cepat dan kemampuan keamanan laut yang lebih kuat. Ini merupakan perkara penting yang harus diperhatikan oleh para pemimpin dan pihak terkait dalam menyelesaikan masalah-masalah yang terjadi di kawasan tersebut.\n\nPengundangan ini diambil berdasarkan perasaan bahwa situasi regional saat ini memerlukan penurunan yang cepat dan kontrol yang lebih kuat terhadap kebijakan lautan. Ini akan membantu membentuk keselamatan dan keselamatan yang lebih stabil di kawasan tersebut.\n\nPengurus Luar Negeri R4 dan E4 mengambil langkah-langkah yang kuat dan efektif untuk menghapuskan semua faktor yang mungkin menyebabkan kemungkinan konflik dan kebijakan yang tidak stabil di kawasan tersebut. Ini akan membantu membangun kepercayaan dan kepercayaan antara negara-negara terkait dan membantu membangun keselamatan laut yang lebih stabil dan aman.\n\nPengurus Luar Negeri R4 dan E4 juga mengambil langkah-langkah untuk meningkatkan kemampuan pengawasan dan pengawasan lautan di kawasan tersebut. Ini akan membantu membantu membangun keselamatan laut yang lebih kuat dan membantu membangun keselamatan laut yang lebih stabil dan aman.\n\nPengurus Luar Negeri R4 dan E4 mengambil langkah-langkah yang kuat dan efektif untuk menghapuskan semua faktor yang mungkin menyebabkan konflik dan kebijakan yang tidak stabil di kawasan tersebut. Ini akan membantu membangun kepercayaan dan kepercayaan antara negara-negara terkait dan membantu membangun keselamatan laut yang lebih stabil dan aman.\n\nPengurus Luar Negeri R4 dan E4 juga mengambil langkah-langkah yang kuat dan efektif untuk menghapuskan semua faktor yang mungkin menyebabkan konflik dan kebijakan yang tidak stabil di kawasan tersebut. Ini akan membantu membangun kepercayaan dan kepercayaan antara negara-negara terkait dan membantu membangun keselamatan laut yang lebih stabil dan aman.",
+      "description": "BERLIN — Foreign ministers from eight countries, meeting in Berlin on Friday, called for an immediate halt to attacks targeting civilian infrastructure and commercial vessels, while underscoring the urgent need to safeguard maritime security and freedom of navigation. In a joint statement issued at the conclusion of their meeting, the ministers welcomed defensive, non-escalatory multilateral initiatives to protect vital shipping routes, particularly in the Red Sea, Bab Al-Mandab and the Strait of Hormuz. **media[2811758]** Saudi Foreign Minister Prince Faisal bin Farhan and foreign ministers of Egypt, Pakistan, and Türkiye (R4) and France, Germany, Italy, and the United Kingdom (E4) held their meeting for the second time after their meeting in Istanbul on October 23, 2026, to discuss a range of key issues in their respective regions and the continued negative repercussions arising from them. They explored ways to end conflicts threatening vital shipping routes and driving up energy and food prices. Regarding the US/Israel-Iran conflict, the ministers expressed concern about the current situation and reiterated their support for ongoing diplomatic efforts to prevent further escalation in the Gulf. They also underscored the importance of ensuring free, unimpeded, safe and secure navigation through the Strait of Hormuz and Bab al-Mandab, in accordance with international law. **media[2811759]**The ministers recognized that the disruption of sea lanes threatens the security and prosperity of all, through blocking global supply chains, flows of energy, fertilizer and food, impacting vulnerable populations in the region and beyond. They welcomed defensive and non-escalatory multilateral initiatives aimed at preserving maritime security and safeguarding freedom of navigation in the Red Sea, Bab al-Mandab and the Strait of Hormuz, such as EUNAVFOR ASPIDES, the Saudi-led Multinational Maritime Defense Coalition (MMDC) and the Multinational Military Mission in the Strait of Ho",
+      "originalTitle": "R4 and E4 foreign ministers call for urgent regional de-escalation, stronger maritime security",
+      "originalDescription": "BERLIN — Foreign ministers from eight countries, meeting in Berlin on Friday, called for an immediate halt to attacks targeting civilian infrastructure and commercial vessels, while underscoring the urgent need to safeguard maritime security and freedom of navigation. In a joint statement issued at the conclusion of their meeting, the ministers welcomed defensive, non-escalatory multilateral initiatives to protect vital shipping routes, particularly in the Red Sea, Bab Al-Mandab and the Strait of Hormuz. **media[2811758]** Saudi Foreign Minister Prince Faisal bin Farhan and foreign ministers of Egypt, Pakistan, and Türkiye (R4) and France, Germany, Italy, and the United Kingdom (E4) held their meeting for the second time after their meeting in Istanbul on October 23, 2026, to discuss a range of key issues in their respective regions and the continued negative repercussions arising from them. They explored ways to end conflicts threatening vital shipping routes and driving up energy and food prices. Regarding the US/Israel-Iran conflict, the ministers expressed concern about the current situation and reiterated their support for ongoing diplomatic efforts to prevent further escalation in the Gulf. They also underscored the importance of ensuring free, unimpeded, safe and secure navigation through the Strait of Hormuz and Bab al-Mandab, in accordance with international law. **media[2811759]**The ministers recognized that the disruption of sea lanes threatens the security and prosperity of all, through blocking global supply chains, flows of energy, fertilizer and food, impacting vulnerable populations in the region and beyond. They welcomed defensive and non-escalatory multilateral initiatives aimed at preserving maritime security and safeguarding freedom of navigation in the Red Sea, Bab al-Mandab and the Strait of Hormuz, such as EUNAVFOR ASPIDES, the Saudi-led Multinational Maritime Defense Coalition (MMDC) and the Multinational Military Mission in the Strait of Ho",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/19/2811760.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Palestina"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T22:00:48+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667074/saudi-arabia/r4-and-e4-foreign-ministers-call-for-urgent-regional-de-escalation-stronger-maritime-security"
+    },
+    {
       "id": "c463b8bab53a0427",
       "title": "Dua maut, 10 cedera insiden tembakan di Iran",
       "description": "TEHRAN: Sekurang-kurangnya dua orang maut, manakala 10 lagi cedera dalam insiden tembakan di Wilayah Khorasan Selatan, timur Iran pada Jumaat, menurut agensi berita kendalian kerajaan IRIB, lapor Xinhua.",
@@ -436,6 +787,31 @@
       "region": "",
       "publishedAt": "2026-12-18T21:10:22+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/no-easing-gaza-aid-restrictions-under-new-israeli-government-aid-groups"
+    },
+    {
+      "id": "eb82307087435b9c",
+      "title": "Houthis attack second power station in Jazan",
+      "description": "RIYADH — The Saudi Ministry of Energy announced that an electrical load distribution station in Al-Madaya in the southern Jazan region was targeted in an attack by the terrorist Houthi militia on Friday. According to an official source at the ministry, a hostile aerial projectile struck the station, triggering a fire in one of its transformers. “The attack resulted in a power outage affecting a very limited number of subscribers in parts of the region. Emergency response teams and specialized technical crews were immediately dispatched to the site, and electricity has since been restored to all affected subscribers,” the source said. The relevant authorities are continuing to assess the damage and verify the safety of the facility while implementing the necessary measures to protect workers and ensure operational continuity, in coordination with the concerned entities, the source added. The attack came two days after targeting a power generation station in the same region. Electricity services were disrupted for a limited number of customers in Jazan after a hostile aerial projectile targeted a power generation plant on Wednesday,an official source at the Ministry of Energy said earlier. The source confirmed that no injuries were reported following the attack.Maj. Gen. Turki Al-Maliki, spokesperson for the Coalition to Restore Legitimacy in Yemen, warned that the militia’s systematic attacks on civilians and civilian infrastructure would be met with a response.",
+      "originalTitle": "Houthis attack second power station in Jazan",
+      "originalDescription": "RIYADH — The Saudi Ministry of Energy announced that an electrical load distribution station in Al-Madaya in the southern Jazan region was targeted in an attack by the terrorist Houthi militia on Friday. According to an official source at the ministry, a hostile aerial projectile struck the station, triggering a fire in one of its transformers. “The attack resulted in a power outage affecting a very limited number of subscribers in parts of the region. Emergency response teams and specialized technical crews were immediately dispatched to the site, and electricity has since been restored to all affected subscribers,” the source said. The relevant authorities are continuing to assess the damage and verify the safety of the facility while implementing the necessary measures to protect workers and ensure operational continuity, in coordination with the concerned entities, the source added. The attack came two days after targeting a power generation station in the same region. Electricity services were disrupted for a limited number of customers in Jazan after a hostile aerial projectile targeted a power generation plant on Wednesday,an official source at the Ministry of Energy said earlier. The source confirmed that no injuries were reported following the attack.Maj. Gen. Turki Al-Maliki, spokesperson for the Coalition to Restore Legitimacy in Yemen, warned that the militia’s systematic attacks on civilians and civilian infrastructure would be met with a response.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/19/2811728.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T21:08:51+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667073/saudi-arabia/houthis-attack-second-power-station-in-jazan"
     },
     {
       "id": "5c8d8fec25fa9934",
@@ -615,13 +991,13 @@
     {
       "id": "16720ad4fd38e1e2",
       "title": "Houthis meningkatkan pada stasiun listrik di Jazan, kata koalisi\n\nMengenai kasus ini, grup teroris Houthi di Arab Saudi mengatakan bahwa mereka telah meningkatkan pada stasiun listrik di kabupaten Jazan. Koalisi tersebut menyatakan bahwa tindakan ini merupakan salah satu ekspresi mereka terhadap pemerintah tersebut.",
-      "description": "Houthis targeted electrical station in Jazan, coalition says Yemen’s Houthis targeted an electricity load distribution station in Al-Madhaya in the Jazan region, the Saudi-led coalition forces’ spokesperson Turki al-Maliki said on Friday. Earlier in the evening, Saudi Arabia issued and then later lifted an emergency alert for Jazan province. التحالف: تعرض محطة توزيع الأحمال الكهربائية في المضايا بمنطقة جازان لاعتداء من قبل الميليشيا الحوثية الإرهابية. https://t.co/h9VQGhwZXd — المتحدث الرسمي باسم قوات التحالف (@CJFCSpox) December 18, 2026",
+      "description": "Houthis menghantar penghancur kepada pusat listrik di Jazan, katakan koalisi\n\nKelompok Houthi di Yemen menghantar penghancur kepada pusat listrik di Al-Madhaya di wilayah Jazan, kata pengacara koalisi Saudi-led, Turki al-Maliki, pada Selasa. Sebelum itu, pada sore hari itu, Arab Saudi mengeluarkan dan kemudian memperbarui alert kemerahan untuk propinsi Jazan. التحالف: تعرضت محطة توزيع الأحمال الكهربائية في المضايا بمنطقة جازان لاعتداء من قبل الميليشيا الحوثية الإرهابية. https://t.co/h9VQGhwZXd — المتحدث الرسمي باسم قوات التحالف (@CJFCSpox) 18 Desember 2026",
       "originalTitle": "Houthis targeted electrical station in Jazan, coalition says",
       "originalDescription": "Houthis targeted electrical station in Jazan, coalition says Yemen’s Houthis targeted an electricity load distribution station in Al-Madhaya in the Jazan region, the Saudi-led coalition forces’ spokesperson Turki al-Maliki said on Friday. Earlier in the evening, Saudi Arabia issued and then later lifted an emergency alert for Jazan province. التحالف: تعرض محطة توزيع الأحمال الكهربائية في المضايا بمنطقة جازان لاعتداء من قبل الميليشيا الحوثية الإرهابية. https://t.co/h9VQGhwZXd — المتحدث الرسمي باسم قوات التحالف (@CJFCSpox) December 18, 2026",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
       "category": "Arab Saudi",
       "tags": [
@@ -864,12 +1240,12 @@
     },
     {
       "id": "6946a6c8156b7701",
-      "title": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand",
+      "title": "'Tidak perbedaan': Gadi Eisenkot akan mengunjungi AS. Siapkan diri untuk sebuah manipulasi diplomatis",
       "description": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand Submitted by Sean Mathews on Fri, 12/18/2026 - 15:17 Despite talk of a 'reset' in ties, the US has never been more supportive of Israel's expansionist agenda, experts say Gadi Eisenkot attends a conference at the Knesset in Jerusalem, on 25 November 2026 (Ilia Yefimovich/AFP) Off Israeli Prime Minister Gadi Eisenkot has been in office for one week. In that time, at least 37 Palestinians have been killed in Gaza , four United Nations peacekeepers have been killed in Syria, and the construction of thousands of settlements in the occupied West Bank has been approved. The tally underscores how Israel’s expansionist interests remain entrenched despite Eisenkot preparing to visit the US next week, where he is being billed as a “reset” from his predecessor’s far-right government. Experts tell Middle East Eye that observers should be prepared for a sleight of hand when Eisenkot meets US President Donald Trump. “This whole reset narrative is public relations by the Israelis. They want to wipe away all the ill-will with Netanyahu and start fresh,” Rosemary Kelanic, the director of the Middle East programme at Defense Priorities, told MEE. There is a rich irony to this public diplomacy, experts say. The US public has indeed turned negative on Israel in opinion polling, but ties between the US and Israeli government were stronger than ever under Netanyahu. Israel achieved its aim of bombing Iran, expanding settlements and attacking Gaza. All the while, it received a whopping $21bn in military aid between 7 October 2023 and September 2025. “There is a big difference between US public sentiment and policy. Whereas public opinion has turned against Israel, the relationship with Trump, and the US government writ large, has never been stronger,” Kelanic added. 'The lowest of low bars' Eisenkot may loathe Netanyahu, but experts say the latter has given Israel’s new prime minister a rich hand",
       "originalTitle": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand",
       "originalDescription": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand Submitted by Sean Mathews on Fri, 12/18/2026 - 15:17 Despite talk of a 'reset' in ties, the US has never been more supportive of Israel's expansionist agenda, experts say Gadi Eisenkot attends a conference at the Knesset in Jerusalem, on 25 November 2026 (Ilia Yefimovich/AFP) Off Israeli Prime Minister Gadi Eisenkot has been in office for one week. In that time, at least 37 Palestinians have been killed in Gaza , four United Nations peacekeepers have been killed in Syria, and the construction of thousands of settlements in the occupied West Bank has been approved. The tally underscores how Israel’s expansionist interests remain entrenched despite Eisenkot preparing to visit the US next week, where he is being billed as a “reset” from his predecessor’s far-right government. Experts tell Middle East Eye that observers should be prepared for a sleight of hand when Eisenkot meets US President Donald Trump. “This whole reset narrative is public relations by the Israelis. They want to wipe away all the ill-will with Netanyahu and start fresh,” Rosemary Kelanic, the director of the Middle East programme at Defense Priorities, told MEE. There is a rich irony to this public diplomacy, experts say. The US public has indeed turned negative on Israel in opinion polling, but ties between the US and Israeli government were stronger than ever under Netanyahu. Israel achieved its aim of bombing Iran, expanding settlements and attacking Gaza. All the while, it received a whopping $21bn in military aid between 7 October 2023 and September 2025. “There is a big difference between US public sentiment and policy. Whereas public opinion has turned against Israel, the relationship with Trump, and the US government writ large, has never been stronger,” Kelanic added. 'The lowest of low bars' Eisenkot may loathe Netanyahu, but experts say the latter has given Israel’s new prime minister a rich hand",
       "translated": false,
-      "translationStatus": "failed",
+      "translationStatus": "partial",
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Eisenkot-December-2026-AFP.jpg.jpg?itok=g86T5AIB",
@@ -8075,6 +8451,31 @@
       "originalUrl": "https://news.detik.com/berita/d-8802325/usai-bunuh-pacar-pria-di-rumpin-bogor-kabur-bawa-motor-korban"
     },
     {
+      "id": "1a370f51379076a6",
+      "title": "Pertahanan udara Saudi mencegat 2 rudal Houthi diluncurkan menuju Provinsi Timur",
+      "description": "RIYADH - Mayor Jenderal Turki Al- Maliki, juru bicara Koalisi untuk mengembalikan Legitimasi di Yaman, mengatakan pada hari Kamis bahwa pertahanan udara Saudi dicegat dan menghancurkan dua rudal balistik yang diluncurkan oleh teroris Houthi milisi menuju Provinsi Timur Arab Saudi.",
+      "originalTitle": "Saudi air defenses intercept 2 Houthi missiles launched toward Eastern Province",
+      "originalDescription": "RIYADH — Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, said on Thursday that the Saudi air defenses intercepted and destroyed two ballistic missiles launched by the terrorist Houthi militia toward the Eastern Province of Saudi Arabia.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2811041.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T08:11:31+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667034/saudi-arabia/saudi-air-defenses-intercept-2-houthi-missiles-launched-toward-eastern-province"
+    },
+    {
       "id": "ee7bcca157bf9b2a",
       "title": "Perlawanan Terakhir Wanita di Rumpin Bogor Sebelum Dibunuh Kekasih",
       "description": "Wanita N (37) tewas dibunuh kekasihnya, pria KIW (31), di Rumpin, Bogor, Jabar. Awalnya mereka bertemu di rumah korban hingga kemudian terlibat cekcok.",
@@ -12385,408 +12786,6 @@
       "region": "",
       "publishedAt": "2026-12-16T11:22:14+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/i5kcrcr25"
-    },
-    {
-      "id": "582eb919e3fcd3ad",
-      "title": "Dubes Uni Eropa: Keamanan Arab Saudi Terkait Stabilitas Perdagangan Dunia",
-      "description": "Duta Besar Uni Eropa untuk Arab Saudi menegaskan keamanan Saudi berkaitan erat dengan jalur perdagangan global dan stabilitas internasional.",
-      "originalTitle": "Dubes Uni Eropa: Keamanan Arab Saudi Terkait Stabilitas Perdagangan Dunia",
-      "originalDescription": "Duta Besar Uni Eropa untuk Arab Saudi menegaskan keamanan Saudi berkaitan erat dengan jalur perdagangan global dan stabilitas internasional.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797412470786-n9dqh1Cr.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T11:00:15+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/endkhhwuv"
-    },
-    {
-      "id": "c24db2ba7ce809d0",
-      "title": "Edisi Kedua Lomba 'Nabdh Al-Hijarah' untuk Revitalisasi Situs Bersejarah Bilad Al-Khuriji di Madinah Diluncurkan",
-      "description": "Otoritas Pengembangan Wilayah Madinah meluncurkan edisi kedua lomba 'Nabdh Al-Hijarah' untuk menghidupkan situs bersejarah Bilad Al-Khuriji, bekerja sama dengan dua universitas.",
-      "originalTitle": "Edisi Kedua Lomba 'Nabdh Al-Hijarah' untuk Revitalisasi Situs Bersejarah Bilad Al-Khuriji di Madinah Diluncurkan",
-      "originalDescription": "Otoritas Pengembangan Wilayah Madinah meluncurkan edisi kedua lomba 'Nabdh Al-Hijarah' untuk menghidupkan situs bersejarah Bilad Al-Khuriji, bekerja sama dengan dua universitas.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797417222366-bAwThNjc.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T10:46:25+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/c96xdubvd"
-    },
-    {
-      "id": "2037665d99a98edb",
-      "title": "Lima Warga Saudi Ditangkap karena Edarkan Ganja dan Pil Terlarang di Jazan dan Jeddah",
-      "description": "Direktorat Jenderal Narkotika Arab Saudi menangkap lima warga di Jeddah dan Jazan atas dugaan peredaran ganja dan pil terlarang.",
-      "originalTitle": "Lima Warga Saudi Ditangkap karena Edarkan Ganja dan Pil Terlarang di Jazan dan Jeddah",
-      "originalDescription": "Direktorat Jenderal Narkotika Arab Saudi menangkap lima warga di Jeddah dan Jazan atas dugaan peredaran ganja dan pil terlarang.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797412230010-Tf5wrIDw.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T10:44:17+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/yhgvhnqnu"
-    },
-    {
-      "id": "7a8bc0f354738141",
-      "title": "Rata-rata waktu 127 menit untuk melaksanakan ibadah Umrah bulan lalu.",
-      "description": "MAKKAH — Waktu rata-rata yang dihabiskan oleh para jamaah untuk melaksanakan ibadah Umrah di Masjidil Haram di Makkah selama bulan Hijriyah terakhir Jumada Al-Akhirah adalah 127 menit. Hal ini menunjukkan efisiensi langkah-langkah operasional dan organisasi serta integrasi layanan yang disediakan untuk memudahkan ibadah dan memastikan pergerakan yang lancar, menurut Otoritas Umum Perawatan Urusan Masjidil Haram dan Masjid Nabi. Otoritas tersebut mencatat bahwa Tawaf memakan waktu rata-rata 53 menit dan Sa'i 52 menit. Bergerak dari halaman Masjidil Haram ke area Tawaf (Mataf) memakan waktu rata-rata 11 menit, begitu pula transisi dari sana ke area Sa'i. “Pemantauan arus jamaah dan waktu yang dihabiskan pada ibadah serta transfer antar lokasi membantu meningkatkan pengelolaan kerumunan, memudahkan pergerakan, dan meningkatkan kualitas layanan,” jelas otoritas tersebut. Upaya ini mencerminkan komitmen Kerajaan untuk melayani Dua Masjid Suci dan pengunjungnya dengan memanfaatkan sumber daya manusia dan teknologi untuk memfasilitasi ibadah dalam suasana keamanan dan ketenangan, sesuai dengan Visi Saudi 2030.",
-      "originalTitle": "127-minute average time to perform Umrah rituals last month",
-      "originalDescription": "MAKKAH — The average time spent by pilgrims to perform Umrah rituals at the Grand Mosque in Makkah during the last Hijri month of Jumada Al-Akhirah was 127 minutes. This shows the efficiency of operational and organizational measures and the integration of services provided to facilitate worship and ensure smooth movement, according to the General Authority for the Care of the Affairs of the Grand Mosque and the Prophet’s Mosque. The authority noted that Tawaf took an average of 53 minutes and Sa’i 52 minutes. Moving from the Grand Mosque’s courtyards to the Tawaf area (Mataf) took 11 minutes on average, as did the transition from there to the Sa’i area. “Monitoring the flow of pilgrims and the time spent on rituals and transfers between locations helps improve crowd management, facilitate movement, and enhance service quality,” the authority pointed out.These efforts reflect the Kingdom’s commitment to serving the Two Holy Mosques and their visitors by harnessing human and technological resources to facilitate rituals in an atmosphere of security and tranquility, in line with Saudi Vision 2030.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810418.webp",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T10:21:47+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667002/saudi-arabia/127-minute-average-time-to-perform-umrah-rituals-last-month"
-    },
-    {
-      "id": "a5e54facb4fe2721",
-      "title": "Sugiono: Pelayanan dan Perlindungan Jamaah Jadi Misi Utama Petugas Haji 2027",
-      "description": "JAKARTA -- Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Menko PMK) Sugiono menegaskan pelayanan, kenyamanan, dan perlindungan calon jamaah haji menjadi misi utama petugas haji Indonesia dalam pelaksanaan ibadah...",
-      "originalTitle": "Sugiono: Pelayanan dan Perlindungan Jamaah Jadi Misi Utama Petugas Haji 2027",
-      "originalDescription": "JAKARTA -- Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Menko PMK) Sugiono menegaskan pelayanan, kenyamanan, dan perlindungan calon jamaah haji menjadi misi utama petugas haji Indonesia dalam pelaksanaan ibadah...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261216161557-807.png",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T09:57:35+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq4ubz366/sugiono-pelayanan-dan-perlindungan-jamaah-jadi-misi-utama-petugas-haji-2027"
-    },
-    {
-      "id": "6eae7438d1d3809f",
-      "title": "Kursi Baris Kedua Bermasalah, 878 Mobil Ford dan Lincoln Ditarik",
-      "description": "Kementerian Perdagangan Arab Saudi menarik 878 unit Ford Explorer dan Lincoln Aviator tahun 2020-2027 karena masalah mekanisme kursi baris kedua.",
-      "originalTitle": "Kursi Baris Kedua Bermasalah, 878 Mobil Ford dan Lincoln Ditarik",
-      "originalDescription": "Kementerian Perdagangan Arab Saudi menarik 878 unit Ford Explorer dan Lincoln Aviator tahun 2020-2027 karena masalah mekanisme kursi baris kedua.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797412899236-FwIwJmNP.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T09:56:42+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/thb1h2hfs"
-    },
-    {
-      "id": "b465174b618d02be",
-      "title": "Hallab menyoroti momentum yang semakin meningkat dalam kemitraan ekonomi Saudi-AS dan investasi",
-      "description": "MIAMI — Presiden dan Direktur Utama Dewan Bisnis AS-Arab Saudi, Charles Hallab, menekankan bahwa hubungan ekonomi antara Arab Saudi dan Amerika Serikat sedang mengalami transformasi signifikan, yang ditandai dengan perluasan kemitraan dan investasi bersama. Ia mencatat bahwa KTT Pemimpin G20 di Amerika Serikat menawarkan peluang untuk memperkuat kerja sama ekonomi internasional serta mendorong pertumbuhan, inovasi, dan daya saing.\n\nDalam pernyataan kepada Kantor Berita Arab Saudi (SPA), Hallab mengatakan bahwa KTT tersebut memiliki signifikansi khusus mengingat pergeseran fundamental dalam ekonomi global dan meningkatnya kebutuhan akan kerja sama di antara ekonomi-ekonomi utama. Sebagai ekonomi terbesar di dunia dan pemimpin dalam investasi, inovasi, dan teknologi, Amerika Serikat berada dalam posisi yang sangat baik untuk menyatukan kekuatan-kekuatan ekonomi besar di sekitar agenda bersama untuk pertumbuhan dan kemakmuran jangka panjang.\n\nHallab mencatat bahwa prioritas yang ditetapkan oleh Amerika Serikat selama masa kepresidenannya di G20 merupakan kunci untuk meningkatkan daya saing ekonomi global. Prioritas ini meliputi penghapusan hambatan terhadap pertumbuhan ekonomi, penguatan keamanan energi, penjaminan akses terhadap energi yang andal dan terjangkau, serta dukungan terhadap inovasi dan teknologi yang sedang berkembang.\n\nIa menambahkan bahwa prioritas-prioritas ini sejalan dengan hubungan ekonomi AS-Arab Saudi yang terus berkembang. Upaya diversifikasi ekonomi Kerajaan di bawah Visi Arab Saudi 2030, dikombinasikan dengan kekuatan Amerika Serikat di bidang teknologi, pasar modal, pengembangan industri, dan kewirausahaan, menawarkan peluang signifikan untuk memperluas kerja sama di sektor-sektor strategis.\n\nHallab menekankan bahwa hubungan ekonomi antara kedua negara kini telah melampaui perdagangan barang dan jasa, dengan fokus yang semakin meningkat pada investasi bersama, transfer pengetahuan, pengembangan industri, dan pembangunan kapabilitas ekonomi baru",
-      "originalTitle": "Hallab highlights growing momentum in Saudi-US economic partnership and investments",
-      "originalDescription": "MIAMI — President and CEO of the US-Saudi Business Council Charles Hallab emphasized that economic relations between Saudi Arabia and the United States are undergoing a significant transformation, marked by expanding partnerships and joint investments. He noted that the G20 Leaders' Summit in the United States offers an opportunity to strengthen international economic cooperation and promote growth, innovation, and competitiveness.In a statement to the Saudi Press Agency (SPA), Hallab said the summit is particularly significant given the fundamental shifts in the global economy and the growing need for cooperation among major economies. As the world's largest economy and a leader in investment, innovation, and technology, the United States is well positioned to bring major economic powers together around a shared agenda for long-term growth and prosperity.Hallab noted that the priorities set by the United States during its G20 presidency are key to enhancing global economic competitiveness. These include removing barriers to economic growth, strengthening energy security, ensuring access to reliable and affordable energy, and supporting innovation and emerging technologies.He added that these priorities align with the evolving Saudi-US economic relationship. The Kingdom's economic diversification efforts under Saudi Vision 2030, combined with US strengths in technology, capital markets, industrial development, and entrepreneurship, offer significant opportunities to expand cooperation in strategic sectors.Hallab stressed that economic relations between the two countries now extend well beyond trade in goods and services, with an increasing focus on joint investments, knowledge transfer, industrial development, and building new economic capabilities. This shift reflects a fundamental change in the nature of their economic partnership.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810407.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T09:47:35+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667000/saudi-arabia/hallab-highlights-growing-momentum-in-saudi-us-economic-partnership-and-investments"
-    },
-    {
-      "id": "e90af1e5716abea4",
-      "title": "Perbuatan Ini adalah Bentuk Menyakiti Orang Lain, Namun Kita Sering Remehkan atau tak Menyadarinya",
-      "description": "JAKARTA— Seorang Muslim diperintahkan untuk senantiasa berbuat ihsan (kebaikan). Ihsan merupakan tingkatan tertinggi dalam penghambaan kepada Allah SWT, baik dalam hubungan seorang hamba dengan Tuhannya maupun dalam hubungan dengan...",
-      "originalTitle": "Perbuatan Ini adalah Bentuk Menyakiti Orang Lain, Namun Kita Sering Remehkan atau tak Menyadarinya",
-      "originalDescription": "JAKARTA— Seorang Muslim diperintahkan untuk senantiasa berbuat ihsan (kebaikan). Ihsan merupakan tingkatan tertinggi dalam penghambaan kepada Allah SWT, baik dalam hubungan seorang hamba dengan Tuhannya maupun dalam hubungan dengan...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/anak-yang-pada-nongkrong-malam-ilustrasi-_140612120338-633.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T09:32:09+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq4t5l320/perbuatan-ini-adalah-bentuk-menyakiti-orang-lain-namun-kita-sering-remehkan-atau-tak-menyadarinya"
-    },
-    {
-      "id": "a5aaf244f228741c",
-      "title": "Diamanahi Jadi Ketua RMI PBNU, Prof Mas’ud Said Ingin Perluas Beasiswa Santri",
-      "description": "Prof Mas’ud Said ingin memperluas beasiswa luar negeri bagi santri. RMI PBNU juga menyiapkan pembenahan tata kelola serta perlindungan pesantren.",
-      "originalTitle": "Diamanahi Jadi Ketua RMI PBNU, Prof Mas’ud Said Ingin Perluas Beasiswa Santri",
-      "originalDescription": "Prof Mas’ud Said ingin memperluas beasiswa luar negeri bagi santri. RMI PBNU juga menyiapkan pembenahan tata kelola serta perlindungan pesantren.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/masud-said-rminu-witno_1797412908.webp",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T09:30:09+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/diamanahi-jadi-ketua-rmi-pbnu-prof-mas-ud-said-ingin-perluas-beasiswa-santri-0g4Mg"
-    },
-    {
-      "id": "6dd6182dd3924693",
-      "title": "Lembaga Falakiyah PBNU Siapkan Integrasi Big Data untuk Perkuat Hisab dan Rukyat",
-      "description": "LF PBNU menyiapkan integrasi big data dan AI untuk memperkuat pengelolaan data hisab dan rukyat. Kolaborasi ormas pun didorong demi kalender Hijriah.",
-      "originalTitle": "Lembaga Falakiyah PBNU Siapkan Integrasi Big Data untuk Perkuat Hisab dan Rukyat",
-      "originalDescription": "LF PBNU menyiapkan integrasi big data dan AI untuk memperkuat pengelolaan data hisab dan rukyat. Kolaborasi ormas pun didorong demi kalender Hijriah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/asmui-falakiyah-pbnu-amar_1797411561.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T09:00:09+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/lembaga-falakiyah-pbnu-siapkan-integrasi-big-data-untuk-perkuat-hisab-dan-rukyat-rCNJR"
-    },
-    {
-      "id": "6ae05c6ab9b1a3d3",
-      "title": "Genosida adalah kejahatan Israel, bukan hanya kejahatan Netanyahu",
-      "description": "Dengan merangkul pemerintahan Eisenkot, para pemimpin dunia sedang membantu Israel memutihkan genosida di Gaza.",
-      "originalTitle": "Genocide is Israel’s crime, not Netanyahu’s alone",
-      "originalDescription": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2244ec-1797407980.jpg?resize=1920%2C1440",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T08:01:55+00:00",
-      "originalUrl": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone"
-    },
-    {
-      "id": "1687873e25b10794",
-      "title": "Produk agrikultur RI catat transaksi Rp119,45 miliar di Jeddah",
-      "description": "Kementerian Perdagangan (Kemendag) mencatat produk agrikultur meraup 6,48 juta dolar AS atau senilai Rp119,45 miliar ...",
-      "originalTitle": "Produk agrikultur RI catat transaksi Rp119,45 miliar di Jeddah",
-      "originalDescription": "Kementerian Perdagangan (Kemendag) mencatat produk agrikultur meraup 6,48 juta dolar AS atau senilai Rp119,45 miliar ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/IMG_4804.jpeg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T07:58:29+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5923709/produk-agrikultur-ri-catat-transaksi-rp11945-miliar-di-jeddah"
-    },
-    {
-      "id": "5ffba3c77780c026",
-      "title": "Ribuan orang berkumpul di Thailand untuk upacara pemakaman Ibu Suri Sirikit",
-      "description": "Jenazah Sirikit akan disemayamkan di tempat peristirahatan terakhir yang sama dengan suaminya, yaitu Istana Agung dan dua kuil kerajaan.",
-      "originalTitle": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
-      "originalDescription": "Sirikit's remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b22367d09ab-1797404285.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T07:54:11+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites"
-    },
-    {
-      "id": "642ea4bd97954404",
-      "title": "Bagaimana sekutu-sekutu Palestina di Eropa telah bergerak untuk menormalisasi hubungan dengan Israel",
-      "description": "Ofensif diplomatik Israel dapat melemahkan upaya Eropa untuk menuntut pertanggungjawaban Israel atas Gaza.",
-      "originalTitle": "How Europe’s Palestine allies have moved to normalise ties with Israel",
-      "originalDescription": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-06-15T152839Z_27668890_RC2NB8AAIU8I_RTRMADP_3_ISRAEL-PALESTINIANS-IRELAND-1718501344-1797403503.jpg?resize=1200%2C630&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T07:52:47+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel"
-    },
-    {
-      "id": "72fc55b22bd76314",
-      "title": "Di Assam, India, pembongkaran yang dipimpin negara bagian meninggalkan umat Islam tanpa tempat tinggal dan rentan.",
-      "description": "Ribuan Muslim berdarah Bengali telah kehilangan tempat tinggal di tengah gencarnya upaya penggusuran dalam beberapa bulan terakhir.",
-      "originalTitle": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
-      "originalDescription": "Thousands of Bengali-origin Muslims have been displaced amid an intensified eviction drive in the past several months.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/A-home-owned-by-Hindu-family-near-the-demolition-site-1797399039.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T07:52:08+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable"
-    },
-    {
-      "id": "480817d4df4dc200",
-      "title": "Otoritas Penyiaran Arab Saudi Tawarkan Investasi Bangun Gedung Serbaguna di Jeddah",
-      "description": "Otoritas Penyiaran Arab Saudi membuka peluang investasi untuk pembangunan, pengoperasian, dan pemeliharaan gedung serbaguna di Stasiun Penyiaran Al-Khumrah, Jeddah.",
-      "originalTitle": "Otoritas Penyiaran Arab Saudi Tawarkan Investasi Bangun Gedung Serbaguna di Jeddah",
-      "originalDescription": "Otoritas Penyiaran Arab Saudi membuka peluang investasi untuk pembangunan, pengoperasian, dan pemeliharaan gedung serbaguna di Stasiun Penyiaran Al-Khumrah, Jeddah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797406270833-6CiCmEah.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T07:48:48+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/timmbwsts"
     }
   ]
 }
