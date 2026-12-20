@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-19T23:08:16.056907+00:00",
+  "lastUpdated": "2026-12-20T01:59:06.056933+00:00",
   "total": 500,
-  "newArticles": 218,
+  "newArticles": 241,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 8,
-      "filtered": 17,
-      "filteredFootball": 3,
+      "accepted": 5,
+      "filtered": 20,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -23,8 +23,8 @@
       "name": "BBC World",
       "status": "success",
       "raw": 22,
-      "accepted": 1,
-      "filtered": 21,
+      "accepted": 0,
+      "filtered": 22,
       "filteredFootball": 0,
       "translated": 22,
       "translationPartial": 0,
@@ -35,8 +35,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 14,
-      "filtered": 1,
+      "accepted": 13,
+      "filtered": 2,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
+      "accepted": 5,
+      "filtered": 45,
       "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
@@ -86,17 +86,17 @@
       "accepted": 18,
       "filtered": 2,
       "filteredFootball": 0,
-      "translated": 20,
-      "translationPartial": 0,
-      "translationFailed": 0,
+      "translated": 17,
+      "translationPartial": 2,
+      "translationFailed": 1,
       "error": null
     },
     {
       "name": "Detik",
       "status": "success",
       "raw": 100,
-      "accepted": 7,
-      "filtered": 93,
+      "accepted": 8,
+      "filtered": 92,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 24,
+      "filtered": 26,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Ajel Indonesia",
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 16,
       "filtered": 34,
-      "filteredFootball": 24,
+      "filteredFootball": 21,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -157,7 +157,7 @@
       "raw": 10,
       "accepted": 2,
       "filtered": 8,
-      "filteredFootball": 2,
+      "filteredFootball": 1,
       "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -167,8 +167,8 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
+      "accepted": 4,
+      "filtered": 46,
       "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,441 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 203,
-    "partialArticles": 2,
-    "failedArticles": 0,
-    "cacheEntries": 14833
+    "translatedArticles": 206,
+    "partialArticles": 3,
+    "failedArticles": 1,
+    "cacheEntries": 14878
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "6b48e73c1fbb0f2c",
+      "title": "Pusat Meteorologi Peringatkan Debu Beterbangan di Sejumlah Kabupaten di Wilayah Makkah",
+      "description": "Pusat Meteorologi Nasional hari ini memperingatkan debu beterbangan disertai angin berkecepatan (50 - 59) km/jam di sejumlah kabupaten di wilayah Makkah.",
+      "originalTitle": "Pusat Meteorologi Peringatkan Debu Beterbangan di Sejumlah Kabupaten di Wilayah Makkah",
+      "originalDescription": "Pusat Meteorologi Nasional hari ini memperingatkan debu beterbangan disertai angin berkecepatan (50 - 59) km/jam di sejumlah kabupaten di wilayah Makkah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797716533560-KbAPABcJ.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-20T01:49:15+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/mwup31u4u"
+    },
+    {
+      "id": "808bf3f2ce165ecf",
+      "title": "Wanita, anak termasuk di antara 10 warga Palestina yang tewas dalam serangan Israel di Gaza.",
+      "description": "Wanita dan anak dalam 10 Palestina yang dihancurkan oleh atak Israel di Gaza. Kejutan terbaru dari pihak Wafa adalah bahwa pihak pemerintah Palestina mengumumkan bahwa pemakaman terakhir di Gaza sejak pagi Sabtu hingga hari ini adalah 10 orang. Wafa tidak menyatakan bagaimana orang tersebut dihancurkan. Sebelumnya, wanita dan anak merupakan dua orang dari dosa 9 orang yang dihancurkan oleh atak Israel di seluruh Gaza sejak pagi Sabtu. Dua orang dihancurkan di Kampung Para Perempuan di Gaza Tengah, di mana satu orang tersebut meninggal akibat penyakit sebelumnya. Dua orang lain dihancurkan di Kampung Deir el-Balah dan satu orang dihancurkan di Kampung Maghazi. Anak-anak lain dihancurkan di Beit Lahiya di Gaza Utara.",
+      "originalTitle": "Woman, child among 10 Palestinians killed in Israeli attacks in Gaza",
+      "originalDescription": "Woman, child among 10 Palestinians killed in Israeli attacks in Gaza Israeli forces killed a Palestinian person in Khan Younis in the central Gaza Strip on Saturday evening, Wafa reported, bringing the number of Palestinians killed in Gaza since Saturday morning to 10. Wafa made no mention of how the person was killed. Earlier, a woman and a child were among the nine people killed in Israeli attacks across Gaza since Saturday dawn. Five people were killed in Khan Younis in the southern Gaza Strip, including one who succumbed to previous injuries. Three others were killed in the central Gaza Strip: two in Maghazi refugee camp and one in Deir el-Balah. A Palestinian was also killed in Beit Lahiya in the northern Gaza Strip.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E32F98T__v1__MidRes__YemenSaudiIranUsIsraelWar.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-20T01:42:05+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/woman-child-among-10-palestinians-killed-israeli-attacks-gaza"
+    },
+    {
+      "id": "18400ce04a4309e6",
+      "title": "Korban tewas akibat bentrokan di Bangladesh jadi 6 orang, 100 terluka",
+      "description": "Jumlah korban tewas akibat bentrokan di Dhaka, Bangladesh, antara anggota partai Liga Awami dan aparat penegak hukum ...",
+      "originalTitle": "Korban tewas akibat bentrokan di Bangladesh jadi 6 orang, 100 terluka",
+      "originalDescription": "Jumlah korban tewas akibat bentrokan di Dhaka, Bangladesh, antara anggota partai Liga Awami dan aparat penegak hukum ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2024/08/07/aksi-unjuk-rasa-mahasiswa-di-Dhaka.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T01:39:01+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5929433/korban-tewas-akibat-bentrokan-di-bangladesh-jadi-6-orang-100-terluka"
+    },
+    {
+      "id": "a82d10311f968c54",
+      "title": "\"Devastasi di Gaza tidak boleh diizinkan terjadi lagi\": Hakeem Jeffries menolak penjualan senjata Israel",
+      "description": "\"Katakanlah kehilangan Gaza tidak boleh terjadi lagi\": Hakeem Jeffries menghina penjualan armada ke Israel dan UAE Pro-Israel pemimpin US House Speaker baru-baru ini, Hakeem Jeffries, bersama pemimpin-pemimpin lain yang menghina penjualan armada ke Israel dan UAE. Jeffries menyatakan bahwa \"level kehidupan masyarakat awam Gaza yang terluka dan pembangunan yang kematianlah di Gaza tidak boleh terjadi lagi\".\n\n\"Penjualan armada ini harus ditunda karena tidak ada pengukuran yang ditunjukkan bahwa Israel mematuhi Leahy Law dan tidak ada pengawasan yang bermakna untuk mengawasi penduduk Gaza terhadap pembangunan yang kematianlah,\" kata Jeffries. \"Dalam keadaan ini, pengawasan harus ditunda karena tidak ada pengawasan yang bermakna untuk mengawasi penduduk Gaza terhadap pembangunan yang kematianlah dan pengawasan untuk mengatasi krisis manusia yang membutuhkan perlindungan dalam Sudan.\"\n\nJeffries menyatakan bahwa \"pengawasan harus ditunda karena tidak ada pengawasan yang bermakna untuk mengawasi penduduk Gaza terhadap pembangunan yang kematianlah dan pengawasan untuk mengatasi krisis manusia yang membutuhkan perlindungan dalam Sudan.\"\n\n\"Kami harus memastikan bahwa Israel dan UAE tidak akan mengalami kemungkinan kemungkinan kebakaran dan pembangunan yang kematianlah,\" kata Jeffries. \"Kami harus mengawasi penduduk Gaza terhadap pembangunan yang kematianlah dan pengawasan untuk mengatasi krisis manusia yang membutuhkan perlindungan dalam Sudan.\"\n\nJeffries menyatakan bahwa \"kami harus mengawasi penduduk Gaza terhadap pembangunan yang kematianlah dan pengawasan untuk mengatasi krisis manusia yang membutuhkan perlindungan dalam Sudan.\"\n\n\"Kami harus memastikan bahwa Israel dan UAE tidak akan mengalami kemungkinan kebakaran dan pembangunan yang kematianlah,\" kata Jeffries. \"Kami harus mengawasi penduduk Gaza terhadap pembangunan yang kematianlah dan pengawasan untuk mengatasi krisis manusia yang membutuhkan perlindungan dalam Sudan.\"\n\nJeffries menyatakan bahwa \"kami harus mengawas",
+      "originalTitle": "'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale",
+      "originalDescription": "'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale Pro-Israel incoming US House Speaker Hakeem Jeffries has joined the senior Democratic lawmakers opposed to the Trump administration’s sale of weapons to Israel and the UAE. \"The level of civilian death, catastrophic destruction and horrific devastation in Gaza that has taken place over the last several years can never be allowed to occur again,\" Jeffries said in a statement shared on X. Jeffries said that similarly, the manner in which the \"UAE has conducted itself in Sudan raises serious human rights questions that remain unanswered\". \"The Trump War Machine has decided to transfer 2,000-pound bombs to Israel and lethal arms to the UAE. In the absence of demonstrated compliance with the Leahy Law, meaningful guardrails to protect Palestinian civilians in Gaza and direct action to address the humanitarian crisis in Sudan, the sales should not move forward,\" Jeffries said. Seconding his objections to the weapons sale are incoming chairs Gregory Meeks and Rosa Delauro, he said. Jeffries added that they were committed to achieving a \"just and lasting peace in the Middle East, anchored in Israel's right to exist as a Jewish and Democratic state living side by side in safety and security with an independent Palestinian state that finally provides dignity and self-determination for the Palestinian people\". \"In order for that to happen, the United States must undertake a different approach so that Israelis and Palestinians can achieve a peaceful and prosperous coexistence,\" Jeffries said. The Trump War Machine has decided to transfer 2,000-pound bombs to Israel and lethal arms to the UAE. In the absence of demonstrated compliance with the Leahy Law, meaningful guardrails to protect Palestinian civilians in Gaza and direct action to address the humanitarian crisis in Sudan, the sales should not move forward. My statement in opposition. — Hakeem Jeffries (@RepJeffries) December ",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E32F98T__v1__MidRes__YemenSaudiIranUsIsraelWar.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-20T01:16:26+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/devastation-gaza-cant-be-allowed-occur-again-hakeem-jeffries-opposes"
+    },
+    {
+      "id": "8ee4e1fb82de99cd",
+      "title": "Kemenekraf dorong Banda Aceh kembangkan industri parfum berbasis nilam",
+      "description": "Kementerian Ekonomi Kreatif mendorong pengembangan industri kreatif berbasis potensi lokal di Banda Aceh, salah satunya ...",
+      "originalTitle": "Kemenekraf dorong Banda Aceh kembangkan industri parfum berbasis nilam",
+      "originalDescription": "Kementerian Ekonomi Kreatif mendorong pengembangan industri kreatif berbasis potensi lokal di Banda Aceh, salah satunya ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000692951.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T01:07:45+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5929424/kemenekraf-dorong-banda-aceh-kembangkan-industri-parfum-berbasis-nilam"
+    },
+    {
+      "id": "ccaf565ee56d8a09",
+      "title": "Houthis mengancam akan menyerang pelabuhan Laut Merah Saudi saat koalisi menurunkan rudal jelajah.",
+      "description": "Houthis mengancam akan menyerang pelabuhan Samudra Merah Arab Saudi saat koalisi menurunkan roket jelajah. Houthis Yaman telah mengancam akan menyerang pelabuhan Samudra Merah Arab Saudi setelah pasukan yang dipimpin Saudi menargetkan pelabuhan Yaman Ras Isa. Koalisi yang dipimpin Saudi mengatakan ia mengambil tindakan terhadap tiga kapal yang ia tuduh melakukan penyelundupan dan mengangkut sumber daya vital ke pelabuhan yang dikendalikan Houthis, dengan menyatakan bahwa kapal-kapal tersebut memasuki dan tetap berada di perairan teritorial Yaman tanpa izin serta melewati mekanisme inspeksi dan verifikasi PBB. Sementara itu, koalisi mengklaim bahwa pasukannya menenggelamkan dan menghancurkan roket jelajah yang diluncurkan oleh Houthis menuju wilayah Riyadh.",
+      "originalTitle": "Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile",
+      "originalDescription": "Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile Yemen's Houthis have threatened to strike Saudi Arabia's Red Sea ports after Saudi-led forces targeted Yemen's port of Ras Isa. The Saudi-led coalition said it took action against three vessels it accused of smuggling and transporting vital resources to the Houthi-controlled port, saying the ships entered and remained in Yemeni territorial waters without permits and bypassed a UN inspection and verification mechanism. Meanwhile, the coalition claimed that its forces intercepted and destroyed a cruise missile launched by Houthis towards Riyadh region.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E32F98T__v1__MidRes__YemenSaudiIranUsIsraelWar.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-20T00:57:06+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-threaten-strike-saudi-red-sea-ports-coalition-downs-cruise"
+    },
+    {
+      "id": "8a7bfe2ed466eed0",
+      "title": "\"Al-Akhdar\" U-14 lanjutkan latihan dalam pemusatan latihan di Jeddah",
+      "description": "Tim nasional Arab Saudi U-14 kemarin menjalani latihan dalam pemusatan latihan penjaringan pemain di Jeddah, yang berlangsung hingga 24 Desember ini.",
+      "originalTitle": "\"Al-Akhdar\" U-14 lanjutkan latihan dalam pemusatan latihan di Jeddah",
+      "originalDescription": "Tim nasional Arab Saudi U-14 kemarin menjalani latihan dalam pemusatan latihan penjaringan pemain di Jeddah, yang berlangsung hingga 24 Desember ini.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797714803531-87a7R8nO.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-20T00:55:20+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/ljfobkpub"
+    },
+    {
+      "id": "fbdf4be8c28422c3",
+      "title": "رئيس دولة الإمارات ورئيس وزراء إسرائيل يناقشان العلاقات الثنائية في مكالمة هاتفية",
+      "description": "President الإمارات (الشيخ محمد بن زايد آل نهيان) dan pemimpin إسرائيل (رئيس وزراء جادي إيزنكوت) berbincang-bincang tentang hubungan bilateral dan cara meningkatkan kemudahan antara negara-negara, berita Agence Euromed reported. Pengangkutan telepon ini berlaku setelah pengunjungkan Abu Dhabi oleh Menteri Luar Negeri Israel Yair Lapid pada hari Jumat, yang merupakan perjalanan luar negeri pertama dia sejak bergabung dengan pemerintah Eisenkot.\n\nNegara-negara UAE (الإمارات) dan Israel menyatakan hubungan diplomatik pada tahun 2020 melalui Akta Abraham yang dikendalikan oleh AS, menjadi pertama kali negara Arab Gelar Tengah yang normalisasi hubungan dengan Israel. Pengawasan UAE, الشيخ محمد, mengucapkan selamat menjabat kepada Eisenkot, sementara pemimpin Israel menunjukkan keinginannya untuk mengembangkan hubungan antara negara-negara, berita Agence Euromed berkomunikasi.",
+      "originalTitle": "UAE president and Israeli prime minister discuss bilateral relations in phone call",
+      "originalDescription": "UAE president and Israeli prime minister discuss bilateral relations in phone call UAE President Sheikh Mohamed bin Zayed Al Nahyan held his first reported phone call with Israeli Prime Minister Gadi Eisenkot since the latter took office, discussing bilateral relations and ways to further develop them, the Emirates News Agency reported. The phone call follows a visit to Abu Dhabi by Israeli Foreign Minister Yair Lapid on Thursday, his first overseas trip since joining Eisenkot's government. The UAE and Israel established diplomatic relations in 2020 under the US-brokered Abraham Accords, becoming the first Gulf Arab state to normalise ties with Israel. Sheikh Mohamed congratulated Eisenkot on taking office, while the Israeli prime minister expressed his keenness to strengthen ties between the two countries, the news agency said.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E32F98T__v1__MidRes__YemenSaudiIranUsIsraelWar.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-20T00:43:20+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/uae-president-and-israeli-prime-minister-discuss-bilateral-relations"
+    },
+    {
+      "id": "f931951a45e90066",
+      "title": "3 Desa di Serang Terdampak Puting Beliung, 158 Rumah Rusak",
+      "description": "Puting beliung melanda 3 desa di Serang, merusak 158 rumah dan melukai 8 orang. BPBD melakukan penanganan darurat dan mendata korban.",
+      "originalTitle": "3 Desa di Serang Terdampak Puting Beliung, 158 Rumah Rusak",
+      "originalDescription": "Puting beliung melanda 3 desa di Serang, merusak 158 rumah dan melukai 8 orang. BPBD melakukan penanganan darurat dan mendata korban.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/rumah-rusak-akibat-angin-puting-beliung-di-kecamatan-pontang-kabupaten-serang-1797726797832_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T00:33:30+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8805724/3-desa-di-serang-terdampak-puting-beliung-158-rumah-rusak"
+    },
+    {
+      "id": "dcaa97e46eeb34b6",
+      "title": "Gus Dur Pernah Redam Ketegangan Papua Lewat Dialog, Begini Kisahnya",
+      "description": "JAKARTA -- Pendekatan dialog dan kemanusiaan menjadi salah satu warisan kepemimpinan Presiden keempat RI, KH Abdurrahman Wahid atau Gus Dur dalam menyelesaikan persoalan Papua. Bahkan, Gus Dur pernah menunjukkan...",
+      "originalTitle": "Gus Dur Pernah Redam Ketegangan Papua Lewat Dialog, Begini Kisahnya",
+      "originalDescription": "JAKARTA -- Pendekatan dialog dan kemanusiaan menjadi salah satu warisan kepemimpinan Presiden keempat RI, KH Abdurrahman Wahid atau Gus Dur dalam menyelesaikan persoalan Papua. Bahkan, Gus Dur pernah menunjukkan...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/warga-memasang-poster-bergambar-presiden-ke-4-abdurrahman-wahid-atau_201229154440-662.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T00:24:55+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqbihj430/gus-dur-pernah-redam-ketegangan-papua-lewat-dialog-begini-kisahnya"
+    },
+    {
+      "id": "52ae59ce1e4d5352",
+      "title": "Pesan Alquran dan Hadits tentang Hubungan antara Manusia dengan Alam (hablum minal alam)",
+      "description": "JAKARTA -- Perubahan iklim, pencemaran, banjir, hingga tanah longsor menjadi persoalan yang tidak hanya mengancam kelestarian alam, tetapi juga berdampak langsung terhadap keselamatan dan kesejahteraan manusia. Di Indonesia, Badan...",
+      "originalTitle": "Pesan Alquran dan Hadits tentang Hubungan antara Manusia dengan Alam (hablum minal alam)",
+      "originalDescription": "JAKARTA -- Perubahan iklim, pencemaran, banjir, hingga tanah longsor menjadi persoalan yang tidak hanya mengancam kelestarian alam, tetapi juga berdampak langsung terhadap keselamatan dan kesejahteraan manusia. Di Indonesia, Badan...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/hutan_240605140646-375.jpeg",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T00:17:58+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqbi5y430/pesan-alquran-dan-hadits-tentang-hubungan-antara-manusia-dengan-alamhablum-minal-alam"
+    },
+    {
+      "id": "3e138837daec2a32",
+      "title": "Presiden Kuba memperingatkan akan terjadinya 'Neraka di Bumi' jika Amerika Serikat melakukan invasi",
+      "description": "Presiden Kuba Miguel Diaz-Canel memperingatkan bahwa akan terjadi ‘Neraka di Bumi’ jika ada pihak yang menyerang negara pulau tersebut.",
+      "originalTitle": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "originalDescription": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797725122.jpg?resize=1920%2C1080&quality=80",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-20T00:05:33+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades"
+    },
+    {
+      "id": "1168f94fa74b5f8c",
+      "title": "Warga Saudi ditangkap karena mengangkut dua pelanggar aturan keamanan perbatasan di wilayah Jazan",
+      "description": "Patroli Resimen Keamanan di Kabupaten Al-Aridhah, wilayah Jazan, menangkap seorang warga Saudi karena mengangkut dua pelanggar aturan keamanan perbatasan dengan kendaraan yang dikemudikannya.",
+      "originalTitle": "Warga Saudi ditangkap karena mengangkut dua pelanggar aturan keamanan perbatasan di wilayah Jazan",
+      "originalDescription": "Patroli Resimen Keamanan di Kabupaten Al-Aridhah, wilayah Jazan, menangkap seorang warga Saudi karena mengangkut dua pelanggar aturan keamanan perbatasan dengan kendaraan yang dikemudikannya.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797715358278-AWNx7teZ.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-20T00:05:21+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/dnqpp0686"
+    },
+    {
+      "id": "86f7fafe5dc09b5e",
+      "title": "Sekolah Rakyat, dari rintisan menuju permanen untuk memutus kemiskinan",
+      "description": "Pendidikan kerap disebut sebagai salah satu jalan untuk memperbaiki taraf hidup seseorang. Melalui pendidikan, ...",
+      "originalTitle": "Sekolah Rakyat, dari rintisan menuju permanen untuk memutus kemiskinan",
+      "originalDescription": "Pendidikan kerap disebut sebagai salah satu jalan untuk memperbaiki taraf hidup seseorang. Melalui pendidikan, ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/WhatsApp-Image-2026-12-17-at-09.11.23.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T00:04:05+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5929406/sekolah-rakyat-dari-rintisan-menuju-permanen-untuk-memutus-kemiskinan"
+    },
+    {
+      "id": "1017ad9e1b15b6d8",
+      "title": "الأردن akan melakukan pengecualian terhadap tiga pria yang diputuskan untuk dihukumkan hari penyakit karena kejadian pada kنيسة\n\nPada hari ini, negara Arab Jordan akan melakukan pengecualian terhadap tiga pria yang diputuskan untuk dihukumkan hari penyakit karena kejadian pada kنيسة, sebuah tempat keagamaan Kristen. Kejadian tersebut terjadi pada tahun 2008, ketika tiga orang tersebut mengganggu pengunjung di tempat ini dan menimbulkan kebakaran yang menimbulkan kebakaran dan kecelakaan.\n\nPada tahun 2016, pengadilan Jordan memutuskan bahwa tiga orang tersebut harus dihukumkan hari penyakit karena kejadian tersebut. Namun, pada hari ini, pemerintah Jordan akan melakukan pengecualian terhadap mereka.\n\nPengadilan Jordan akan mengambil keputusan tersebut sebagai contoh bagi pengawasan dan keselamatan pada tempat keagamaan di negara tersebut. Pengadilan juga akan memberikan penyelenggaraan lebih baik dan pengawasan lebih ketat pada tempat keagamaan Kristen di sana.\n\nPengadilan Jordan akan mengambil keputusan tersebut sebagai contoh bagi pengawasan dan keselamatan pada tempat keagamaan di negara tersebut. Pengadilan juga akan memberikan penyelenggaraan lebih baik dan pengawasan lebih ketat pada tempat keagamaan Kristen di sana. \n\nPada tahun 2008, tiga orang tersebut mengganggu pengunjung di tempat keagamaan Kristen dan menimbulkan kebakaran yang menimbulkan kebakaran dan kecelakaan. Pada tahun 2016, pengadilan Jordan memutuskan bahwa mereka harus dihukumkan hari penyakit karena kejadian tersebut.\n\nPada hari ini, pemerintah Jordan akan melakukan pengecualian terhadap tiga orang tersebut. Pengadilan akan mengambil keputusan tersebut sebagai contoh bagi pengawasan dan keselamatan pada tempat keagamaan Kristen di sana. Pengadilan akan memberikan penyelenggaraan lebih baik dan pengawasan lebih ketat pada tempat keagamaan Kristen di sana. \n\nPada tahun 2008, tiga orang tersebut mengganggu pengunjung di tempat keagamaan Kristen dan menimbulkan kebakaran yang menimbulkan kebakaran dan kecelakaan. Pada tahun 2016, pengadilan Jordan memutuskan bahwa mereka harus dihukumkan hari penyakit karena kejadian tersebut.\n\nPada hari ini, pemerintah Jordan akan melakukan pengecualian terhadap tiga orang tersebut. Pengadilan akan mengambil keputusan tersebut sebagai contoh bagi pengawasan dan keselamatan pada tempat keagamaan Kristen di sana. Pengadilan akan memberikan penyelenggaraan lebih baik dan pengawasan lebih ketat pada tempat keagamaan Kristen di sana.",
+      "description": "Jordan to execute three men sentenced to death over Church shooting Jordan will soon execute three men sentenced to death for carrying out October’s deadly attack on a church, state media reported on Saturday night. The attack in Karak governorate killed nine people. Witnesses said gunmen opened fire for several minutes during a funeral at a Greek Orthodox place of worship in the village of Hamoud on 23 October. Authorities described it as a terrorist act carried out by extremists and warned such violence would not be tolerated. The men were convicted of offences including ​carrying out fatal terrorist acts, possessing ​weapons and ammunition for terrorist purposes and promoting ⁠the ideology of a terrorist group. Jordan's King Abdullah called for a tough response after the attack and said that terrorists would not be allowed to threaten his country's unity and security. Days after the shooting, Jordan said it carried out airstrikes on southern Syria that killed more than 20 Islamic State militants. Authorities said the strikes targeted what they described as militant hideouts after determining the church attack perpetrators had links to terrorist groups based there. Jordan later acknowledged that its airstrikes on Syria had killed civilians and the two countries agreed ​to form a joint security committee to review the incident and its ​consequences. Reporting by Reuters",
+      "originalTitle": "Jordan to execute three men sentenced to death over Church shooting",
+      "originalDescription": "Jordan to execute three men sentenced to death over Church shooting Jordan will soon execute three men sentenced to death for carrying out October’s deadly attack on a church, state media reported on Saturday night. The attack in Karak governorate killed nine people. Witnesses said gunmen opened fire for several minutes during a funeral at a Greek Orthodox place of worship in the village of Hamoud on 23 October. Authorities described it as a terrorist act carried out by extremists and warned such violence would not be tolerated. The men were convicted of offences including ​carrying out fatal terrorist acts, possessing ​weapons and ammunition for terrorist purposes and promoting ⁠the ideology of a terrorist group. Jordan's King Abdullah called for a tough response after the attack and said that terrorists would not be allowed to threaten his country's unity and security. Days after the shooting, Jordan said it carried out airstrikes on southern Syria that killed more than 20 Islamic State militants. Authorities said the strikes targeted what they described as militant hideouts after determining the church attack perpetrators had links to terrorist groups based there. Jordan later acknowledged that its airstrikes on Syria had killed civilians and the two countries agreed ​to form a joint security committee to review the incident and its ​consequences. Reporting by Reuters",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E32F98T__v1__MidRes__YemenSaudiIranUsIsraelWar.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-20T00:02:47+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-execute-three-men-sentenced-death-over-church-shooting"
+    },
+    {
+      "id": "6c4f08edde13946b",
+      "title": "Solidaritas kemanusiaan Indonesia untuk Palestina",
+      "description": "Indonesia terus mendukung rakyat Palestina dengan berkomitmen menyalurkan hibah pada 2027. Berbagai bantuan kemanusiaan ...",
+      "originalTitle": "Solidaritas kemanusiaan Indonesia untuk Palestina",
+      "originalDescription": "Indonesia terus mendukung rakyat Palestina dengan berkomitmen menyalurkan hibah pada 2027. Berbagai bantuan kemanusiaan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/20261220-Solidaritas-kemanusian-Indonesia-untuk-Palestina.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T23:30:00+00:00",
+      "originalUrl": "https://www.antaranews.com/infografik/5929376/solidaritas-kemanusiaan-indonesia-untuk-palestina"
+    },
+    {
+      "id": "f1057e12a5cb4912",
+      "title": "Israeli far-right protests turn violent as Netanyahu vows to bring down Eisenkot’s government",
+      "description": "Israeli far-right protests turn violent as Netanyahu vows to bring down Eisenkot’s government Submitted by Elis Gjevori on Sat, 12/19/2026 - 22:52 Netanyahu urges supporters to bring down Eisenkot’s government as protesters chant death threats against Palestinian lawmaker in the Israeli parliament Demonstrators gather around a bonfire along a blocked road during a protest by right-wing activists against Israel's newly-formed government in Tel Aviv on December 19, 2026. (Ilia Yefimovich/AFP) Off Thousands of far-right supporters of ousted Israeli Prime Minister Benjamin Netanyahu took to the streets on Saturday to protest against Israel's new government. The protests quickly turned violent, with Netanyahu supporters hurling stones, setting off fireworks and lighting fires on Tel Aviv's main highway. Police arrested at least 11 people and deployed water cannons to disperse the crowds. Ten police officers suffered injuries. One video circulating online shows a police officer violently shoving a child to the ground. Addressing the crowd by video, Netanyahu urged his supporters to continue demonstrating until they brought down Prime Minister Gadi Eisenkot's government, describing it as \"a government of lies, deceit, and broken trust.\" Protesters chanted “You don't build a government with terrorists!” in reference to Palestinian parties in Israel that have reluctantly backed Eisenkot as the lesser of two evils. The demonstrations follow days of anti-Palestinian violence in Israel, during which right-wing protesters have attacked Palestinian citizens of Israel and chanted “Death to Arabs”. Former Israeli National Security Minister Itamar Ben Gvir addressed cheering crowds at the Kaplan intersection in Tel Aviv. \"We want death to terrorists!\" he told the crowd, according to Haaretz. Ben Gvir, who endorsed police violence against anti-Netanyahu protesters when he oversaw the force, complained that police had turned their violence against his own supporters. Members of the pa",
+      "originalTitle": "Israeli far-right protests turn violent as Netanyahu vows to bring down Eisenkot’s government",
+      "originalDescription": "Israeli far-right protests turn violent as Netanyahu vows to bring down Eisenkot’s government Submitted by Elis Gjevori on Sat, 12/19/2026 - 22:52 Netanyahu urges supporters to bring down Eisenkot’s government as protesters chant death threats against Palestinian lawmaker in the Israeli parliament Demonstrators gather around a bonfire along a blocked road during a protest by right-wing activists against Israel's newly-formed government in Tel Aviv on December 19, 2026. (Ilia Yefimovich/AFP) Off Thousands of far-right supporters of ousted Israeli Prime Minister Benjamin Netanyahu took to the streets on Saturday to protest against Israel's new government. The protests quickly turned violent, with Netanyahu supporters hurling stones, setting off fireworks and lighting fires on Tel Aviv's main highway. Police arrested at least 11 people and deployed water cannons to disperse the crowds. Ten police officers suffered injuries. One video circulating online shows a police officer violently shoving a child to the ground. Addressing the crowd by video, Netanyahu urged his supporters to continue demonstrating until they brought down Prime Minister Gadi Eisenkot's government, describing it as \"a government of lies, deceit, and broken trust.\" Protesters chanted “You don't build a government with terrorists!” in reference to Palestinian parties in Israel that have reluctantly backed Eisenkot as the lesser of two evils. The demonstrations follow days of anti-Palestinian violence in Israel, during which right-wing protesters have attacked Palestinian citizens of Israel and chanted “Death to Arabs”. Former Israeli National Security Minister Itamar Ben Gvir addressed cheering crowds at the Kaplan intersection in Tel Aviv. \"We want death to terrorists!\" he told the crowd, according to Haaretz. Ben Gvir, who endorsed police violence against anti-Netanyahu protesters when he oversaw the force, complained that police had turned their violence against his own supporters. Members of the pa",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261219__E32F983__v1__HighRes__IsraelPoliticsProtest.jpg.jpg?itok=_22elmtK",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T23:06:33+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/israeli-far-right-protests-turn-violent-netanyahu-vows-bring-down-eisenkots-government"
+    },
     {
       "id": "897b64db13a94d5b",
       "title": "Aliff sasar rampas semula gelaran dunia",
@@ -313,10 +738,10 @@
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/aduxzeshj"
     },
     {
-      "id": "f1d30e50d3748b97",
-      "title": "Alasan bantu masak, jaga teman lelaki patah kaki, pasangan dicekup khalwat",
+      "id": "de08ee1c0640d58f",
+      "title": "Alasan bantu masak, jaga teman lelaki patah tangan, pasangan dicekup khalwat",
       "description": "JOHOR BAHRU: Alasan datang ke rumah teman lelaki untuk bantu memasak dan menjaganya yang dikatakan patah tangan, gagal `menyelamatkan’ sepasang kekasih daripada ditahan Jabatan Agama Islam Negeri Johor (JAINJ) kerana disyaki berkhalwat.",
-      "originalTitle": "Alasan bantu masak, jaga teman lelaki patah kaki, pasangan dicekup khalwat",
+      "originalTitle": "Alasan bantu masak, jaga teman lelaki patah tangan, pasangan dicekup khalwat",
       "originalDescription": "JOHOR BAHRU: Alasan datang ke rumah teman lelaki untuk bantu memasak dan menjaganya yang dikatakan patah tangan, gagal `menyelamatkan’ sepasang kekasih daripada ditahan Jabatan Agama Islam Negeri Johor (JAINJ) kerana disyaki berkhalwat.",
       "translated": false,
       "translationStatus": "not_required",
@@ -335,7 +760,7 @@
       "sourceCountry": "Malaysia",
       "region": "",
       "publishedAt": "2026-12-19T21:31:03+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1767794/alasan-bantu-masak-jaga-teman-lelaki-patah-kaki-pasangan-dicekup-khalwat"
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1767794/alasan-bantu-masak-jaga-teman-lelaki-patah-tangan-pasangan-dicekup"
     },
     {
       "id": "16c14e1b75c316d4",
@@ -12360,432 +12785,6 @@
       "region": "",
       "publishedAt": "2026-12-17T03:41:53+00:00",
       "originalUrl": "https://muhammadiyah.or.id/2026/12/sibermu-jajaki-kolaborasi-dengan-seameo-sen-dorong-pendidikan-inklusif"
-    },
-    {
-      "id": "68e05db81ea9574e",
-      "title": "Penjaga Perbatasan Raih Dua Penghargaan di Bidang Relawan",
-      "description": "Direktorat Jenderal Penjaga Perbatasan Arab Saudi meraih dua penghargaan atas kinerja dan inisiatif relawan pada peringatan Hari Relawan Saudi 2026.",
-      "originalTitle": "Penjaga Perbatasan Raih Dua Penghargaan di Bidang Relawan",
-      "originalDescription": "Direktorat Jenderal Penjaga Perbatasan Arab Saudi meraih dua penghargaan atas kinerja dan inisiatif relawan pada peringatan Hari Relawan Saudi 2026.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797456420476-rwM6iClO.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T03:32:03+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/jmwpokj0x"
-    },
-    {
-      "id": "b09ead71028d39d6",
-      "title": "BMKG Arab Saudi Peringatkan Kabut dan Angin Kencang di Wilayah Timur",
-      "description": "Pusat Meteorologi Nasional Arab Saudi mengeluarkan peringatan kabut dan angin kencang di sejumlah kota dan wilayah di bagian timur.",
-      "originalTitle": "BMKG Arab Saudi Peringatkan Kabut dan Angin Kencang di Wilayah Timur",
-      "originalDescription": "Pusat Meteorologi Nasional Arab Saudi mengeluarkan peringatan kabut dan angin kencang di sejumlah kota dan wilayah di bagian timur.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797478096270-JXHrwDz1.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T03:30:02+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/56f1gpl0t"
-    },
-    {
-      "id": "b3d3711c850237ed",
-      "title": "Kejinya Dwi Bagus Sempat Ingin Larutkan Jasad Dini dan Anak Pakai Air Aki",
-      "description": "Polisi mengungkap fakta baru dalam kasus Dwi Bagus Martono. Dwi Bagus sempat berencana melarutkan jasad Dini dan anaknya dengan air aki sebelum membakar korban.",
-      "originalTitle": "Kejinya Dwi Bagus Sempat Ingin Larutkan Jasad Dini dan Anak Pakai Air Aki",
-      "originalDescription": "Polisi mengungkap fakta baru dalam kasus Dwi Bagus Martono. Dwi Bagus sempat berencana melarutkan jasad Dini dan anaknya dengan air aki sebelum membakar korban.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/dwi-bagus-martono-1797427481640_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T03:29:42+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8801812/kejinya-dwi-bagus-sempat-ingin-larutkan-jasad-dini-dan-anak-pakai-air-aki"
-    },
-    {
-      "id": "1ddff403d8dfbc5f",
-      "title": "SiberMu Bidik Guru Indonesia di Luar Negeri melalui Program Mikrokredensial",
-      "description": "MUHAMMADIYAH.OR.ID KUALA LUMPUR – Universitas Siber Muhammadiyah (SiberMu) siap memperluas jangkauan program mikrokredensial bagi guru Indonesia di luar negeri. Kesiapan tersebut disampaikan Rektor SiberMu, Bambang Riyanta, saat bertemu Atase Pendidikan dan Kebudayaan (Atdikbud) Kedutaan Besar Republik Indonesia (KBRI) Kuala Lumpur, Ahmad Romadhoni Surya Putra, di Kantor Atdikbud KBRI Kuala Lumpur, pada Jumat (11/12). Dalam pertemuan […] The post SiberMu Bidik Guru Indonesia di Luar Negeri melalui Program Mikrokredensial appeared first on Muhammadiyah .",
-      "originalTitle": "SiberMu Bidik Guru Indonesia di Luar Negeri melalui Program Mikrokredensial",
-      "originalDescription": "MUHAMMADIYAH.OR.ID KUALA LUMPUR – Universitas Siber Muhammadiyah (SiberMu) siap memperluas jangkauan program mikrokredensial bagi guru Indonesia di luar negeri. Kesiapan tersebut disampaikan Rektor SiberMu, Bambang Riyanta, saat bertemu Atase Pendidikan dan Kebudayaan (Atdikbud) Kedutaan Besar Republik Indonesia (KBRI) Kuala Lumpur, Ahmad Romadhoni Surya Putra, di Kantor Atdikbud KBRI Kuala Lumpur, pada Jumat (11/12). Dalam pertemuan […] The post SiberMu Bidik Guru Indonesia di Luar Negeri melalui Program Mikrokredensial appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Sibermu.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T03:28:52+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/sibermu-bidik-guru-indonesia-di-luar-negeri-melalui-program-mikrokredensial"
-    },
-    {
-      "id": "b2deaeac38966c71",
-      "title": "Dua Rudal Houthi Ditembak Jatuh di Wilayah Timur Arab Saudi",
-      "description": "Pertahanan udara Arab Saudi berhasil mencegat dan menghancurkan dua rudal balistik yang diluncurkan kelompok Houthi ke arah timur kerajaan.",
-      "originalTitle": "Dua Rudal Houthi Ditembak Jatuh di Wilayah Timur Arab Saudi",
-      "originalDescription": "Pertahanan udara Arab Saudi berhasil mencegat dan menghancurkan dua rudal balistik yang diluncurkan kelompok Houthi ke arah timur kerajaan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797477977283-l_CdY91q.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T03:27:52+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/fpbtm2sdi"
-    },
-    {
-      "id": "a155fa24395fcb4f",
-      "title": "Majelis Diktilitbang Perluas Peran LPTK PTMA dalam Peningkatan Kompetensi Guru",
-      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Majelis Pendidikan Tinggi, Penelitian, dan Pengembangan (Diktilitbang) Pimpinan Pusat (PP) Muhammadiyah menjalin kerja sama dengan Direktorat Guru Pendidikan Menengah dan Pendidikan Khusus (PMPK), Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) RI. Kolaborasi ini diarahkan untuk meningkatkan kompetensi guru pada jenjang sekolah menengah atas (SMA), sekolah menengah kejuruan (SMK), dan sekolah luar biasa (SLB). […] The post Majelis Diktilitbang Perluas Peran LPTK PTMA dalam Peningkatan Kompetensi Guru appeared first on Muhammadiyah .",
-      "originalTitle": "Majelis Diktilitbang Perluas Peran LPTK PTMA dalam Peningkatan Kompetensi Guru",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Majelis Pendidikan Tinggi, Penelitian, dan Pengembangan (Diktilitbang) Pimpinan Pusat (PP) Muhammadiyah menjalin kerja sama dengan Direktorat Guru Pendidikan Menengah dan Pendidikan Khusus (PMPK), Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) RI. Kolaborasi ini diarahkan untuk meningkatkan kompetensi guru pada jenjang sekolah menengah atas (SMA), sekolah menengah kejuruan (SMK), dan sekolah luar biasa (SLB). […] The post Majelis Diktilitbang Perluas Peran LPTK PTMA dalam Peningkatan Kompetensi Guru appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Majelis-Diktilitbang-Perluas-Peran-LPTK-PTMA-dalam-Peningkatan-Kompetensi-Guru.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T02:21:59+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/majelis-diktilitbang-perluas-peran-lptk-ptma-dalam-peningkatan-kompetensi-guru"
-    },
-    {
-      "id": "06957bbca0c7ec67",
-      "title": "Anggota dari kelompok far-right Tommy Robinson menyelesaikan perjalanan kepada peringatan hukum tidak mengalami peringatan hukum karena mengganggu jurnalis. \n\nTommy Robinson, seorang anggota dari kelompok far-right, berhasil menghindari peringatan hukum karena mengganggu jurnalis. \n\nTommy Robinson, seorang pemimpin dari kelompok far-right, mengambil kesempatan untuk menghindari peringatan hukum karena melanggar undang-undang dengan mengganggu jurnalis. \n\nTommy Robinson, seorang pemimpin far-right, menyelesaikan peringatan hukum karena mengganggu jurnalis.",
-      "description": "Aktivis anti-Islam asal Inggris, Tommy Robinson, berhasil menghindari hukuman penjara setelah dinyatakan bersalah atas tuduhan mengintimidasi dua jurnalis.",
-      "originalTitle": "Far-right Tommy Robinson avoids jail for harassing journalists",
-      "originalDescription": "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797473938.jpg?resize=1620%2C1080&quality=80",
-      "category": "Islamofobia dan Diskriminasi",
-      "tags": [
-        "Islamofobia dan Diskriminasi"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T02:20:35+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists"
-    },
-    {
-      "id": "c444a2645451acdf",
-      "title": "Sebelum Tewas, Santri di Tasikmalaya Sempat Menangis Minta Dijemput Keluarga",
-      "description": "Keluarga santri MH (17), yang meninggal di Tasikmalaya, curiga ada penganiayaan. Mereka laporkan ke polisi setelah menemukan kejanggalan pada jenazah.",
-      "originalTitle": "Sebelum Tewas, Santri di Tasikmalaya Sempat Menangis Minta Dijemput Keluarga",
-      "originalDescription": "Keluarga santri MH (17), yang meninggal di Tasikmalaya, curiga ada penganiayaan. Mereka laporkan ke polisi setelah menemukan kejanggalan pada jenazah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/suasana-pemakaman-hasbi-alfaqih-di-sukabumi-santri-yang-tewas-di-ponpes-tasikmalaya-1797400155442_169.jpeg?w=360&q=90",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T02:18:40+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8801731/sebelum-tewas-santri-di-tasikmalaya-sempat-menangis-minta-dijemput-keluarga"
-    },
-    {
-      "id": "c12ff733c50bcedf",
-      "title": "Tiga Pesan Strategis Haedar Nashir untuk Kampus Muhammadiyah Berdaya Saing",
-      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, menyampaikan tiga pesan strategis kepada pimpinan Perguruan Tinggi Muhammadiyah dan ‘Aisyiyah (PTMA) dalam menghadapi dinamika pendidikan tinggi serta berdaya saing. Pesan tersebut mencakup pentingnya perencanaan strategis jangka panjang, pendampingan antarkampus secara sistematis, serta menjaga fokus pengembangan akademik. Pesan itu disampaikan Haedar dalam amanat pembukaan […] The post Tiga Pesan Strategis Haedar Nashir untuk Kampus Muhammadiyah Berdaya Saing appeared first on Muhammadiyah .",
-      "originalTitle": "Tiga Pesan Strategis Haedar Nashir untuk Kampus Muhammadiyah Berdaya Saing",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, menyampaikan tiga pesan strategis kepada pimpinan Perguruan Tinggi Muhammadiyah dan ‘Aisyiyah (PTMA) dalam menghadapi dinamika pendidikan tinggi serta berdaya saing. Pesan tersebut mencakup pentingnya perencanaan strategis jangka panjang, pendampingan antarkampus secara sistematis, serta menjaga fokus pengembangan akademik. Pesan itu disampaikan Haedar dalam amanat pembukaan […] The post Tiga Pesan Strategis Haedar Nashir untuk Kampus Muhammadiyah Berdaya Saing appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Tiga-Pesan-Strategis-Haedar-Nashir-untuk-Kampus-Muhammadiyah-Berdaya-Saing.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T01:59:38+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/tiga-pesan-strategis-haedar-nashir-untuk-kampus-muhammadiyah-berdaya-saing"
-    },
-    {
-      "id": "435466d7a289ff4a",
-      "title": "Haedar Nashir Ingatkan PTMA Siapkan Strategi Menghadapi Tantangan Masa Depan",
-      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir apresiasi semangat berkemajuan yang menjadi tradisi di Perguruan Tinggi Muhammadiyah-’Aisyiyah (PTMA). Apresiasi itu disampaikan Haedar Nashir pada Rabu (16/12) dalam agenda Rapat Koordinasi Nasional (Rakornas) PTMA di Hotel Mercure Batavia, Jakarta Barat. Menurut Haedar, kemajuan yang berhasil diraih oleh PTMA di banyak aspek layak […] The post Haedar Nashir Ingatkan PTMA Siapkan Strategi Menghadapi Tantangan Masa Depan appeared first on Muhammadiyah .",
-      "originalTitle": "Haedar Nashir Ingatkan PTMA Siapkan Strategi Menghadapi Tantangan Masa Depan",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir apresiasi semangat berkemajuan yang menjadi tradisi di Perguruan Tinggi Muhammadiyah-’Aisyiyah (PTMA). Apresiasi itu disampaikan Haedar Nashir pada Rabu (16/12) dalam agenda Rapat Koordinasi Nasional (Rakornas) PTMA di Hotel Mercure Batavia, Jakarta Barat. Menurut Haedar, kemajuan yang berhasil diraih oleh PTMA di banyak aspek layak […] The post Haedar Nashir Ingatkan PTMA Siapkan Strategi Menghadapi Tantangan Masa Depan appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/4.-Haedar-Nashir-Ingatkan-PTMA-Siapkan-Strategi-Menghadapi-Tantangan-Masa-Depan.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T01:50:03+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/haedar-nashir-ingatkan-ptma-siapkan-strategi-menghadapi-tantangan-masa-depan"
-    },
-    {
-      "id": "2b6f9e3983138b0d",
-      "title": "مجلس الأمن يفشل في كسر الجمود بشأن الأمين العام المقبل للأمم المتحدة",
-      "description": "Poll tinggal minggu Jumat menunjukkan pemisahkan antara penyelaras keamanan seluruh bagian pentadbirannya yang sempit.",
-      "originalTitle": "Security Council fails to break deadlock over next UN secretary-general",
-      "originalDescription": "Wednesday's straw poll reflects divisions among the Security Council's five permanent members.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2011/08/201183192527283734_20.jpeg?resize=1200%2C675",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T01:48:50+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
-    },
-    {
-      "id": "739380c5b2b3d9a4",
-      "title": "Dakwah Mendunia Menjadi Karakter Khas Muhammadiyah",
-      "description": "MUHAMMADIYAH.OR.ID, JEPANG – Pimpinan Cabang Istimewa Muhammadiyah (PCIM) Jepang menyelenggarakan Musyawarah Cabang Istimewa (MUSCABI) pada Ahad, (13/12), bertempat di Fukuoka International Scholarship Foundation, Fukuoka, Jepang. Kegiatan ini menjadi momentum penting bagi konsolidasi organisasi, evaluasi kepengurusan, serta penguatan peran Muhammadiyah dalam memberikan kontribusi bagi masyarakat Indonesia dan komunitas internasional di Jepang. Agenda ini dihadiri oleh Pimpinan […] The post Dakwah Mendunia Menjadi Karakter Khas Muhammadiyah appeared first on Muhammadiyah .",
-      "originalTitle": "Dakwah Mendunia Menjadi Karakter Khas Muhammadiyah",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, JEPANG – Pimpinan Cabang Istimewa Muhammadiyah (PCIM) Jepang menyelenggarakan Musyawarah Cabang Istimewa (MUSCABI) pada Ahad, (13/12), bertempat di Fukuoka International Scholarship Foundation, Fukuoka, Jepang. Kegiatan ini menjadi momentum penting bagi konsolidasi organisasi, evaluasi kepengurusan, serta penguatan peran Muhammadiyah dalam memberikan kontribusi bagi masyarakat Indonesia dan komunitas internasional di Jepang. Agenda ini dihadiri oleh Pimpinan […] The post Dakwah Mendunia Menjadi Karakter Khas Muhammadiyah appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/1.-Syafiq-A.-Mughni-Dakwah-Mendunia-Menjadi-Karakter-Khas-Muhammadiyah.jpeg",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T01:40:29+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/dakwah-mendunia-menjadi-karakter-khas-muhammadiyah"
-    },
-    {
-      "id": "59646955a64868bc",
-      "title": "Menganiaya Sesama Muslim, Perbuatan yang Bisa Mencabut Iman dari Hati",
-      "description": "JAKARTA -- Menganiaya sesama manusia bukan sekadar perbuatan dosa, tetapi juga dapat menjadi penyebab tercabutnya iman dari dalam hati. Bahkan, dosa yang berkaitan dengan hak sesama manusia dinilai lebih...",
-      "originalTitle": "Menganiaya Sesama Muslim, Perbuatan yang Bisa Mencabut Iman dari Hati",
-      "originalDescription": "JAKARTA -- Menganiaya sesama manusia bukan sekadar perbuatan dosa, tetapi juga dapat menjadi penyebab tercabutnya iman dari dalam hati. Bahkan, dosa yang berkaitan dengan hak sesama manusia dinilai lebih...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/penyekapan-dan-penganiayaan-ilustrasi-_150220143355-417.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T01:40:17+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq61z5430/menganiaya-sesama-muslim-perbuatan-yang-bisa-mencabut-iman-dari-hati"
-    },
-    {
-      "id": "a64e4125390876e4",
-      "title": "Muhammadiyah Terima Kunjungan Mufti Irkutsk, Bahas Kehidupan Muslim di Rusia",
-      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Kemuftian Wilayah Irkutsk Rusia mengunjungi Kantor Pimpinan Pusat (PP) Muhammadiyah di Jakarta pada Senin (14/12). Dalam hal ini Kemuftian Wilayah Irkutsk Rusia diwakili oleh Farid Hazrat Mingaleev selaku Ketua Kemuftian Baikal dan Ms. Makhmutova Rakhima Khafizovna. Kunjungan keduanya diterima oleh Lembaga Hubungan dan Kerjasama Internasional (LHKI) Pimpinan Pusat (PP) Muhammadiyah yang dalam […] The post Muhammadiyah Terima Kunjungan Mufti Irkutsk, Bahas Kehidupan Muslim di Rusia appeared first on Muhammadiyah .",
-      "originalTitle": "Muhammadiyah Terima Kunjungan Mufti Irkutsk, Bahas Kehidupan Muslim di Rusia",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Kemuftian Wilayah Irkutsk Rusia mengunjungi Kantor Pimpinan Pusat (PP) Muhammadiyah di Jakarta pada Senin (14/12). Dalam hal ini Kemuftian Wilayah Irkutsk Rusia diwakili oleh Farid Hazrat Mingaleev selaku Ketua Kemuftian Baikal dan Ms. Makhmutova Rakhima Khafizovna. Kunjungan keduanya diterima oleh Lembaga Hubungan dan Kerjasama Internasional (LHKI) Pimpinan Pusat (PP) Muhammadiyah yang dalam […] The post Muhammadiyah Terima Kunjungan Mufti Irkutsk, Bahas Kehidupan Muslim di Rusia appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/PP-Muhammadiyah.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T01:31:06+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhammadiyah-terima-kunjungan-mufti-irkutsk-bahas-kehidupan-muslim-di-rusia"
-    },
-    {
-      "id": "faef790f195eae14",
-      "title": "Sikap Uni Eropa Terhadap Kekerasan Pemukim dan Masa Depan Palestina",
-      "description": "RAMALLAH -- Perwakilan Tinggi Uni Eropa (UE) untuk Urusan Luar Negeri dan Kebijakan Keamanan, Kaja Kallas, menyatakan pada Selasa (15/12/2026) bahwa kekerasan pemukim Israel dan ekspansi permukiman telah menggerus...",
-      "originalTitle": "Sikap Uni Eropa Terhadap Kekerasan Pemukim dan Masa Depan Palestina",
-      "originalDescription": "RAMALLAH -- Perwakilan Tinggi Uni Eropa (UE) untuk Urusan Luar Negeri dan Kebijakan Keamanan, Kaja Kallas, menyatakan pada Selasa (15/12/2026) bahwa kekerasan pemukim Israel dan ekspansi permukiman telah menggerus...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261210185037-714.png",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T01:25:33+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq61al430/sikap-uni-eropa-terhadap-kekerasan-pemukim-dan-masa-depan-palestina"
-    },
-    {
-      "id": "224af13ae5f168c0",
-      "title": "Usai Serangan di Milwaukee, Anggota Kongres AS Kecam Pernyataan Islamofobia",
-      "description": "WASHINGTON -- Sejumlah anggota Kongres Amerika Serikat berkumpul di luar gedung Capitol AS di Washington, DC, pada Selasa (15/12/2026) untuk mengecam ujaran kebencian serta pernyataan bernada Islamofobia yang dilontarkan...",
-      "originalTitle": "Usai Serangan di Milwaukee, Anggota Kongres AS Kecam Pernyataan Islamofobia",
-      "originalDescription": "WASHINGTON -- Sejumlah anggota Kongres Amerika Serikat berkumpul di luar gedung Capitol AS di Washington, DC, pada Selasa (15/12/2026) untuk mengecam ujaran kebencian serta pernyataan bernada Islamofobia yang dilontarkan...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/islamofobia-ilustrasi-_120501141404-460.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T01:10:52+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq60m4430/usai-serangan-di-milwaukee-anggota-kongres-as-kecam-pernyataan-islamofobia"
-    },
-    {
-      "id": "ad03fc0cc440e1a2",
-      "title": "Tantangan Petugas Haji 2027 di tengah Perubahan Aturan Saudi",
-      "description": "JAKARTA -- Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, mengatakan penyelenggaraan haji 2027 akan memiliki pola berbeda dibandingkan tahun-tahun sebelumnya. Jika sebelumnya petugas haji didorong terlibat...",
-      "originalTitle": "Tantangan Petugas Haji 2027 di tengah Perubahan Aturan Saudi",
-      "originalDescription": "JAKARTA -- Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, mengatakan penyelenggaraan haji 2027 akan memiliki pola berbeda dibandingkan tahun-tahun sebelumnya. Jika sebelumnya petugas haji didorong terlibat...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261214084749-179.png",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T01:10:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq60ch430/tantangan-petugas-haji-2027-di-tengah-perubahan-aturan-saudi"
     }
   ]
 }
