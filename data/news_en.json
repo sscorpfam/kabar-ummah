@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-20T23:35:17.916856+00:00",
+  "lastUpdated": "2026-12-21T05:38:41.550097+00:00",
   "total": 500,
   "newArticles": 240,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
-      "filteredFootball": 1,
+      "accepted": 5,
+      "filtered": 20,
+      "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -23,12 +23,12 @@
       "name": "BBC World",
       "status": "success",
       "raw": 22,
-      "accepted": 0,
-      "filtered": 22,
+      "accepted": 3,
+      "filtered": 19,
       "filteredFootball": 0,
-      "translated": 22,
-      "translationPartial": 0,
-      "translationFailed": 0,
+      "translated": 19,
+      "translationPartial": 2,
+      "translationFailed": 1,
       "error": null
     },
     {
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 14,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,22 +93,22 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 6,
+      "filtered": 94,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
       "status": "success",
       "raw": 10,
-      "accepted": 10,
-      "filtered": 0,
+      "accepted": 9,
+      "filtered": 1,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 48,
-      "accepted": 29,
-      "filtered": 19,
+      "raw": 49,
+      "accepted": 25,
+      "filtered": 24,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -155,9 +155,9 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 4,
-      "filtered": 6,
-      "filteredFootball": 0,
+      "accepted": 0,
+      "filtered": 10,
+      "filteredFootball": 1,
       "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 10,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,517 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 28,
-    "partialArticles": 19,
-    "failedArticles": 232,
-    "cacheEntries": 15217
+    "translatedArticles": 31,
+    "partialArticles": 20,
+    "failedArticles": 236,
+    "cacheEntries": 15310
   },
   "images": {
     "found": 497,
     "missing": 3
   },
   "articles": [
+    {
+      "id": "31b1e11a1f7e24ca",
+      "title": "KSN attended as usual to the PMO building.",
+      "description": "PUTRAJAYA: Chief Secretary to the Government (CSG), Tan Sri Dr Shamsul Azri Abu Bakar, was seen attending the Prime Minister’s Office (PMO) building as usual, here, as the country faces the latest political developments following the decision of Barisan Nasional (BN) and UMNO to withdraw support for the Anwar Ibrahim‑led Unity Government.",
+      "originalTitle": "KSN hadir seperti biasa ke bangunan PMO",
+      "originalDescription": "PUTRAJAYA: Ketua Setiausaha Negara (KSN), Tan Sri Dr Shamsul Azri Abu Bakar, dilihat hadir seperti biasa ke bangunan Pejabat Perdana Menteri (PMO), di sini, ketika negara berdepan perkembangan politik terbaru susulan keputusan Barisan Nasional (BN) dan UMNO menarik balik sokongan terhadap Kerajaan Perpaduan pimpinan Anwar Ibrahim.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BH21KSNDATANG-O_BHfield_image_listing_featured_v2.var_1797828384.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-21T12:46:25+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1769818/ksn-hadir-seperti-biasa-ke-bangunan-pmo"
+    },
+    {
+      "id": "b417498fb5fa9bf0",
+      "title": "Bank Islam advises customers to reinstall BIMB Mobile",
+      "description": "Kuala Lumpur: Bank Islam Malaysia Bhd (Bank Islam) recommends that customers who are still facing problems log in to the BIMB Mobile app to reinstall the application in order to complete the digital banking access verification process.",
+      "originalTitle": "Bank Islam saran pelanggan pasang semula BIMB Mobile",
+      "originalDescription": "Kuala Lumpur: Bank Islam Malaysia Bhd (Bank Islam), menyarankan pelanggan yang masih berdepan masalah untuk log masuk ke aplikasi BIMB Mobile supaya memasang semula aplikasi berkenaan bagi melengkapkan proses pengesahan akses perbankan digital.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/bimb21dis_BHfield_image_listing_featured_v2.var_1797826658.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-21T12:18:14+00:00",
+      "originalUrl": "https://www.bharian.com.my/bisnes/korporat/2026/12/1769771/bank-islam-saran-pelanggan-pasang-semula-bimb-mobile"
+    },
+    {
+      "id": "8cc8774f798d79a9",
+      "title": "Houthi attacks LPG company at Jeddah port.",
+      "description": "RIYADH: The coalition led by Saudi Arabia fighting the Houthi rebels in Yemen on Sunday reported that the group attacked a liquefied petroleum gas (LPG) company in the city of Jeddah.",
+      "originalTitle": "Houthi serang syarikat LPG di pelabuhan Jeddah",
+      "originalDescription": "RIYADH: Pakatan diketuai Arab Saudi yang memerangi pemberontak Houthi di Yaman pada Ahad memaklumkan kumpulan itu menyerang sebuah syarikat gas petroleum cecair (LPG) di bandar Jeddah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/bh21atak-o_BHfield_image_listing_featured_v2.var_1797824259.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-21T11:37:40+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1769709/houthi-serang-syarikat-lpg-di-pelabuhan-jeddah"
+    },
+    {
+      "id": "5a18c8551d18ee52",
+      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+      "description": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
+      "originalTitle": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+      "originalDescription": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b28a78b-1797826443.jpg?resize=1200%2C675",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-21T05:20:53+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
+    },
+    {
+      "id": "7a6c506fdcdb0c7b",
+      "title": "Religious organizations and Islamic boarding schools are targeted to become a source of new entrepreneurs.",
+      "description": "I’m happy to translate the full passage for you. Could you please provide the complete Indonesian text that you’d like translated?",
+      "originalTitle": "Organisasi keagamaan dan pesantren ditarget jadi sumber wirausaha baru",
+      "originalDescription": "Menteri Koordinator Bidang Pemberdayaan Masyarakat Abdul Muhaimin Iskandar mengatakan organisasi keagamaan, lembaga ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/WhatsApp-Image-2026-12-17-at-21.05.15.jpeg",
+      "category": "Message trends and Madrassa",
+      "tags": [
+        "Message trends and Madrassa"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T05:07:05+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5930384/organisasi-keagamaan-dan-pesantren-ditarget-jadi-sumber-wirausaha-baru"
+    },
+    {
+      "id": "d1f0c5d635059242",
+      "title": "Muhammadiyah Strengthens Hajj Dam Service, Pilgrims Now Find It Easier to Pay from Their Home Country",
+      "description": "MUHAMMADIYAH.OR.ID, BOGOR – The Ministry of Hajj and Umrah issued Circular Letter (SE) No. S‑50/BN/2026 regarding the Choice of Hajj Type and the Implementation of Dam Payment. This policy regulates the choice of hajj type as well as the procedure for dam payment, including providing legal certainty and protecting pilgrims from unofficial payment practices. Through this policy, hajj pilgrims can fulfill dam payments in Indonesia. […] The post Muhammadiyah Perkuat Layanan Dam Haji, Jemaah Kini Lebih Mudah Membayar dari Tanah Air appeared first on Muhammadiyah.",
+      "originalTitle": "Muhammadiyah Perkuat Layanan Dam Haji, Jemaah Kini Lebih Mudah Membayar dari Tanah Air",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, BOGOR – Kementerian Haji dan Umrah menerbitkan Surat Edaran (SE) Nomor S-50/BN/2026 tentang Pilihan Jenis Haji dan Pelaksanaan Pembayaran Dam. Kebijakan ini mengatur pilihan jenis haji sekaligus tata cara pembayaran dam, termasuk memberikan kepastian hukum dan melindungi jemaah dari praktik pembayaran tidak resmi. Melalui kebijakan tersebut, jemaah haji dapat menunaikan pembayaran dam di Indonesia. […] The post Muhammadiyah Perkuat Layanan Dam Haji, Jemaah Kini Lebih Mudah Membayar dari Tanah Air appeared first on Muhammadiyah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Lazismu-Perkuat-Layanan-Dam-Haji-Jemaah-Kini-Lebih-Mudah-Membayar-dari-Tanah-Air.jpeg",
+      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
+      "tags": [
+        "and Haji with its suburbs, and Umrah with its suburbs,"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T04:55:28+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhammadiyah-perkuat-layanan-dam-haji-jemaah-kini-lebih-mudah-membayar-dari-tanah-air"
+    },
+    {
+      "id": "95e369db5f264c49",
+      "title": "Makkah Marathon 2026: When Sports Become a Bridge of Diplomacy for Indonesian and Saudi Hajj",
+      "description": "MAKKAH -- The diplomatic relations between Indonesia and the Kingdom of Saudi Arabia in the implementation of hajj worship are not just carried out through official meetings and negotiation tables. The closeness of the two countries is also built through sports. That can be seen...",
+      "originalTitle": "Makkah Marathon 2026: Saat Olahraga Menjadi Jembatan Diplomasi Haji RI-Saudi",
+      "originalDescription": "MAKKAH -- Diplomasi Indonesia dan Arab Saudi dalam penyelenggaraan ibadah haji tak hanya dilakukan melalui pertemuan resmi dan meja perundingan. Kedekatan kedua negara juga dibangun melalui olahraga. Hal itu terlihat...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261221113334-290.png",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "and Haji with its suburbs, and Umrah with its suburbs,"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T04:48:47+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqdpdb366/makkah-marathon-2026-saat-olahraga-menjadi-jembatan-diplomasi-haji-risaudi"
+    },
+    {
+      "id": "356d40cd9ce1769f",
+      "title": "The Ministry of Education Fajar Dorong AUM Muhammadiyah to Transform from Quantity to Quality",
+      "description": "Muhammadiyah.OR.ID, Sidoarjo – Enhancing service quality and professionalism is the main development agenda for Amal Usaha Muhammadiyah (AUM). After infrastructure refurbishment, the next challenge is to ensure that every Muhammadiyah educational institution is able to provide quality services and become the community's first choice. This message was delivered by the Deputy Minister of Basic and Secondary Education (Wamendikdasmen) Fajar Riza Ul Haq during the Morning Leadership Discussion […] The post Wamendikdasmen Fajar Encourages Muhammadiyah's AUM to Transform from Quantity to Quality first appeared on Muhammadiyah.",
+      "originalTitle": "Wamendikdasmen Fajar Dorong AUM Muhammadiyah Bertransformasi dari Kuantitas ke Kualitas",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, SIDOARJO – Peningkatan kualitas layanan dan profesionalitas menjadi agenda utama pengembangan Amal Usaha Muhammadiyah (AUM). Setelah pembenahan infrastruktur, tantangan berikutnya adalah memastikan setiap lembaga pendidikan Muhammadiyah mampu menghadirkan layanan bermutu dan menjadi pilihan utama masyarakat. Pesan tersebut disampaikan Wakil Menteri Pendidikan Dasar dan Menengah (Wamendikdasmen) Fajar Riza Ul Haq dalam Kajian Ahad Pagi Pimpinan […] The post Wamendikdasmen Fajar Dorong AUM Muhammadiyah Bertransformasi dari Kuantitas ke Kualitas appeared first on Muhammadiyah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Wamendikdasmen-Fajar-Dorong-AUM-Muhammadiyah-Bertransformasi-dari-Kuantitas-ke-Kualitas.jpeg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T04:40:51+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/wamendikdasmen-fajar-dorong-aum-muhammadiyah-bertransformasi-dari-kuantitas-ke-kualitas"
+    },
+    {
+      "id": "32bb622db4b90cd6",
+      "title": "Metro Jaya Commander Kapolda gathers request for re-autopsy of SS funeral body",
+      "description": "Metro Jaya Commander of the Indonesian National Police, Komjen Dadang Hartanto, announced that the forensic team will accommodate the request for a re-autopsy of the SS's corpse...",
+      "originalTitle": "Kapolda Metro Jaya tampung permintaan autopsi ulang jenazah SS",
+      "originalDescription": "Kapolda Metro Jaya Komjen Pol. Dadang Hartanto menyatakan jajarannya menampung permintaan autopsi ulang jenazah SS yang ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/115135.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T04:27:37+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5930321/kapolda-metro-jaya-tampung-permintaan-autopsi-ulang-jenazah-ss"
+    },
+    {
+      "id": "af77025ecd4622c8",
+      "title": "When does the Fasting of Ayyamul Qiblah begin in the Month of Rajab? Here is the Version of Muhammadiyah and NU",
+      "description": "JAKARTA - The Muslim community will soon enter the implementation period of the Ayyamul Bidh or White Days fasting, also known as Sawm Rajab, in the Hijri year 1448. This sunnah fasting is carried out on every 13th and 14th day,...",
+      "originalTitle": "Kapan Puasa Ayyamul Bidh di Bulan Rajab Dimulai? Ini Versi Muhammadiyah dan NU",
+      "originalDescription": "JAKARTA -- Umat Islam akan segera memasuki waktu pelaksanaan puasa Ayyamul Bidh atau puasa hari-hari putih pada bulan Rajab 1448 Hijriyah. Puasa sunnah ini dilaksanakan setiap tanggal 13, 14,...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi-berkah-memuliakan_241201091414-912.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T04:23:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqdmyl366/kapan-puasa-ayyamul-bidh-di-bulan-rajab-dimulai-ini-versi-muhammadiyah-dan-nu"
+    },
+    {
+      "id": "ade9be7ac54e7657",
+      "title": "Academician: Mother urged to speak digital to protect family",
+      "description": "A student from Universitas Islam Negeri Prof. KH. Saifuddin Zuhri (UIN Saizu) Purwokerto, Muridan, declares that his mother has...",
+      "originalTitle": "Akademisi: Ibu dituntut cakap digital untuk lindungi keluarga",
+      "originalDescription": "Akademisi Universitas Islam Negeri Prof KH Saifuddin Zuhri (UIN Saizu) Purwokerto Muridan menyatakan ibu memiliki ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/1001393952.jpg",
+      "category": "Islamic Education",
+      "tags": [
+        "Islamic Education"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T03:50:26+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5930294/akademisi-ibu-dituntut-cakap-digital-untuk-lindungi-keluarga"
+    },
+    {
+      "id": "28c026498cd334b0",
+      "title": "Metro Jaya Commander Kapolda ensures objective disclosure of SS death case",
+      "description": "Kapolda Metro Jaya Komjen Pol Dadang Hartanto memastikan prarekonstruksi kasus kematian korban berinisial SS di ...",
+      "originalTitle": "Kapolda Metro Jaya pastikan kasus kematian SS diungkap secara objektif",
+      "originalDescription": "Kapolda Metro Jaya Komjen Pol Dadang Hartanto memastikan prarekonstruksi kasus kematian korban berinisial SS di ...",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/115126.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T03:46:41+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5930288/kapolda-metro-jaya-pastikan-kasus-kematian-ss-diungkap-secara-objektif"
+    },
+    {
+      "id": "c7db45f6aaa63ebe",
+      "title": "Viral: Resident Suspected of Being Attacked by Motorcycle Gang in Bogor, Police Investigate",
+      "description": "Seorang warga menjadi korban penyerangan geng motor di Ciomas, Bogor. Polisi sedang menyelidiki kejadian ini",
+      "originalTitle": "Viral Warga Diduga Dibacok Geng Motor di Bogor, Polisi Selidiki",
+      "originalDescription": "Seorang warga menjadi korban penyerangan geng motor di Ciomas, Bogor. Polisi sedang menyelidiki kejadian ini",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2016/02/23/c3ad05bf-33ea-42ee-a74b-4d5dc3786f54_169.jpg?w=360&q=90",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T03:41:26+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8806977/viral-warga-diduga-dibacok-geng-motor-di-bogor-polisi-selidiki"
+    },
+    {
+      "id": "c237850eac858dd9",
+      "title": "Tauhid Harus Menjadi Panglima di Tengah Kemajuan Teknologi",
+      "description": "MUHAMMADIYAH.OR.ID, BATANG – Konsolidasi Nasional dan Evaluasi Program Lembaga Pengembangan Pesantren Muhammadiyah (LP2M) resmi ditutup pada Ahad, (20/12) oleh Ketua Pimpinan Pusat Muhammadiyah, Saad Ibrahim. Saad memaparkan sekaligus juga mengajak pesantren Muhammadiyah untuk turut memberi dimensi ideologis dan teologis di dunia digital dan sains. Dalam konteks tersebut, Saadkemudian menyebut bahwa dunia digitalisasi tanpa poros tauhid […] The post Tauhid Harus Menjadi Panglima di Tengah Kemajuan Teknologi appeared first on Muhammadiyah .",
+      "originalTitle": "Tauhid Harus Menjadi Panglima di Tengah Kemajuan Teknologi",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, BATANG – Konsolidasi Nasional dan Evaluasi Program Lembaga Pengembangan Pesantren Muhammadiyah (LP2M) resmi ditutup pada Ahad, (20/12) oleh Ketua Pimpinan Pusat Muhammadiyah, Saad Ibrahim. Saad memaparkan sekaligus juga mengajak pesantren Muhammadiyah untuk turut memberi dimensi ideologis dan teologis di dunia digital dan sains. Dalam konteks tersebut, Saadkemudian menyebut bahwa dunia digitalisasi tanpa poros tauhid […] The post Tauhid Harus Menjadi Panglima di Tengah Kemajuan Teknologi appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Tauhid-Harus-Menjadi-Panglima-di-Tengah-Kemajuan-Teknologi.jpeg",
+      "category": "Message trends and Madrassa",
+      "tags": [
+        "Message trends and Madrassa"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T03:20:17+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/tauhid-harus-menjadi-panglima-di-tengah-kemajuan-teknologi"
+    },
+    {
+      "id": "894d6af41c66cc92",
+      "title": "Hadapi Era AI, LDK Muhammadiyah Perkuat Kapasitas Dai melalui Tajdid Digital",
+      "description": "MUHAMMADIYAH.OR.ID, TANGERANG – Lembaga Dakwah Komunitas (LDK) Pimpinan Pusat Muhammadiyah menyelenggarakan kegiatan Tajdid Digital di Universitas Muhammadiyah Tangerang (UMT), Sabtu (19/12). Kegiatan ini menjadi langkah strategis Muhammadiyah dalam memperkuat kapasitas para dai agar mampu beradaptasi dengan perkembangan teknologi digital dan menjawab tantangan dakwah di ruang virtual. Kegiatan tersebut dibuka secara resmi oleh Ketua Pimpinan Pusat […] The post Hadapi Era AI, LDK Muhammadiyah Perkuat Kapasitas Dai melalui Tajdid Digital appeared first on Muhammadiyah .",
+      "originalTitle": "Hadapi Era AI, LDK Muhammadiyah Perkuat Kapasitas Dai melalui Tajdid Digital",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, TANGERANG – Lembaga Dakwah Komunitas (LDK) Pimpinan Pusat Muhammadiyah menyelenggarakan kegiatan Tajdid Digital di Universitas Muhammadiyah Tangerang (UMT), Sabtu (19/12). Kegiatan ini menjadi langkah strategis Muhammadiyah dalam memperkuat kapasitas para dai agar mampu beradaptasi dengan perkembangan teknologi digital dan menjawab tantangan dakwah di ruang virtual. Kegiatan tersebut dibuka secara resmi oleh Ketua Pimpinan Pusat […] The post Hadapi Era AI, LDK Muhammadiyah Perkuat Kapasitas Dai melalui Tajdid Digital appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-08.28.40.jpeg",
+      "category": "Charge and Ulama",
+      "tags": [
+        "Charge and Ulama"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T03:16:44+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/hadapi-era-ai-ldk-muhammadiyah-perkuat-kapasitas-dai-melalui-tajdid-digital"
+    },
+    {
+      "id": "ade3f42ac66b5ff5",
+      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "description": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+      "originalTitle": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "originalDescription": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797819872.jpg?resize=1920%2C1080&quality=80",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-21T02:25:07+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions"
+    },
+    {
+      "id": "d138dbacecf2bcb7",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "originalTitle": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "originalDescription": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-21T02:10:32+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "2960bc3aadfc3e63",
+      "title": "Agung Danarto Tekankan Pesantren Muhammadiyah sebagai Penjaga Moralitas Persyarikatan",
+      "description": "MUHAMMADIYAH.OR.ID, BATANG — Lembaga Pengembangan Pesantren Pimpinan Pusat Muhammadiyah (LP2 PPM) menyelenggarakan agenda Konsolidasi Nasional dan Evaluasi Program Lembaga Pengembangan Pesantren Muhammadiyah (LP2M) di Pondok Modern Tazakka, Kabupaten Batang, pada 19–20 Desember 2026. Kegiatan strategis ini diikuti oleh 127 peserta dari unsur LP2 Pimpinan Pusat, Pimpinan Wilayah, serta Pimpinan Daerah Muhammadiyah se-Indonesia. Dalam amanat pembukaannya, […] The post Agung Danarto Tekankan Pesantren Muhammadiyah sebagai Penjaga Moralitas Persyarikatan appeared first on Muhammadiyah .",
+      "originalTitle": "Agung Danarto Tekankan Pesantren Muhammadiyah sebagai Penjaga Moralitas Persyarikatan",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, BATANG — Lembaga Pengembangan Pesantren Pimpinan Pusat Muhammadiyah (LP2 PPM) menyelenggarakan agenda Konsolidasi Nasional dan Evaluasi Program Lembaga Pengembangan Pesantren Muhammadiyah (LP2M) di Pondok Modern Tazakka, Kabupaten Batang, pada 19–20 Desember 2026. Kegiatan strategis ini diikuti oleh 127 peserta dari unsur LP2 Pimpinan Pusat, Pimpinan Wilayah, serta Pimpinan Daerah Muhammadiyah se-Indonesia. Dalam amanat pembukaannya, […] The post Agung Danarto Tekankan Pesantren Muhammadiyah sebagai Penjaga Moralitas Persyarikatan appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Agung-Danarto-Tekankan-Pesantren-Muhammadiyah-sebagai-Penjaga-Moralitas-Persyarikatan.jpeg",
+      "category": "Message trends and Madrassa",
+      "tags": [
+        "Message trends and Madrassa"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T01:41:19+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/agung-danarto-tekankan-pesantren-muhammadiyah-sebagai-penjaga-moralitas-persyarikatan"
+    },
+    {
+      "id": "e15583c855fc9942",
+      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "description": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+      "originalTitle": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "originalDescription": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG-20261217-WA0045-1-1797694685.jpg?resize=1200%2C630",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-21T00:10:26+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria"
+    },
+    {
+      "id": "f5953eddc1a1cf5e",
+      "title": "5 Facts of the Alkes Corruption Case That Ties Into the Governor's Brother Become the Accused",
+      "description": "Adik Gubernur Kaltim, Hijrah Mas'ud, ditetapkan sebagai tersangka korupsi pengadaan alat kesehatan. Kejagung menyita uang dan dokumen terkait kasus ini.",
+      "originalTitle": "5 Fakta Korupsi Alkes yang Jerat Adik Gubernur Kaltim Jadi Tersangka",
+      "originalDescription": "Adik Gubernur Kaltim, Hijrah Mas'ud, ditetapkan sebagai tersangka korupsi pengadaan alat kesehatan. Kejagung menyita uang dan dokumen terkait kasus ini.",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/jumpa-pers-kejagung-kasus-dugaan-korupsi-alat-kesehatan-kaltim-1797746045781_169.jpeg?w=360&q=90",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T23:45:12+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8806758/5-fakta-korupsi-alkes-yang-jerat-adik-gubernur-kaltim-jadi-tersangka"
+    },
     {
       "id": "c8dedbc20dcf86fd",
       "title": "World : France Reports 73,000 Demonstrators, 662 Arrests In Saturdayâ€™s Nationwide Protests",
@@ -412,6 +913,31 @@
       "region": "",
       "publishedAt": "2026-12-20T22:03:46+00:00",
       "originalUrl": "https://theislamicinformation.com/more/imam-schedule-masjid-al-haram-nabawi"
+    },
+    {
+      "id": "c08fc8fa69d638b2",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "originalTitle": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "originalDescription": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-20T21:06:14+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "ffc7270fc3474726",
@@ -567,6 +1093,31 @@
       "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify"
     },
     {
+      "id": "26b496ce563d2659",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "originalTitle": "Storm to cause 'problems with Christmas travel' in the US",
+      "originalDescription": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa3e/live/d9650800-fca0-11f1-b462-6bbda1ac84cb.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-20T18:20:30+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_campaign=rss&at_medium=RSS"
+    },
+    {
       "id": "6ee7ca37689c6e0c",
       "title": "The Bamusi Banten officials were inaugurated during Rakerda I of DPD PDI Perjuangan.",
       "description": "The management of the Indonesian Muslim Cultural Agency (Bamusi) of Banten Province was inaugurated as part of the Regional Working Meeting ...",
@@ -616,6 +1167,31 @@
       "region": "",
       "publishedAt": "2026-12-20T17:33:50+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1768865/keluarga-allahyarham-wan-ahmad-faris-saman-yayasan-islam-kelantan-sekolah"
+    },
+    {
+      "id": "52227b84c9daaf05",
+      "title": "Geger Penemuan Mayat Bayi di Halaman Masjid Bogor, Ada Surat Minta Dikuburkan",
+      "description": "Mayat bayi ditemukan terbungkus kain dalam plastik merah di masjid Tenjo, Bogor. Ditemukan uang dan surat permintaan untuk penguburan.",
+      "originalTitle": "Geger Penemuan Mayat Bayi di Halaman Masjid Bogor, Ada Surat Minta Dikuburkan",
+      "originalDescription": "Mayat bayi ditemukan terbungkus kain dalam plastik merah di masjid Tenjo, Bogor. Ditemukan uang dan surat permintaan untuk penguburan.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/07/ad74c05f-f503-42fe-812b-0e539c1e0926_169.jpg?w=360&q=90",
+      "category": "Mosque and Civilization",
+      "tags": [
+        "Mosque and Civilization"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T17:10:36+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8806681/geger-penemuan-mayat-bayi-di-halaman-masjid-bogor-ada-surat-minta-dikuburkan"
     },
     {
       "id": "8c2258822e3b7ed4",
@@ -1092,6 +1668,31 @@
       "region": "",
       "publishedAt": "2026-12-20T14:17:03+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5929952/wamenkeu-ri-sebut-jaringan-luas-hingga-pelosok-negeri-jadi-keunggulan-bri-dalam-melayani-masyarakat"
+    },
+    {
+      "id": "4c961b99e3eaba72",
+      "title": "Hujan Disertai Angin Kencang Bikin Pohon Tumbang hingga Banjir di Kota Bogor",
+      "description": "BPBD Kota Bogor melaporkan 18 bencana akibat hujan deras dan angin kencang, termasuk pohon tumbang dan longsor. Tidak ada korban jiwa dilaporkan.",
+      "originalTitle": "Hujan Disertai Angin Kencang Bikin Pohon Tumbang hingga Banjir di Kota Bogor",
+      "originalDescription": "BPBD Kota Bogor melaporkan 18 bencana akibat hujan deras dan angin kencang, termasuk pohon tumbang dan longsor. Tidak ada korban jiwa dilaporkan.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/bpbd-kota-bogor-mencatat-18-bencana-di-sejumlah-titik-imbas-hujan-deras-disertai-angin-kencang-di-kota-bogor-jawa-barat-pada-s-1797775290723_169.jpeg?w=360&q=90",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T14:05:27+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8806591/hujan-disertai-angin-kencang-bikin-pohon-tumbang-hingga-banjir-di-kota-bogor"
     },
     {
       "id": "513a114df6392e7f",
@@ -1667,6 +2268,56 @@
       "region": "",
       "publishedAt": "2026-12-20T10:37:37+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-government-approves-framework-establishing-ultra-orthodox-army"
+    },
+    {
+      "id": "7b27b13dd10d199a",
+      "title": "Waka MPR Sohibul Iman Dorong Pelestarian Seni Karinding Tasikmalaya",
+      "description": "Wakil Ketua MPR RI Mohamad Sohibul Iman dorong pelestarian seni karinding di Tasikmalaya. Pagelaran seni tradisional diharapkan kembangkan jati diri bangsa.",
+      "originalTitle": "Waka MPR Sohibul Iman Dorong Pelestarian Seni Karinding Tasikmalaya",
+      "originalDescription": "Wakil Ketua MPR RI Mohamad Sohibul Iman dorong pelestarian seni karinding di Tasikmalaya. Pagelaran seni tradisional diharapkan kembangkan jati diri bangsa.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/wakil-ketua-mpr-ri-mohamad-sohibul-iman-1797762595917.jpeg?w=360&q=90",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T10:33:59+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8806348/waka-mpr-sohibul-iman-dorong-pelestarian-seni-karinding-tasikmalaya"
+    },
+    {
+      "id": "36916cdd152e5e51",
+      "title": "Besi Berkarat Pernah Berujung Jadi Petaka",
+      "description": "Pada 1983, runtuhnya bentang gantung jembatan Jalan Tol Interstate Route 95 di atas Sungai Mianus, Greenwich, Connecticut, menelan korban jiwa.",
+      "originalTitle": "Besi Berkarat Pernah Berujung Jadi Petaka",
+      "originalDescription": "Pada 1983, runtuhnya bentang gantung jembatan Jalan Tol Interstate Route 95 di atas Sungai Mianus, Greenwich, Connecticut, menelan korban jiwa.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/jalan-tol-interstate-route-95-1797761506355_169.jpeg?w=360&q=90",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T10:14:37+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8806317/besi-berkarat-pernah-berujung-jadi-petaka"
     },
     {
       "id": "a2dc25e6f0a76a85",
@@ -12138,657 +12789,6 @@
       "region": "",
       "publishedAt": "2026-12-17T14:39:47+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8802963/bejat-pria-di-jakbar-perkosa-anak-kandung-korban-diancam-pisau"
-    },
-    {
-      "id": "aa2e219fae60d53d",
-      "title": "Settlements and genocide: Will Eisenkot be any different from Netanyahu on international law?",
-      "description": "Settlements and genocide: Will Eisenkot be any different from Netanyahu on international law? Submitted by Sondos Asem on Thu, 12/17/2026 - 10:15 New Israeli government inherits binding orders by the UN's highest court over genocide in Gaza and a legal obligation to end occupation of Palestine Palestinian boys walk at a flooded tent camp for people displaced during the genocide, in Khan Younis in the southern Gaza Strip, 17 December 2026. (Reuters/Ramadan Abed) Off As he prepared to take office last week, Israel's new Prime Minister Gadi Eisenkot had a message for his country's increasingly disillusioned allies. “We hear your concerns. I ask that you judge us by our actions,” he told the Israeli parliament on Thursday, pledging to rehabilitate Israel's international standing. Yet within the first 100 hours of Eisenkot’s government, 33 Palestinians had been killed as a result of Israeli attacks in Gaza, including five children, according to the Palestinian government media office. Among them was a six-year-old girl killed in a drone strike on a tent sheltering displaced people on Eisenkot’s first full day in office. By Wednesday, Israeli authorities had advanced plans for more than 3,000 new settlement homes in the occupied West Bank. For two international law scholars who served as counsel in proceedings related to Israel's obligations before the International Court of Justice (ICJ), the first days of Eisenkot's government have offered little indication that Israel intends to comply with the court's findings on the occupation or its binding orders in the genocide case brought by South Africa. 'The new Israeli government’s prospects of abiding by international law are nil' - Ardi Imseis, professor of international law “The new Israeli government’s prospects of abiding by international law are nil,” Ardi Imseis , a professor of international law at Queen's University in Canada who has represented Palestine before the ICJ , told Middle East Eye. “Any doubt about this i",
-      "originalTitle": "Settlements and genocide: Will Eisenkot be any different from Netanyahu on international law?",
-      "originalDescription": "Settlements and genocide: Will Eisenkot be any different from Netanyahu on international law? Submitted by Sondos Asem on Thu, 12/17/2026 - 10:15 New Israeli government inherits binding orders by the UN's highest court over genocide in Gaza and a legal obligation to end occupation of Palestine Palestinian boys walk at a flooded tent camp for people displaced during the genocide, in Khan Younis in the southern Gaza Strip, 17 December 2026. (Reuters/Ramadan Abed) Off As he prepared to take office last week, Israel's new Prime Minister Gadi Eisenkot had a message for his country's increasingly disillusioned allies. “We hear your concerns. I ask that you judge us by our actions,” he told the Israeli parliament on Thursday, pledging to rehabilitate Israel's international standing. Yet within the first 100 hours of Eisenkot’s government, 33 Palestinians had been killed as a result of Israeli attacks in Gaza, including five children, according to the Palestinian government media office. Among them was a six-year-old girl killed in a drone strike on a tent sheltering displaced people on Eisenkot’s first full day in office. By Wednesday, Israeli authorities had advanced plans for more than 3,000 new settlement homes in the occupied West Bank. For two international law scholars who served as counsel in proceedings related to Israel's obligations before the International Court of Justice (ICJ), the first days of Eisenkot's government have offered little indication that Israel intends to comply with the court's findings on the occupation or its binding orders in the genocide case brought by South Africa. 'The new Israeli government’s prospects of abiding by international law are nil' - Ardi Imseis, professor of international law “The new Israeli government’s prospects of abiding by international law are nil,” Ardi Imseis , a professor of international law at Queen's University in Canada who has represented Palestine before the ICJ , told Middle East Eye. “Any doubt about this i",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/palestinian-children-gaza-flooding-17-dec-2026-reuters.jpg.jpg?itok=af3b3bgq",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T14:39:46+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/settlements-occupation-genocide-eisenkot-different-netanyahu-international-law"
-    },
-    {
-      "id": "2bedb68f2d6ae468",
-      "title": "UN chief hopeful vows to be 'fair' to Israel despite UN genocide findings and West Bank apartheid",
-      "description": "UN chief hopeful vows to be 'fair' to Israel despite UN genocide findings and West Bank apartheid Rebeca Grynspan, who hopes to become the next United Nations secretary-general, has promised \"to be fair\" to Israel while refusing to describe its actions in Gaza as genocide. Her comments come despite a UN commission of inquiry concluding in September 2025 that Israel had committed genocide against Palestinians in Gaza. “I don’t use that word, because it’s a legal term that will have to be determined by the appropriate institutions,” she told the New York Sun on Saturday. Grynspan, the first Jewish woman to seek the UN’s highest office, said the International Court of Justice should determine whether Israel had breached the Genocide Convention. She also accused outgoing UN chief Antonio Guterres of bias against Israel. “Mr Guterres’s constant one-sided criticism of Israel in the aftermath of October 7, 2023, has led Jerusalem to declare him persona non grata.” Grynspan argued that Israel, which maintains an apartheid system against Palestinians in the occupied West Bank, attracts disproportionate scrutiny at the UN. “That’s why the Israeli ambassador and several partners have been putting together a strategic plan against antisemitism,” she said. “It won’t happen only because of good words. We need to work on it in a persistent and organized way.”",
-      "originalTitle": "UN chief hopeful vows to be 'fair' to Israel despite UN genocide findings and West Bank apartheid",
-      "originalDescription": "UN chief hopeful vows to be 'fair' to Israel despite UN genocide findings and West Bank apartheid Rebeca Grynspan, who hopes to become the next United Nations secretary-general, has promised \"to be fair\" to Israel while refusing to describe its actions in Gaza as genocide. Her comments come despite a UN commission of inquiry concluding in September 2025 that Israel had committed genocide against Palestinians in Gaza. “I don’t use that word, because it’s a legal term that will have to be determined by the appropriate institutions,” she told the New York Sun on Saturday. Grynspan, the first Jewish woman to seek the UN’s highest office, said the International Court of Justice should determine whether Israel had breached the Genocide Convention. She also accused outgoing UN chief Antonio Guterres of bias against Israel. “Mr Guterres’s constant one-sided criticism of Israel in the aftermath of October 7, 2023, has led Jerusalem to declare him persona non grata.” Grynspan argued that Israel, which maintains an apartheid system against Palestinians in the occupied West Bank, attracts disproportionate scrutiny at the UN. “That’s why the Israeli ambassador and several partners have been putting together a strategic plan against antisemitism,” she said. “It won’t happen only because of good words. We need to work on it in a persistent and organized way.”",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T14:38:56+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-hopeful-vows-fairness-israel-despite-un-genocide-findings-and"
-    },
-    {
-      "id": "03180da9564a529c",
-      "title": "BBC Middle East review: Voters should not pay to listen to genocide propaganda",
-      "description": "BBC Middle East review: Voters should not pay to listen to genocide propaganda Submitted by Joe Gill on Tue, 12/15/2026 - 14:53 With BBC funding in the news, the corporation's review of its Gaza coverage should reflect on the cover it provided for Israel’s genocidal crimes since 2023 People burn their TV licences outside BBC Broadcasting House in central London on 26 January 2009, over the BBC's refusal to broadcast an emergency appeal for Gaza (AFP) Off “They are all terrorists,” said Isaac Herzog, the Israeli president, speaking to the BBC on Sunday. “We know exactly who they are… it’s a very simple solution.” He was responding to a question from the BBC’s Laura Kuenssberg during an interview when she questioned him about the ongoing killing of Palestinians in Gaza, including a heavily pregnant woman. The first days of the new Eisenkot government were bloody, with 10 people killed on Friday and many more, including a girl shot dead by a sniper, over the weekend when Herzog was interviewed. Once again, the BBC was providing a platform and lending legitimacy to an Israeli leader who, in 2025, a UN Commission of Inquiry found to be guilty of “‘direct and public incitement to commit genocide’ under article III(c) of the Genocide Convention”. Herzog’s comments after the 7 October attacks echoed the same idea of Israel’s absolute right to kill Palestinians, when he said: “it's an entire nation out there that is responsible”. Herzog’s comments were cited in South Africa’s genocide case against Israel at the International Court of Justice in January 2024. The president was keen to move on from Israel’s crimes in Gaza – he saw the BBC interview as a chance to push a narrative of a shining Israeli democracy and the usual Israeli propaganda (a word salad of victim-blaming, references to rape, and alleged threats against the nuclear-armed ethno state). Which raises the question of why the UK's public broadcaster still runs interviews with leaders who are co-responsible for ge",
-      "originalTitle": "BBC Middle East review: Voters should not pay to listen to genocide propaganda",
-      "originalDescription": "BBC Middle East review: Voters should not pay to listen to genocide propaganda Submitted by Joe Gill on Tue, 12/15/2026 - 14:53 With BBC funding in the news, the corporation's review of its Gaza coverage should reflect on the cover it provided for Israel’s genocidal crimes since 2023 People burn their TV licences outside BBC Broadcasting House in central London on 26 January 2009, over the BBC's refusal to broadcast an emergency appeal for Gaza (AFP) Off “They are all terrorists,” said Isaac Herzog, the Israeli president, speaking to the BBC on Sunday. “We know exactly who they are… it’s a very simple solution.” He was responding to a question from the BBC’s Laura Kuenssberg during an interview when she questioned him about the ongoing killing of Palestinians in Gaza, including a heavily pregnant woman. The first days of the new Eisenkot government were bloody, with 10 people killed on Friday and many more, including a girl shot dead by a sniper, over the weekend when Herzog was interviewed. Once again, the BBC was providing a platform and lending legitimacy to an Israeli leader who, in 2025, a UN Commission of Inquiry found to be guilty of “‘direct and public incitement to commit genocide’ under article III(c) of the Genocide Convention”. Herzog’s comments after the 7 October attacks echoed the same idea of Israel’s absolute right to kill Palestinians, when he said: “it's an entire nation out there that is responsible”. Herzog’s comments were cited in South Africa’s genocide case against Israel at the International Court of Justice in January 2024. The president was keen to move on from Israel’s crimes in Gaza – he saw the BBC interview as a chance to push a narrative of a shining Israeli democracy and the usual Israeli propaganda (a word salad of victim-blaming, references to rape, and alleged threats against the nuclear-armed ethno state). Which raises the question of why the UK's public broadcaster still runs interviews with leaders who are co-responsible for ge",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/BBC%20gaza%20protest%202009.jpg.jpg?itok=VV87YfC6",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T14:38:25+00:00",
-      "originalUrl": "https://www.middleeasteye.net/opinion/bbc-middle-east-review-start-ending-platforming-genocide-propaganda"
-    },
-    {
-      "id": "bd8d8bdad026c099",
-      "title": "General : TH Travel Offers Promotional Umrah, Tourism Packages Through KIAS 2026",
-      "description": "SUBANG JAYA, Dec 17 (Bernama) -- TH Travel is offering a variety of umrah packages as well as domestic and international travel packages at promotional prices through the Karnival Inspirasi Anda Sedunia (KIAS) 2026, which is being held at MYDIN Mall here until Dec 20.",
-      "originalTitle": "General : TH Travel Offers Promotional Umrah, Tourism Packages Through KIAS 2026",
-      "originalDescription": "SUBANG JAYA, Dec 17 (Bernama) -- TH Travel is offering a variety of umrah packages as well as domestic and international travel packages at promotional prices through the Karnival Inspirasi Anda Sedunia (KIAS) 2026, which is being held at MYDIN Mall here until Dec 20.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.bernama.com/storage/photos/b99258981e86b7c5339aba0c7d127b5f6b23e174da684-medium",
-      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
-      "tags": [
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T14:30:32.430383+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2649374"
-    },
-    {
-      "id": "6056ee728d805c5f",
-      "title": "World : Thai King Grants Audience To Malaysian Senate President",
-      "description": "By Kenny Teng Khoon Hock BANGKOK, Dec 17 (Bernama) -- Thai King Maha Vajiralongkorn and Queen Suthida granted an audience to Malaysian Senate President Datuk Seri Awang Bemee Awang Ali Basah in conjunction with the royal funeral rites for the late Queen Mother Sirikit at Sanam Luang here on Wednesday.",
-      "originalTitle": "World : Thai King Grants Audience To Malaysian Senate President",
-      "originalDescription": "By Kenny Teng Khoon Hock BANGKOK, Dec 17 (Bernama) -- Thai King Maha Vajiralongkorn and Queen Suthida granted an audience to Malaysian Senate President Datuk Seri Awang Bemee Awang Ali Basah in conjunction with the royal funeral rites for the late Queen Mother Sirikit at Sanam Luang here on Wednesday.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.bernama.com/storage/photos/f2fbeacfab954323e83c3672410501ac6b23ee29461bf-medium",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T14:30:28.202824+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2649389"
-    },
-    {
-      "id": "432b332faef4aac8",
-      "title": "When did the bank account block get revoked after the billing? The authority of Zalat and Customs Explains",
-      "description": "The Saudi Arabian General Authority of Zakat and Tax (ZATCA) explains the time period for lifting a bank account block after paying bills and financial obligations.",
-      "originalTitle": "Kapan Blokir Rekening Bank Dicabut Setelah Pelunasan Tagihan? Otoritas Zakat dan Bea Cukai Menjelaskan",
-      "originalDescription": "Otoritas Zakat dan Bea Cukai Arab Saudi menjelaskan waktu pencabutan blokir rekening bank setelah pelunasan tagihan dan kewajiban keuangan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797516627684-tWKGsLqz.jpg",
-      "category": "Sharia Economics",
-      "tags": [
-        "Sharia Economics",
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T14:28:34+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/lcjuqcrfy"
-    },
-    {
-      "id": "3eb4ad6fc1ccf148",
-      "title": "Pakar Hukum: Transformasi Digital Kementerian Kehakiman Arab Saudi Raih Lompatan Global",
-      "description": "Pakar hukum Dr. Anwar Bakhurji menyebut transformasi digital Kementerian Kehakiman Arab Saudi telah membawa lompatan global, terutama lewat sidang daring dan pengajuan perkara elektronik.",
-      "originalTitle": "Pakar Hukum: Transformasi Digital Kementerian Kehakiman Arab Saudi Raih Lompatan Global",
-      "originalDescription": "Pakar hukum Dr. Anwar Bakhurji menyebut transformasi digital Kementerian Kehakiman Arab Saudi telah membawa lompatan global, terutama lewat sidang daring dan pengajuan perkara elektronik.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797516991182-JIUbvMoI.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T14:28:32+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/uqbk345bp"
-    },
-    {
-      "id": "97731345d81586e7",
-      "title": "Dozens of Iraqi fighters head to bases for reassignment: state media",
-      "description": "BAGHDAD: Dozens of Kataeb Hezbollah fighters headed to designated bases for reassignment after the Iraqi government disbanded their units, state media reported on Thursday, on the eve of a deadline to report there or face legal action. The United States is pressing Prime Minister Ali Al-Zaidi to curb Iranian influence and rein in Iran-backed groups like Kataeb Hezbollah, which refuses to give up its weapons despite his pledge to disarm non-state actors. On Tuesday, Zaidi said the group’s fighter",
-      "originalTitle": "Dozens of Iraqi fighters head to bases for reassignment: state media",
-      "originalDescription": "BAGHDAD: Dozens of Kataeb Hezbollah fighters headed to designated bases for reassignment after the Iraqi government disbanded their units, state media reported on Thursday, on the eve of a deadline to report there or face legal action. The United States is pressing Prime Minister Ali Al-Zaidi to curb Iranian influence and rein in Iran-backed groups like Kataeb Hezbollah, which refuses to give up its weapons despite his pledge to disarm non-state actors. On Tuesday, Zaidi said the group’s fighter",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1795208457163-0661c0cfd11e5328.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T14:28:30+00:00",
-      "originalUrl": "https://www.arabnews.com/middle-east/dozens-of-iraqi-fighters-head-to-bases-for-reassignment-state-media-3016849"
-    },
-    {
-      "id": "6e5a1e5e18caaa46",
-      "title": "Apakah kunjungan lapangan program Citizen Account (Hisab Al-Muwatin) wajib jika sudah dinyatakan berhak menerima bantuan? Program menjawab",
-      "description": "The Citizen Accounts Program confirms the importance of following field visits so that help is not affected.",
-      "originalTitle": "Apakah kunjungan lapangan program Citizen Account (Hisab Al-Muwatin) wajib jika sudah dinyatakan berhak menerima bantuan? Program menjawab",
-      "originalDescription": "Program Citizen Account menegaskan pentingnya mengikuti kunjungan lapangan agar kelayakan bantuan tidak terpengaruh.",
-      "translated": false,
-      "translationStatus": "partial",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797515114448-XzV186WH.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T14:28:19+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/47uyjs6oq"
-    },
-    {
-      "id": "a5f6b1c2cae33e16",
-      "title": "Cemburu Buta di Balik Pembunuhan Wanita di Rumpin Bogor",
-      "description": "Pria berinisial KIW (31) membunuh pacarnya N (37) karena cemburu buta. Pembunuhan terjadi setelah cekcok di rumah korban. KIW ditangkap setelah melarikan diri.",
-      "originalTitle": "Cemburu Buta di Balik Pembunuhan Wanita di Rumpin Bogor",
-      "originalDescription": "Pria berinisial KIW (31) membunuh pacarnya N (37) karena cemburu buta. Pembunuhan terjadi setelah cekcok di rumah korban. KIW ditangkap setelah melarikan diri.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/08/12/ilustrasi-pembunuhan-1754995633475_169.jpeg?w=360&q=90",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T14:27:16+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8802948/cemburu-buta-di-balik-pembunuhan-wanita-di-rumpin-bogor"
-    },
-    {
-      "id": "e3b9cca233fc6630",
-      "title": "Saudi Arabia to localize 16 transport and logistics professions, effective June 17, 2027",
-      "description": "RIYADH — Saudi Arabia is set to introduce localization requirements for 16 professions across the transport and logistics sector, with Saudization rates reaching up to 70 percent in private sector establishments from June 17, 2027, in a major move to expand employment opportunities for Saudi citizens.The Ministry of Human Resources and Social Development, in partnership with the Ministry of Transport and Logistics, announced the decision as part of efforts to create quality jobs for Saudi men and women across the Kingdom and boost their participation in the labor market.The decisions set a localization rate of 50 percent for the professions of port manager, ports operations manager, and maritime transport manager at establishments employing one or more workers. The same rate applies to the professions of railway electrician and railway mechanic in the railway maintenance sector at establishments employing three or more workers. These requirements will be implemented in accordance with the definitions, occupational titles, and conditions specified in the procedural guide. The decisions also cover the localization of eight professions in the maritime and ports sector at a rate of 30 percent, including ship master, marine navigator, vessel traffic controller, and port controller. The profession of freight broker will be localized at a rate of 35 percent. Both rates will apply to establishments employing three or more workers. The decisions set a localization rate of 70 percent for the profession of bus driver in government educational transportation services. In private educational transportation services, localization of the same profession will be implemented in three phases: 35 percent effective June 17, 2027; 55 percent effective June 18, 2028; and 70 percent effective June 17, 2029. In addition, the profession of heavy truck driver will be localized at a rate of 20 percent in vehicle towing and recovery services. The ministry granted establishments covered by the",
-      "originalTitle": "Saudi Arabia to localize 16 transport and logistics professions, effective June 17, 2027",
-      "originalDescription": "RIYADH — Saudi Arabia is set to introduce localization requirements for 16 professions across the transport and logistics sector, with Saudization rates reaching up to 70 percent in private sector establishments from June 17, 2027, in a major move to expand employment opportunities for Saudi citizens.The Ministry of Human Resources and Social Development, in partnership with the Ministry of Transport and Logistics, announced the decision as part of efforts to create quality jobs for Saudi men and women across the Kingdom and boost their participation in the labor market.The decisions set a localization rate of 50 percent for the professions of port manager, ports operations manager, and maritime transport manager at establishments employing one or more workers. The same rate applies to the professions of railway electrician and railway mechanic in the railway maintenance sector at establishments employing three or more workers. These requirements will be implemented in accordance with the definitions, occupational titles, and conditions specified in the procedural guide. The decisions also cover the localization of eight professions in the maritime and ports sector at a rate of 30 percent, including ship master, marine navigator, vessel traffic controller, and port controller. The profession of freight broker will be localized at a rate of 35 percent. Both rates will apply to establishments employing three or more workers. The decisions set a localization rate of 70 percent for the profession of bus driver in government educational transportation services. In private educational transportation services, localization of the same profession will be implemented in three phases: 35 percent effective June 17, 2027; 55 percent effective June 18, 2028; and 70 percent effective June 17, 2029. In addition, the profession of heavy truck driver will be localized at a rate of 20 percent in vehicle towing and recovery services. The ministry granted establishments covered by the ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2811225.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T14:17:24+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667044/saudi-arabia/saudi-arabia-to-localize-16-transport-and-logistics-professions-effective-june-17-2027"
-    },
-    {
-      "id": "1abf134bf241700d",
-      "title": "Pohon Tumbang hingga Longsor Telan Korban, LPBI PBNU Minta Warga Waspada",
-      "description": "LPBI PBNU mengimbau warga mewaspadai risiko bencana saat musim hujan dan mengenali kondisi alam sebelum beraktivitas di luar rumah.",
-      "originalTitle": "Pohon Tumbang hingga Longsor Telan Korban, LPBI PBNU Minta Warga Waspada",
-      "originalDescription": "LPBI PBNU mengimbau warga mewaspadai risiko bencana saat musim hujan dan mengenali kondisi alam sebelum beraktivitas di luar rumah.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/bencana-banjir-freepik_1797517070.webp",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T14:15:58+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/pohon-tumbang-hingga-longsor-telan-korban-lpbi-pbnu-minta-warga-waspada-4phe7"
-    },
-    {
-      "id": "ae1227d57e87fa29",
-      "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-      "description": "New prime minister Eisenkot pledged to rein in settler violence, but his government is expanding illegal settlements.",
-      "originalTitle": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-      "originalDescription": "New prime minister Eisenkot pledged to rein in settler violence, but his government is expanding illegal settlements.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b23d6c31a8e4-1797510851.jpg?resize=1920%2C1440",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T14:13:23+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units"
-    },
-    {
-      "id": "bb87ea08cbce3ac4",
-      "title": "Pro-settler former minister Ayelet Shaked appointed to top Israeli defence ministry post",
-      "description": "Pro-settler former minister Ayelet Shaked appointed to top Israeli defence ministry post Submitted by Alex MacDonald on Thu, 12/17/2026 - 12:21 Appointment of leading right-wing figure gives 'cautious optimism' to West Bank settlers Ayelet Shaked arrives to attend the a weekly cabinet meeting in Jerusalem, on 20 June 2021 (Emmanuel Dunand / AFP) Off Israel's new government announced on Thursday the appointment of right-wing former Israeli minister Ayelet Shaked as the next director general of the Ministry of Defence, making her the first woman to hold the top security post. Defence Minister Avigdor Lieberman said on X that Shaked \"has proven herself\" in the past by managing government ministries, through her work in the financial sector and by leading reforms. \"I wasn't looking for a woman for the position. I was looking for the most suitable person for the position, and I am glad that this choice also makes history,\" Lieberman said , according to Haaretz. Shaked, a close ally of former Prime Minister Naftali Bennett, has been a mainstay of the right in Israel for many years and is a supporter of the settler movement. During the genocide in the occupied Gaza Strip, Shaked called for the enclave to be bombed indiscriminately and for humanitarian aid to be blocked from reaching Palestinian civilians. Shaked welcomed her appointment, saying that \"when the State of Israel faces some of the most complex security challenges in its history, I will be wherever I can make the most significant contribution.\" The Israeli news website Ynet said Shaked, who went into the real estate business after retiring from political life in 2022, faces the task of leading the powerful defence ministry at a time when Israel's security policies, its astronomical budget and the future of US support are all on the line. In recent years, Shaked and Lieberman have fostered political ties, with the new defence minister reportedly considering recruiting Shaked to his right-wing Yisrael Beiteinu par",
-      "originalTitle": "Pro-settler former minister Ayelet Shaked appointed to top Israeli defence ministry post",
-      "originalDescription": "Pro-settler former minister Ayelet Shaked appointed to top Israeli defence ministry post Submitted by Alex MacDonald on Thu, 12/17/2026 - 12:21 Appointment of leading right-wing figure gives 'cautious optimism' to West Bank settlers Ayelet Shaked arrives to attend the a weekly cabinet meeting in Jerusalem, on 20 June 2021 (Emmanuel Dunand / AFP) Off Israel's new government announced on Thursday the appointment of right-wing former Israeli minister Ayelet Shaked as the next director general of the Ministry of Defence, making her the first woman to hold the top security post. Defence Minister Avigdor Lieberman said on X that Shaked \"has proven herself\" in the past by managing government ministries, through her work in the financial sector and by leading reforms. \"I wasn't looking for a woman for the position. I was looking for the most suitable person for the position, and I am glad that this choice also makes history,\" Lieberman said , according to Haaretz. Shaked, a close ally of former Prime Minister Naftali Bennett, has been a mainstay of the right in Israel for many years and is a supporter of the settler movement. During the genocide in the occupied Gaza Strip, Shaked called for the enclave to be bombed indiscriminately and for humanitarian aid to be blocked from reaching Palestinian civilians. Shaked welcomed her appointment, saying that \"when the State of Israel faces some of the most complex security challenges in its history, I will be wherever I can make the most significant contribution.\" The Israeli news website Ynet said Shaked, who went into the real estate business after retiring from political life in 2022, faces the task of leading the powerful defence ministry at a time when Israel's security policies, its astronomical budget and the future of US support are all on the line. In recent years, Shaked and Lieberman have fostered political ties, with the new defence minister reportedly considering recruiting Shaked to his right-wing Yisrael Beiteinu par",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20210620__9CM9GH__v1__MidRes__IsraelCabinetPolitics.jpg.jpg?itok=eKTcx8VZ",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T14:01:30+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/settler-friendly-former-minister-appointed-top-defence-ministry-post"
-    },
-    {
-      "id": "146e26b9fa0d9ea4",
-      "title": "Menko PM bring in big family boarding trends take a role in changing",
-      "description": "Minister of Personnel Enforcement Coordinator Abdul Muhaimin Isdrive aka Cak Imin invites the entire...",
-      "originalTitle": "Menko PM ajak keluarga besar pesantren ambil peran dalam perubahan",
-      "originalDescription": "Menteri Koordinator Bidang Pemberdayaan Masyarakat (Menko PM) Abdul Muhaimin Iskandar alias Cak Imin mengajak seluruh ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/WhatsApp-Image-2026-12-17-at-19.50.53.jpeg",
-      "category": "Message trends and Madrassa",
-      "tags": [
-        "Message trends and Madrassa"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T13:59:31+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5926289/menko-pm-ajak-keluarga-besar-pesantren-ambil-peran-dalam-perubahan"
-    },
-    {
-      "id": "12c520c21566eefc",
-      "title": "The Jacpus Box has prepared a integrity pact for local merchants.",
-      "description": "The city's government (Pecking) Jakarta Center prepared a integrity pact for a five-foot merchant as one...",
-      "originalTitle": "Pemkot Jakpus siapkan pakta integritas bagi pedagang loksem",
-      "originalDescription": "Pemerintah Kota (Pemkot) Jakarta Pusat menyiapkan pakta integritas bagi pedagang kaki lima (PKL) sebagai salah satu ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/1000944355.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T13:56:16+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5926286/pemkot-jakpus-siapkan-pakta-integritas-bagi-pedagang-loksem"
-    },
-    {
-      "id": "cb7a7bbf125fe3a7",
-      "title": "Alya Iman wants an FFM trophy like her arwah father.",
-      "description": "SUNGAI BULOH: The dream of carving a name at the Malaysia Film Festival (FFM) has become one of Alya Iman's biggest targets in her artistic career journey, and this desire is also driven by memories of her father's achievements, Allahyarham Azmil Mustapha.",
-      "originalTitle": "Alya Iman mahu trofi FFM macam arwah bapa",
-      "originalDescription": "SUNGAI BULOH: Impian untuk mengukir nama di Festival Filem Malaysia (FFM) menjadi antara sasaran terbesar Alya Iman dalam perjalanan kerjaya seninya, malah, hasrat itu turut didorong kenangan terhadap pencapaian bapa, Allahyarham Azmil Mustapha.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/AlyaIdamLiner_BHfield_image_listing_featured_v2.var_1797486895.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-17T13:54:56+00:00",
-      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1764326/alya-iman-mahu-trofi-ffm-macam-arwah-bapa"
-    },
-    {
-      "id": "0c2e30d614095ad3",
-      "title": "Saudi Arabia delivers urgent development support to Yemen's Taiz",
-      "description": "RIYADH — Saudi Arabia, through the Saudi Development and Reconstruction Program for Yemen (SDRPY), has provided urgent development assistance in the form of water and petroleum products to residents of Taiz governorate. This was in line with the directives of the Saudi leadership to meet the Yemeni residents' pressing needs amid current conditions in the governorate, easing living burdens and ensuring the continuity of essential services in the country. Provided in close cooperation with the Yemeni government and in coordination with the local authority in Taiz, the support includes 300,000 liters of water a day for three months as an initial phase, benefiting about 53,000 people in Al-Qahirah, Salah, and Al-Muzaffar districts. Water will be delivered by tanker trucks, and the number of distribution points will rise from 50 to 100 to widen coverage and make it easier for residents to get water.The assistance also includes 500,000 liters of diesel to meet the needs of government institutions and healthcare facilities and keep them running and providing essential services. So far, 117,000 liters have been delivered, with the rest to be supplied in stages. It is noteworthy that SDRPY has implemented more than 300 development projects and initiatives in 16 Yemeni governorates across eight sectors: education, health, water, energy, transport, agriculture and fisheries, capacity building and support for the Yemeni government, and development programs.",
-      "originalTitle": "Saudi Arabia delivers urgent development support to Yemen's Taiz",
-      "originalDescription": "RIYADH — Saudi Arabia, through the Saudi Development and Reconstruction Program for Yemen (SDRPY), has provided urgent development assistance in the form of water and petroleum products to residents of Taiz governorate. This was in line with the directives of the Saudi leadership to meet the Yemeni residents' pressing needs amid current conditions in the governorate, easing living burdens and ensuring the continuity of essential services in the country. Provided in close cooperation with the Yemeni government and in coordination with the local authority in Taiz, the support includes 300,000 liters of water a day for three months as an initial phase, benefiting about 53,000 people in Al-Qahirah, Salah, and Al-Muzaffar districts. Water will be delivered by tanker trucks, and the number of distribution points will rise from 50 to 100 to widen coverage and make it easier for residents to get water.The assistance also includes 500,000 liters of diesel to meet the needs of government institutions and healthcare facilities and keep them running and providing essential services. So far, 117,000 liters have been delivered, with the rest to be supplied in stages. It is noteworthy that SDRPY has implemented more than 300 development projects and initiatives in 16 Yemeni governorates across eight sectors: education, health, water, energy, transport, agriculture and fisheries, capacity building and support for the Yemeni government, and development programs.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2811209.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T13:53:47+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667041/saudi-arabia/saudi-arabia-delivers-urgent-development-support-to-yemens-taiz"
-    },
-    {
-      "id": "f30e8fe5cce1fa11",
-      "title": "Iraqi forces seize 181 drones on outskirts of Baghdad",
-      "description": "BAGHDAD: Iraqi counterterrorism forces seized 181 drones and other military equipment in three large warehouses on the outskirts of Baghdad, the office of Iraq’s commander in chief said on Thursday. The ⁠statement did not ⁠say who owned the drones or what they were intended for. The announcement coincided with a ⁠security operation in Jurf Al-Sakhar and followed attacks on oil tankers over the past two days. Prime Minister Ali Al-Zaidi has ordered the disbandment of three brigades affiliated",
-      "originalTitle": "Iraqi forces seize 181 drones on outskirts of Baghdad",
-      "originalDescription": "BAGHDAD: Iraqi counterterrorism forces seized 181 drones and other military equipment in three large warehouses on the outskirts of Baghdad, the office of Iraq’s commander in chief said on Thursday. The ⁠statement did not ⁠say who owned the drones or what they were intended for. The announcement coincided with a ⁠security operation in Jurf Al-Sakhar and followed attacks on oil tankers over the past two days. Prime Minister Ali Al-Zaidi has ordered the disbandment of three brigades affiliated",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797514889987-288d47006171764d.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T13:43:55+00:00",
-      "originalUrl": "https://www.arabnews.com/middle-east/iraqi-forces-seize-181-drones-on-outskirts-of-baghdad-3016844"
-    },
-    {
-      "id": "af8e6e3971f38180",
-      "title": "Saudi FM arrives in Berlin for talks between regional and European foreign ministers",
-      "description": "RIYADH: Saudi Foreign Minister Prince Faisal bin Farhan arrived in Berlin on Thursday to attend a meeting of foreign ministers from a regional quartet and Europe’s E4 group, the Saudi Press Agency reported. The regional quartet is made up of Saudi Arabia, Egypt, Pakistan and Turkiye, and the E4 group brings together Germany, France, Italy and the UK. The ministers will meet on Friday. The meeting aims to strengthen consultation and coordinate positions on key current issues, SPA said. Ministe",
-      "originalTitle": "Saudi FM arrives in Berlin for talks between regional and European foreign ministers",
-      "originalDescription": "RIYADH: Saudi Foreign Minister Prince Faisal bin Farhan arrived in Berlin on Thursday to attend a meeting of foreign ministers from a regional quartet and Europe’s E4 group, the Saudi Press Agency reported. The regional quartet is made up of Saudi Arabia, Egypt, Pakistan and Turkiye, and the E4 group brings together Germany, France, Italy and the UK. The ministers will meet on Friday. The meeting aims to strengthen consultation and coordinate positions on key current issues, SPA said. Ministe",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797514418773-13aa3eae8c127867.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T13:34:20+00:00",
-      "originalUrl": "https://www.arabnews.com/saudi-arabia/saudi-fm-arrives-in-berlin-for-talks-between-regional-and-european-foreign-ministers-3016843"
-    },
-    {
-      "id": "a2d623f9f9d381df",
-      "title": "Lost in disaster: Solid evidence could be the basis for death confirmation - Mufti",
-      "description": "KUALA LUMPUR: The loss of an individual in a massive natural disaster can be assessed based on evidence and strong indications of circumstances (qarinah) to determine their death status according to Islamic law, without necessarily having to wait until the full four years.",
-      "originalTitle": "Hilang dalam bencana: Bukti kukuh boleh jadi asas pengesahan kematian - Mufti",
-      "originalDescription": "KUALA LUMPUR: Kehilangan individu dalam bencana alam yang dahsyat boleh dinilai berdasarkan bukti dan petunjuk keadaan (qarinah) yang kukuh bagi menentukan status kematiannya menurut hukum syarak, tanpa semestinya perlu menunggu hingga genap empat tahun.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH17BOKTO_BHfield_image_listing_featured_v2.var_1797485627.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-17T13:33:48+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1764308/hilang-dalam-bencana-bukti-kukuh-boleh-jadi-asas-pengesahan-kematian"
-    },
-    {
-      "id": "6e3f6a607d228313",
-      "title": "Minister of Religious Affairs Faisal bin Farhan arrived in Berlin to attend the Regional and European Quartet Meeting.",
-      "description": "Saudi Foreign Minister, Prince Faisal bin Farhan, arrived in Berlin for a regional and European quartet meeting held Friday to strengthen diplomatic coordination.",
-      "originalTitle": "Menlu Faisal bin Farhan Tiba di Berlin untuk Hadiri Pertemuan Kuartet Regional dan Eropa",
-      "originalDescription": "Menteri Luar Negeri Arab Saudi, Pangeran Faisal bin Farhan, tiba di Berlin untuk menghadiri pertemuan kuartet regional dan Eropa yang digelar Jumat guna memperkuat koordinasi diplomatik.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797514384460-kiKjjt_s.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T13:33:17+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/l0g1h4b5x"
-    },
-    {
-      "id": "0026df98891734ad",
-      "title": "Saudi Arabia to localize 16 transport, logistics jobs, with quotas reaching 70%",
-      "description": "Saudi Arabia will localize 16 transport and logistics jobs by June 2027, imposing a 70% employment quota for Saudi nationals. This initiative, announced by the Ministry of Human Resources and Social Development, aims to boost job opportunities for locals and enhance workforce participation in alignment with Vision 2030.",
-      "originalTitle": "Saudi Arabia to localize 16 transport, logistics jobs, with quotas reaching 70%",
-      "originalDescription": "Saudi Arabia will localize 16 transport and logistics jobs by June 2027, imposing a 70% employment quota for Saudi nationals. This initiative, announced by the Ministry of Human Resources and Social Development, aims to boost job opportunities for locals and enhance workforce participation in alignment with Vision 2030.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797513968737-59b12590efcd35b3.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T13:27:11+00:00",
-      "originalUrl": "https://www.arabnews.com/business/saudi-arabia-to-localize-16-transport-logistics-jobs-with-quotas-reaching-70-3016838"
-    },
-    {
-      "id": "31356c0b8d3ff263",
-      "title": "Tawakkalna introduces defective vehicle and product recall service",
-      "description": "RIYADH — The Ministry of Commerce announced that the Tawakkalna application now introduced a recall campaign service for defective vehicles and products. This was part of the ongoing efforts to enhance consumer safety and provide easy access to recall information so that individuals can verify whether their vehicles or products are covered. The service lets users check for vehicle and product recalls by brand or reference number, with an advanced search function to find recalled product information, helping raise safety awareness and speed corrective action.",
-      "originalTitle": "Tawakkalna introduces defective vehicle and product recall service",
-      "originalDescription": "RIYADH — The Ministry of Commerce announced that the Tawakkalna application now introduced a recall campaign service for defective vehicles and products. This was part of the ongoing efforts to enhance consumer safety and provide easy access to recall information so that individuals can verify whether their vehicles or products are covered. The service lets users check for vehicle and product recalls by brand or reference number, with an advanced search function to find recalled product information, helping raise safety awareness and speed corrective action.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2811197.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T13:23:03+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667039/saudi-arabia/tawakkalna-introduces-defective-vehicle-and-product-recall-service"
-    },
-    {
-      "id": "fcae932b3f01d2fd",
-      "title": "Penulis politik: Dukungan Saudi bagi warga Taiz mencerminkan tanggung jawab kemanusiaan Kerajaan di tengah blokade Houthi yang zalim",
-      "description": "The political writer Mubarak Al-Ati confirmed Saudi Arabia's great help for Yemeni citizens, including the surrounded Taiz, reflecting the responsibility of royal humanity.",
-      "originalTitle": "Penulis politik: Dukungan Saudi bagi warga Taiz mencerminkan tanggung jawab kemanusiaan Kerajaan di tengah blokade Houthi yang zalim",
-      "originalDescription": "Penulis politik Mubarak Al-Ati menegaskan bantuan besar Arab Saudi untuk warga Yaman, termasuk Taiz yang terkepung, mencerminkan tanggung jawab kemanusiaan kerajaan.",
-      "translated": false,
-      "translationStatus": "partial",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797512863730-Cx-emqPl.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-17T13:16:02+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/mz6jptdpw"
-    },
-    {
-      "id": "b236859c498f1740",
-      "title": "DJP: 8,987 taxpayers at the highest rate of PPH Rp35,67 trillion",
-      "description": "The DJP's Directorate of the Treasury (DJP) records as much as 8.987 private tax tax dollars that are on...",
-      "originalTitle": "DJP: 8.987 wajib pajak pada tarif tertinggi setor PPh Rp35,67 triliun",
-      "originalDescription": "Direktorat Jenderal Pajak (DJP) Kementerian Keuangan mencatat sebanyak 8.987 wajib pajak orang pribadi yang berada pada ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/apbn-kita-djp-desember-2026-2931953.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T13:06:39+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5926214/djp-8987-wajib-pajak-pada-tarif-tertinggi-setor-pph-rp3567-triliun"
     }
   ]
 }
