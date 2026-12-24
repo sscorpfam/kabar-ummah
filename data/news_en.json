@@ -1,42 +1,42 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-23T20:03:51.573696+00:00",
+  "lastUpdated": "2026-12-24T00:25:02.404567+00:00",
   "total": 500,
-  "newArticles": 242,
+  "newArticles": 245,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
-      "filteredFootball": 6,
-      "translated": 24,
-      "translationPartial": 1,
+      "accepted": 9,
+      "filtered": 16,
+      "filteredFootball": 2,
+      "translated": 25,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 27,
-      "accepted": 3,
-      "filtered": 24,
+      "raw": 28,
+      "accepted": 5,
+      "filtered": 23,
       "filteredFootball": 1,
-      "translated": 17,
+      "translated": 21,
       "translationPartial": 5,
-      "translationFailed": 5,
+      "translationFailed": 2,
       "error": null
     },
     {
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 12,
-      "filtered": 3,
+      "accepted": 13,
+      "filtered": 2,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 7,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,12 +83,12 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 15,
-      "filtered": 5,
-      "filteredFootball": 1,
-      "translated": 9,
-      "translationPartial": 5,
-      "translationFailed": 6,
+      "accepted": 16,
+      "filtered": 4,
+      "filteredFootball": 0,
+      "translated": 6,
+      "translationPartial": 6,
+      "translationFailed": 8,
       "error": null
     },
     {
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 50,
-      "accepted": 25,
-      "filtered": 25,
+      "raw": 49,
+      "accepted": 26,
+      "filtered": 23,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 25,
-      "filtered": 25,
-      "filteredFootball": 4,
+      "accepted": 24,
+      "filtered": 26,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 5,
       "filtered": 45,
-      "filteredFootball": 3,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -189,15 +189,15 @@
     },
     {
       "name": "Salaf.Com",
-      "status": "success",
-      "raw": 10,
-      "accepted": 3,
-      "filtered": 7,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.salaf.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "MuslimMatters",
@@ -252,16 +252,166 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 53,
-    "partialArticles": 26,
-    "failedArticles": 206,
-    "cacheEntries": 16268
+    "translatedArticles": 44,
+    "partialArticles": 23,
+    "failedArticles": 208,
+    "cacheEntries": 16333
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "2a81cd2851ee7ef0",
+      "title": "SPRM terima aduan dakwaan salah guna kuasa dalam urus niaga Boustead Plantations",
+      "description": "KUALA LUMPUR: Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) menerima aduan berhubung dakwaan salah guna kuasa dalam urus niaga pengambilalihan Boustead Plantations Bhd (BPlant) oleh Achi Jaya Plantations Sdn Bhd.",
+      "originalTitle": "SPRM terima aduan dakwaan salah guna kuasa dalam urus niaga Boustead Plantations",
+      "originalDescription": "KUALA LUMPUR: Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) menerima aduan berhubung dakwaan salah guna kuasa dalam urus niaga pengambilalihan Boustead Plantations Bhd (BPlant) oleh Achi Jaya Plantations Sdn Bhd.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bh23trima-o_BHfield_image_listing_featured_v2.var_1798065944.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-24T06:45:44+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1773699/sprm-terima-aduan-dakwaan-salah-guna-kuasa-dalam-urus-niaga-boustead"
+    },
+    {
+      "id": "97ce0904f7f94524",
+      "title": "Residu tembakan ditemukan di Jenazah SS, senjata api hingga tembok",
+      "description": "Hasil pemeriksaan Pusat Laboratorium Forensik (Puslabfor) Bareskrim Polri menunjukkan terdapat residu tembakan (gunshot ...",
+      "originalTitle": "Residu tembakan ditemukan di Jenazah SS, senjata api hingga tembok",
+      "originalDescription": "Hasil pemeriksaan Pusat Laboratorium Forensik (Puslabfor) Bareskrim Polri menunjukkan terdapat residu tembakan (gunshot ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/118051.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-24T00:09:58+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5935484/residu-tembakan-ditemukan-di-jenazah-ss-senjata-api-hingga-tembok"
+    },
+    {
+      "id": "6bd730f369db64f0",
+      "title": "50 Relawan NU Peduli Bantu Penanganan Dampak Banjir Bandang di Blora Jateng",
+      "description": "NU Peduli mengerahkan 50 relawan membantu korban banjir bandang di Blora. Relawan membersihkan lumpur dan material banjir.",
+      "originalTitle": "50 Relawan NU Peduli Bantu Penanganan Dampak Banjir Bandang di Blora Jateng",
+      "originalDescription": "NU Peduli mengerahkan 50 relawan membantu korban banjir bandang di Blora. Relawan membersihkan lumpur dan material banjir.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/nu-peduli-blora-bersihkan-sisa-banjir-news-24122026_1798062266.webp",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-24T00:00:19+00:00",
+      "originalUrl": "https://www.nu.or.id/daerah/50-relawan-nu-peduli-bantu-penanganan-dampak-banjir-bandang-di-blora-jateng-SaNBB"
+    },
+    {
+      "id": "27c9a72ddd6d7f58",
+      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "description": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+      "originalTitle": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "originalDescription": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261216__E2N64BU__v2__HighRes__TopshotIranUsIsraelWarDailyLife-1798063282.jpg?resize=1920%2C1440",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-24T00:00:00+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+    },
+    {
+      "id": "bd5e5bd5047ce9a0",
+      "title": "Khutbah Jumat: Keteladanan Lebih Bermakna daripada Ucapan Lisan",
+      "description": "Apa pun peran kita di tengah masyarakat, keteladanan dalam perbuatan jauh lebih bermakna daripada sekadar nasihat dan ucapan lisan.",
+      "originalTitle": "Khutbah Jumat: Keteladanan Lebih Bermakna daripada Ucapan Lisan",
+      "originalDescription": "Apa pun peran kita di tengah masyarakat, keteladanan dalam perbuatan jauh lebih bermakna daripada sekadar nasihat dan ucapan lisan.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-76_1798066368.webp",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-24T00:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-keteladanan-lebih-bermakna-daripada-ucapan-lisan-MRb9p"
+    },
+    {
+      "id": "9785de0405ff5d43",
+      "title": "Palestinian Foreign Ministry condemns attack on Qatari LNG tanker",
+      "description": "Palestinian Foreign Ministry condemns attack on Qatari LNG tanker Palestine's Ministry of Foreign Affairs and Expatriates on Wednesday condemned the targeting of the LNG tanker Al Shamal, jointly owned by Qatar Gas Transport Company, while sailing in the Arabian Gulf. The ministry in a statement called the attack \"flagrant violation of international law and the United Nations Charter\" which threatens maritime security, freedom of international trade and the stability of global energy supplies. It expressed \"full solidarity\" with Qatar and its support for the country in confronting attacks targeting its security, resources and interests, stressing its rejection and condemnation of all hostile acts targeting fellow Arab states and undermining regional security and stability.",
+      "originalTitle": "Palestinian Foreign Ministry condemns attack on Qatari LNG tanker",
+      "originalDescription": "Palestinian Foreign Ministry condemns attack on Qatari LNG tanker Palestine's Ministry of Foreign Affairs and Expatriates on Wednesday condemned the targeting of the LNG tanker Al Shamal, jointly owned by Qatar Gas Transport Company, while sailing in the Arabian Gulf. The ministry in a statement called the attack \"flagrant violation of international law and the United Nations Charter\" which threatens maritime security, freedom of international trade and the stability of global energy supplies. It expressed \"full solidarity\" with Qatar and its support for the country in confronting attacks targeting its security, resources and interests, stressing its rejection and condemnation of all hostile acts targeting fellow Arab states and undermining regional security and stability.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T23:45:19+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker"
+    },
     {
       "id": "8e1d2f88b2273afe",
       "title": "Kebangkitan TFC buat Kuching City terkedu",
@@ -288,29 +438,255 @@
       "originalUrl": "https://www.bharian.com.my/sukan/bola/2026/12/1773601/kebangkitan-tfc-buat-kuching-city-terkedu"
     },
     {
-      "id": "eff99a199154e238",
-      "title": "SPRM terima laporan dakwaan salah guna kuasa Boustead Plantations",
-      "description": "KUALA LUMPUR: Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) sudah menerima laporan berhubung dakwaan salah guna kuasa dalam urus niaga membabitkan Boustead Plantations Berhad.",
-      "originalTitle": "SPRM terima laporan dakwaan salah guna kuasa Boustead Plantations",
-      "originalDescription": "KUALA LUMPUR: Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) sudah menerima laporan berhubung dakwaan salah guna kuasa dalam urus niaga membabitkan Boustead Plantations Berhad.",
+      "id": "dc09794f8c5419dc",
+      "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+      "description": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
+      "originalTitle": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+      "originalDescription": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798067279.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T23:08:24+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226"
+    },
+    {
+      "id": "daa707dd1555f0b5",
+      "title": "Jumat Keliling hingga Minggu Kasih jadi ruang dialog Polda Kaltara",
+      "description": "ANTARA - Polda Kaltara mengoptimalkan program Jumat Keliling, Subuh Keliling, dan Minggu Kasih sebagai ruang dialog ...",
+      "originalTitle": "Jumat Keliling hingga Minggu Kasih jadi ruang dialog Polda Kaltara",
+      "originalDescription": "ANTARA - Polda Kaltara mengoptimalkan program Jumat Keliling, Subuh Keliling, dan Minggu Kasih sebagai ruang dialog ...",
       "translated": false,
       "translationStatus": "failed",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/BH23BOSTED-O_BHfield_image_listing_featured_v2.var_1798034198.jpg",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/AYM_JUMAT-KELILING-HINGGA-MINGGU-KASIH.jpg",
       "category": "Islamic International",
       "tags": [
         "Islamic International"
       ],
-      "source": "Berita Harian",
+      "source": "ANTARA Terkini",
       "sources": [
-        "Berita Harian"
+        "ANTARA Terkini"
       ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
       "region": "",
-      "publishedAt": "2026-12-23T21:55:23+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1773517/sprm-terima-laporan-dakwaan-salah-guna-kuasa-boustead-plantations"
+      "publishedAt": "2026-12-23T23:06:24+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5935433/jumat-keliling-hingga-minggu-kasih-jadi-ruang-dialog-polda-kaltara"
+    },
+    {
+      "id": "0612cd46d83d514d",
+      "title": "Houthi attacks wound 14 civilians, including six children, in Yemen’s Taiz",
+      "description": "Houthi attacks wound 14 civilians, including six children, in Yemen’s Taiz A spokesperson for Yemen’s Taiz governorate said Houthi attacks on Wednesday wounded 14 civilians, including six children and two women. In a statement on X, Osama al-Sharabi accused the group of continuing to target civilians across the governorate. Meanwhile, Houthi military spokesman Yahya Saree has said Saudi Arabian warplanes conducted 156 air and missile attacks across Yemen during the last 24 hours, causing dozens of casualties.",
+      "originalTitle": "Houthi attacks wound 14 civilians, including six children, in Yemen’s Taiz",
+      "originalDescription": "Houthi attacks wound 14 civilians, including six children, in Yemen’s Taiz A spokesperson for Yemen’s Taiz governorate said Houthi attacks on Wednesday wounded 14 civilians, including six children and two women. In a statement on X, Osama al-Sharabi accused the group of continuing to target civilians across the governorate. Meanwhile, Houthi military spokesman Yahya Saree has said Saudi Arabian warplanes conducted 156 air and missile attacks across Yemen during the last 24 hours, causing dozens of casualties.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T22:49:54+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-wound-14-civilians-including-six-children-yemens-taiz"
+    },
+    {
+      "id": "6c4d8f0d53c7b4e3",
+      "title": "Ibu Juga Berhak Beristirahat, Begini Pandangan Islam",
+      "description": "Memuliakan ibu bukan sekadar memuji pengorbanannya, tetapi juga menghargai haknya untuk beristirahat, belajar, dan mengembangkan diri.",
+      "originalTitle": "Ibu Juga Berhak Beristirahat, Begini Pandangan Islam",
+      "originalDescription": "Memuliakan ibu bukan sekadar memuji pengorbanannya, tetapi juga menghargai haknya untuk beristirahat, belajar, dan mengembangkan diri.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-2026-03-23t141324364_1798065591.webp",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-23T22:45:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/nikah-keluarga/ibu-juga-berhak-beristirahat-begini-pandangan-islam-oaPSE"
+    },
+    {
+      "id": "acd4c807eaec2bb6",
+      "title": "UK, Israeli PMs speak for the first time",
+      "description": "UK, Israeli PMs speak for the first time New Israeli Prime Minister Gadi Eisenkot held his first phone conversation with his British counterpart Andy Burnham on Wednesday, according to Eisenkot's office. In a statement on X, the office said that the Israeli premier \"emphasised the importance of the strategic relationship between Israel and the UK\", noting his intention \"to deepen and strengthen that relationship\". The leaders also discussed \"the Iranian threat\", the Board of Peace's activities in Gaza, and the importance of security for Israel's citizens\". \"During the conversation, [Eisenkot] made clear that the Government views incidents of nationalist crime in Judea and Samaria [the occupied West Bank] with grave concern, that these do not represent the citizens of Israel, and that the Government will act decisively to eradicate them,\" the statement added. Prime Minister Gadi Eisenkot spoke this evening for the first time with the Prime Minister of the United Kingdom, Andy Burnham. In the conversation, Prime Minister Eisenkot emphasized the importance of the strategic relationship between Israel and the U.K., and noted that he intends to deepen and strengthen that relationship. ​The Prime Minister briefed his British counterpart on his visit to the United States and his meetings with U.S. President Donald Trump. ​The two leaders discussed a range of regional issues, including the Iranian threat, the activities of the Board of Peace in the Gaza Strip, Judea and Samaria, and the situation on the Northern Front. The Prime Minister stressed that his and the Government's primary commitment is to the security of Israel's citizens, and that this requires dismantling Hamas's governing and military capabilities and preventing a non-conventional threat from Iran. The Prime Minister emphasized that this is a shared interest of the entire Western world. ​During the conversation, the Prime Minister made clear that the Government views incidents of nationalist crime in Judea an",
+      "originalTitle": "UK, Israeli PMs speak for the first time",
+      "originalDescription": "UK, Israeli PMs speak for the first time New Israeli Prime Minister Gadi Eisenkot held his first phone conversation with his British counterpart Andy Burnham on Wednesday, according to Eisenkot's office. In a statement on X, the office said that the Israeli premier \"emphasised the importance of the strategic relationship between Israel and the UK\", noting his intention \"to deepen and strengthen that relationship\". The leaders also discussed \"the Iranian threat\", the Board of Peace's activities in Gaza, and the importance of security for Israel's citizens\". \"During the conversation, [Eisenkot] made clear that the Government views incidents of nationalist crime in Judea and Samaria [the occupied West Bank] with grave concern, that these do not represent the citizens of Israel, and that the Government will act decisively to eradicate them,\" the statement added. Prime Minister Gadi Eisenkot spoke this evening for the first time with the Prime Minister of the United Kingdom, Andy Burnham. In the conversation, Prime Minister Eisenkot emphasized the importance of the strategic relationship between Israel and the U.K., and noted that he intends to deepen and strengthen that relationship. ​The Prime Minister briefed his British counterpart on his visit to the United States and his meetings with U.S. President Donald Trump. ​The two leaders discussed a range of regional issues, including the Iranian threat, the activities of the Board of Peace in the Gaza Strip, Judea and Samaria, and the situation on the Northern Front. The Prime Minister stressed that his and the Government's primary commitment is to the security of Israel's citizens, and that this requires dismantling Hamas's governing and military capabilities and preventing a non-conventional threat from Iran. The Prime Minister emphasized that this is a shared interest of the entire Western world. ​During the conversation, the Prime Minister made clear that the Government views incidents of nationalist crime in Judea an",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T21:57:46+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-israeli-pms-speak-first-time"
+    },
+    {
+      "id": "e23ab447e88c5276",
+      "title": "International force to deploy to Gaza by February: Board of Peace official",
+      "description": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has 'concrete timeline'.",
+      "originalTitle": "International force to deploy to Gaza by February: Board of Peace official",
+      "originalDescription": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has 'concrete timeline'.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c07680a6d-1798047592.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T21:43:13+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+    },
+    {
+      "id": "efad69eabdba2ab6",
+      "title": "US federal judge blocks Trump attempt to deport thousands of Somali refugees",
+      "description": "US federal judge blocks Trump attempt to deport thousands of Somali refugees Submitted by MEE staff on Wed, 12/23/2026 - 19:48 The temporary stay brings immediate relief from the threat of ambushes and arrests by immigration agents Protesters call for an end to Immigration and Customs Enforcement (ICE) operations at airports during a march at Los Angeles International Airport, California, on 18 December 2026 (Apu Gomes/AFP) Off A US federal judge on Wednesday blocked the Trump administration's attempt to target for potential deportation more than 4,400 Somali refugees who were legally admitted into the US. The move provides immediate relief for families who have had to grapple with the threat of public ambushes and arrests by Immigration and Customs Enforcement (ICE) agents, including the use of violent tactics. On Tuesday, Homeland Security Secretary Markwayne Mullin had warned that Somali refugees had until 15 February 2027 to accept $3,000 from the US government to leave, or else be detained and deported. Judge Myong J Joun of the US District Court for the District of Massachusetts said the administrative stay was to \"permit the Court adequate time for briefing and deliberation, preserve the status quo, and prevent irreparable harm to Plaintiffs and impacted parties\". It will be in effect until 8 January 2027. The decision came just one day after several advocacy groups, including African Communities Together, the International Institute of New England and Church World Service, represented by Democracy Forward and the International Refugee Assistance Project (Irap), filed a lawsuit challenging the directive. The directive was announced by the State Department on 18 December. \"The administration cannot declare an entire group of people a threat to our country simply because of where they were born,\" the groups said in a joint statement on Wednesday. \"Nor can it obstruct refugees' ability to obtain permanent residency and then use the very circumstances it created",
+      "originalTitle": "US federal judge blocks Trump attempt to deport thousands of Somali refugees",
+      "originalDescription": "US federal judge blocks Trump attempt to deport thousands of Somali refugees Submitted by MEE staff on Wed, 12/23/2026 - 19:48 The temporary stay brings immediate relief from the threat of ambushes and arrests by immigration agents Protesters call for an end to Immigration and Customs Enforcement (ICE) operations at airports during a march at Los Angeles International Airport, California, on 18 December 2026 (Apu Gomes/AFP) Off A US federal judge on Wednesday blocked the Trump administration's attempt to target for potential deportation more than 4,400 Somali refugees who were legally admitted into the US. The move provides immediate relief for families who have had to grapple with the threat of public ambushes and arrests by Immigration and Customs Enforcement (ICE) agents, including the use of violent tactics. On Tuesday, Homeland Security Secretary Markwayne Mullin had warned that Somali refugees had until 15 February 2027 to accept $3,000 from the US government to leave, or else be detained and deported. Judge Myong J Joun of the US District Court for the District of Massachusetts said the administrative stay was to \"permit the Court adequate time for briefing and deliberation, preserve the status quo, and prevent irreparable harm to Plaintiffs and impacted parties\". It will be in effect until 8 January 2027. The decision came just one day after several advocacy groups, including African Communities Together, the International Institute of New England and Church World Service, represented by Democracy Forward and the International Refugee Assistance Project (Irap), filed a lawsuit challenging the directive. The directive was announced by the State Department on 18 December. \"The administration cannot declare an entire group of people a threat to our country simply because of where they were born,\" the groups said in a joint statement on Wednesday. \"Nor can it obstruct refugees' ability to obtain permanent residency and then use the very circumstances it created",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261219__E2YW9UJ__v1__HighRes__UsPoliticsImmigration-2.jpg.jpg?itok=kymvoMvb",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T21:34:53+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees"
+    },
+    {
+      "id": "099a58385f3a2f9c",
+      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+      "description": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
+      "originalTitle": "Borrowing to eat: How Yemeni families are surviving on credit",
+      "originalDescription": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ahmed-Omer-a-grocer-in-Al-Mukalla-Yemen-records-credit-purchases.-He-fears-mounting-unpaid-debts-could-force-him-to-close-his-shop.-Saeed-Al-BatatiAl-Jazeera1-1798054356.jpeg?resize=1920%2C1440",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T21:34:45+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit"
+    },
+    {
+      "id": "f9ee443df4d05246",
+      "title": "Beirut port blast: Are victims’ families closer to justice?",
+      "description": "A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict.",
+      "originalTitle": "Beirut port blast: Are victims’ families closer to justice?",
+      "originalDescription": "A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2bf5a6-1798043046.jpg?resize=1920%2C1440",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T21:33:30+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice"
+    },
+    {
+      "id": "5bebca8426b801d6",
+      "title": "Ketum Himpuh Ungkap Modus Calo Hajar Aswad, Ternyata Tarifnya Lumayan Mahal",
+      "description": "JAKARTA – Praktik percaloan untuk membantu jamaah mencium Hajar Aswad di Masjidil Haram, Makkah, ternyata masih berlangsung hingga kini. Praktik tersebut bahkan melibatkan sejumlah orang yang bekerja secara berkelompok dengan...",
+      "originalTitle": "Ketum Himpuh Ungkap Modus Calo Hajar Aswad, Ternyata Tarifnya Lumayan Mahal",
+      "originalDescription": "JAKARTA – Praktik percaloan untuk membantu jamaah mencium Hajar Aswad di Masjidil Haram, Makkah, ternyata masih berlangsung hingga kini. Praktik tersebut bahkan melibatkan sejumlah orang yang bekerja secara berkelompok dengan...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/ketum-himpuh-muhammad-firman-taufik_261224042346-937.jpg",
+      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
+      "tags": [
+        "and Haji with its suburbs, and Umrah with its suburbs,",
+        "Saudi Arabia"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-23T21:24:10+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqiosa320/ketum-himpuh-ungkap-modus-calo-hajar-aswad-ternyata-tarifnya-lumayan-mahal"
     },
     {
       "id": "1c7dc4734de23d58",
@@ -336,6 +712,206 @@
       "region": "",
       "publishedAt": "2026-12-23T20:54:35+00:00",
       "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1773441/bimbang-dihisab-di-akhirat-vida-lepaskan-3000-koleksi-pakaian"
+    },
+    {
+      "id": "57491f4c63f0da52",
+      "title": "Conditions in Gaza are 'hell on earth', says former World Food Programme head",
+      "description": "Conditions in Gaza are 'hell on earth', says former World Food Programme head Submitted by MEE staff on Wed, 12/23/2026 - 20:14 The former South Carolina governor described the enclave as 'apocalyptic' after a visit in December David Beasley, then executive director of the World Food Programme and a former governor of South Carolina, speaks at the Paris Peace Forum on 11 November 2022 (Christophe Ena/AFP) Off After returning from a visit to Gaza in December, former governor of South Carolina David Beasley has said the enclave looked \"apocalyptic\" and as bad as any war zone he has visited. Speaking to CNN's Erin Burnett, Beasley said: \"I've seen famine. I've seen devastation. And what I just witnessed and saw inside Gaza was absolutely heartbreaking. It was apocalyptic. It literally was hell on earth.\" On Tuesday, Israel's new prime minister, Gadi Eisenkot, met US President Donald Trump on his first foreign visit since taking office. Beasley, who was a Republican when he served as governor from 1995 to 1999, called on the two leaders to focus on humanitarian relief. \"Regardless of the political views of these two men, they need to come together and bring humanitarian relief to the people because winter is coming,\" he said. He said it took him seven hours to travel just 12 miles, showing how difficult it is to transport life-saving supplies. Beasley led the UN's World Food Programme (WFP) as executive director from 2017, after being nominated for the post by the US ambassador to the UN at the time, Nikki Haley. His term ran until 2022 but was extended until 2023. In October 2026, he left the Republican Party and now identifies as an independent. Winter in Gaza has been a deadly nightmare for Palestinians. More than a year into the ceasefire, an estimated 2.1 million people in Gaza face \"catastrophic\" conditions, according to the UN . The UN Office for the Coordination of Humanitarian Affairs (Ocha) estimates that 65 percent of Gaza's population is living in tents or m",
+      "originalTitle": "Conditions in Gaza are 'hell on earth', says former World Food Programme head",
+      "originalDescription": "Conditions in Gaza are 'hell on earth', says former World Food Programme head Submitted by MEE staff on Wed, 12/23/2026 - 20:14 The former South Carolina governor described the enclave as 'apocalyptic' after a visit in December David Beasley, then executive director of the World Food Programme and a former governor of South Carolina, speaks at the Paris Peace Forum on 11 November 2022 (Christophe Ena/AFP) Off After returning from a visit to Gaza in December, former governor of South Carolina David Beasley has said the enclave looked \"apocalyptic\" and as bad as any war zone he has visited. Speaking to CNN's Erin Burnett, Beasley said: \"I've seen famine. I've seen devastation. And what I just witnessed and saw inside Gaza was absolutely heartbreaking. It was apocalyptic. It literally was hell on earth.\" On Tuesday, Israel's new prime minister, Gadi Eisenkot, met US President Donald Trump on his first foreign visit since taking office. Beasley, who was a Republican when he served as governor from 1995 to 1999, called on the two leaders to focus on humanitarian relief. \"Regardless of the political views of these two men, they need to come together and bring humanitarian relief to the people because winter is coming,\" he said. He said it took him seven hours to travel just 12 miles, showing how difficult it is to transport life-saving supplies. Beasley led the UN's World Food Programme (WFP) as executive director from 2017, after being nominated for the post by the US ambassador to the UN at the time, Nikki Haley. His term ran until 2022 but was extended until 2023. In October 2026, he left the Republican Party and now identifies as an independent. Winter in Gaza has been a deadly nightmare for Palestinians. More than a year into the ceasefire, an estimated 2.1 million people in Gaza face \"catastrophic\" conditions, according to the UN . The UN Office for the Coordination of Humanitarian Affairs (Ocha) estimates that 65 percent of Gaza's population is living in tents or m",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20221111__32NC6WD__v1__HighRes__FranceDiplomacyPeaceForum.jpg.jpg?itok=QTYxpXfz",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T20:50:13+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/conditions-gaza-are-hell-earth-says-former-world-food-programme-head"
+    },
+    {
+      "id": "90d486173e75b710",
+      "title": "Four drones intercepted and destroyed over Riyadh, Saudi-led coalition says",
+      "description": "Four drones intercepted and destroyed over Riyadh, Saudi-led coalition says The Saudi-led coalition said on Wednesday that it had intercepted and destroyed four drones launched by the Houthis towards Saudi Arabia's Riyadh region, without specifying when the attacks occurred.",
+      "originalTitle": "Four drones intercepted and destroyed over Riyadh, Saudi-led coalition says",
+      "originalDescription": "Four drones intercepted and destroyed over Riyadh, Saudi-led coalition says The Saudi-led coalition said on Wednesday that it had intercepted and destroyed four drones launched by the Houthis towards Saudi Arabia's Riyadh region, without specifying when the attacks occurred.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T20:39:35+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/four-drones-intercepted-and-destroyed-over-riyadh-saudi-led-coalition"
+    },
+    {
+      "id": "f9233b1b87322477",
+      "title": "Pertahanan Sipil Dammam padamkan kebakaran di toko tanpa korban luka",
+      "description": "Direktorat Jenderal Pertahanan Sipil mengumumkan kebakaran di sebuah toko di kawasan Al-Khudariyah, Dammam, telah dipadamkan tanpa korban luka.",
+      "originalTitle": "Pertahanan Sipil Dammam padamkan kebakaran di toko tanpa korban luka",
+      "originalDescription": "Direktorat Jenderal Pertahanan Sipil mengumumkan kebakaran di sebuah toko di kawasan Al-Khudariyah, Dammam, telah dipadamkan tanpa korban luka.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798057519367-CVVzVJ9n.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-23T20:39:00+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/a0dmctlq2"
+    },
+    {
+      "id": "02784bfd5bbc9427",
+      "title": "Is Iran’s influence in the Middle East waning?",
+      "description": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+      "originalTitle": "Is Iran’s influence in the Middle East waning?",
+      "originalDescription": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c25b5-1798055349.jpg?resize=1920%2C1440",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T20:29:35+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning"
+    },
+    {
+      "id": "d7bcc25d77a4301d",
+      "title": "Kuwait Gagalkan Rencana Teror yang Menargetkan Salah Satu Fasilitas Vital",
+      "description": "Kementerian Dalam Negeri Kuwait mengumumkan penggagalan rencana teror terhadap salah satu fasilitas vital dan penangkapan seorang warga Kuwait sebelum menjalankan tugasnya, setelah pemantauan, pengawasan, dan kerja sama keamanan internasional.",
+      "originalTitle": "Kuwait Gagalkan Rencana Teror yang Menargetkan Salah Satu Fasilitas Vital",
+      "originalDescription": "Kementerian Dalam Negeri Kuwait mengumumkan penggagalan rencana teror terhadap salah satu fasilitas vital dan penangkapan seorang warga Kuwait sebelum menjalankan tugasnya, setelah pemantauan, pengawasan, dan kerja sama keamanan internasional.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798057050496-YjktWE_P.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-23T20:18:52+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/ens1r3zs3"
+    },
+    {
+      "id": "57e4a8ff06d42387",
+      "title": "Hegseth denies pushing for new Iran strikes to pay mortgage on Tennessee home",
+      "description": "Hegseth denies pushing for new Iran strikes to pay mortgage on Tennessee home Submitted by MEE staff on Wed, 12/23/2026 - 18:53 US secretary of war's after-tax salary does not cover mortgage payments on sprawling estate US Secretary of War Pete Hegseth participates in a meeting with South Korean Minister of National Defense Kang Shin-chul at the Pentagon in Washington, DC, on 15 December 2026 (Kent Nishimura/AFP) Off US Secretary of War Pete Hegseth has denied an allegation by conservative podcaster Tucker Carlson that he is pushing for new strikes on Iran because his wife is receiving payments from Israeli-American billionaire Miriam Adelson. Carlson, seen as close to Vice President JD Vance, said Hegseth lobbied hard to resume wide-scale American attacks on Iran in a meeting with President Donald Trump, Vance, Secretary of State Marco Rubio and Israeli Prime Minister Gadi Eisenkot. \"Defense Secretary Pete Hegseth is pushing for a radical escalation in the war with Iran... Hegseth advocated aggressively for taking out Iran's civilian energy infrastructure,\" Carlson wrote on X, saying the strikes would come before 3 January when the Democrats take control of Congress. Carlson alleged that Hegseth's hawkishness was motivated by his wife's alleged work starting in the summer of 2025 for Adelson, who was paying her to make public service announcements against \"anti-Semitism\". Hegseth denied the allegation within hours, although, notably, his post did not specifically address whether he was pressing for the resumption of strikes on Iran. \"This post is completely false & a shameless smear — against me and my wife. We proudly serve this country, our warriors and this President — without fear, favor or financial benefit (Tucker knows this, by the way),\" Hegseth wrote, calling the claims \"fake garbage\". Carlson said people briefed on Hegseth's plan \"consider it criminally reckless\", adding: \"There is no intelligence that suggests Iran would surrender following such attacks.",
+      "originalTitle": "Hegseth denies pushing for new Iran strikes to pay mortgage on Tennessee home",
+      "originalDescription": "Hegseth denies pushing for new Iran strikes to pay mortgage on Tennessee home Submitted by MEE staff on Wed, 12/23/2026 - 18:53 US secretary of war's after-tax salary does not cover mortgage payments on sprawling estate US Secretary of War Pete Hegseth participates in a meeting with South Korean Minister of National Defense Kang Shin-chul at the Pentagon in Washington, DC, on 15 December 2026 (Kent Nishimura/AFP) Off US Secretary of War Pete Hegseth has denied an allegation by conservative podcaster Tucker Carlson that he is pushing for new strikes on Iran because his wife is receiving payments from Israeli-American billionaire Miriam Adelson. Carlson, seen as close to Vice President JD Vance, said Hegseth lobbied hard to resume wide-scale American attacks on Iran in a meeting with President Donald Trump, Vance, Secretary of State Marco Rubio and Israeli Prime Minister Gadi Eisenkot. \"Defense Secretary Pete Hegseth is pushing for a radical escalation in the war with Iran... Hegseth advocated aggressively for taking out Iran's civilian energy infrastructure,\" Carlson wrote on X, saying the strikes would come before 3 January when the Democrats take control of Congress. Carlson alleged that Hegseth's hawkishness was motivated by his wife's alleged work starting in the summer of 2025 for Adelson, who was paying her to make public service announcements against \"anti-Semitism\". Hegseth denied the allegation within hours, although, notably, his post did not specifically address whether he was pressing for the resumption of strikes on Iran. \"This post is completely false & a shameless smear — against me and my wife. We proudly serve this country, our warriors and this President — without fear, favor or financial benefit (Tucker knows this, by the way),\" Hegseth wrote, calling the claims \"fake garbage\". Carlson said people briefed on Hegseth's plan \"consider it criminally reckless\", adding: \"There is no intelligence that suggests Iran would surrender following such attacks.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/US-Hegseth-AFP-2026.jpg.jpg?itok=12WXgA7-",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T20:18:19+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/hegseth-denies-he-lobbying-resumption-iran-war-pay-tennessee-compound"
+    },
+    {
+      "id": "802e6f9bc2538c05",
+      "title": "Badan Pengawas Obat dan Makanan Saudi Sediakan Lebih dari 15 Layanan Digital melalui Tawakkalna",
+      "description": "Badan Pengawas Obat dan Makanan Saudi menyediakan lebih dari 15 layanan digital melalui aplikasi Tawakkalna, meliputi layanan obat, pelaporan, kalkulator interaktif, dan panduan gizi.",
+      "originalTitle": "Badan Pengawas Obat dan Makanan Saudi Sediakan Lebih dari 15 Layanan Digital melalui Tawakkalna",
+      "originalDescription": "Badan Pengawas Obat dan Makanan Saudi menyediakan lebih dari 15 layanan digital melalui aplikasi Tawakkalna, meliputi layanan obat, pelaporan, kalkulator interaktif, dan panduan gizi.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798056957132-Trb8C28W.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-23T20:16:18+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/mdpxwzt3e"
+    },
+    {
+      "id": "1c2c8ae61362c38d",
+      "title": "Langit Perbatasan Utara Saksikan Supermoon Terbesar dalam Lebih dari 8 Tahun",
+      "description": "Menurut Zahi Al-Khulaiwi, “Purnama Embun Beku” terpantau di Perbatasan Utara malam ini, supermoon terakhir 2026 dan terbesar dalam lebih dari 8 tahun, mencapai purnama Kamis besok pukul 04:28 waktu Makkah.",
+      "originalTitle": "Langit Perbatasan Utara Saksikan Supermoon Terbesar dalam Lebih dari 8 Tahun",
+      "originalDescription": "Menurut Zahi Al-Khulaiwi, “Purnama Embun Beku” terpantau di Perbatasan Utara malam ini, supermoon terakhir 2026 dan terbesar dalam lebih dari 8 tahun, mencapai purnama Kamis besok pukul 04:28 waktu Makkah.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798055845154-Dqa58X-9.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-23T20:09:55+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9rbu7ltf5"
     },
     {
       "id": "fc07feb67c25a5d4",
@@ -387,6 +963,31 @@
       "region": "",
       "publishedAt": "2026-12-23T20:02:31.292264+00:00",
       "originalUrl": "http://www.bernama.com/en/news.php?id=2651388"
+    },
+    {
+      "id": "9c1a2fec02c7d682",
+      "title": "‘Toyflation’ hits Christmas gift prices in US",
+      "description": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+      "originalTitle": "‘Toyflation’ hits Christmas gift prices in US",
+      "originalDescription": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798056040.jpg?resize=1920%2C1080&quality=80",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T20:01:07+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us"
     },
     {
       "id": "dca62eb63b0a73fa",
@@ -615,10 +1216,10 @@
     },
     {
       "id": "4003c51fb076f2c9",
-      "title": "13 miliar dolar dalam 14 tahun.. Bantuan Saudi mendukung Yaman dan meringankan penderitaan rakyatnya",
-      "description": "Arab Saudi terus memberikan dukungan ekonomi, pembangunan, dan kemanusiaan bagi Yaman untuk menopang pemerintah, memperkuat stabilitas ekonomi, memperbaiki layanan dasar, dan meringankan beban hidup warga.",
-      "originalTitle": "13 miliar dolar dalam 14 tahun.. Bantuan Saudi mendukung Yaman dan meringankan penderitaan rakyatnya",
-      "originalDescription": "Arab Saudi terus memberikan dukungan ekonomi, pembangunan, dan kemanusiaan bagi Yaman untuk menopang pemerintah, memperkuat stabilitas ekonomi, memperbaiki layanan dasar, dan meringankan beban hidup warga.",
+      "title": "13 miliar dolar dalam 14 tahun.. Bantuan Saudi menopang Yaman dan meringankan penderitaan rakyatnya",
+      "description": "Arab Saudi terus memberikan dukungan ekonomi, pembangunan, dan kemanusiaan bagi Yaman untuk membantu pemerintah, memperkuat stabilitas ekonomi, meningkatkan layanan dasar, dan meringankan beban hidup warga.",
+      "originalTitle": "13 miliar dolar dalam 14 tahun.. Bantuan Saudi menopang Yaman dan meringankan penderitaan rakyatnya",
+      "originalDescription": "Arab Saudi terus memberikan dukungan ekonomi, pembangunan, dan kemanusiaan bagi Yaman untuk membantu pemerintah, memperkuat stabilitas ekonomi, meningkatkan layanan dasar, dan meringankan beban hidup warga.",
       "translated": false,
       "translationStatus": "failed",
       "originalLanguage": "id",
@@ -662,6 +1263,31 @@
       "region": "",
       "publishedAt": "2026-12-23T18:52:47+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/vebv5vnst"
+    },
+    {
+      "id": "b92c6da0f4265de9",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "originalTitle": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "originalDescription": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T18:43:15+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "357066babcea2ffe",
@@ -862,6 +1488,31 @@
       "region": "",
       "publishedAt": "2026-12-23T17:10:51+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5935361/museum-bank-indonesia-hadirkan-pameran-edukasi-hingga-hiburan"
+    },
+    {
+      "id": "41aa9f30ca1c36e1",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "originalTitle": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "originalDescription": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T16:56:28+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "9a7776b96ab594a2",
@@ -1137,6 +1788,31 @@
       "region": "",
       "publishedAt": "2026-12-23T16:09:52+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/667179/saudi-arabia/absher-carries-out-over-35-million-electronic-transactions-in-november"
+    },
+    {
+      "id": "e98ad2e2f6dbcef5",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "originalTitle": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "originalDescription": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T16:02:19+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "27c935df4b7e892e",
@@ -2689,6 +3365,31 @@
       "region": "",
       "publishedAt": "2026-12-23T08:05:03+00:00",
       "originalUrl": "https://muhammadiyah.or.id/2026/12/wasathiyah-menuntut-sikap-tegas-dalam-akidah-dan-terbuka-terhadap-kebudayaan"
+    },
+    {
+      "id": "360226fac18f7845",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "originalTitle": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "originalDescription": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-23T08:03:46+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "2b5692411c996ab4",
@@ -12130,707 +12831,6 @@
       "region": "",
       "publishedAt": "2026-12-20T15:31:31+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/667105/saudi-arabia/biggest-supermoon-of-2026-to-light-up-saudi-skies-on-december-24"
-    },
-    {
-      "id": "5b1eff54f2f1d6e6",
-      "title": "Serbia exempts Saudi citizens from entry visa requirements",
-      "description": "RIYADH — Saudi citizens holding ordinary passports have been exempted from entry visa requirements for Serbia, the Saudi Ministry of Foreign Affairs announced on Sunday. The ministry added that Saudi citizens can also apply for short-stay visas through Serbia’s electronic portal for foreign nationals.",
-      "originalTitle": "Serbia exempts Saudi citizens from entry visa requirements",
-      "originalDescription": "RIYADH — Saudi citizens holding ordinary passports have been exempted from entry visa requirements for Serbia, the Saudi Ministry of Foreign Affairs announced on Sunday. The ministry added that Saudi citizens can also apply for short-stay visas through Serbia’s electronic portal for foreign nationals.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/20/2812681.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-20T15:28:34+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667104/saudi-arabia/serbia-exempts-saudi-citizens-from-entry-visa-requirements"
-    },
-    {
-      "id": "752a89bf886f2b4e",
-      "title": "Behind the Trend of Delaying Marriage: Reading the Anxiety of Muslim Young Generation",
-      "description": "Why are Muslim young people increasingly delaying marriage? Explore the economic factors, social changes, and Islamic perspectives on family.",
-      "originalTitle": "Di Balik Tren Menunda Pernikahan: Membaca Kegelisahan Generasi Muda Muslim",
-      "originalDescription": "Mengapa generasi muda Muslim semakin menunda pernikahan? Simak faktor ekonomi, perubahan sosial, dan pandangan Islam tentang keluarga.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/22893_1797780332.webp",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-20T15:07:15+00:00",
-      "originalUrl": "https://islam.nu.or.id/nikah-keluarga/di-balik-tren-menunda-pernikahan-membaca-kegelisahan-generasi-muda-muslim-6EoJj"
-    },
-    {
-      "id": "7da997670c03094e",
-      "title": "Houthi claim Saudi attack kills 10 lives in Sana'a.",
-      "description": "SANAA: At least 10 killed and 33 injured in an air attack targeting the capital of Yemen, SANAA, as claimed by Houthi authorities.",
-      "originalTitle": "Houthi dakwa serangan Arab Saudi ragut 10 nyawa di Sanaa",
-      "originalDescription": "SANAA: Sekurang-kurangnya 10 terbunuh manakala 33 lagi cedera dalam serangan udara yang menyasarkan ibu negara Yaman, Sanaa, seperti didakwa pihak berkuasa Houthi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/bh20sana-o_BHfield_image_listing_featured_v2.var_1797749495.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-20T14:51:35+00:00",
-      "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1768581/houthi-dakwa-serangan-arab-saudi-ragut-10-nyawa-di-sanaa"
-    },
-    {
-      "id": "78299af810e285d4",
-      "title": "Italy investigating whether Israeli scrap metal shipments came from Gaza",
-      "description": "Italy investigating whether Israeli scrap metal shipments came from Gaza Italy is investigating whether scrap metal shipments from Israel may have come from Gaza, according to local media. According to Italian daily La Repubblica, authorities are looking into whether the scrap metal imported to the southern port of Brindisi came from buildings destroyed in the Gaza Strip. Technicians from the regional environmental protection agency reportedly collected samples of the cargo - which shipping documents say is ferrous material from demolition - to check for asbestos contamination and possible human remains.",
-      "originalTitle": "Italy investigating whether Israeli scrap metal shipments came from Gaza",
-      "originalDescription": "Italy investigating whether Israeli scrap metal shipments came from Gaza Italy is investigating whether scrap metal shipments from Israel may have come from Gaza, according to local media. According to Italian daily La Repubblica, authorities are looking into whether the scrap metal imported to the southern port of Brindisi came from buildings destroyed in the Gaza Strip. Technicians from the regional environmental protection agency reportedly collected samples of the cargo - which shipping documents say is ferrous material from demolition - to check for asbestos contamination and possible human remains.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E32F98T__v1__MidRes__YemenSaudiIranUsIsraelWar.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-20T14:37:22+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/italy-investigating-whether-israeli-scrap-metal-shipments-came-gaza"
-    },
-    {
-      "id": "ebd2237efe0e9ae1",
-      "title": "World : Iranian Parliament Approves Hamid Bovard As New Oil Minister",
-      "description": "TEHRAN, Dec 20 (Bernama-IRNA) -- The Iranian Parliament has approved Hamid Bovard as the country’s new oil minister, with 246 votes in favour, 10 against and one abstention, Islamic Republic News Agency (IRNA) reported.",
-      "originalTitle": "World : Iranian Parliament Approves Hamid Bovard As New Oil Minister",
-      "originalDescription": "TEHRAN, Dec 20 (Bernama-IRNA) -- The Iranian Parliament has approved Hamid Bovard as the country’s new oil minister, with 246 votes in favour, 10 against and one abstention, Islamic Republic News Agency (IRNA) reported.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.bernama.com/storage/photos/ec8262519827c60e285cf74f93d495606b27dbb245cf2-medium",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-20T14:34:55.699150+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2650262"
-    },
-    {
-      "id": "a40bcf6445170ce0",
-      "title": "No respite for Palestine under Eisenkot as Israeli tanks advance into Gaza displacement areas",
-      "description": "No respite for Palestine under Eisenkot as Israeli tanks advance into Gaza displacement areas Submitted by MEE staff on Sun, 12/20/2026 - 12:43 Aid groups warn blockade of medicine and food are being continued under new Israeli government The damage at the Abu Salim mosque a day after it was hit by an Israeli air strike in Deir al-Balah in the central Gaza Strip on 25 August 2026 (Eyad Baba/AFP) Off Israeli tanks have advanced into the southeastern part of Deir al-Balah city in Gaza, into the Palestinian -controlled areas, where many displaced people are living in tents, Al Jazeera reported . Tank fire and drones forced the evacuation of the area, while paramedics and ambulances were blocked from reaching the area in order to treat the wounded. Two people were killed and several others were wounded earlier in a strike south of Deir al-Balah. The deaths bring the number of Palestinians killed in Israeli strikes on Gaza since Saturday morning to 12. The operation comes as aid agencies warn they've seen no change in policy from the new Gadi Eisenkot government with regard to aid and military operations. Officials from six UN and other aid groups told Reuters a shortage of medicines and food persists in Gaza. Under Israel's right-wing leader Benjamin Netanyahu, shortages were so severe that a global hunger monitor determined a famine in parts of Gaza in 2025, although conditions have improved since. \"We have yet to see any significant change on the ground since the new political transition, either in terms of humanitarian access or the volume of aid entering Gaza,\" said Ricardo Pires from Unicef, the UN children's agency, speaking to Reuters. At least 57 Palestinians have been killed since Gadi Eisenkot became Israel's prime minister on 10 December. Of 45,400 households assessed as affected by flooding since 2 December, emergency assistance had reached only around 10,800, the report said. Restrictions imposed by Israeli authorities on the entry of essential supplies and",
-      "originalTitle": "No respite for Palestine under Eisenkot as Israeli tanks advance into Gaza displacement areas",
-      "originalDescription": "No respite for Palestine under Eisenkot as Israeli tanks advance into Gaza displacement areas Submitted by MEE staff on Sun, 12/20/2026 - 12:43 Aid groups warn blockade of medicine and food are being continued under new Israeli government The damage at the Abu Salim mosque a day after it was hit by an Israeli air strike in Deir al-Balah in the central Gaza Strip on 25 August 2026 (Eyad Baba/AFP) Off Israeli tanks have advanced into the southeastern part of Deir al-Balah city in Gaza, into the Palestinian -controlled areas, where many displaced people are living in tents, Al Jazeera reported . Tank fire and drones forced the evacuation of the area, while paramedics and ambulances were blocked from reaching the area in order to treat the wounded. Two people were killed and several others were wounded earlier in a strike south of Deir al-Balah. The deaths bring the number of Palestinians killed in Israeli strikes on Gaza since Saturday morning to 12. The operation comes as aid agencies warn they've seen no change in policy from the new Gadi Eisenkot government with regard to aid and military operations. Officials from six UN and other aid groups told Reuters a shortage of medicines and food persists in Gaza. Under Israel's right-wing leader Benjamin Netanyahu, shortages were so severe that a global hunger monitor determined a famine in parts of Gaza in 2025, although conditions have improved since. \"We have yet to see any significant change on the ground since the new political transition, either in terms of humanitarian access or the volume of aid entering Gaza,\" said Ricardo Pires from Unicef, the UN children's agency, speaking to Reuters. At least 57 Palestinians have been killed since Gadi Eisenkot became Israel's prime minister on 10 December. Of 45,400 households assessed as affected by flooding since 2 December, emergency assistance had reached only around 10,800, the report said. Restrictions imposed by Israeli authorities on the entry of essential supplies and",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20260825__C6FC4RE__v1__MidRes__PalestinianIsraelConflictGaza.jpg.jpg?itok=f6gL3ZOt",
-      "category": "Palestine",
-      "tags": [
-        "Palestine",
-        "Mosque and Civilization"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-20T14:19:22+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/israeli-forces-enter-palestinian-areas-deir-al-balah-aid-groups-accuse-eisenkot-no-change-gaza"
-    },
-    {
-      "id": "16de04e0ab714cd8",
-      "title": "Wamenkeu RI (Representative of the President of the Republic of Indonesia) mentions the wide network reaching every corner of the country as the advantage of BRI in serving the community.",
-      "description": "Expanding financial services access to rural areas is an important foundation in strengthening the economy...",
-      "originalTitle": "Wamenkeu RI Sebut Jaringan Luas hingga Pelosok Negeri Jadi Keunggulan BRI dalam Melayani Masyarakat",
-      "originalDescription": "Perluasan akses layanan keuangan hingga ke pelosok negeri menjadi salah satu fondasi penting dalam memperkuat ekonomi ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/04/BRI-salurkan-tunjangan-guru.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-20T14:17:03+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5929952/wamenkeu-ri-sebut-jaringan-luas-hingga-pelosok-negeri-jadi-keunggulan-bri-dalam-melayani-masyarakat"
-    },
-    {
-      "id": "4c961b99e3eaba72",
-      "title": "Hujan Disertai Angin Kencang Bikin Pohon Tumbang hingga Banjir di Kota Bogor",
-      "description": "BPBD Kota Bogor melaporkan 18 bencana akibat hujan deras dan angin kencang, termasuk pohon tumbang dan longsor. Tidak ada korban jiwa dilaporkan.",
-      "originalTitle": "Hujan Disertai Angin Kencang Bikin Pohon Tumbang hingga Banjir di Kota Bogor",
-      "originalDescription": "BPBD Kota Bogor melaporkan 18 bencana akibat hujan deras dan angin kencang, termasuk pohon tumbang dan longsor. Tidak ada korban jiwa dilaporkan.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/bpbd-kota-bogor-mencatat-18-bencana-di-sejumlah-titik-imbas-hujan-deras-disertai-angin-kencang-di-kota-bogor-jawa-barat-pada-s-1797775290723_169.jpeg?w=360&q=90",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-20T14:05:27+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8806591/hujan-disertai-angin-kencang-bikin-pohon-tumbang-hingga-banjir-di-kota-bogor"
-    },
-    {
-      "id": "513a114df6392e7f",
-      "title": "Can one perform Salat (prayer) with parts of the body still wet after washing (wudhu)?",
-      "description": "Can one pray when one's hands, feet, and body parts are still wet after washing (wudhu)? Follow the explanation of jurisprudence rules and the opinions of Islamic religious scholars.",
-      "originalTitle": "Bolehkah Shalat dalam Keadaan Anggota Tubuh Masih Basah setelah Wudhu?",
-      "originalDescription": "Bolehkah shalat ketika tangan, kaki, dan anggota tubuh masih basah setelah wudhu? Simak penjelasan hukum dan pandangan ulama fiqih.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1411_1797778007.webp",
-      "category": "Charge and Ulama",
-      "tags": [
-        "Charge and Ulama"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-20T14:00:25+00:00",
-      "originalUrl": "https://islam.nu.or.id/syariah/bolehkah-shalat-dalam-keadaan-anggota-tubuh-masih-basah-setelah-wudhu-4zvid"
-    },
-    {
-      "id": "2c372211ee07448e",
-      "title": "The Saudi Civil Defense has issued an early warning in Jazan to alert the dangers",
-      "description": "The Saudi Civil Defense releases an alert through the National Early Warning Platform in Jazan about the potential danger and appeals for compliance with official instructions for the sake of safety.",
-      "originalTitle": "Pertahanan Sipil Saudi keluarkan peringatan dini di Jazan untuk memperingatkan bahaya",
-      "originalDescription": "Pertahanan Sipil Saudi mengeluarkan peringatan melalui Platform Nasional Peringatan Dini di Jazan tentang potensi bahaya dan menyerukan kepatuhan terhadap instruksi resmi demi keselamatan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1797774574606-Z6zbVq20.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-20T14:00:20+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/0ylktdfa6"
-    },
-    {
-      "id": "dd16ffd481942890",
-      "title": "Recovering from 'burnout', Hazama highly values his wife",
-      "description": "KUALA LUMPUR: Singer Hazama is grateful to have been allowed to return home after being treated at a hospital in Subang Jaya since Friday due to severe exhaustion.",
-      "originalTitle": "Pulih dari 'burnout', Hazama hargai isteri",
-      "originalDescription": "KUALA LUMPUR: Penyanyi, Hazama bersyukur sudah dibenarkan pulang selepas dirawat di sebuah hospital di Subang Jaya, sejak Jumaat lalu akibat keletihan melampau.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/HazamaTQLiner_BHfield_image_listing_featured_v2.var_1797746378.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-20T13:59:38+00:00",
-      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1768501/pulih-dari-burnout-hazama-hargai-isteri"
-    },
-    {
-      "id": "ffc28df57e99612c",
-      "title": "Coalition vows firm response after Houthi drone strikes Jeddah gas facility",
-      "description": "RIYADH — Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Support Legitimacy in Yemen, said on Sunday that the Khazeen Gas Company in Jeddah city was targeted by a drone attack launched by the terrorist Houthi militia. In a statement on his X account, Al-Maliki stated that the relevant authorities are currently inspecting the site. The spokesperson emphasized that the systematic attacks carried out by the terrorist Houthi militia against civilians and civilian objects will be met with a firm response.Two power stations were targeted by the Houthi militia in the southern Jazan region during the last week. The militia attacked a power generation plant on Wednesday and a power distribution station on Friday.",
-      "originalTitle": "Coalition vows firm response after Houthi drone strikes Jeddah gas facility",
-      "originalDescription": "RIYADH — Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Support Legitimacy in Yemen, said on Sunday that the Khazeen Gas Company in Jeddah city was targeted by a drone attack launched by the terrorist Houthi militia. In a statement on his X account, Al-Maliki stated that the relevant authorities are currently inspecting the site. The spokesperson emphasized that the systematic attacks carried out by the terrorist Houthi militia against civilians and civilian objects will be met with a firm response.Two power stations were targeted by the Houthi militia in the southern Jazan region during the last week. The militia attacked a power generation plant on Wednesday and a power distribution station on Friday.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/20/2812597.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-20T13:57:20+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667097/saudi-arabia/coalition-vows-firm-response-after-houthi-drone-strikes-jeddah-gas-facility"
-    },
-    {
-      "id": "17e5db118f9b63df",
-      "title": "Saudi Human Resources and Social Development Ministry: 60-day deadline to appeal against procedure violation penalties for Corona",
-      "description": "The Ministry of Human Resources and Social Development announces the approval for granting a deadline to parties facing fines or closure of businesses due to violating prevention and control measures...",
-      "originalTitle": "Kementerian Sumber Daya Manusia dan Pembangunan Sosial Saudi: Tenggat 60 hari untuk mengajukan keberatan atas sanksi pelanggaran prosedur Corona",
-      "originalDescription": "Kementerian Sumber Daya Manusia dan Pembangunan Sosial mengumumkan persetujuan pemberian tenggat bagi pihak yang dikenai denda atau penutupan tempat usaha karena melanggar langkah pencegahan dan penanggulangan…",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797772471810-eR68QPIc.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-20T13:45:24+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/89u7dptnm"
-    },
-    {
-      "id": "aabdf666e7cfd891",
-      "title": "Saudi Ministry of Foreign Affairs: Saudi citizens released from entry visa to Serbia",
-      "description": "The Ministry of Foreign Affairs announced the exemption of entry visas to the Republic of Serbia for Saudi Arabian citizens, including holders of ordinary passports.",
-      "originalTitle": "Kementerian Luar Negeri Saudi: Warga Saudi dibebaskan dari visa masuk ke Serbia",
-      "originalDescription": "Kementerian Luar Negeri mengumumkan pembebasan visa masuk ke Republik Serbia bagi warga Arab Saudi, termasuk pemegang paspor biasa.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797773344608-eGOqrRVO.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-20T13:38:36+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/76gtlra5m"
-    },
-    {
-      "id": "64f72165f8fe43d9",
-      "title": "The Houthi group threatens to target all ports in the Red Sea",
-      "description": "Kelompok Houthi di Yaman pada Sabtu (19/12) mengancam akan menyasar seluruh pelabuhan Arab Saudi di sepanjang ...",
-      "originalTitle": "Houthi ancam targetkan semua pelabuhan di Laut Merah",
-      "originalDescription": "Kelompok Houthi di Yaman pada Sabtu (19/12) mengancam akan menyasar seluruh pelabuhan Arab Saudi di sepanjang ...",
-      "translated": false,
-      "translationStatus": "partial",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/CjkinzN000011_20261220_CBMFN0A001.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-20T13:26:52+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5929922/houthi-ancam-targetkan-semua-pelabuhan-di-laut-merah"
-    },
-    {
-      "id": "107fc3d5c86e10d3",
-      "title": "Profesionalisme lakonan bukan lesen langgar batas agama - YADIM",
-      "description": "PUTRAJAYA: Profesionalisme dalam bidang lakonan tidak bermakna seseorang pelakon bebas melanggar batas agama termasuk melakukan adegan intim atau perlakuan yang bercanggah dengan tuntutan syariat Islam, menurut Yayasan Dakwah Islamiah Malaysia (YADIM).",
-      "originalTitle": "Profesionalisme lakonan bukan lesen langgar batas agama - YADIM",
-      "originalDescription": "PUTRAJAYA: Profesionalisme dalam bidang lakonan tidak bermakna seseorang pelakon bebas melanggar batas agama termasuk melakukan adegan intim atau perlakuan yang bercanggah dengan tuntutan syariat Islam, menurut Yayasan Dakwah Islamiah Malaysia (YADIM).",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/BH120YADUM_BHfield_image_listing_featured_v2.var_1797744361.jpg",
-      "category": "Charge and Ulama",
-      "tags": [
-        "Charge and Ulama"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-20T13:26:01+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1768470/profesionalisme-lakonan-bukan-lesen-langgar-batas-agama-yadim"
-    },
-    {
-      "id": "84344090b5d515f9",
-      "title": "4 warga Palestina tewas, Hamas kritik Eisenkot soal gencatan senjata",
-      "description": "Setidaknya empat warga Palestina tewas akibat tembakan Israel di Jalur Gaza pada Sabtu (19/12), sementara Gerakan ...",
-      "originalTitle": "4 warga Palestina tewas, Hamas kritik Eisenkot soal gencatan senjata",
-      "originalDescription": "Setidaknya empat warga Palestina tewas akibat tembakan Israel di Jalur Gaza pada Sabtu (19/12), sementara Gerakan ...",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/CjkinzN000009_20261220_CBMFN0A001.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-20T13:21:45+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5929910/4-warga-palestina-tewas-hamas-kritik-eisenkot-soal-gencatan-senjata"
-    },
-    {
-      "id": "f3cb93e338cc52d6",
-      "title": "Altheyabi: Journalistic boldness must go hand in hand with responsibility",
-      "description": "RIYADH — Jameel Altheyabi, Editor-in-Chief of Okaz newspaper and General Supervisor of Saudi Gazette, offered insights into the behind-the-scenes dynamics of editorial decision-making, highlighting the challenges journalists and editors-in-chief face in striking a balance between boldness and responsibility. He emphasized that being the first to obtain a story does not necessarily warrant rushing it into publication, noting that choosing the right timing is an integral part of professional journalism and editorial responsibility.Altheyabi made the remarks while addressing a panel discussion titled \"What newspapers didn't publish,\" held as part of the 2026 Riyadh International Book Fair, moderated by Rahma Al-Ahmad. Altheyabi explained that certain journalistic articles may be withheld for extended periods due to considerations surrounding timing and prevailing circumstances. He cited several local and political interviews that he had deliberately postponed until a more opportune moment, Okaz newspaper reported. **media[2812555]**Altheyabi stressed that journalists, particularly editors-in-chief, must combine boldness with a strong sense of responsibility. He cautioned that boldness should never turn into an ill-considered gamble, just as excessive caution should not become an excuse for journalistic inertia. He underscored the need to strike the right balance between the two when making editorial decisions, while remaining committed to being first to break the news without compromising the accuracy, reliability, and credibility of published content.Altheyabi described opinion pages as a constant source of concern for any editor-in-chief, as they demand meticulous reading, continuous monitoring, and rigorous editorial oversight, all of which require exceptional attention and a heightened sense of responsibility.Altheyabi recalled an incident involving Okaz newspaper that arose from the selective extraction of passages from an article published in its opinion section.",
-      "originalTitle": "Altheyabi: Journalistic boldness must go hand in hand with responsibility",
-      "originalDescription": "RIYADH — Jameel Altheyabi, Editor-in-Chief of Okaz newspaper and General Supervisor of Saudi Gazette, offered insights into the behind-the-scenes dynamics of editorial decision-making, highlighting the challenges journalists and editors-in-chief face in striking a balance between boldness and responsibility. He emphasized that being the first to obtain a story does not necessarily warrant rushing it into publication, noting that choosing the right timing is an integral part of professional journalism and editorial responsibility.Altheyabi made the remarks while addressing a panel discussion titled \"What newspapers didn't publish,\" held as part of the 2026 Riyadh International Book Fair, moderated by Rahma Al-Ahmad. Altheyabi explained that certain journalistic articles may be withheld for extended periods due to considerations surrounding timing and prevailing circumstances. He cited several local and political interviews that he had deliberately postponed until a more opportune moment, Okaz newspaper reported. **media[2812555]**Altheyabi stressed that journalists, particularly editors-in-chief, must combine boldness with a strong sense of responsibility. He cautioned that boldness should never turn into an ill-considered gamble, just as excessive caution should not become an excuse for journalistic inertia. He underscored the need to strike the right balance between the two when making editorial decisions, while remaining committed to being first to break the news without compromising the accuracy, reliability, and credibility of published content.Altheyabi described opinion pages as a constant source of concern for any editor-in-chief, as they demand meticulous reading, continuous monitoring, and rigorous editorial oversight, all of which require exceptional attention and a heightened sense of responsibility.Altheyabi recalled an incident involving Okaz newspaper that arose from the selective extraction of passages from an article published in its opinion section.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/20/2812556.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-20T13:15:12+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667096/saudi-arabia/altheyabi-journalistic-boldness-must-go-hand-in-hand-with-responsibility"
-    },
-    {
-      "id": "f0dc7278f9bc1f0b",
-      "title": "Perwakilan enam agama panjatkan doa untuk kerukunan Indonesia",
-      "description": "Perwakilan enam agama memanjatkan doa untuk kedamaian dan kerukunan Indonesia dalam kegiatan The Wonder of Harmony yang ...",
-      "originalTitle": "Perwakilan enam agama panjatkan doa untuk kerukunan Indonesia",
-      "originalDescription": "Perwakilan enam agama memanjatkan doa untuk kedamaian dan kerukunan Indonesia dalam kegiatan The Wonder of Harmony yang ...",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/23743.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-20T13:08:45+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5929898/perwakilan-enam-agama-panjatkan-doa-untuk-kerukunan-indonesia"
-    },
-    {
-      "id": "cece0a1c6330f534",
-      "title": "Bukan semua skim pelaburan emas terbabit pengubahan wang haram",
-      "description": "KUALA LUMPUR: Tidak wajar semua skim perniagaan emas dianggap sebagai saluran pengubahan wang haram.",
-      "originalTitle": "Bukan semua skim pelaburan emas terbabit pengubahan wang haram",
-      "originalDescription": "KUALA LUMPUR: Tidak wajar semua skim perniagaan emas dianggap sebagai saluran pengubahan wang haram.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/BH20OMEH_BHfield_image_listing_featured_v2.var_1797742592.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-20T12:56:33+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1768416/bukan-semua-skim-pelaburan-emas-terbabit-pengubahan-wang-haram"
-    },
-    {
-      "id": "9fdfa0a6b108a76c",
-      "title": "Penulis politik: Serangan Houthi terhadap objek sipil merupakan kejahatan perang",
-      "description": "Political writer Dr. Saeed Al-Qadi stated that the Houthi attack on civilian targets is a war crime that will not weaken the determination of the Saudi Arabian government or stop its support for the legitimate government in Yemen.",
-      "originalTitle": "Penulis politik: Serangan Houthi terhadap objek sipil merupakan kejahatan perang",
-      "originalDescription": "Penulis politik Dr. Saeed Al-Qadi menyebut serangan Houthi terhadap objek sipil sebagai kejahatan perang yang tidak akan mematahkan tekad Arab Saudi atau menghentikan dukungannya terhadap pemerintahan sah di Yaman.",
-      "translated": false,
-      "translationStatus": "partial",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797770600846-crz34JrM.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-20T12:55:01+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/5ull19ku0"
-    },
-    {
-      "id": "7be568956827b3ba",
-      "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-      "description": "Before talks with US president, Israel’s new prime minister says troops will remain entrenched in Gaza.",
-      "originalTitle": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-      "originalDescription": "Before talks with US president, Israel’s new prime minister says troops will remain entrenched in Gaza.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6af03e0795-1794129415.jpg?resize=1920%2C1440",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-20T12:46:41+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats"
-    },
-    {
-      "id": "b6f1c1534345b137",
-      "title": "Onn Hafiz personally reviews Larkin Sentral after giving an open reprimand.",
-      "description": "JOHOR BAHRU: Almost a month after giving an open warning regarding the deteriorating convenience of Larkin Sentral, Johor Chief Minister Datuk Onn Hafiz Ghazi visited the terminal on Friday to personally assess whether any action has been taken to address it.",
-      "originalTitle": "Onn Hafiz tinjau sendiri Larkin Sentral selepas beri teguran terbuka",
-      "originalDescription": "JOHOR BAHRU: Hampir sebulan selepas memberi teguran terbuka terhadap pengurusan Larkin Sentral berhubung kemudahannya yang semakin uzur, Menteri Besar Johor, Datuk Onn Hafiz Ghazi, kembali ke terminal itu pada Jumaat lalu bagi meninjau sendiri sama ada sebarang tindakan sudah diambil untuk menanganinya.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH20LARKIN-O_BHfield_image_listing_featured_v2.var_1797740141.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-20T12:15:42+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1768379/onn-hafiz-tinjau-sendiri-larkin-sentral-selepas-beri-teguran-terbuka"
-    },
-    {
-      "id": "fd8ae8a67aa02d34",
-      "title": "Short Story: Sacrificing a Cow for Eight People",
-      "description": "Kurban Seekor Sapi untuk Delapan Orang cerpen karya Rifqi Iman Salafi. Kisah jenaka tentang kurban, pemahaman dan kebijaksanaan menyampaikan ilmu.",
-      "originalTitle": "Cerpen: Kurban Seekor Sapi untuk Delapan Orang",
-      "originalDescription": "Kurban Seekor Sapi untuk Delapan Orang cerpen karya Rifqi Iman Salafi. Kisah jenaka tentang kurban, pemahaman dan kebijaksanaan menyampaikan ilmu.",
-      "translated": false,
-      "translationStatus": "partial",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ilustrasi-sapi-untuk-8-korban-for-cerpen-nuo-20122026_1797774640.webp",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-20T12:00:04+00:00",
-      "originalUrl": "https://www.nu.or.id/cerpen/cerpen-kurban-seekor-sapi-untuk-delapan-orang-d5RBt"
-    },
-    {
-      "id": "8643a14fdccc5d2d",
-      "title": "Al-Rabeeah luncurkan inisiatif Ith'am «6» untuk membagikan paket pangan di 26 negara",
-      "description": "Dr. Abdullah bin Abdulaziz Al-Rabeeah meluncurkan inisiatif Ramadan Ith'am «6» tahun 2027 untuk membagikan paket pangan selama Ramadan di 26 negara, senilai 14,080,900 dolar AS.",
-      "originalTitle": "Al-Rabeeah luncurkan inisiatif Ith'am «6» untuk membagikan paket pangan di 26 negara",
-      "originalDescription": "Dr. Abdullah bin Abdulaziz Al-Rabeeah meluncurkan inisiatif Ramadan Ith'am «6» tahun 2027 untuk membagikan paket pangan selama Ramadan di 26 negara, senilai 14,080,900 dolar AS.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1797767416339-hNFlP-_p.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-20T11:55:26+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/7qwzvoaok"
-    },
-    {
-      "id": "9ded2fc65f386d0a",
-      "title": "Islam dan Kritik terhadap Penumpukan Kekayaan di Kalangan Elite",
-      "description": "Islam mengkritik penumpukan kekayaan di kalangan elite dan menegaskan pentingnya pemerataan harta demi mewujudkan keadilan sosial.",
-      "originalTitle": "Islam dan Kritik terhadap Penumpukan Kekayaan di Kalangan Elite",
-      "originalDescription": "Islam mengkritik penumpukan kekayaan di kalangan elite dan menegaskan pentingnya pemerataan harta demi mewujudkan keadilan sosial.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/12510_1797768409.webp",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-20T11:41:23+00:00",
-      "originalUrl": "https://islam.nu.or.id/syariah/islam-dan-kritik-terhadap-penumpukan-kekayaan-di-kalangan-elite-2ghar"
-    },
-    {
-      "id": "8574a0a7d7c3acef",
-      "title": "Dewan Jaminan Kesehatan Saudi: Keputusan terhadap 600 perusahaan dan lembaga pada kuartal 2, 3, dan 4 tahun 2026",
-      "description": "Dewan Jaminan Kesehatan mengumumkan keputusan terhadap 600 perusahaan dan lembaga pada kuartal kedua, ketiga, dan keempat 2026 karena tidak menyediakan cakupan kesehatan bagi pekerja dan keluarga yang tercakup sistem jaminan kesehatan.",
-      "originalTitle": "Dewan Jaminan Kesehatan Saudi: Keputusan terhadap 600 perusahaan dan lembaga pada kuartal 2, 3, dan 4 tahun 2026",
-      "originalDescription": "Dewan Jaminan Kesehatan mengumumkan keputusan terhadap 600 perusahaan dan lembaga pada kuartal kedua, ketiga, dan keempat 2026 karena tidak menyediakan cakupan kesehatan bagi pekerja dan keluarga yang tercakup sistem jaminan kesehatan.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797766735663-wBwont5U.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-20T11:39:43+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9qre9xu01"
-    },
-    {
-      "id": "ef712d22f7993fbc",
-      "title": "At least 57 Palestinians killed since Eisenkot took office 10 days ago",
-      "description": "At least 57 Palestinians killed since Eisenkot took office 10 days ago Submitted by MEE staff on Sun, 12/20/2026 - 10:05 The dead include 55 Palestinians in Gaza and two in the occupied West Bank, as more than 151 people have been wounded A displaced Palestinian woman walks through a waterlogged alley among tents in Nuseirat, central Gaza, 7 December 2026 (Eyad Baba/AFP) Off At least 57 Palestinians have been killed since Gadi Eisenkot became Israel's prime minister on 10 December, as Israeli attacks continue across the Gaza Strip despite the ceasefire. The toll includes 55 Palestinians killed in Gaza and two in the occupied West Bank, according to a Palestinian casualty tracker. At least 151 others have been wounded. The dead include Musa Khaled Musa, a 39-year-old former Palestinian national basketball player, who was killed in an Israeli air strike on the Maghazi refugee camp on 11 December. A day later, an Israeli strike on a tent in Khan Younis killed Tawfiq and Rawiya Abu Mousa, a married couple. Rawiya was nine months pregnant, and doctors delivered their baby boy through an emergency caesarean after detecting signs of life. The newborn suffered shrapnel injuries and remains in critical condition. On 13 December, six-year-old Ghazal al-Louh was shot while eating breakfast inside her family's displacement tent in central Gaza. She later died in hospital. On Saturday, an Israeli air strike hit a home in the Maghazi refugee camp in central Gaza, killing Mohammed Adnan Abdoul Rahman, 46, his 43-year-old wife and their 14-year-old daughter, according to Al-Aqsa Hospital. Four other people were wounded, including the couple's 12-year-old son. Gaza's Civil Defence said the bombardment destroyed the family home. Eisenkot threatens full-scale assault on Gaza unless Hamas disarms within four months Read More » On Sunday, Gaza health officials said an Israeli strike in Deir al-Balah killed two people, while another Palestinian died from earlier wounds, according to the",
-      "originalTitle": "At least 57 Palestinians killed since Eisenkot took office 10 days ago",
-      "originalDescription": "At least 57 Palestinians killed since Eisenkot took office 10 days ago Submitted by MEE staff on Sun, 12/20/2026 - 10:05 The dead include 55 Palestinians in Gaza and two in the occupied West Bank, as more than 151 people have been wounded A displaced Palestinian woman walks through a waterlogged alley among tents in Nuseirat, central Gaza, 7 December 2026 (Eyad Baba/AFP) Off At least 57 Palestinians have been killed since Gadi Eisenkot became Israel's prime minister on 10 December, as Israeli attacks continue across the Gaza Strip despite the ceasefire. The toll includes 55 Palestinians killed in Gaza and two in the occupied West Bank, according to a Palestinian casualty tracker. At least 151 others have been wounded. The dead include Musa Khaled Musa, a 39-year-old former Palestinian national basketball player, who was killed in an Israeli air strike on the Maghazi refugee camp on 11 December. A day later, an Israeli strike on a tent in Khan Younis killed Tawfiq and Rawiya Abu Mousa, a married couple. Rawiya was nine months pregnant, and doctors delivered their baby boy through an emergency caesarean after detecting signs of life. The newborn suffered shrapnel injuries and remains in critical condition. On 13 December, six-year-old Ghazal al-Louh was shot while eating breakfast inside her family's displacement tent in central Gaza. She later died in hospital. On Saturday, an Israeli air strike hit a home in the Maghazi refugee camp in central Gaza, killing Mohammed Adnan Abdoul Rahman, 46, his 43-year-old wife and their 14-year-old daughter, according to Al-Aqsa Hospital. Four other people were wounded, including the couple's 12-year-old son. Gaza's Civil Defence said the bombardment destroyed the family home. Eisenkot threatens full-scale assault on Gaza unless Hamas disarms within four months Read More » On Sunday, Gaza health officials said an Israeli strike in Deir al-Balah killed two people, while another Palestinian died from earlier wounds, according to the ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/A%20displaced%20Palestinian%20woman%20walks%20through%20a%20waterlogged%20alley%20among%20shelter%20tents%20in%20Nuseirat%2C%20central%20Gaza%2C%20during%20stormy%20weather%2C%207%20December%202026%20%28Eyad%20Baba%20AFP%29.jpg.jpg?itok=i6nIl_VO",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-20T11:18:30+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/least-57-palestinians-killed-eisenkot-took-office-10-days-ago"
     }
   ]
 }
