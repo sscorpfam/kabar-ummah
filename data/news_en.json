@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-26T10:01:07.035046+00:00",
+  "lastUpdated": "2026-12-26T16:26:46.160302+00:00",
   "total": 500,
-  "newArticles": 276,
+  "newArticles": 218,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
+      "accepted": 5,
+      "filtered": 20,
       "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 25,
+      "raw": 27,
       "accepted": 7,
-      "filtered": 18,
+      "filtered": 20,
       "filteredFootball": 0,
-      "translated": 22,
+      "translated": 24,
       "translationPartial": 1,
       "translationFailed": 2,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 7,
-      "filtered": 43,
-      "filteredFootball": 0,
+      "accepted": 0,
+      "filtered": 50,
+      "filteredFootball": 4,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,25 +83,25 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 14,
-      "filtered": 6,
+      "accepted": 15,
+      "filtered": 5,
       "filteredFootball": 0,
-      "translated": 17,
-      "translationPartial": 3,
-      "translationFailed": 0,
+      "translated": 15,
+      "translationPartial": 2,
+      "translationFailed": 3,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 18,
-      "filtered": 82,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -117,23 +117,23 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 49,
-      "accepted": 27,
-      "filtered": 22,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 28,
-      "filtered": 22,
-      "filteredFootball": 6,
+      "accepted": 22,
+      "filtered": 28,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 8,
-      "filtered": 42,
-      "filteredFootball": 1,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -182,9 +182,9 @@
       "accepted": 49,
       "filtered": 1,
       "filteredFootball": 0,
-      "translated": 11,
-      "translationPartial": 34,
-      "translationFailed": 5,
+      "translated": 13,
+      "translationPartial": 36,
+      "translationFailed": 1,
       "error": null
     },
     {
@@ -253,15 +253,165 @@
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
     "translatedArticles": 6,
-    "partialArticles": 9,
-    "failedArticles": 241,
-    "cacheEntries": 17213
+    "partialArticles": 8,
+    "failedArticles": 249,
+    "cacheEntries": 17311
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "23fdd048be1837cd",
+      "title": "2 maut, 24 cedera terkena serpihan peluru berpandu Houthi dipintas di Riyadh",
+      "description": "ISTANBUL: Dua wanita maut dan 24 orang cedera pada Sabtu akibat terkena serpihan peluru berpandu krus kumpulan Houthi yang jatuh selepas dipintas di ruang udara wilayah Riyadh, Arab Saudi, menurut Pertahanan Awam Arab Saudi, lapor Anadolu Ajansi (AA).",
+      "originalTitle": "2 maut, 24 cedera terkena serpihan peluru berpandu Houthi dipintas di Riyadh",
+      "originalDescription": "ISTANBUL: Dua wanita maut dan 24 orang cedera pada Sabtu akibat terkena serpihan peluru berpandu krus kumpulan Houthi yang jatuh selepas dipintas di ruang udara wilayah Riyadh, Arab Saudi, menurut Pertahanan Awam Arab Saudi, lapor Anadolu Ajansi (AA).",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BHDUAMA_BHfield_image_listing_featured_v2.var_1798301649.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-27T00:14:10+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1777141/2-maut-24-cedera-terkena-serpihan-peluru-berpandu-houthi-dipintas-di"
+    },
+    {
+      "id": "f8bf516bd2f23f7c",
+      "title": "16 rumah musnah, penduduk dipindahkan akibat kebakaran hutan di New Zealand",
+      "description": "ISTANBUL: Agensi bomba dan penyelamat kebangsaan New Zealand, Fire and Emergency New Zealand, pada Sabtu memaklumkan bahawa 16 rumah musnah dalam kebakaran hutan yang sedang melanda wilayah Canterbury di Pulau Selatan negara itu serta menggesa penduduk supaya menjauhi kawasan berkenaan, lapor Anadolu Ajansi (AA).",
+      "originalTitle": "16 rumah musnah, penduduk dipindahkan akibat kebakaran hutan di New Zealand",
+      "originalDescription": "ISTANBUL: Agensi bomba dan penyelamat kebangsaan New Zealand, Fire and Emergency New Zealand, pada Sabtu memaklumkan bahawa 16 rumah musnah dalam kebakaran hutan yang sedang melanda wilayah Canterbury di Pulau Selatan negara itu serta menggesa penduduk supaya menjauhi kawasan berkenaan, lapor Anadolu Ajansi (AA).",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bhmusnah_BHfield_image_listing_featured_v2.var_1798292231.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-26T21:37:11+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1776967/16-rumah-musnah-penduduk-dipindahkan-akibat-kebakaran-hutan-di-new"
+    },
+    {
+      "id": "070b6f1f08ed8244",
+      "title": "Lebih 6,500 kes keguguran direkodkan di Gaza dalam tempoh 9 bulan",
+      "description": "BANDARAYA GAZA: Lebih 6,500 kes keguguran direkodkan di Gaza dalam tempoh sembilan bulan pertama 2026, menurut Kementerian Kesihatan Gaza pada Sabtu, yang mengaitkan keadaan itu dengan kesan dahsyat perang genosid Israel terhadap kesihatan wanita serta kemusnahan sistem penjagaan kesihatan di wilayah berkenaan.",
+      "originalTitle": "Lebih 6,500 kes keguguran direkodkan di Gaza dalam tempoh 9 bulan",
+      "originalDescription": "BANDARAYA GAZA: Lebih 6,500 kes keguguran direkodkan di Gaza dalam tempoh sembilan bulan pertama 2026, menurut Kementerian Kesihatan Gaza pada Sabtu, yang mengaitkan keadaan itu dengan kesan dahsyat perang genosid Israel terhadap kesihatan wanita serta kemusnahan sistem penjagaan kesihatan di wilayah berkenaan.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bhkissah_BHfield_image_listing_featured_v2.var_1798288506.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-26T20:35:07+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1776925/lebih-6500-kes-keguguran-direkodkan-di-gaza-dalam-tempoh-9-bulan"
+    },
+    {
+      "id": "8a307e6660013e61",
+      "title": "Yayasan Taqwa MAIWP sumbang lebih RM4j bantu pelajar miskin sedia kelengkapan sekolah",
+      "description": "KUALA TERENGGANU: Yayasan Taqwa Majlis Agama Islam Wilayah Persekutuan (MAIWP) menyumbang RM4.39 juta untuk membantu murid dan pelajar miskin menyediakan kelengkapan sekolah.",
+      "originalTitle": "Yayasan Taqwa MAIWP sumbang lebih RM4j bantu pelajar miskin sedia kelengkapan sekolah",
+      "originalDescription": "KUALA TERENGGANU: Yayasan Taqwa Majlis Agama Islam Wilayah Persekutuan (MAIWP) menyumbang RM4.39 juta untuk membantu murid dan pelajar miskin menyediakan kelengkapan sekolah.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH26YAYASAN-O_BHfield_image_listing_featured_v2.var_1798287502.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-26T20:18:23+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1776898/yayasan-taqwa-maiwp-sumbang-lebih-rm4j-bantu-pelajar-miskin-sedia"
+    },
+    {
+      "id": "3d11316202f3b03c",
+      "title": "Tiga maut restoran terbakar di ibu negara Sarajevo",
+      "description": "SARAJEVO: Tiga orang maut dalam kebakaran yang berlaku pada awal pagi Jumaat di Restoran Bazeni di kawasan Bentbasa, Sarajevo, ibu negara Bosnia-Herzegovina, lapor Xinhua memetik laporan media tempatan hari ini.",
+      "originalTitle": "Tiga maut restoran terbakar di ibu negara Sarajevo",
+      "originalDescription": "SARAJEVO: Tiga orang maut dalam kebakaran yang berlaku pada awal pagi Jumaat di Restoran Bazeni di kawasan Bentbasa, Sarajevo, ibu negara Bosnia-Herzegovina, lapor Xinhua memetik laporan media tempatan hari ini.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH26RESTORANBAKOR-O_BHfield_image_listing_featured_v2.var_1798287316.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-26T20:15:16+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/eropah/2026/12/1776896/tiga-maut-restoran-terbakar-di-ibu-negara-sarajevo"
+    },
+    {
+      "id": "d5ca963f0f3de29c",
+      "title": "60 pelajar Pondok Lubuk Periuk pindah akibat banjir",
+      "description": "KUALA BERANG: Seramai 60 penghuni Madrasah Addinniah Azzakiah atau lebih dikenali Pondok Lubuk Periuk, di sini dipindahkan ke tempat lebih selamat selepas kawasan itu mula dinaiki air berikutan hujan berterusan sejak pagi semalam.",
+      "originalTitle": "60 pelajar Pondok Lubuk Periuk pindah akibat banjir",
+      "originalDescription": "KUALA BERANG: Seramai 60 penghuni Madrasah Addinniah Azzakiah atau lebih dikenali Pondok Lubuk Periuk, di sini dipindahkan ke tempat lebih selamat selepas kawasan itu mula dinaiki air berikutan hujan berterusan sejak pagi semalam.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH26PINDOHH-O_BHfield_image_listing_featured_v2.var_1798286353.jpg",
+      "category": "Islamic Education",
+      "tags": [
+        "Islamic Education"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-26T19:59:14+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1776857/60-pelajar-pondok-lubuk-periuk-pindah-akibat-banjir"
+    },
     {
       "id": "7b367afe157812da",
       "title": "The illegal gambling company is prohibited from sponsoring EPL clubs starting August 2027",
@@ -313,6 +463,31 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1776583/pengantin-perempuan-tidak-hadir-majlis-akad-nikah"
     },
     {
+      "id": "0a4c5f8d24b2788f",
+      "title": "General : UTM Creates 3D-printed Prosthetic Hand Prototype For Palestinian Children",
+      "description": "JOHOR BAHRU, Dec 26 (Bernama) -- Universiti Teknologi Malaysia (UTM) has developed a 3D-printed prosthetic hand prototype to assist children with disabilities (PwDs) affected by the conflict in Palestine through an innovation project launched in July this year.",
+      "originalTitle": "General : UTM Creates 3D-printed Prosthetic Hand Prototype For Palestinian Children",
+      "originalDescription": "JOHOR BAHRU, Dec 26 (Bernama) -- Universiti Teknologi Malaysia (UTM) has developed a 3D-printed prosthetic hand prototype to assist children with disabilities (PwDs) affected by the conflict in Palestine through an innovation project launched in July this year.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/8bb1ebc7f068a79a1fc504bf537bfe976b2fbe47e7be7-medium",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T16:24:30.436408+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2652189"
+    },
+    {
       "id": "c93c90e4c7f7070c",
       "title": "Mufti Pahang gesa adakan muzakarah khas perjelas, nilai semula isu khitan perempuan",
       "description": "KUALA LUMPUR: Muzakarah khas perlu diadakan bagi memperjelas serta menilai semula isu khitan perempuan dari setiap sudut, dengan membabitkan pihak berkaitan termasuk institusi fatwa negeri dan pakar perubatan.",
@@ -338,6 +513,81 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1776570/mufti-pahang-gesa-adakan-muzakarah-khas-perjelas-nilai-semula-isu"
     },
     {
+      "id": "f84eb036116c8c85",
+      "title": "Penjelasan program Citizen Account (Hisab Al-Muwatin) tentang mekanisme penghitungan hak bantuan",
+      "description": "Seorang pengikut bertanya kepada akun resmi layanan penerima manfaat program Citizen Account (Hisab Al-Muwatin): \"Bagaimana menghitung hak bantuan saya dari program Citizen Account (Hisab Al-Muwatin)? Sudah menikah dan tidak bekerja.\"",
+      "originalTitle": "Penjelasan program Citizen Account (Hisab Al-Muwatin) tentang mekanisme penghitungan hak bantuan",
+      "originalDescription": "Seorang pengikut bertanya kepada akun resmi layanan penerima manfaat program Citizen Account (Hisab Al-Muwatin): \"Bagaimana menghitung hak bantuan saya dari program Citizen Account (Hisab Al-Muwatin)? Sudah menikah dan tidak bekerja.\"",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798299754409-7EUYV8Wl.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-26T16:10:59+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/gr7f5839n"
+    },
+    {
+      "id": "5de2ef813595967a",
+      "title": "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
+      "description": "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave Submitted by MEE staff on Sat, 12/26/2026 - 14:56 Group calls for bank withdrawals and mass resignations at businesses it links to the Iraqi prime minister An Iraqi army armoured vehicle is deployed near the Tigris River to protect the US embassy in Baghdad's fortified Green Zone, 8 March 2026 (Ahmad al-Rubaye/AFP) Off The armed group Kataeb Hezbollah on Saturday warned residents near the US Embassy in Baghdad to stay away and threatened businesses it said were linked to Prime Minister Ali al-Zaidi. The group said on Saturday that residents within 250 metres of the embassy should leave from 6pm local time. It also demanded that customers withdraw their deposits from a bank it claimed was associated with al-Zaidi and that employees of companies it linked to the prime minister quit their jobs within three days. Al-Zaidi has tried to rein in powerful armed factions and their weapons under the central government. Interior Minister Yasser al-Maliki ordered security units to be deployed across Baghdad and to tighten security measures, saying forces would confront any attempt to disrupt public order, regardless of the group responsible, according to a statement carried by the state-run Iraqi News Agency. Iraq's Office of the Commander-in-Chief of the Armed Forces also ordered military and security agencies across the country to raise their alert and combat readiness levels to the highest levels. The directives included improving intelligence and field operations and precautionary measures to protect citizens and critical infrastructure, the Security Media Cell said. The latest threats came a day after Kataeb Hezbollah claimed responsibility for a drone attack on a US military base in Kuwait, saying it was in retaliation for what it called US aggression against Iraq. Kuwait said armed groups and militias had fired drones into its territory from Iraqi territory, urging Baghdad to stop further",
+      "originalTitle": "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
+      "originalDescription": "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave Submitted by MEE staff on Sat, 12/26/2026 - 14:56 Group calls for bank withdrawals and mass resignations at businesses it links to the Iraqi prime minister An Iraqi army armoured vehicle is deployed near the Tigris River to protect the US embassy in Baghdad's fortified Green Zone, 8 March 2026 (Ahmad al-Rubaye/AFP) Off The armed group Kataeb Hezbollah on Saturday warned residents near the US Embassy in Baghdad to stay away and threatened businesses it said were linked to Prime Minister Ali al-Zaidi. The group said on Saturday that residents within 250 metres of the embassy should leave from 6pm local time. It also demanded that customers withdraw their deposits from a bank it claimed was associated with al-Zaidi and that employees of companies it linked to the prime minister quit their jobs within three days. Al-Zaidi has tried to rein in powerful armed factions and their weapons under the central government. Interior Minister Yasser al-Maliki ordered security units to be deployed across Baghdad and to tighten security measures, saying forces would confront any attempt to disrupt public order, regardless of the group responsible, according to a statement carried by the state-run Iraqi News Agency. Iraq's Office of the Commander-in-Chief of the Armed Forces also ordered military and security agencies across the country to raise their alert and combat readiness levels to the highest levels. The directives included improving intelligence and field operations and precautionary measures to protect citizens and critical infrastructure, the Security Media Cell said. The latest threats came a day after Kataeb Hezbollah claimed responsibility for a drone attack on a US military base in Kuwait, saying it was in retaliation for what it called US aggression against Iraq. Kuwait said armed groups and militias had fired drones into its territory from Iraqi territory, urging Baghdad to stop further ",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/An%20Iraqi%20army%20armoured%20vehicle%20is%20deployed%20near%20the%20Tigris%20River%20to%20protect%20the%20US%20embassy%20in%20Baghdad%E2%80%99s%20fortified%20Green%20Zone%2C%208%20March%202026%20%28Ahmad%20al-Rubaye%20AFP%29.jpg.jpg?itok=LW4Zbdx2",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T16:09:07+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy-leave"
+    },
+    {
+      "id": "f8779f260a3c9d3b",
+      "title": "Seminar di Universitas Alfaisal rekomendasikan penguatan independensi dewan direksi dan perencanaan suksesi kepemimpinan",
+      "description": "Seminar tata kelola perusahaan di Universitas Alfaisal, Riyadh, merekomendasikan penguatan independensi dewan direksi dan rencana suksesi kepemimpinan demi keberlanjutan serta ketahanan perusahaan menghadapi krisis tanpa mengurangi fleksibilitas dan inovasinya.",
+      "originalTitle": "Seminar di Universitas Alfaisal rekomendasikan penguatan independensi dewan direksi dan perencanaan suksesi kepemimpinan",
+      "originalDescription": "Seminar tata kelola perusahaan di Universitas Alfaisal, Riyadh, merekomendasikan penguatan independensi dewan direksi dan rencana suksesi kepemimpinan demi keberlanjutan serta ketahanan perusahaan menghadapi krisis tanpa mengurangi fleksibilitas dan inovasinya.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798296664176-z9Zy3U6r.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-26T15:50:58+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/p8kd123r0"
+    },
+    {
       "id": "11029cf36fcde2df",
       "title": "Anak sulung Norman Hakim, Abby Abadi sah bergelar suami",
       "description": "KUALA LUMPUR: Anak sulung Norman Hakim dan Abby Abadi iaitu Mohamed Danish Hakim sah bergelar suami kepada pasangannya, Shalinda Beevi Muhamed Nasir dengan sekali lafaz pada majlis akad nikah yang berlangsung hari ini.",
@@ -361,6 +611,156 @@
       "region": "",
       "publishedAt": "2026-12-26T15:38:50+00:00",
       "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1776516/anak-sulung-norman-hakim-abby-abadi-sah-bergelar-suami"
+    },
+    {
+      "id": "a854cd70deeb3931",
+      "title": "Two women killed in Saudi Arabia after missile interception",
+      "description": "Two women killed in Saudi Arabia after missile interception Two women have been killed by falling debris in the Riyadh region of Saudi Arabia, according to Saudi Civil Defence. The debris came from a cruise missile which was intercepted and destroyed. Saudi Civil Defence said the Houthis were responsible for the attack. It said that 24 people have been injured. The Houthis announced earlier on Saturday that they had targeted two power stations in Riyadh and a radar station in the city of Khamis Mushait, in southern Saudi Arabia.",
+      "originalTitle": "Two women killed in Saudi Arabia after missile interception",
+      "originalDescription": "Two women killed in Saudi Arabia after missile interception Two women have been killed by falling debris in the Riyadh region of Saudi Arabia, according to Saudi Civil Defence. The debris came from a cruise missile which was intercepted and destroyed. Saudi Civil Defence said the Houthis were responsible for the attack. It said that 24 people have been injured. The Houthis announced earlier on Saturday that they had targeted two power stations in Riyadh and a radar station in the city of Khamis Mushait, in southern Saudi Arabia.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T15:34:18+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/two-women-killed-saudi-arabia-after-missile-interception"
+    },
+    {
+      "id": "f683b05e611d3616",
+      "title": "Empat Cara agar tak Malas Mengerjakan Sholat Lima Waktu",
+      "description": "Menjaga konsistensi dalam mengerjakan sholat lima waktu menjadi tantangan bagi sebagian umat Islam. Kesibukan, rasa malas, hingga kebiasaan menunda-nunda kerap membuat seseorang lalai menunaikan kewajiban sholat. Padahal, sholat merupakan...",
+      "originalTitle": "Empat Cara agar tak Malas Mengerjakan Sholat Lima Waktu",
+      "originalDescription": "Menjaga konsistensi dalam mengerjakan sholat lima waktu menjadi tantangan bagi sebagian umat Islam. Kesibukan, rasa malas, hingga kebiasaan menunda-nunda kerap membuat seseorang lalai menunaikan kewajiban sholat. Padahal, sholat merupakan...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/melaksanakan-sholat_231221171046-862.jpeg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-26T15:23:14+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqns2q483/empat-cara-agar-tak-malas-mengerjakan-sholat-lima-waktu"
+    },
+    {
+      "id": "90933da78f59815c",
+      "title": "Otoritas Kerajaan Kota Riyadh: Sebagian ruas Jalan Al-Thumamah ditutup dan lalu lintas dialihkan",
+      "description": "Pengembangan simpang Jalan Sheikh Jaber Al-Ahmad Al-Sabah dan Jalan Al-Thumamah berlanjut, disertai penataan lalu lintas mulai 25 Desember 2026, penutupan sebagian ruas Al-Thumamah, dan pengalihan ke jalan alternatif paralel.",
+      "originalTitle": "Otoritas Kerajaan Kota Riyadh: Sebagian ruas Jalan Al-Thumamah ditutup dan lalu lintas dialihkan",
+      "originalDescription": "Pengembangan simpang Jalan Sheikh Jaber Al-Ahmad Al-Sabah dan Jalan Al-Thumamah berlanjut, disertai penataan lalu lintas mulai 25 Desember 2026, penutupan sebagian ruas Al-Thumamah, dan pengalihan ke jalan alternatif paralel.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798296664693-5dRbW-cb.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-26T15:19:35+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ncvvu6wkn"
+    },
+    {
+      "id": "d07bc8445d37b30d",
+      "title": "Houthi missile debris kills 2 women, injures 24 in Riyadh",
+      "description": "RIYADH — Two women were killed and 24 people injured after debris from a cruise missile launched by the Houthi militia and intercepted by Saudi air defenses fell in Riyadh city on Saturday, the General Directorate of Civil Defense said in a statement. The falling debris also caused limited material damage to civilian property in the Saudi capital. The dead persons were identified as an Egyptian woman and a Syrian woman. The 24 injured included eight Saudi citizens and 16 expatriates of Yemeni, Syrian, Egyptian, Bangladeshi, Filipino, Indian and Ethiopian nationalities. Relevant Saudi authorities responded immediately to the incident, implementing established emergency procedures and taking all necessary measures to safeguard lives and property, the directorate added.",
+      "originalTitle": "Houthi missile debris kills 2 women, injures 24 in Riyadh",
+      "originalDescription": "RIYADH — Two women were killed and 24 people injured after debris from a cruise missile launched by the Houthi militia and intercepted by Saudi air defenses fell in Riyadh city on Saturday, the General Directorate of Civil Defense said in a statement. The falling debris also caused limited material damage to civilian property in the Saudi capital. The dead persons were identified as an Egyptian woman and a Syrian woman. The 24 injured included eight Saudi citizens and 16 expatriates of Yemeni, Syrian, Egyptian, Bangladeshi, Filipino, Indian and Ethiopian nationalities. Relevant Saudi authorities responded immediately to the incident, implementing established emergency procedures and taking all necessary measures to safeguard lives and property, the directorate added.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/26/2815491.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-26T15:10:09+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667238/saudi-arabia/houthi-missile-debris-kills-2-women-injures-24-in-riyadh"
+    },
+    {
+      "id": "c2ab0c28c61be80c",
+      "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+      "description": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
+      "originalTitle": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+      "originalDescription": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798297492.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T15:05:29+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children"
+    },
+    {
+      "id": "6f51280f5375b78c",
+      "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+      "description": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year'.",
+      "originalTitle": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+      "originalDescription": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year'.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798297454.jpg?resize=1920%2C1080&quality=80",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T15:04:20+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya"
     },
     {
       "id": "54f31ca17e8ae4a0",
@@ -413,6 +813,131 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1776441/takut-kena-tindakan-kumpulan-rohingya-cabut-kebun-haram"
     },
     {
+      "id": "8aa115431b1b0101",
+      "title": "Apakah perekrutan pekerja rumah tangga dari Indonesia tersedia? Musaned menjawab",
+      "description": "Akun resmi layanan pekerja rumah tangga Arab Saudi, Musaned, menerima pertanyaan: \"Mengapa biaya pekerja dari Indonesia tinggi? Mengapa keluarga tidak bisa merekrut langsung?\"",
+      "originalTitle": "Apakah perekrutan pekerja rumah tangga dari Indonesia tersedia? Musaned menjawab",
+      "originalDescription": "Akun resmi layanan pekerja rumah tangga Arab Saudi, Musaned, menerima pertanyaan: \"Mengapa biaya pekerja dari Indonesia tinggi? Mengapa keluarga tidak bisa merekrut langsung?\"",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798295339961-h9Omc4vj.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-26T14:40:15+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/nt5sq64jo"
+    },
+    {
+      "id": "94e3c5feca9cad4c",
+      "title": "Pertahanan Sipil: Dua perempuan tewas dan 24 orang terluka akibat jatuhnya serpihan pencegatan rudal jelajah Houthi yang mengarah ke wilayah Riyadh",
+      "description": "Juru bicara Pertahanan Sipil menyatakan timnya menangani jatuhnya serpihan pencegatan dan penghancuran rudal jelajah yang diluncurkan milisi teroris Houthi ke arah wilayah Riyadh.",
+      "originalTitle": "Pertahanan Sipil: Dua perempuan tewas dan 24 orang terluka akibat jatuhnya serpihan pencegatan rudal jelajah Houthi yang mengarah ke wilayah Riyadh",
+      "originalDescription": "Juru bicara Pertahanan Sipil menyatakan timnya menangani jatuhnya serpihan pencegatan dan penghancuran rudal jelajah yang diluncurkan milisi teroris Houthi ke arah wilayah Riyadh.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/editorial-bot-1798295347557-QZggDGqa.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-26T14:29:22+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/kqcd1e08c"
+    },
+    {
+      "id": "de880498f8148150",
+      "title": "One killed and 16 injured in air strike on Sanaa",
+      "description": "One killed and 16 injured in air strike on Sanaa One person was killed and at least 16 people were wounded in an air strike on a warehouse next to a school in the Yemeni capital of Sanaa, according to Houthi-affiliated media. The warehouse was reportedly in the Bani al-Harith district of the capital.",
+      "originalTitle": "One killed and 16 injured in air strike on Sanaa",
+      "originalDescription": "One killed and 16 injured in air strike on Sanaa One person was killed and at least 16 people were wounded in an air strike on a warehouse next to a school in the Yemeni capital of Sanaa, according to Houthi-affiliated media. The warehouse was reportedly in the Bani al-Harith district of the capital.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T14:16:34+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-16-injured-air-strike-sanaa"
+    },
+    {
+      "id": "63ca4e809858187d",
+      "title": "6 jembatan dan terowongan.. Otoritas Kerajaan untuk Kota Riyadh ungkap rancangan masa depan pengembangan simpang Jalan Sheikh Jaber dan Al-Thumamah",
+      "description": "Otoritas Kerajaan untuk Kota Riyadh melanjutkan pengembangan Jalan Sheikh Jaber Al-Ahmad Al-Sabah untuk meningkatkan efisiensi jaringan jalan dan kelancaran lalu lintas di salah satu koridor vital ibu kota.",
+      "originalTitle": "6 jembatan dan terowongan.. Otoritas Kerajaan untuk Kota Riyadh ungkap rancangan masa depan pengembangan simpang Jalan Sheikh Jaber dan Al-Thumamah",
+      "originalDescription": "Otoritas Kerajaan untuk Kota Riyadh melanjutkan pengembangan Jalan Sheikh Jaber Al-Ahmad Al-Sabah untuk meningkatkan efisiensi jaringan jalan dan kelancaran lalu lintas di salah satu koridor vital ibu kota.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798292094141-KCoRIVy9.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-26T14:14:32+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/jxjy4fkdn"
+    },
+    {
+      "id": "73b3829e840d15ff",
+      "title": "Israeli forces kill child in Gaza",
+      "description": "Israeli forces kill child in Gaza Israeli forces have killed a Palestinian child with gunfire in Beit Lahiya in northern Gaza, according to Al Jazeera. Four others have been killed in Gaza over the past two days.",
+      "originalTitle": "Israeli forces kill child in Gaza",
+      "originalDescription": "Israeli forces kill child in Gaza Israeli forces have killed a Palestinian child with gunfire in Beit Lahiya in northern Gaza, according to Al Jazeera. Four others have been killed in Gaza over the past two days.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T14:14:24+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-child-gaza"
+    },
+    {
       "id": "940d7ead3f4de0d1",
       "title": "Kataib Hizbullah Iraq serang pangkalan AS di Kuwait",
       "description": "BAGHDAD: Kataib Hizbullah Iraq semalam mendakwa bahawa kumpulannya melancarkan serangan ke atas sebuah pangkalan Amerika Syarikat (AS) di Kuwait pada Khamis lalu sebagai tindak balas terhadap serangan terbaru AS, lapor Anadolu Ajansi.",
@@ -461,6 +986,333 @@
       "region": "",
       "publishedAt": "2026-12-26T14:00:25+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1776354/andalusia-komited-bawa-80000-jemaah-umrah-tahun-depan"
+    },
+    {
+      "id": "719f6a792f20fc71",
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "description": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
+      "originalTitle": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "originalDescription": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T13:13:59+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl"
+    },
+    {
+      "id": "564790b13bdca6a6",
+      "title": "Tension builds in Iraq after Kataeb Hezbollah members arrested",
+      "description": "Tension builds in Iraq after Kataeb Hezbollah members arrested Members of Iraq's Kataeb Hezbollah armed group have been arrested. In response, a security official of the group said on Saturday that the Iraqi prime minister, Ali al-Zaidi, crossed a line. The group also warned people near the US embassy in Baghdad to move away from it. The Iraqi defence ministry said its military would not allow anyone to threaten the country's security.",
+      "originalTitle": "Tension builds in Iraq after Kataeb Hezbollah members arrested",
+      "originalDescription": "Tension builds in Iraq after Kataeb Hezbollah members arrested Members of Iraq's Kataeb Hezbollah armed group have been arrested. In response, a security official of the group said on Saturday that the Iraqi prime minister, Ali al-Zaidi, crossed a line. The group also warned people near the US embassy in Baghdad to move away from it. The Iraqi defence ministry said its military would not allow anyone to threaten the country's security.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T13:09:57+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/tension-builds-iraq-after-kataib-hezbollah-members-arrested"
+    },
+    {
+      "id": "48f9d26412d5801c",
+      "title": "'Another political assassination': Israel braces for more anti-Arab violence as Netanyahu rallies supporters",
+      "description": "'Another political assassination': Israel braces for more anti-Arab violence as Netanyahu rallies supporters Submitted by MEE staff on Sat, 12/26/2026 - 12:30 Palestinian citizens, journalists and police officers targeted in successive demonstrations against Eisenkot's government Demonstrators face police during a right-wing protest against Israel's new government in Tel Aviv, 19 December 2026 (Jack Guez/AFP) Off Israel is on the brink of “another political assassination”, a senior government official has warned as police are bracing for more violence at an anti-government demonstration in Tel Aviv on Saturday. “If opposition leaders do not take an unequivocal stance, we are one step away from another political assassination,” the official said, referring to the 1995 assassination of then-Prime Minister Yitzhak Rabin, the Times of Israel reported. “Protests are important, but the bad apples are not being kept in check. The fact that two people have been arrested in the past two weeks alone on suspicion of attempting to assassinate a political figure is a red flag,” the official said. After two weeks of right-wing protests that have seen racist chants and assaults on Palestinian citizens of Israel, journalists and police officers, Israeli media said authorities were expected to double police presence at the protests amid fears of a renewed flare-up of violence. The protests, led by former Prime Minister Benjamin Netanyahu, have targeted Gadi Eisenkot's new government for its reliance on support from Palestinian lawmakers. Large demonstrations over the past two weekends turned violent as protesters chanted “Death to Arabs” and attacked Palestinian drivers and passersby. Police said 43 officers were injured during last Saturday's unrest and about 45 people were arrested. Netanyahu, who has spoken at successive anti-government protests, has denounced what he called the “government of deception”, accusing it of endangering Israel's existence by relying on the support of",
+      "originalTitle": "'Another political assassination': Israel braces for more anti-Arab violence as Netanyahu rallies supporters",
+      "originalDescription": "'Another political assassination': Israel braces for more anti-Arab violence as Netanyahu rallies supporters Submitted by MEE staff on Sat, 12/26/2026 - 12:30 Palestinian citizens, journalists and police officers targeted in successive demonstrations against Eisenkot's government Demonstrators face police during a right-wing protest against Israel's new government in Tel Aviv, 19 December 2026 (Jack Guez/AFP) Off Israel is on the brink of “another political assassination”, a senior government official has warned as police are bracing for more violence at an anti-government demonstration in Tel Aviv on Saturday. “If opposition leaders do not take an unequivocal stance, we are one step away from another political assassination,” the official said, referring to the 1995 assassination of then-Prime Minister Yitzhak Rabin, the Times of Israel reported. “Protests are important, but the bad apples are not being kept in check. The fact that two people have been arrested in the past two weeks alone on suspicion of attempting to assassinate a political figure is a red flag,” the official said. After two weeks of right-wing protests that have seen racist chants and assaults on Palestinian citizens of Israel, journalists and police officers, Israeli media said authorities were expected to double police presence at the protests amid fears of a renewed flare-up of violence. The protests, led by former Prime Minister Benjamin Netanyahu, have targeted Gadi Eisenkot's new government for its reliance on support from Palestinian lawmakers. Large demonstrations over the past two weekends turned violent as protesters chanted “Death to Arabs” and attacked Palestinian drivers and passersby. Police said 43 officers were injured during last Saturday's unrest and about 45 people were arrested. Netanyahu, who has spoken at successive anti-government protests, has denounced what he called the “government of deception”, accusing it of endangering Israel's existence by relying on the support of",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Demonstrators%20face%20police%20during%20a%20right-wing%20protest%20against%20Israel%E2%80%99s%20new%20government%20in%20Tel%20Aviv%2C%2019%20December%202026%20%28Jack%20Guez%20AFP%29.jpg.jpg?itok=4ouabwVQ",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T13:04:52+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/israel-braces-more-anti-arab-violence-netanyahu-rallies-supporters"
+    },
+    {
+      "id": "44777f98935f75d1",
+      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+      "description": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+      "originalTitle": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+      "originalDescription": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T12:38:46+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
+    },
+    {
+      "id": "d642dd0c5990edc3",
+      "title": "Israeli settler violence turns school into a daily ordeal for Palestinian children",
+      "description": "Israeli settler violence turns school into a daily ordeal for Palestinian children Submitted by Fayha Shalash on Fri, 12/25/2026 - 11:13 In the West Bank village of al-Mughayyir, settler attacks on students and teachers, military restrictions and expanding settlements are making access to education increasingly precarious Palestinian schoolchildren wait to cross a road where Israeli settlers have erected flags of Israel at the entrance to Al-Lubban ash-Sharqiya village, between the cities of Ramallah and Nablus in the occupied West Bank on 1 November 2026 (Zain Jaafar/AFP) Off Every journey to school has become a matter of life and death for Thaer al-Naasan. Located in the occupied West Bank village of al-Mughayyir, his school has become a frequent target of deadly attacks and arrests by Israeli settlers and soldiers. Firing tear gas canisters and live ammunition at the boys' secondary school, west of the village, and preventing students from reaching their classrooms have become almost daily occurrences. \"Soldiers station their patrols at the school gate, firing tear gas and bullets at us as we arrive or leave,\" al-Naasan told Middle East Eye. \"These attacks have resulted in the deaths and injuries of villagers, including students who attended this school,\" the Palestinian 11th-grader added. One such attack took place on 21 April, when a group of armed settlers and soldiers raided the area and approached the school around midday. Suspected settlers opened fire towards the school, killing ninth-grader Aws al-Naasan, 14, and wounding three others. The attackers also shot dead Jihad Abu Naiem, 32, the brother of a schoolteacher, Wahid Abu Naiem. The UN Human Rights Office in the Occupied Palestinian Territory condemned the attack, describing it as part of a \"growing pattern of unchecked violence by a settler movement that is militarised and shielded\" by the Israeli state. The UN Office for the Coordination of Humanitarian Affairs (Ocha) reported that around 40 settler",
+      "originalTitle": "Israeli settler violence turns school into a daily ordeal for Palestinian children",
+      "originalDescription": "Israeli settler violence turns school into a daily ordeal for Palestinian children Submitted by Fayha Shalash on Fri, 12/25/2026 - 11:13 In the West Bank village of al-Mughayyir, settler attacks on students and teachers, military restrictions and expanding settlements are making access to education increasingly precarious Palestinian schoolchildren wait to cross a road where Israeli settlers have erected flags of Israel at the entrance to Al-Lubban ash-Sharqiya village, between the cities of Ramallah and Nablus in the occupied West Bank on 1 November 2026 (Zain Jaafar/AFP) Off Every journey to school has become a matter of life and death for Thaer al-Naasan. Located in the occupied West Bank village of al-Mughayyir, his school has become a frequent target of deadly attacks and arrests by Israeli settlers and soldiers. Firing tear gas canisters and live ammunition at the boys' secondary school, west of the village, and preventing students from reaching their classrooms have become almost daily occurrences. \"Soldiers station their patrols at the school gate, firing tear gas and bullets at us as we arrive or leave,\" al-Naasan told Middle East Eye. \"These attacks have resulted in the deaths and injuries of villagers, including students who attended this school,\" the Palestinian 11th-grader added. One such attack took place on 21 April, when a group of armed settlers and soldiers raided the area and approached the school around midday. Suspected settlers opened fire towards the school, killing ninth-grader Aws al-Naasan, 14, and wounding three others. The attackers also shot dead Jihad Abu Naiem, 32, the brother of a schoolteacher, Wahid Abu Naiem. The UN Human Rights Office in the Occupied Palestinian Territory condemned the attack, describing it as part of a \"growing pattern of unchecked violence by a settler movement that is militarised and shielded\" by the Israeli state. The UN Office for the Coordination of Humanitarian Affairs (Ocha) reported that around 40 settler",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261101__D63C9YJ__v1__HighRes__PalestinianIsraelConflictWestBank%20%281%29.jpg.jpg?itok=9cP8d4z_",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T12:18:17+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/israeli-settler-violence-turns-school-daily-ordeal-palestinian-children"
+    },
+    {
+      "id": "3e5e912ab5e0c218",
+      "title": "Jenazah Dievakuasi dari Kedalaman 6 Meter di Lepas Pantai Clifton, Cape Town, setelah Seorang Pelajar Saudi Hilang",
+      "description": "Penyelam polisi Cape Town, Afrika Selatan, kemarin, Jumat, menemukan jenazah pemuda di kedalaman sekitar 6 meter di lepas Pantai Clifton Kedua, diduga mahasiswa Saudi berusia 25 tahun yang hilang.",
+      "originalTitle": "Jenazah Dievakuasi dari Kedalaman 6 Meter di Lepas Pantai Clifton, Cape Town, setelah Seorang Pelajar Saudi Hilang",
+      "originalDescription": "Penyelam polisi Cape Town, Afrika Selatan, kemarin, Jumat, menemukan jenazah pemuda di kedalaman sekitar 6 meter di lepas Pantai Clifton Kedua, diduga mahasiswa Saudi berusia 25 tahun yang hilang.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798286324010-Uo0r--qo.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-26T11:59:21+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/smy51ecv3"
+    },
+    {
+      "id": "f58b8f1b90ec7ddc",
+      "title": "Saudi-led coalition destroys missile headed towards Riyadh",
+      "description": "Saudi-led coalition destroys missile headed towards Riyadh The Saudi-led coalition for Yemen has announced that its air defences have \"intercepted and destroyed\" a cruise missile which it said was launched by the Houthis towards the Riyadh region of Saudi Arabia. The Houthis have not issue a statement on the incident. This comes after Houthi-affiliated media in Yemen reported that air strikes hit the Yemeni capital of Sanaa earlier on Saturday.",
+      "originalTitle": "Saudi-led coalition destroys missile headed towards Riyadh",
+      "originalDescription": "Saudi-led coalition destroys missile headed towards Riyadh The Saudi-led coalition for Yemen has announced that its air defences have \"intercepted and destroyed\" a cruise missile which it said was launched by the Houthis towards the Riyadh region of Saudi Arabia. The Houthis have not issue a statement on the incident. This comes after Houthi-affiliated media in Yemen reported that air strikes hit the Yemeni capital of Sanaa earlier on Saturday.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T11:56:05+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-destroys-missile-headed-towards-riyadh"
+    },
+    {
+      "id": "c167e8e8128fb5af",
+      "title": "Jadwal Pencairan program Citizen Account (Hisab Al-Muwatin) Januari 2027 Periode 110 setelah Hasil Kelayakan Diumumkan",
+      "description": "Program Citizen Account (Hisab Al-Muwatin) mengumumkan hasil kelayakan periode 110 untuk Januari 2027, dengan bantuan diperkirakan cair dalam beberapa hari sesuai jadwal rutin.",
+      "originalTitle": "Jadwal Pencairan program Citizen Account (Hisab Al-Muwatin) Januari 2027 Periode 110 setelah Hasil Kelayakan Diumumkan",
+      "originalDescription": "Program Citizen Account (Hisab Al-Muwatin) mengumumkan hasil kelayakan periode 110 untuk Januari 2027, dengan bantuan diperkirakan cair dalam beberapa hari sesuai jadwal rutin.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798281935369-04HLUYVL.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-26T11:52:13+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/77aqkdhvf"
+    },
+    {
+      "id": "8ea51ae8ce867026",
+      "title": "Viral Nisan Makam Anak Dicopot dan Tulisan Allah Diinjak, PBNU Ingatkan Adab dan Tabayun",
+      "description": "JAKARTA -- Rais Syuriah Pengurus Besar Nahdlatul Ulama (PBNU), KH Ahmad Fahrur Rozi atau Gus Fahrur merespons tindakan seorang pria bersama pasangannya yang diduga mencopot nisan makam seorang anak...",
+      "originalTitle": "Viral Nisan Makam Anak Dicopot dan Tulisan Allah Diinjak, PBNU Ingatkan Adab dan Tabayun",
+      "originalDescription": "JAKARTA -- Rais Syuriah Pengurus Besar Nahdlatul Ulama (PBNU), KH Ahmad Fahrur Rozi atau Gus Fahrur merespons tindakan seorang pria bersama pasangannya yang diduga mencopot nisan makam seorang anak...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/011187800-1677734247-830-556.jpg",
+      "category": "Charge and Ulama",
+      "tags": [
+        "Charge and Ulama"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-26T11:21:07+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqngv7366/viral-nisan-makam-anak-dicopot-dan-tulisan-allah-diinjak-pbnu-ingatkan-adab-dan-tabayun"
+    },
+    {
+      "id": "e943e188021f72a4",
+      "title": "Air strikes hit Yemeni capital of Sanaa",
+      "description": "Air strikes hit Yemeni capital of Sanaa Air strikes have hit the Yemeni capital of Sanaa, Houthi-affiliated media have reported. The strikes reportedly targeted the Hamdan and Qaa al-Munqab districts in the capital. It is not yet clear whether there have been casualties or who is responsible for the strikes.",
+      "originalTitle": "Air strikes hit Yemeni capital of Sanaa",
+      "originalDescription": "Air strikes hit Yemeni capital of Sanaa Air strikes have hit the Yemeni capital of Sanaa, Houthi-affiliated media have reported. The strikes reportedly targeted the Hamdan and Qaa al-Munqab districts in the capital. It is not yet clear whether there have been casualties or who is responsible for the strikes.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T11:10:37+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-hit-yemeni-capital-sanaa"
+    },
+    {
+      "id": "5a92b3ca43d279bc",
+      "title": "Pertanyaan-Pertanyaan yang akan Ditanyakan Kelak Hari Kiamat Sebagaimana Diungkap Alquran",
+      "description": "JAKARTA— Alquran dan sunah telah menjelaskan sejumlah perkara yang akan ditanyakan kepada manusia pada hari Kiamat. Perkara yang paling agung dan utama adalah agama yang telah dibebankan kepada kita. Apa...",
+      "originalTitle": "Pertanyaan-Pertanyaan yang akan Ditanyakan Kelak Hari Kiamat Sebagaimana Diungkap Alquran",
+      "originalDescription": "JAKARTA— Alquran dan sunah telah menjelaskan sejumlah perkara yang akan ditanyakan kepada manusia pada hari Kiamat. Perkara yang paling agung dan utama adalah agama yang telah dibebankan kepada kita. Apa...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/049421400-1720412792-830-556.jpg",
+      "category": "End times",
+      "tags": [
+        "End times",
+        "Arabic and Hadis"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-26T11:00:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqmvaj320/pertanyaanpertanyaan-yang-akan-ditanyakan-kelak-hari-kiamat-sebagaimana-diungkap-alquran"
+    },
+    {
+      "id": "fb7339660c7e7629",
+      "title": "Kemenhaj Matangkan Persiapan Operasional Haji 2027",
+      "description": "JAKARTA -- Kementerian Haji dan Umrah (Kemenhaj) terus mematangkan operasional penyelenggaraan ibadah haji 1448 Hijriyah/2027 Masehi melalui berbagai persiapan di dalam negeri maupun Arab Saudi. Upaya tersebut mencakup pengaturan pemberangkatan...",
+      "originalTitle": "Kemenhaj Matangkan Persiapan Operasional Haji 2027",
+      "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah (Kemenhaj) terus mematangkan operasional penyelenggaraan ibadah haji 1448 Hijriyah/2027 Masehi melalui berbagai persiapan di dalam negeri maupun Arab Saudi. Upaya tersebut mencakup pengaturan pemberangkatan...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/034381600-1796135392-830-556.jpg",
+      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
+      "tags": [
+        "and Haji with its suburbs, and Umrah with its suburbs,",
+        "Saudi Arabia"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-26T10:46:58+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqnfaa366/kemenhaj-matangkan-persiapan-operasional-haji-2027"
+    },
+    {
+      "id": "bc0d4d65277d34fa",
+      "title": "Kementerian Dalam Negeri Saudi: 7,305 pelanggar aturan izin tinggal, ketenagakerjaan, dan keamanan perbatasan ditangkap dalam sepekan",
+      "description": "Operasi lapangan gabungan menangkap 7,305 pelanggar aturan izin tinggal, ketenagakerjaan, dan keamanan perbatasan di seluruh wilayah Arab Saudi pada 17/12/2026 hingga 23/12/2026.",
+      "originalTitle": "Kementerian Dalam Negeri Saudi: 7,305 pelanggar aturan izin tinggal, ketenagakerjaan, dan keamanan perbatasan ditangkap dalam sepekan",
+      "originalDescription": "Operasi lapangan gabungan menangkap 7,305 pelanggar aturan izin tinggal, ketenagakerjaan, dan keamanan perbatasan di seluruh wilayah Arab Saudi pada 17/12/2026 hingga 23/12/2026.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798280284513-oxZlOItJ.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-26T10:18:29+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/z9of6ux68"
     },
     {
       "id": "e89345eeeda80b34",
@@ -2141,6 +2993,31 @@
       "region": "",
       "publishedAt": "2026-12-26T00:07:33+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1775902/aduan-istana-kelantan-jpj-gempur-geng-lumba-haram"
+    },
+    {
+      "id": "700e182f4703acf2",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "description": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "originalTitle": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "originalDescription": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2883/live/b458ef40-ffca-11f1-857b-116d6e26972c.png",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T00:02:20+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "3855d07b26befd0d",
@@ -5298,7 +6175,8 @@
       "category": "Islamic International",
       "tags": [
         "Islamic International",
-        "and Haji with its suburbs, and Umrah with its suburbs,"
+        "and Haji with its suburbs, and Umrah with its suburbs,",
+        "Arabic and Hadis"
       ],
       "source": "Islamiqate",
       "sources": [
@@ -9094,31 +9972,6 @@
       "originalUrl": "https://saudigazette.com.sa/article/667198/saudi-arabia/crown-prince-performs-funeral-prayer-for-princess-mashael-bint-abdulaziz"
     },
     {
-      "id": "a0d83c8848308408",
-      "title": "Apakah warga asing dapat mendaftar program Citizen Account (Hisab Al-Muwatin)? Pengelola program menjawab",
-      "description": "Seorang pengikut bertanya kepada akun resmi layanan penerima manfaat program Citizen Account (Hisab Al-Muwatin): \"Saya mencoba mendaftar, tetapi ditolak karena disebutkan warga asing tidak dapat mendaftar.\"",
-      "originalTitle": "Apakah warga asing dapat mendaftar program Citizen Account (Hisab Al-Muwatin)? Pengelola program menjawab",
-      "originalDescription": "Seorang pengikut bertanya kepada akun resmi layanan penerima manfaat program Citizen Account (Hisab Al-Muwatin): \"Saya mencoba mendaftar, tetapi ditolak karena disebutkan warga asing tidak dapat mendaftar.\"",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798120348271-sIt00AOJ.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T13:52:47+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/e25tgup7y"
-    },
-    {
       "id": "a55b8b1371fdfcba",
       "title": "Mensesneg ucapkan selamat Natal 2026, ajak tebarkan kasih dan kebaikan",
       "description": "Menteri Sekretaris Negara Prasetyo Hadi menyampaikan ucapan selamat Natal Tahun 2026 kepada seluruh umat Kristiani di ...",
@@ -12006,856 +12859,6 @@
       "region": "",
       "publishedAt": "2026-12-23T20:09:20+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1773382/kerajaan-madani-terus-perkukuh-tradisi-keilmuan-institusi-islam-pm"
-    },
-    {
-      "id": "87ef4d70ca53de13",
-      "title": "World : Iran Says 3 More Oil Tankers Catch Fire After Striking Sea Mines Near Strait Of Hormuz",
-      "description": "ISTANBUL, Dec 23 (Bernama-Anadolu) -- Three more oil tankers caught fire after striking sea mines east of the Strait of Hormuz, bringing the number of vessel incidents to six since last night, Anadolu Ajansi reported, citing local media.",
-      "originalTitle": "World : Iran Says 3 More Oil Tankers Catch Fire After Striking Sea Mines Near Strait Of Hormuz",
-      "originalDescription": "ISTANBUL, Dec 23 (Bernama-Anadolu) -- Three more oil tankers caught fire after striking sea mines east of the Strait of Hormuz, bringing the number of vessel incidents to six since last night, Anadolu Ajansi reported, citing local media.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.bernama.com/storage/photos/ec616c9dcc40254df2743b9dfd7ac2966b2bdbd61285e-medium",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T20:02:31.292264+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2651388"
-    },
-    {
-      "id": "9c1a2fec02c7d682",
-      "title": "‘Toyflation’ hits Christmas gift prices in US",
-      "description": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
-      "originalTitle": "‘Toyflation’ hits Christmas gift prices in US",
-      "originalDescription": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798056040.jpg?resize=1920%2C1080&quality=80",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T20:01:07+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us"
-    },
-    {
-      "id": "dca62eb63b0a73fa",
-      "title": "Koalisi: Pertahanan udara mencegat dan menghancurkan 4 drone yang diluncurkan milisi Houthi ke arah Riyadh",
-      "description": "Juru bicara pasukan Koalisi Pendukung Pemerintah Sah di Yaman, Mayor Jenderal Turki al-Maliki, menyatakan pertahanan udara mencegat dan menghancurkan (4) drone yang diluncurkan milisi teroris Houthi ke arah wilayah Riyadh.",
-      "originalTitle": "Koalisi: Pertahanan udara mencegat dan menghancurkan 4 drone yang diluncurkan milisi Houthi ke arah Riyadh",
-      "originalDescription": "Juru bicara pasukan Koalisi Pendukung Pemerintah Sah di Yaman, Mayor Jenderal Turki al-Maliki, menyatakan pertahanan udara mencegat dan menghancurkan (4) drone yang diluncurkan milisi teroris Houthi ke arah wilayah Riyadh.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798055840704-DTalPG2p.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-23T19:58:35+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/hd0popswy"
-    },
-    {
-      "id": "a16dfe4064755fdc",
-      "title": "Komisi HAM Organisasi Kerja Sama Islam kecam serangan Houthi terhadap Arab Saudi",
-      "description": "Komisi Independen Permanen Hak Asasi Manusia Organisasi Kerja Sama Islam dan peserta sidang reguler ke-28 mengecam keras serangan teroris lintas batas oleh milisi…",
-      "originalTitle": "Komisi HAM Organisasi Kerja Sama Islam kecam serangan Houthi terhadap Arab Saudi",
-      "originalDescription": "Komisi Independen Permanen Hak Asasi Manusia Organisasi Kerja Sama Islam dan peserta sidang reguler ke-28 mengecam keras serangan teroris lintas batas oleh milisi…",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798055127633-SUMrgUMy.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-23T19:56:06+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1u7ufgptm"
-    },
-    {
-      "id": "b22df93938eca5da",
-      "title": "UN reports 2026 record year for Israeli settler attacks in West Bank",
-      "description": "UN reports 2026 record year for Israeli settler attacks in West Bank The United Nations announced on Wednesday that the total number of Israeli settler attacks on Palestinians in the occupied West Bank in 2026 was the highest since records began about 20 years ago. Citing the UN Office for the Coordination of Humanitarian Affairs, spokesman Farhan Haq told reporters that the agency had documented more than 2,650 attacks that injured people or damaged property as of last week. \"Palestinians, their properties and their livelihoods must be protected, and perpetrators of attacks and violence held to account,\" Haq added.",
-      "originalTitle": "UN reports 2026 record year for Israeli settler attacks in West Bank",
-      "originalDescription": "UN reports 2026 record year for Israeli settler attacks in West Bank The United Nations announced on Wednesday that the total number of Israeli settler attacks on Palestinians in the occupied West Bank in 2026 was the highest since records began about 20 years ago. Citing the UN Office for the Coordination of Humanitarian Affairs, spokesman Farhan Haq told reporters that the agency had documented more than 2,650 attacks that injured people or damaged property as of last week. \"Palestinians, their properties and their livelihoods must be protected, and perpetrators of attacks and violence held to account,\" Haq added.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T19:45:27+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-2026-record-year-israeli-settler-attacks-west-bank"
-    },
-    {
-      "id": "7f28696aef8e5806",
-      "title": "US confirms death of Mahmood Habibi after more than four years missing",
-      "description": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
-      "originalTitle": "US confirms death of Mahmood Habibi after more than four years missing",
-      "originalDescription": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c138bf2fd-1798050700.jpg?resize=1200%2C675",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T19:40:49+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing"
-    },
-    {
-      "id": "60217df5274a5eff",
-      "title": "Strikes on Sanaa, Taiz intensify, causing dozens of casualties",
-      "description": "Strikes on Sanaa, Taiz intensify, causing dozens of casualties Air strikes targeted the Yemeni capital of Sanaa on Wednesday, hitting factories, markets and homes and resulting in dozens of casualties, according to Al Jazeera. Al Jazeera also reported that five civilians were injured in shelling of residential neighbourhoods in Taiz, citing local Yemeni sources. Houthi spokesman Yahya Saree announced on Wednesday that 160 air raids had been monitored during the past 24 hours and that four military operations had been carried out against Saudi Arabia. Majed Abdullah al-Nazili, a spokesman for Yemen's Saudi-backed government forces, said especially fierce fighting had taken place in recent hours on the Sabr front in Taiz governorate, adding that a Houthi missile fired at a village in the area severely wounded three civilians and damaged homes and agricultural land. Al-Nazili added that Yemeni forces carried out 913 military operations targeting the Houthis in recent hours, including 80 air strikes and 32 drone strikes, which \"neutralised\" 649 Houthi fighters and destroyed or disabled 116 pieces of equipment.",
-      "originalTitle": "Strikes on Sanaa, Taiz intensify, causing dozens of casualties",
-      "originalDescription": "Strikes on Sanaa, Taiz intensify, causing dozens of casualties Air strikes targeted the Yemeni capital of Sanaa on Wednesday, hitting factories, markets and homes and resulting in dozens of casualties, according to Al Jazeera. Al Jazeera also reported that five civilians were injured in shelling of residential neighbourhoods in Taiz, citing local Yemeni sources. Houthi spokesman Yahya Saree announced on Wednesday that 160 air raids had been monitored during the past 24 hours and that four military operations had been carried out against Saudi Arabia. Majed Abdullah al-Nazili, a spokesman for Yemen's Saudi-backed government forces, said especially fierce fighting had taken place in recent hours on the Sabr front in Taiz governorate, adding that a Houthi missile fired at a village in the area severely wounded three civilians and damaged homes and agricultural land. Al-Nazili added that Yemeni forces carried out 913 military operations targeting the Houthis in recent hours, including 80 air strikes and 32 drone strikes, which \"neutralised\" 649 Houthi fighters and destroyed or disabled 116 pieces of equipment.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T19:26:54+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
-    },
-    {
-      "id": "6c5f0381aaaf5803",
-      "title": "Israeli strikes kill two Palestinians in Khan Younis, Rafah",
-      "description": "Israeli strikes kill two Palestinians in Khan Younis, Rafah Two Palestinians were killed in the latest Israeli strikes on Gaza in Khan Younis and Rafah, Wafa news agency reported on Wednesday. This brings the total death toll over the last 24 hours to six, with 23 others injured. A Wafa correspondent said that an Israeli combat drone struck a vehicle in the al-Qadisiyah area, west of Khan Younis in the southern Gaza Strip, killing one and wounding several others. A Palestinian was killed and another injured in an Israeli strike targeting a gathering of Palestinians in the al-Akwakh area of al-Mawasi, northwest of Rafah in southern Gaza. Israeli forces stationed around the al-Tahliya area also fired heavily towards the centre of Khan Younis city, while artillery shelled areas east of al-Maghazi refugee camp in central Gaza.",
-      "originalTitle": "Israeli strikes kill two Palestinians in Khan Younis, Rafah",
-      "originalDescription": "Israeli strikes kill two Palestinians in Khan Younis, Rafah Two Palestinians were killed in the latest Israeli strikes on Gaza in Khan Younis and Rafah, Wafa news agency reported on Wednesday. This brings the total death toll over the last 24 hours to six, with 23 others injured. A Wafa correspondent said that an Israeli combat drone struck a vehicle in the al-Qadisiyah area, west of Khan Younis in the southern Gaza Strip, killing one and wounding several others. A Palestinian was killed and another injured in an Israeli strike targeting a gathering of Palestinians in the al-Akwakh area of al-Mawasi, northwest of Rafah in southern Gaza. Israeli forces stationed around the al-Tahliya area also fired heavily towards the centre of Khan Younis city, while artillery shelled areas east of al-Maghazi refugee camp in central Gaza.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T19:20:24+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-kill-two-palestinians-khan-younis-rafah"
-    },
-    {
-      "id": "55892cf463074fe7",
-      "title": "Qatar condemns Iranian attack on tanker",
-      "description": "Qatar condemns Iranian attack on tanker Qatar on Wednesday condemned \"in the strongest terms\" Iran's targeting of the Al Shamal LNG tanker, which is jointly owned by the Qatar Gas Transport Company, while it was sailing in the Gulf. In a statement posted on X, Qatar's Ministry of Foreign Affairs called the attack \"a hostile act\" and \"a flagrant violation of international law\" as well as \"a serious threat to maritime navigation security, the freedom of international trade and the stability of global energy supplies\". It added that the attacks represent \"a dangerous escalation\" which \"undermines efforts to de-escalate and strengthen security and stability in the region\". The ministry renewed its call on Iran to immediately cease all \"hostile acts\" targeting neighbouring countries, their interests and assets, and reaffirmed Qatar's right to protect its security, interests and resources in line with international law and the UN Charter. Statement | Qatar Strongly Condemns Iran's Targeting of Qatari LNG Carrier Al Shamal Doha | December 23, 2026 The State of Qatar condemns in the strongest terms the Islamic Republic of Iran's targeting of the liquefied natural gas (LNG) carrier Al Shamal, jointly owned by Qatar Gas Transport Company Limited (Nakilat), while sailing in the Arabian Gulf, considering it a hostile act, a flagrant violation of international law and the Charter of the United Nations, and a serious threat to maritime navigation security, the freedom of international trade and the stability of global energy supplies. The Ministry of Foreign Affairs affirms that the repetition of such attacks represents a dangerous escalation and reflects an insistence on pursuing an irresponsible approach that contradicts the principles of good neighborliness and undermines efforts to de-escalate and strengthen security and stability in the region. The ministry renews its call on the Islamic Republic of Iran to cease all hostile acts targeting neighboring countries immediately,",
-      "originalTitle": "Qatar condemns Iranian attack on tanker",
-      "originalDescription": "Qatar condemns Iranian attack on tanker Qatar on Wednesday condemned \"in the strongest terms\" Iran's targeting of the Al Shamal LNG tanker, which is jointly owned by the Qatar Gas Transport Company, while it was sailing in the Gulf. In a statement posted on X, Qatar's Ministry of Foreign Affairs called the attack \"a hostile act\" and \"a flagrant violation of international law\" as well as \"a serious threat to maritime navigation security, the freedom of international trade and the stability of global energy supplies\". It added that the attacks represent \"a dangerous escalation\" which \"undermines efforts to de-escalate and strengthen security and stability in the region\". The ministry renewed its call on Iran to immediately cease all \"hostile acts\" targeting neighbouring countries, their interests and assets, and reaffirmed Qatar's right to protect its security, interests and resources in line with international law and the UN Charter. Statement | Qatar Strongly Condemns Iran's Targeting of Qatari LNG Carrier Al Shamal Doha | December 23, 2026 The State of Qatar condemns in the strongest terms the Islamic Republic of Iran's targeting of the liquefied natural gas (LNG) carrier Al Shamal, jointly owned by Qatar Gas Transport Company Limited (Nakilat), while sailing in the Arabian Gulf, considering it a hostile act, a flagrant violation of international law and the Charter of the United Nations, and a serious threat to maritime navigation security, the freedom of international trade and the stability of global energy supplies. The Ministry of Foreign Affairs affirms that the repetition of such attacks represents a dangerous escalation and reflects an insistence on pursuing an irresponsible approach that contradicts the principles of good neighborliness and undermines efforts to de-escalate and strengthen security and stability in the region. The ministry renews its call on the Islamic Republic of Iran to cease all hostile acts targeting neighboring countries immediately, ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T19:11:38+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-tanker"
-    },
-    {
-      "id": "d41718d366f60629",
-      "title": "Hotlink Prepaid tawar semuanya dalam satu pas internet, sesuai untuk Geng Bijak Berbajet",
-      "description": "Kuala Lumpur: In the present era, the internet has become a mandatory necessity in daily routines. However, at the same time, many certainly want to ensure that monthly expenses remain controlled.",
-      "originalTitle": "Hotlink Prepaid tawar semuanya dalam satu pas internet, sesuai untuk Geng Bijak Berbajet",
-      "originalDescription": "Kuala Lumpur: Zaman sekarang, internet sudah menjadi keperluan wajib dalam rutin harian. Namun pada masa sama, ramai pastinya mahu memastikan perbelanjaan bulanan kekal terkawal.",
-      "translated": false,
-      "translationStatus": "partial",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/listing/unnamed%20%2872%29.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-23T19:11:11+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1773272/hotlink-prepaid-tawar-semuanya-dalam-satu-pas-internet-sesuai-untuk"
-    },
-    {
-      "id": "7055c17b3f47f386",
-      "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-      "description": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
-      "originalTitle": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-      "originalDescription": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/clean-Thumbnail-1-1798052970.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T19:10:14+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests"
-    },
-    {
-      "id": "4003c51fb076f2c9",
-      "title": "13 miliar dolar dalam 14 tahun.. Bantuan Saudi menopang Yaman dan meringankan penderitaan rakyatnya",
-      "description": "Arab Saudi terus memberikan dukungan ekonomi, pembangunan, dan kemanusiaan bagi Yaman untuk membantu pemerintah, memperkuat stabilitas ekonomi, meningkatkan layanan dasar, dan meringankan beban hidup warga.",
-      "originalTitle": "13 miliar dolar dalam 14 tahun.. Bantuan Saudi menopang Yaman dan meringankan penderitaan rakyatnya",
-      "originalDescription": "Arab Saudi terus memberikan dukungan ekonomi, pembangunan, dan kemanusiaan bagi Yaman untuk membantu pemerintah, memperkuat stabilitas ekonomi, meningkatkan layanan dasar, dan meringankan beban hidup warga.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798052234795-GIFQ9E-n.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-23T19:02:27+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/o7x4un1bm"
-    },
-    {
-      "id": "e953169b45b76049",
-      "title": "Wakil Menlu Saudi Bahas Hubungan Bilateral dengan Wakil Menlu Rusia",
-      "description": "Wakil Menlu Saudi Walid bin Abdulkarim Al-Khuraiji bertemu Wakil Menlu Rusia Alexander Sergeyevich Alimov di sela-sela Forum Arab-Rusia tingkat menteri ke-7 di Moskow, hari ini.",
-      "originalTitle": "Wakil Menlu Saudi Bahas Hubungan Bilateral dengan Wakil Menlu Rusia",
-      "originalDescription": "Wakil Menlu Saudi Walid bin Abdulkarim Al-Khuraiji bertemu Wakil Menlu Rusia Alexander Sergeyevich Alimov di sela-sela Forum Arab-Rusia tingkat menteri ke-7 di Moskow, hari ini.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798048866005-NGP5on8o.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-23T18:52:47+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/vebv5vnst"
-    },
-    {
-      "id": "b92c6da0f4265de9",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "originalTitle": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "originalDescription": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T18:43:15+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "357066babcea2ffe",
-      "title": "Abu Dhabi offloads stake in Trump co-owned crypto firm ahead of Democratic investigations",
-      "description": "Abu Dhabi offloads stake in Trump co-owned crypto firm ahead of Democratic investigations Submitted by MEE staff on Wed, 12/23/2026 - 16:03 The funds are going to a US charity overseen by a former Democratic lawmaker US Secretary of State Marco Rubio poses for a photo with UAE National Security Adviser Sheikh Tahnoon bin Zayed Al Nahyan at the ADNEC Centre in Abu Dhabi on 19 February 2025 (Evelyn Hockstein/AFP) Off The US president has often said he hates \"losers\". Perhaps the Emiratis are sending the same message now. UAE national security adviser - and brother to the country's president - Sheikh Tahnoon bin Zayed Al Nahyan has offloaded a 49 percent stake in the Donald Trump co-owned World Liberty Financial cryptocurrency firm, The Wall Street Journal reported on Wednesday. This comes ahead of a Democratic Party takeover of Congress on 3 January, when a slew of investigations are expected to be launched into the president's financial dealings and allegations of corruption. Republicans took an unprecedented beating in November when both chambers flipped blue, led by a wave of progressive victories across the country. The results were unequivocally seen as a thrashing of the Trump administration's policies. The divestment will transfer the stake, purchased for $500m in January 2025, to the US Health and Education Trust, a charity run by former Democratic senator Tom Harkin. The proceeds will go to four US institutions, including a college for students with learning disabilities and a naval museum. The move was made \"at the encouragement of the U.A.E. government\", an Emirati government spokesperson told The Wall Street Journal. \"The relationship between the United States and the U.A.E. has been built over decades. It matters deeply to us,\" the statement said. Tahnoon himself oversees a vast intelligence apparatus from Abu Dhabi, as well as more than $1 trillion across personal and sovereign wealth funds. In a statement to The Wall Street Journal, World Liberty Financ",
-      "originalTitle": "Abu Dhabi offloads stake in Trump co-owned crypto firm ahead of Democratic investigations",
-      "originalDescription": "Abu Dhabi offloads stake in Trump co-owned crypto firm ahead of Democratic investigations Submitted by MEE staff on Wed, 12/23/2026 - 16:03 The funds are going to a US charity overseen by a former Democratic lawmaker US Secretary of State Marco Rubio poses for a photo with UAE National Security Adviser Sheikh Tahnoon bin Zayed Al Nahyan at the ADNEC Centre in Abu Dhabi on 19 February 2025 (Evelyn Hockstein/AFP) Off The US president has often said he hates \"losers\". Perhaps the Emiratis are sending the same message now. UAE national security adviser - and brother to the country's president - Sheikh Tahnoon bin Zayed Al Nahyan has offloaded a 49 percent stake in the Donald Trump co-owned World Liberty Financial cryptocurrency firm, The Wall Street Journal reported on Wednesday. This comes ahead of a Democratic Party takeover of Congress on 3 January, when a slew of investigations are expected to be launched into the president's financial dealings and allegations of corruption. Republicans took an unprecedented beating in November when both chambers flipped blue, led by a wave of progressive victories across the country. The results were unequivocally seen as a thrashing of the Trump administration's policies. The divestment will transfer the stake, purchased for $500m in January 2025, to the US Health and Education Trust, a charity run by former Democratic senator Tom Harkin. The proceeds will go to four US institutions, including a college for students with learning disabilities and a naval museum. The move was made \"at the encouragement of the U.A.E. government\", an Emirati government spokesperson told The Wall Street Journal. \"The relationship between the United States and the U.A.E. has been built over decades. It matters deeply to us,\" the statement said. Tahnoon himself oversees a vast intelligence apparatus from Abu Dhabi, as well as more than $1 trillion across personal and sovereign wealth funds. In a statement to The Wall Street Journal, World Liberty Financ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20250219__36Y66K7__v1__HighRes__UaeUsDiplomacy-2.jpg.jpg?itok=aTgHzyZK",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T18:33:04+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/abu-dhabi-offloads-major-stake-trump-owned-crypto-firm-ahead-investigations-democrats"
-    },
-    {
-      "id": "efe55fa58f29aac1",
-      "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-      "description": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
-      "originalTitle": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-      "originalDescription": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2bb913c194-1798027539.jpg?resize=1920%2C1440",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T18:27:32+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill"
-    },
-    {
-      "id": "17d6c3ced91f8670",
-      "title": "Saudi vice foreign minister holds talks with Russian, Libyan and Somali officials in Moscow",
-      "description": "MOSCOW — Saudi Vice Minister of Foreign Affairs held separate meetings with senior officials from Russia, Libya and Somalia on the sidelines of the seventh ministerial session of the Arab-Russian Cooperation Forum in Moscow. During Vice Minister Waleed Elkhereiji's meeting with Russian Deputy Foreign Minister Alexander Sergeyevich Alimov, Elkhereiji reviewed bilateral relations and ways to strengthen cooperation, in addition to discussing key regional and international issues of mutual interest and efforts to address them. **media[2814394]** Elkhereiji also met with Libya’s Acting Foreign Minister Taher Salem Al-Baour to review bilateral relations, explore ways to develop cooperation across various fields and discuss issues of mutual interest. In a separate meeting with Somali Minister of Foreign Affairs and International Cooperation Abdisalam Abdi Ali, Elkhereiji discussed bilateral relations and ways to strengthen and develop them across various fields, as well as the latest regional and international developments and efforts to address them. Saudi Ambassador to Russia Sami Al-Sadhan attended all three meetings, while Libya’s Representative to the Arab League, Ambassador Abdulmutalib Thabet, also attended the meeting with Al-Baour. **media[2814397]**",
-      "originalTitle": "Saudi vice foreign minister holds talks with Russian, Libyan and Somali officials in Moscow",
-      "originalDescription": "MOSCOW — Saudi Vice Minister of Foreign Affairs held separate meetings with senior officials from Russia, Libya and Somalia on the sidelines of the seventh ministerial session of the Arab-Russian Cooperation Forum in Moscow. During Vice Minister Waleed Elkhereiji's meeting with Russian Deputy Foreign Minister Alexander Sergeyevich Alimov, Elkhereiji reviewed bilateral relations and ways to strengthen cooperation, in addition to discussing key regional and international issues of mutual interest and efforts to address them. **media[2814394]** Elkhereiji also met with Libya’s Acting Foreign Minister Taher Salem Al-Baour to review bilateral relations, explore ways to develop cooperation across various fields and discuss issues of mutual interest. In a separate meeting with Somali Minister of Foreign Affairs and International Cooperation Abdisalam Abdi Ali, Elkhereiji discussed bilateral relations and ways to strengthen and develop them across various fields, as well as the latest regional and international developments and efforts to address them. Saudi Ambassador to Russia Sami Al-Sadhan attended all three meetings, while Libya’s Representative to the Arab League, Ambassador Abdulmutalib Thabet, also attended the meeting with Al-Baour. **media[2814397]**",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/23/2814393.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-23T18:01:22+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667185/saudi-arabia/saudi-vice-foreign-minister-holds-talks-with-russian-libyan-and-somali-officials-in-moscow"
-    },
-    {
-      "id": "970eba3649773537",
-      "title": "Eisenkot praises Trump's 'unwavering support' for Israel-US partnership",
-      "description": "Eisenkot praises Trump's 'unwavering support' for Israel-US partnership New Israeli Prime Minister Gadi Eisenkot issued a statement on Wednesday thanking US President Donald Trump for his “unwavering support for the strategic alliance and partnership” between their countries. \"Together, we will work to build a better future for both our nations, our people, our children, and grandchildren,\" Eisenkot wrote in a post on X. The statement comes after the two met for the first time on Tuesday at Trump’s Mar-a-Lago resort in Florida, during which they discussed disarming Hamas and preventing Iran from gaining a nuclear weapon. The Israeli premier also presented Trump with a statue of an olive tree made from stone from Gaza and metal from Hamas rockets. Thank you, Mr. President, for your unwavering support for the strategic alliance and partnership between the State of Israel and the United States. Together, we will work to build a better future for both our nations, our people, our children, and grandchildren. Photos: Avi Ohayon / GPO — Gadi Eisenkot - גדי איזנקוט (@gadi_eisenkot) December 23, 2026",
-      "originalTitle": "Eisenkot praises Trump's 'unwavering support' for Israel-US partnership",
-      "originalDescription": "Eisenkot praises Trump's 'unwavering support' for Israel-US partnership New Israeli Prime Minister Gadi Eisenkot issued a statement on Wednesday thanking US President Donald Trump for his “unwavering support for the strategic alliance and partnership” between their countries. \"Together, we will work to build a better future for both our nations, our people, our children, and grandchildren,\" Eisenkot wrote in a post on X. The statement comes after the two met for the first time on Tuesday at Trump’s Mar-a-Lago resort in Florida, during which they discussed disarming Hamas and preventing Iran from gaining a nuclear weapon. The Israeli premier also presented Trump with a statue of an olive tree made from stone from Gaza and metal from Hamas rockets. Thank you, Mr. President, for your unwavering support for the strategic alliance and partnership between the State of Israel and the United States. Together, we will work to build a better future for both our nations, our people, our children, and grandchildren. Photos: Avi Ohayon / GPO — Gadi Eisenkot - גדי איזנקוט (@gadi_eisenkot) December 23, 2026",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T17:55:45+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-praises-trumps-unwavering-support-israel-us-partnership"
-    },
-    {
-      "id": "94f8885b6dc65423",
-      "title": "Dalam sepekan, lebih dari 240 juta transaksi titik penjualan di Arab Saudi senilai lebih dari 12 miliar riyal Saudi",
-      "description": "Jumlah transaksi titik penjualan di Arab Saudi pada 13 - 19 Desember 2026 mencapai 240.052.000 senilai 12.878.586.000 riyal Saudi, dibandingkan 13.917.746.000 riyal pada periode sebelumnya.",
-      "originalTitle": "Dalam sepekan, lebih dari 240 juta transaksi titik penjualan di Arab Saudi senilai lebih dari 12 miliar riyal Saudi",
-      "originalDescription": "Jumlah transaksi titik penjualan di Arab Saudi pada 13 - 19 Desember 2026 mencapai 240.052.000 senilai 12.878.586.000 riyal Saudi, dibandingkan 13.917.746.000 riyal pada periode sebelumnya.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798046521066-5uejiRMn.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-23T17:42:59+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/bxgg64su7"
-    },
-    {
-      "id": "fc5da34faa46d2a5",
-      "title": "Musaned launches in-home training program to enhance skills of domestic workers",
-      "description": "RIYADH — The Ministry of Human Resources and Social Development, through its Musaned platform, has launched an innovative in-home training service that enables domestic workers to receive practical instruction tailored to the specific needs of their employers and household requirements. The initiative underscores the ministry’s continued commitment to upgrading the domestic worker sector, enhancing service quality and delivering a better experience for beneficiaries. The service aims to equip domestic workers with basic and specialized skills, including housekeeping, basic safety practices, the proper use of modern appliances, communication, and an understanding of local culture and customs. It is intended to shorten the adjustment period and improve workers' readiness and productivity from the outset of their employment. Certified female trainers and specialists visit employers' homes according to flexible schedules selected by beneficiaries through the platform. They deliver practical training programs tailored to each family's requirements without the need for workers to leave the home. This saves time and effort and helps strengthen the stability of the contractual relationship between employers and workers. The initiative builds on Musaned's efforts to provide innovative digital solutions and support services that enhance beneficiary satisfaction and address operational challenges arising from varying levels of experience among recruited domestic workers. It also aligns with Saudi Arabia's objectives of developing the labor market and improving quality of life.",
-      "originalTitle": "Musaned launches in-home training program to enhance skills of domestic workers",
-      "originalDescription": "RIYADH — The Ministry of Human Resources and Social Development, through its Musaned platform, has launched an innovative in-home training service that enables domestic workers to receive practical instruction tailored to the specific needs of their employers and household requirements. The initiative underscores the ministry’s continued commitment to upgrading the domestic worker sector, enhancing service quality and delivering a better experience for beneficiaries. The service aims to equip domestic workers with basic and specialized skills, including housekeeping, basic safety practices, the proper use of modern appliances, communication, and an understanding of local culture and customs. It is intended to shorten the adjustment period and improve workers' readiness and productivity from the outset of their employment. Certified female trainers and specialists visit employers' homes according to flexible schedules selected by beneficiaries through the platform. They deliver practical training programs tailored to each family's requirements without the need for workers to leave the home. This saves time and effort and helps strengthen the stability of the contractual relationship between employers and workers. The initiative builds on Musaned's efforts to provide innovative digital solutions and support services that enhance beneficiary satisfaction and address operational challenges arising from varying levels of experience among recruited domestic workers. It also aligns with Saudi Arabia's objectives of developing the labor market and improving quality of life.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/23/2814383.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-23T17:38:11+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667184/saudi-arabia/musaned-launches-in-home-training-program-to-enhance-skills-of-domestic-workers"
-    },
-    {
-      "id": "ba4ce1aa5dd5f851",
-      "title": "UN chief ‘deeply troubled’ by anti-Arab violence in Israel",
-      "description": "UN chief ‘deeply troubled’ by anti-Arab violence in Israel UN Secretary-General Antonio Guterres said that he is “deeply troubled” by recent political protests in Israel which “have descended into racist violence against Arab citizens”. In a Christmas address on Wednesday, Guterres told reporters that the occupied Palestinian territory “continues to be the scene of immense suffering,” warning that, in Gaza, nearly 1.4 million people are enduring harsh conditions amid winter weather and “babies are dying from hypothermia”.",
-      "originalTitle": "UN chief ‘deeply troubled’ by anti-Arab violence in Israel",
-      "originalDescription": "UN chief ‘deeply troubled’ by anti-Arab violence in Israel UN Secretary-General Antonio Guterres said that he is “deeply troubled” by recent political protests in Israel which “have descended into racist violence against Arab citizens”. In a Christmas address on Wednesday, Guterres told reporters that the occupied Palestinian territory “continues to be the scene of immense suffering,” warning that, in Gaza, nearly 1.4 million people are enduring harsh conditions amid winter weather and “babies are dying from hypothermia”.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T17:23:40+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-deeply-troubled-anti-arab-violence-israel"
-    },
-    {
-      "id": "8f5a08a96f9fd97b",
-      "title": "Museum Bank Indonesia hadirkan pameran edukasi hingga hiburan",
-      "description": "Museum Bank Indonesia (MuBI) di kawasan Kota Tua Jakarta menghadirkan pameran sebagai salah satu pilihan wisata edukasi ...",
-      "originalTitle": "Museum Bank Indonesia hadirkan pameran edukasi hingga hiburan",
-      "originalDescription": "Museum Bank Indonesia (MuBI) di kawasan Kota Tua Jakarta menghadirkan pameran sebagai salah satu pilihan wisata edukasi ...",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/23/IMG_8265.jpeg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-23T17:10:51+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5935361/museum-bank-indonesia-hadirkan-pameran-edukasi-hingga-hiburan"
-    },
-    {
-      "id": "41aa9f30ca1c36e1",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "originalTitle": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "originalDescription": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T16:56:28+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "9a7776b96ab594a2",
-      "title": "Saudi Arabia strengthens cybersecurity readiness against quantum computing and AI threats",
-      "description": "RIYADH — Saudi Arabia is advancing efforts to adopt quantum-resistant encryption and strengthen national cybersecurity readiness against emerging risks posed by quantum computing and artificial intelligence (AI) to encryption systems. The National Cybersecurity Authority (NCA) held workshops attended by more than 1,300 cybersecurity officials and specialists from government entities and organizations operating critical infrastructure. The workshops emphasized the importance of transitioning to quantum-resistant cryptographic algorithms, particularly in sensitive systems, and implementing measures to address emerging risks to encryption systems. The NCA has updated its National Cryptographic Standards to incorporate post-quantum cryptographic algorithms, quantum key distribution and other measures to strengthen encryption and protect national data, systems and networks. The updated standards follow extensive studies based on international best practices and a public consultation conducted in 2025. The first edition, issued in 2020, excluded several cryptographic algorithms vulnerable to risks identified at the time. The authority also stressed the importance of continued compliance with cybersecurity controls related to cryptography, the National Cybersecurity Risk Management Framework and the National Cryptographic Standards. Saudi Arabia maintained its first-place global ranking in the Cybersecurity Index for the third consecutive year, according to the 2026 World Competitiveness Yearbook issued by the World Competitiveness Center of the International Institute forManagement Development (IMD) in Switzerland. The Kingdom was also classified in the highest category, “Role-Model,” of the Global Cybersecurity Index issued by the International Telecommunication Union (ITU), a specialized United Nations agency.",
-      "originalTitle": "Saudi Arabia strengthens cybersecurity readiness against quantum computing and AI threats",
-      "originalDescription": "RIYADH — Saudi Arabia is advancing efforts to adopt quantum-resistant encryption and strengthen national cybersecurity readiness against emerging risks posed by quantum computing and artificial intelligence (AI) to encryption systems. The National Cybersecurity Authority (NCA) held workshops attended by more than 1,300 cybersecurity officials and specialists from government entities and organizations operating critical infrastructure. The workshops emphasized the importance of transitioning to quantum-resistant cryptographic algorithms, particularly in sensitive systems, and implementing measures to address emerging risks to encryption systems. The NCA has updated its National Cryptographic Standards to incorporate post-quantum cryptographic algorithms, quantum key distribution and other measures to strengthen encryption and protect national data, systems and networks. The updated standards follow extensive studies based on international best practices and a public consultation conducted in 2025. The first edition, issued in 2020, excluded several cryptographic algorithms vulnerable to risks identified at the time. The authority also stressed the importance of continued compliance with cybersecurity controls related to cryptography, the National Cybersecurity Risk Management Framework and the National Cryptographic Standards. Saudi Arabia maintained its first-place global ranking in the Cybersecurity Index for the third consecutive year, according to the 2026 World Competitiveness Yearbook issued by the World Competitiveness Center of the International Institute forManagement Development (IMD) in Switzerland. The Kingdom was also classified in the highest category, “Role-Model,” of the Global Cybersecurity Index issued by the International Telecommunication Union (ITU), a specialized United Nations agency.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/23/2814362.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-23T16:54:01+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667182/saudi-arabia/saudi-arabia-strengthens-cybersecurity-readiness-against-quantum-computing-and-ai-threats"
-    },
-    {
-      "id": "7d645b8b1fac8a13",
-      "title": "Saudi Arabia’s weekly POS transactions reach SR12.88 billion",
-      "description": "RIYADH — Point-of-sale (POS) transactions in Saudi Arabia reached 240,052,000 transactions worth SR12,878,586,000 during the week of December 13–19, 2026, compared to SR13,917,746,000 in the previous week. According to the Saudi Central Bank’s (SAMA) weekly POS bulletin, the transport sector recorded 6,802,000 transactions worth SR895,524,000, while the health sector recorded 9,680,000 transactions worth SR812,828,000. Restaurants and cafés recorded 59,367,000 transactions worth SR1,700,000, while bakeries and confectionery outlets recorded 6,340,000 transactions worth SR239,256,000. Hotels recorded 762,000 transactions worth SR298,836,000, while the food and beverage sector registered 56,822,000transactions worth SR2,100,000. Clothing and accessories recorded 10,619,000 transactions worth SR1,216,969,000, while culture and entertainment registered 4,149,000 transactions worth SR336,531,000. Professional and commercial services recorded 11,315,000 transactions worth SR516,701,000, while electronic and electrical appliances registered 1,967,000 transactions worth SR187,185,000. Furniture and household supplies recorded 1,096,000 transactions worth SR458,141,000, while building and construction materials registered 3,350,000 transactions worth SR436,716,000. Jewelry recorded 386,000 transactions worth SR450,939,000, telecommunications registered 6,063,000 transactions worth SR199,168,000, and education recorded 162,000 transactions worth SR114,936,000. Public utilities and services recorded 1,242,000 transactions worth SR74,314,000, while fuel stations registered 16,924,000 transactions worth SR939,750,000. Laundry services recorded 2,737,000 transactions worth SR51,750,000, while other sectors registered 38,269,000 transactions worth SR1,821,086,000. Across Saudi cities, Riyadh led with 82,908,000 transactions worth SR4,651,306,000, followed by Jeddah with 27,929,000 transactions worth SR1,755,781,000. Dammam recorded 9,771,000 transactions worth SR639,989,000, Makka",
-      "originalTitle": "Saudi Arabia’s weekly POS transactions reach SR12.88 billion",
-      "originalDescription": "RIYADH — Point-of-sale (POS) transactions in Saudi Arabia reached 240,052,000 transactions worth SR12,878,586,000 during the week of December 13–19, 2026, compared to SR13,917,746,000 in the previous week. According to the Saudi Central Bank’s (SAMA) weekly POS bulletin, the transport sector recorded 6,802,000 transactions worth SR895,524,000, while the health sector recorded 9,680,000 transactions worth SR812,828,000. Restaurants and cafés recorded 59,367,000 transactions worth SR1,700,000, while bakeries and confectionery outlets recorded 6,340,000 transactions worth SR239,256,000. Hotels recorded 762,000 transactions worth SR298,836,000, while the food and beverage sector registered 56,822,000transactions worth SR2,100,000. Clothing and accessories recorded 10,619,000 transactions worth SR1,216,969,000, while culture and entertainment registered 4,149,000 transactions worth SR336,531,000. Professional and commercial services recorded 11,315,000 transactions worth SR516,701,000, while electronic and electrical appliances registered 1,967,000 transactions worth SR187,185,000. Furniture and household supplies recorded 1,096,000 transactions worth SR458,141,000, while building and construction materials registered 3,350,000 transactions worth SR436,716,000. Jewelry recorded 386,000 transactions worth SR450,939,000, telecommunications registered 6,063,000 transactions worth SR199,168,000, and education recorded 162,000 transactions worth SR114,936,000. Public utilities and services recorded 1,242,000 transactions worth SR74,314,000, while fuel stations registered 16,924,000 transactions worth SR939,750,000. Laundry services recorded 2,737,000 transactions worth SR51,750,000, while other sectors registered 38,269,000 transactions worth SR1,821,086,000. Across Saudi cities, Riyadh led with 82,908,000 transactions worth SR4,651,306,000, followed by Jeddah with 27,929,000 transactions worth SR1,755,781,000. Dammam recorded 9,771,000 transactions worth SR639,989,000, Makka",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/23/2814361.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-23T16:38:37+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667181/saudi-arabia/saudi-arabias-weekly-pos-transactions-reach-sr1288-billion"
-    },
-    {
-      "id": "13571ac3c4bc2583",
-      "title": "KPK: 1 dari 27 temuan LHKPN terindikasi korupsi adalah kepala daerah",
-      "description": "Komisi Pemberantasan Korupsi (KPK) mengungkapkan bahwa salah satu dari 27 temuan laporan harta kekayaan penyelenggara ...",
-      "originalTitle": "KPK: 1 dari 27 temuan LHKPN terindikasi korupsi adalah kepala daerah",
-      "originalDescription": "Komisi Pemberantasan Korupsi (KPK) mengungkapkan bahwa salah satu dari 27 temuan laporan harta kekayaan penyelenggara ...",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/IMG_0475.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-23T16:38:21+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5935337/kpk-1-dari-27-temuan-lhkpn-terindikasi-korupsi-adalah-kepala-daerah"
-    },
-    {
-      "id": "37382b42bfd72fdc",
-      "title": "Terinspirasi Kiprah Muhammadiyah, AZAWON Nigeria Ajak Kolaborasi Bangun Pendidikan dan Kesehatan",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Pimpinan Pusat (PP) Muhammadiyah menerima kunjungan delegasi Association of Zakat and Waqf Operators in Nigeria (AZAWON), yang merupakan sebuah asosiasi pengelola zakat dan wakaf di Nigeria pada Rabu (23/12) sore. Pertemuan ini menjadi momentum untuk menjajaki peluang kerja sama dalam bidang pendidikan, kesehatan, pemberdayaan sosial, hingga pengembangan zakat dan wakaf. Dalam pertemuan […] The post Terinspirasi Kiprah Muhammadiyah, AZAWON Nigeria Ajak Kolaborasi Bangun Pendidikan dan Kesehatan appeared first on Muhammadiyah .",
-      "originalTitle": "Terinspirasi Kiprah Muhammadiyah, AZAWON Nigeria Ajak Kolaborasi Bangun Pendidikan dan Kesehatan",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Pimpinan Pusat (PP) Muhammadiyah menerima kunjungan delegasi Association of Zakat and Waqf Operators in Nigeria (AZAWON), yang merupakan sebuah asosiasi pengelola zakat dan wakaf di Nigeria pada Rabu (23/12) sore. Pertemuan ini menjadi momentum untuk menjajaki peluang kerja sama dalam bidang pendidikan, kesehatan, pemberdayaan sosial, hingga pengembangan zakat dan wakaf. Dalam pertemuan […] The post Terinspirasi Kiprah Muhammadiyah, AZAWON Nigeria Ajak Kolaborasi Bangun Pendidikan dan Kesehatan appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/terinspirasi-kiprah-muhammadiyah-azawon-nigeria-ajak-kolaborasi-bangun-pendidikan-dan-kesehatan.webp",
-      "category": "Sharia Economics",
-      "tags": [
-        "Sharia Economics"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-23T16:34:40+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/terinspirasi-kiprah-muhammadiyah-azawon-nigeria-ajak-kolaborasi-bangun-pendidikan-dan-kesehatan"
-    },
-    {
-      "id": "14211a664a126aa2",
-      "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-      "description": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
-      "originalTitle": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-      "originalDescription": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2beba002f4-1798040480.jpg?resize=1920%2C1440",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T16:34:23+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem"
-    },
-    {
-      "id": "09d7db3f35c060ea",
-      "title": "Iran’s navy says another vessel hits mine, catches fire near Hormuz",
-      "description": "Iran’s navy says another vessel hits mine, catches fire near Hormuz Iran’s Islamic Revolutionary Guard Corps (IRGC) navy said that a vessel transporting natural gas hit a mine and caught fire near the eastern end of the Strait of Hormuz, the such incident since Wednesday morning. The navy accused the tanker of violating Iran’s orders for crossing the strait in a statement carried by Tasnim news agency. This comes after Iran’s military said six oil tankers had hit sea mines and caught fire while trying to transit through Hormuz since last night.",
-      "originalTitle": "Iran’s navy says another vessel hits mine, catches fire near Hormuz",
-      "originalDescription": "Iran’s navy says another vessel hits mine, catches fire near Hormuz Iran’s Islamic Revolutionary Guard Corps (IRGC) navy said that a vessel transporting natural gas hit a mine and caught fire near the eastern end of the Strait of Hormuz, the such incident since Wednesday morning. The navy accused the tanker of violating Iran’s orders for crossing the strait in a statement carried by Tasnim news agency. This comes after Iran’s military said six oil tankers had hit sea mines and caught fire while trying to transit through Hormuz since last night.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T16:30:09+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-another-vessel-hits-mine-catches-fire-near-hormuz"
-    },
-    {
-      "id": "ff2c3ac4a5722953",
-      "title": "ASDP batasi kapasitas baterai mobil listrik wajib di bawah 50 persen",
-      "description": "ANTARA - PT ASDP Indonesia Ferry memberlakukan aturan khusus bagi mobil listrik yang menyeberang melalui Pelabuhan ...",
-      "originalTitle": "ASDP batasi kapasitas baterai mobil listrik wajib di bawah 50 persen",
-      "originalDescription": "ANTARA - PT ASDP Indonesia Ferry memberlakukan aturan khusus bagi mobil listrik yang menyeberang melalui Pelabuhan ...",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/ASDP-BATASI-KAPASITAS-BATERAI-MOBIL-LISTRIK-WAJIB-DI-BAWAH-50-PERSEN.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-23T16:21:21+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5935307/asdp-batasi-kapasitas-baterai-mobil-listrik-wajib-di-bawah-50-persen"
-    },
-    {
-      "id": "7316d79148d7c1c5",
-      "title": "Commerce Ministry unveils unified corporate contract to streamline business procedures",
-      "description": "RIYADH — The Ministry of Commerce unveiled a unified corporate contract template to streamline business procedures and improve the customer experience.The template offers flexibility in drafting terms and conditions to meet partners' and shareholders' needs. It also allows amendments to mandatory provisions within the limits permitted by the Companies Law. Partners or shareholders can arrange clauses, provisions, and conditions and organize the sections of their articles of incorporation or articles of association according to their preferences. The ministry confirmed that both the new and previous corporate contract templates remain in use and that customers are not required to take any action. The new unified template is available on the Business Platform, operated by the Saudi Competitiveness and Business Center (SCBC), at https://scbc.gov.sa/.",
-      "originalTitle": "Commerce Ministry unveils unified corporate contract to streamline business procedures",
-      "originalDescription": "RIYADH — The Ministry of Commerce unveiled a unified corporate contract template to streamline business procedures and improve the customer experience.The template offers flexibility in drafting terms and conditions to meet partners' and shareholders' needs. It also allows amendments to mandatory provisions within the limits permitted by the Companies Law. Partners or shareholders can arrange clauses, provisions, and conditions and organize the sections of their articles of incorporation or articles of association according to their preferences. The ministry confirmed that both the new and previous corporate contract templates remain in use and that customers are not required to take any action. The new unified template is available on the Business Platform, operated by the Saudi Competitiveness and Business Center (SCBC), at https://scbc.gov.sa/.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/23/2814352.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-23T16:17:20+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667180/saudi-arabia/commerce-ministry-unveils-unified-corporate-contract-to-streamline-business-procedures"
-    },
-    {
-      "id": "0719f01a3ac51fef",
-      "title": "Kita masih butuh banyak Komcad (2)",
-      "description": "ANTARA - Pemerintah menyiapkan Komponen Cadangan (Komcad) sebagai salah satu jalur bela negara di tengah ancaman yang ...",
-      "originalTitle": "Kita masih butuh banyak Komcad (2)",
-      "originalDescription": "ANTARA - Pemerintah menyiapkan Komponen Cadangan (Komcad) sebagai salah satu jalur bela negara di tengah ancaman yang ...",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/Thumbnail-closeup-belanegara-Potdur-web_02.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-23T16:16:00+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5935130/kita-masih-butuh-banyak-komcad-2"
-    },
-    {
-      "id": "ba48e3ff66bb0881",
-      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-      "description": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
-      "originalTitle": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-      "originalDescription": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/05/getty_6a08c7c42c-1778960324.jpg?resize=1920%2C1440",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-23T16:12:58+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year"
-    },
-    {
-      "id": "2f15dc07d1c92085",
-      "title": "Absher carries out over 35 million electronic transactions in November",
-      "description": "RIYADH — The Ministry of Interior's electronic platform Absher has carried out a total of 35,240,978 transactions in November. This includes 33,056,490 transactions through Absher Individuals and 2,184,488 through Absher Business. The unified digital IDs issued by the ministry through the platform enable citizens, residents, and visitors to easily and securely access services provided by its various sectors via Absher Individuals, Absher Business, and Absher Government. They also allow users to benefit from services offered by government and private sector entities through the unified national access portal (Nafath).",
-      "originalTitle": "Absher carries out over 35 million electronic transactions in November",
-      "originalDescription": "RIYADH — The Ministry of Interior's electronic platform Absher has carried out a total of 35,240,978 transactions in November. This includes 33,056,490 transactions through Absher Individuals and 2,184,488 through Absher Business. The unified digital IDs issued by the ministry through the platform enable citizens, residents, and visitors to easily and securely access services provided by its various sectors via Absher Individuals, Absher Business, and Absher Government. They also allow users to benefit from services offered by government and private sector entities through the unified national access portal (Nafath).",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/23/2814345.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-23T16:09:52+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667179/saudi-arabia/absher-carries-out-over-35-million-electronic-transactions-in-november"
     }
   ]
 }
