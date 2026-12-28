@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-27T23:54:47.057616+00:00",
+  "lastUpdated": "2026-12-28T06:27:51.132137+00:00",
   "total": 500,
-  "newArticles": 257,
+  "newArticles": 231,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 3,
-      "filtered": 22,
+      "accepted": 2,
+      "filtered": 23,
       "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 24,
-      "accepted": 3,
+      "raw": 23,
+      "accepted": 2,
       "filtered": 21,
       "filteredFootball": 0,
-      "translated": 24,
+      "translated": 23,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 10,
-      "filtered": 40,
-      "filteredFootball": 11,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -71,8 +71,8 @@
       "name": "ANTARA Humaniora",
       "status": "success",
       "raw": 20,
-      "accepted": 5,
-      "filtered": 15,
+      "accepted": 4,
+      "filtered": 16,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 15,
-      "filtered": 85,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 49,
-      "accepted": 24,
-      "filtered": 25,
+      "raw": 48,
+      "accepted": 25,
+      "filtered": 23,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 29,
-      "filtered": 21,
+      "accepted": 28,
+      "filtered": 22,
       "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
-      "filteredFootball": 10,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -179,11 +179,11 @@
       "name": "Islamiqate",
       "status": "success",
       "raw": 50,
-      "accepted": 49,
-      "filtered": 1,
+      "accepted": 48,
+      "filtered": 2,
       "filteredFootball": 0,
-      "translated": 21,
-      "translationPartial": 29,
+      "translated": 28,
+      "translationPartial": 22,
       "translationFailed": 0,
       "error": null
     },
@@ -252,16 +252,368 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 8,
-    "partialArticles": 18,
-    "failedArticles": 235,
-    "cacheEntries": 17781
+    "translatedArticles": 15,
+    "partialArticles": 26,
+    "failedArticles": 230,
+    "cacheEntries": 17879
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "04f31d1a52482a5a",
+      "title": "UM has prepared guidelines for female circumcision, in line with law and medicine.",
+      "description": "KUALA LUMPUR: The Women's Circumcision Practice Guidelines (GPAKW) developed from a PhD research at Universiti Malaya (UM) are described as an important effort to address the lack of uniformity in techniques and legal confusion regarding women’s circumcision practices within the Muslim community in this country.",
+      "originalTitle": "UM sedia garis panduan khitan wanita, selaras hukum dan perubatan",
+      "originalDescription": "KUALA LUMPUR: Garis Panduan Amalan Khitan Wanita (GPAKW) yang dibangunkan hasil penyelidikan PhD di Universiti Malaya (UM) disifatkan sebagai usaha penting bagi menangani ketidakseragaman teknik dan kekeliruan hukum berkaitan amalan khitan wanita dalam masyarakat Islam di negara ini.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BHKHITAN-O_BHfield_image_listing_featured_v2.var_1798434946.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-28T13:15:47+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1779063/um-sedia-garis-panduan-khitan-wanita-selaras-hukum-dan-perubatan"
+    },
+    {
+      "id": "71ce5887285841d2",
+      "title": "Kim Khairii says, please pray for Sahronizam.",
+      "description": "KUALA LUMPUR: Singer Kim Khairii, 23, requests many prayers for her stepfather, Sahronizam Noor, 54, who was put to sleep after his blood oxygen level suddenly dropped, yesterday.",
+      "originalTitle": "Kim Khairii sebak, mohon doakan Sahronizam",
+      "originalDescription": "KUALA LUMPUR: Penyanyi, Kim Khairii, 23, memohon doa ramai buat bapa tirinya, Sahronizam Noor, 54, yang kini ditidurkan selepas paras oksigen dalam badan menurun secara mendadak, semalam.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/bhsebak28_BHfield_image_listing_featured_v2.var_1798434239.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-28T13:03:59+00:00",
+      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1779053/kim-khairii-sebak-mohon-doakan-sahronizam"
+    },
+    {
+      "id": "acfe18518ead1a52",
+      "title": "Metro Jaya Regional Police open a complaint post for victims of BTS ticket fraud",
+      "description": "Polda Metro Jaya opens a Complaint Desk for BTS Ticket Fraud Victims to help receive reports and follow up ...",
+      "originalTitle": "Polda Metro Jaya buka posko pengaduan korban penipuan tiket BTS",
+      "originalDescription": "Polda Metro Jaya membuka Posko Pengaduan Korban Penipuan Tiket BTS untuk membantu menerima laporan dan menindaklanjuti ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/ARMY-menikmati-konser-BTS-di-Jakarta-271226-sth-02.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T05:41:06+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5939510/polda-metro-jaya-buka-posko-pengaduan-korban-penipuan-tiket-bts"
+    },
+    {
+      "id": "54df792a30d68ecd",
+      "title": "Darussa’adah Mosque in Bekasi serves travelers, prepares health services",
+      "description": "The Darussa'adah Mosque, located in Kedungwaringin Subdistrict, Bekasi Regency, is one of the mosques from ...",
+      "originalTitle": "Masjid Darussa’adah Bekasi layani pemudik, siapkan layanan kesehatan",
+      "originalDescription": "Masjid Darussa’adah yang terletak di Kecamatan Kedungwaringin, Kabupaten Bekasi, menjadi salah satu masjid dari ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/28/24530.jpg",
+      "category": "Mosque and Civilization",
+      "tags": [
+        "Mosque and Civilization"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T05:22:09+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5939483/masjid-darussaadah-bekasi-layani-pemudik-siapkan-layanan-kesehatan"
+    },
+    {
+      "id": "040f008fe3269952",
+      "title": "Monday Weather: Lightning rain and wind bringing dust in some areas",
+      "description": "The National Meteorological Center is predicting thunderstorms accompanied by hail and strong winds bringing dust to several areas in Saudi Arabia today, including parts of northern Riyadh and the Eastern Province.",
+      "originalTitle": "Cuaca Senin: Hujan petir dan angin pembawa debu di sejumlah wilayah",
+      "originalDescription": "Pusat Meteorologi Nasional memprakirakan hujan petir disertai hujan es dan angin kencang pembawa debu hari ini di sejumlah wilayah Arab Saudi, termasuk bagian utara Riyadh dan Provinsi Timur.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798434528004-hlExlxIn.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-28T05:14:41+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/5s2ety5f5"
+    },
+    {
+      "id": "1dbbfd2b4956aba1",
+      "title": "Hilman Latief: Organizational Idea Needs to Be Measured with Real Results",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Gagasan dan program kerja dalam organisasi perlu diikuti dengan target, pembagian tugas, serta ukuran keberhasilan yang jelas agar setiap rencana dapat diwujudkan menjadi hasil nyata. Hal tersebut disampaikan Bendahara Umum Pimpinan Pusat (PP) Muhammadiyah, Hilman Latief, saat menerima kunjungan Pimpinan Wilayah Muhammadiyah (PWM) Jawa Timur di Kantor PP Muhammadiyah, Jakarta, Kamis (24/6). […] The post Hilman Latief: Gagasan Organisasi Harus Diukur dengan Hasil Nyata appeared first on Muhammadiyah .",
+      "originalTitle": "Hilman Latief: Gagasan Organisasi Harus Diukur dengan Hasil Nyata",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Gagasan dan program kerja dalam organisasi perlu diikuti dengan target, pembagian tugas, serta ukuran keberhasilan yang jelas agar setiap rencana dapat diwujudkan menjadi hasil nyata. Hal tersebut disampaikan Bendahara Umum Pimpinan Pusat (PP) Muhammadiyah, Hilman Latief, saat menerima kunjungan Pimpinan Wilayah Muhammadiyah (PWM) Jawa Timur di Kantor PP Muhammadiyah, Jakarta, Kamis (24/6). […] The post Hilman Latief: Gagasan Organisasi Harus Diukur dengan Hasil Nyata appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Hilman-Latief-Gagasan-Organisasi-Harus-Diukur-dengan-Hasil-Nyata.webp",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T05:01:25+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/hilman-latief-gagasan-organisasi-harus-diukur-dengan-hasil-nyata"
+    },
+    {
+      "id": "932588e1151a8f6d",
+      "title": "Why does the Prophet refer to mother three times before father?",
+      "description": "Rasulullah mentions the mother three times before the father in the hadith about being dutiful to parents. Listen to the scholars' explanations regarding the reasons behind it.",
+      "originalTitle": "Mengapa Rasulullah Menyebut Ibu Tiga Kali sebelum Ayah?",
+      "originalDescription": "Rasulullah menyebut ibu tiga kali sebelum ayah dalam hadis tentang berbakti kepada orang tua. Simak penjelasan para ulama mengenai alasan di baliknya.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled_1798429623.webp",
+      "category": "Charge and Ulama",
+      "tags": [
+        "Charge and Ulama",
+        "Arabic and Hadis"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T05:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/ilmu-hadits/mengapa-rasulullah-menyebut-ibu-tiga-kali-sebelum-ayah-ciRcq"
+    },
+    {
+      "id": "407be1421ac0a37b",
+      "title": "Abdul Mu'ti Reveals Evidence of Muhammadiyah Becoming an International Movement",
+      "description": "MUHAMMADIYAH.OR.ID, MATARAM – Selama 114 Muhammadiyah berdiri, yang awalnya dari sebuah Kampung Kauman di Yogyakarta, kini organisasi yang didirikan oleh KH. Ahmad Dahlan sudah layak disebut menjadi gerakan internasional. Tak hanya menembus batas negara, Muhammadiyah sampai sekarang terus melakukan penguatan di dalam negeri melalui kiprah dan menjaga gerakan supaya terus relevan dengan kemajuan zaman. Situasi […] The post Abdul Mu’ti Ungkap Bukti Muhammadiyah Telah Menjadi Gerakan Internasional appeared first on Muhammadiyah .",
+      "originalTitle": "Abdul Mu’ti Ungkap Bukti Muhammadiyah Telah Menjadi Gerakan Internasional",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, MATARAM – Selama 114 Muhammadiyah berdiri, yang awalnya dari sebuah Kampung Kauman di Yogyakarta, kini organisasi yang didirikan oleh KH. Ahmad Dahlan sudah layak disebut menjadi gerakan internasional. Tak hanya menembus batas negara, Muhammadiyah sampai sekarang terus melakukan penguatan di dalam negeri melalui kiprah dan menjaga gerakan supaya terus relevan dengan kemajuan zaman. Situasi […] The post Abdul Mu’ti Ungkap Bukti Muhammadiyah Telah Menjadi Gerakan Internasional appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/05/abdul-muti-tekankan-pentingnya-usia-emas-anak.jpeg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah",
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T04:49:34+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/abdul-muti-ungkap-bukti-muhammadiyah-telah-menjadi-gerakan-internasional"
+    },
+    {
+      "id": "fa6f75d6b355caaf",
+      "title": "Three Saudi citizens were caught for violating border security regulations in Al-Aridh County.",
+      "description": "The security force patrol captures 3 Saudi citizens in Al-Aridhah District, Jazan region, due to transporting a person violating border security regulations in a vehicle driven by one of them.",
+      "originalTitle": "3 Warga Saudi Ditangkap karena Mengangkut Pelanggar Aturan Keamanan Perbatasan di Kabupaten Al-Aridh",
+      "originalDescription": "Patroli pasukan keamanan menangkap 3 warga Saudi di Kabupaten Al-Aridhah, wilayah Jazan, karena mengangkut seorang pelanggar aturan keamanan perbatasan dengan kendaraan yang dikemudikan salah satu dari mereka.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798407478521-EJygvKOn.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-28T04:27:07+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/tchm9tl2t"
+    },
+    {
+      "id": "a910b1ba5ec086af",
+      "title": "Payment for Haji Dam 2027 Reaches 61.9%, Ministry of Hajj Grants Jamaah the Freedom to Choose Water or Land",
+      "description": "JAKARTA -- The Indonesian Hajj and Umrah Ministry reports that the progress of regular Hajj payment and the number of Hajj participants for the year 1448H/2027M has reached 61.9% as of Monday (12/28/2026) at 7:38 WIB....",
+      "originalTitle": "Pembayaran Dam Haji 2027 Capai 61,9 Persen, Kemenhaj Beri Kebebasan Jamaah Memilih Tanah Air",
+      "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah Republik Indonesia mencatat progres pembayaran dam jamaah haji reguler tahun 1448 H/2027 M telah mencapai 61,9 persen hingga Senin (28/12/2026) pukul 07.38 WIB....",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/_261228112051-207.png",
+      "category": "and Haji with its suburbs, and Umrah with its suburbs,",
+      "tags": [
+        "and Haji with its suburbs, and Umrah with its suburbs,"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T04:21:39+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqqms3423/pembayaran-dam-haji-2027-capai-619-persen-kemenhaj-beri-kebebasan-jamaah-memilih-tanah-air"
+    },
+    {
+      "id": "295b3c4b82d1c2bf",
+      "title": "Japan executes two death-row inmates, local media report",
+      "description": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+      "originalTitle": "Japan executes two death-row inmates, local media report",
+      "originalDescription": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2016-07-26T120000Z_653325680_S1AETRWSMAAA_RTRMADP_3_JAPAN-ATTACK-1798425101.jpg?resize=1920%2C1424",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-28T03:41:31+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report"
+    },
+    {
+      "id": "e5d7c8860066d6e5",
+      "title": "Hukum Memberi Nama Anak dengan Nama Malaikat dan Alasan di Baliknya",
+      "description": "Bolehkah memberi nama anak dengan nama malaikat seperti Jibril, Mikail, dan Israfil? Simak perbedaan pendapat para ulama tentang hukum pemberian nama.",
+      "originalTitle": "Hukum Memberi Nama Anak dengan Nama Malaikat dan Alasan di Baliknya",
+      "originalDescription": "Bolehkah memberi nama anak dengan nama malaikat seperti Jibril, Mikail, dan Israfil? Simak perbedaan pendapat para ulama tentang hukum pemberian nama.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-2026-03-05t095612407_1798411679.webp",
+      "category": "Charge and Ulama",
+      "tags": [
+        "Charge and Ulama"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T03:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/nikah-keluarga/hukum-memberi-nama-anak-dengan-nama-malaikat-dan-alasan-di-baliknya-qPjzO"
+    },
+    {
+      "id": "4aed57144ce6689f",
+      "title": "Pelanggar aturan keamanan dan keselamatan kegiatan maritim ditindak di Yanbu",
+      "description": "Border Patrol Guard Force in Yanbu, Madinah region, takes action against two Saudi national citizens who violate maritime safety and security regulations due to...",
+      "originalTitle": "Pelanggar aturan keamanan dan keselamatan kegiatan maritim ditindak di Yanbu",
+      "originalDescription": "Patroli pesisir Penjaga Perbatasan di Yanbu, wilayah Madinah, menindak dua warga negara Saudi yang melanggar aturan keamanan dan keselamatan kegiatan maritim karena melakukan…",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798407839624-1A2BUBmD.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-28T01:56:29+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/fhrl795d3"
+    },
+    {
+      "id": "44c87086844a38a2",
+      "title": "Flood Submerges Seven Villages in South Aceh, NU Invites Residents to Assist Victims",
+      "description": "Banjir rendam 7 gampong di Aceh Selatan akibat hujan deras. NU mengajak warga bergotong royong membantu korban serta memperkuat mitigasi bencana.",
+      "originalTitle": "Banjir Rendam Tujuh Gampong di Aceh Selatan, NU Ajak Warga Bantu Korban",
+      "originalDescription": "Banjir rendam 7 gampong di Aceh Selatan akibat hujan deras. NU mengajak warga bergotong royong membantu korban serta memperkuat mitigasi bencana.",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/banjir-aceh-selatan-news-26122026_1798432284.webp",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T01:00:20+00:00",
+      "originalUrl": "https://www.nu.or.id/daerah/banjir-rendam-tujuh-gampong-di-aceh-selatan-nu-ajak-warga-bantu-korban-KIM9e"
+    },
     {
       "id": "369b5a514854e638",
       "title": "Republika Kembali Gelar Dzikir Nasional 2026 di Masjid At Thohir Depok",
@@ -340,11 +692,11 @@
     {
       "id": "7ced3c0190102d52",
       "title": "Daftar minuman yang sebaiknya dihindari ibu hamil",
-      "description": "Menjaga asupan makanan dan minuman menjadi salah satu hal penting selama kehamilan. Pasalnya, apa yang dikonsumsi ibu ...",
+      "description": "I’m ready to translate the full article for you. Could you please provide the complete Indonesian text?",
       "originalTitle": "Daftar minuman yang sebaiknya dihindari ibu hamil",
       "originalDescription": "Menjaga asupan makanan dan minuman menjadi salah satu hal penting selama kehamilan. Pasalnya, apa yang dikonsumsi ibu ...",
       "translated": false,
-      "translationStatus": "failed",
+      "translationStatus": "partial",
       "originalLanguage": "id",
       "language": "id",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1000637117.jpg",
@@ -391,11 +743,11 @@
     {
       "id": "d7acf03596feb9c7",
       "title": "8 kesalahan yang dilakukan fresh graduate saat melamar kerja",
-      "description": "Memasuki dunia kerja menjadi salah satu tantangan yang dihadapi fresh graduate setelah menyelesaikan pendidikan. ...",
+      "description": "Entering the workforce is one challenge faced by fresh graduates after completing their education. ...",
       "originalTitle": "8 kesalahan yang dilakukan fresh graduate saat melamar kerja",
       "originalDescription": "Memasuki dunia kerja menjadi salah satu tantangan yang dihadapi fresh graduate setelah menyelesaikan pendidikan. ...",
       "translated": false,
-      "translationStatus": "failed",
+      "translationStatus": "partial",
       "originalLanguage": "id",
       "language": "id",
       "image": "https://img.antaranews.com/cache/800x533/2025/11/25/program-magang-nasional-di-kantor-imigrasi-dumai-2675657.jpg",
@@ -641,14 +993,14 @@
     },
     {
       "id": "3e96e27a1180ce0a",
-      "title": "ICW hingga Muhammadiyah Kecam Waka KPK soal Koruptor Cukup Didenda Berlipat",
+      "title": "ICW and Muhammadiyah Respond to KPK's Corruption Enough to Pay Twice Over Allegations",
       "description": "Pernyataan Wakil Ketua KPK Johanis Tanak yang mengusulkan agar koruptor tidak dipenjara, melainkan dikenakan sanksi denda berlipat menuai kecaman.",
       "originalTitle": "ICW hingga Muhammadiyah Kecam Waka KPK soal Koruptor Cukup Didenda Berlipat",
       "originalDescription": "Pernyataan Wakil Ketua KPK Johanis Tanak yang mengusulkan agar koruptor tidak dipenjara, melainkan dikenakan sanksi denda berlipat menuai kecaman.",
       "translated": false,
-      "translationStatus": "failed",
+      "translationStatus": "partial",
       "originalLanguage": "id",
-      "language": "id",
+      "language": "en",
       "image": "https://akcdn.detik.net.id/community/media/visual/2020/08/04/ilustrasi-koruptor-1_169.jpeg?w=360&q=90",
       "category": "Islamic International",
       "tags": [
@@ -916,14 +1268,14 @@
     },
     {
       "id": "5889e4a07889e520",
-      "title": "Arab Saudi dan Suriah umumkan 26 peluang investasi dan kemitraan dagang di sektor pertanian dan pangan",
+      "title": "The Arab Saudi and Syria announce 26 investment and trade partnership opportunities in the agriculture and food sector",
       "description": "Kunjungan Menteri Lingkungan Hidup, Air, dan Pertanian Abdulrahman bin Abdulmohsen Al-Fadhli ke Suriah menghasilkan pengumuman 26 peluang investasi dan kemitraan dagang serta kesepakatan memulai pembicaraan investasi pertanian dan pangan.",
       "originalTitle": "Arab Saudi dan Suriah umumkan 26 peluang investasi dan kemitraan dagang di sektor pertanian dan pangan",
       "originalDescription": "Kunjungan Menteri Lingkungan Hidup, Air, dan Pertanian Abdulrahman bin Abdulmohsen Al-Fadhli ke Suriah menghasilkan pengumuman 26 peluang investasi dan kemitraan dagang serta kesepakatan memulai pembicaraan investasi pertanian dan pangan.",
       "translated": false,
-      "translationStatus": "failed",
+      "translationStatus": "partial",
       "originalLanguage": "id",
-      "language": "id",
+      "language": "en",
       "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798399201532-piStvd42.jpg",
       "category": "Saudi Arabia",
       "tags": [
@@ -1363,31 +1715,6 @@
       "region": "",
       "publishedAt": "2026-12-27T16:21:03+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/667257/saudi-arabia/saudi-omani-coordination-council-discuss-bolstering-bilateral-cooperation"
-    },
-    {
-      "id": "a51b6be52bb2fea5",
-      "title": "Abdul Mu’ti: Muhammadiyah berkembang menjadi gerakan internasional",
-      "description": "Sekretaris Umum Pimpinan Pusat (PP) Muhammadiyah, Abdul Mu’ti mengungkapkan bahwa Muhammadiyah telah ...",
-      "originalTitle": "Abdul Mu’ti: Muhammadiyah berkembang menjadi gerakan internasional",
-      "originalDescription": "Sekretaris Umum Pimpinan Pusat (PP) Muhammadiyah, Abdul Mu’ti mengungkapkan bahwa Muhammadiyah telah ...",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/Abdul-Mu-ti.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-27T16:20:43+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5939093/abdul-muti-muhammadiyah-berkembang-menjadi-gerakan-internasional"
     },
     {
       "id": "ed6d9cb6187f9aca",
@@ -9766,7 +10093,9 @@
       "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
       "category": "Saudi Arabia",
       "tags": [
-        "Saudi Arabia"
+        "Saudi Arabia",
+        "Charge and Ulama",
+        "Arabic and Hadis"
       ],
       "source": "Islamiqate",
       "sources": [
@@ -9808,7 +10137,7 @@
       "title": "Answered: What does the word \"Imam\" mean?",
       "description": "In a Nutshell : An imam is one who is followed. The word is used for a leader in prayer, a ruler, a great scholar and, among Shi'a Muslims, for particular successors of the Prophet (saw). - The root carries the sense of being in front. - The Qur'an uses it of Abraham, of other leaders and even of leaders in wrongdoing. - In Britain today it usually means the person who serves a mosque. The root meaning The Arabic word imam comes from a root connected with going in front and setting a direction. An imam is someone or something that others follow or take as a model. The plural is a'imma . The sense is wider than any one office, and the meaning in a given sentence depends on the context. The same root gives amam , in front, and imama , the office or quality of leadership. Related words include umma , a community, which shares the letters and is often explained as a body of people with a common aim. Seeing the family of words helps: each has in it something of direction, of people moving towards a goal and looking to what is ahead of them. In the Qur'an God told Abraham (as), after he had passed through trials: 'I have appointed thee a leader for mankind' (Qur'an 2:124) The word translated 'leader' is imam . When Abraham asked about his descendants, the answer was that the covenant does not extend to wrongdoers, so this leadership is not inherited by blood alone. The believers pray to be made patterns for the God-fearing: And who say: Our Lord! Vouchsafe us comfort of our wives and of our offspring, and make us patterns for (all) those who ward off (evil) (Qur'an 25:74) The word is also used of prophets who guided by God's command (21:73), of a clear record in which things are set down (36:12), and of the book of Moses as a guide (46:12). Strikingly, it is used for leaders of disbelief who call to the Fire (28:41). An imam, then, is not good by definition. The question is where he leads. Leadership as a test The verse about Abraham is instructive. Leadership came after",
       "originalTitle": "Answered: What does the word \"Imam\" mean?",
-      "originalDescription": "In a Nutshell : An imam is one who is followed. The word is used for a leader in prayer, a ruler, a great scholar and, among Shi'a Muslims, for particular successors of the Prophet (saw). - The root carries the sense of being in front. - The Qur'an uses it of Abraham, of other leaders and even of leaders in wrongdoing. - In Britain today it usually means the person who serves a mosque. The root meaning The Arabic word imam comes from a root connected with going in front and setting a direction. An imam is someone or something that others follow or take as a model. The plural is a'imma . The sense is wider than any one office, and the meaning in a given sentence depends on the context. The same root gives amam , in front, and imama , the office or quality of leadership. Related words include umma , a community, which shares the letters and is often explained as a body of people with a common aim. Seeing the family of words helps: each has in it something of direction, of people moving towards a goal and looking to what is ahead of them. In the Qur'an God told Abraham (as), after he had passed through trials: 'I have appointed thee a leader for mankind' (Qur'an 2:124) The word translated 'leader' is imam . When Abraham asked about his descendants, the answer was that the covenant does not extend to wrongdoers, so this leadership is not inherited by blood alone. The believers pray to be made patterns for the God-fearing: And who say: Our Lord! Vouchsafe us comfort of our wives and of our offspring, and make us patterns for (all) those who ward off (evil) (Qur'an 25:74) The word is also used of prophets who guided by God's command (21:73), of a clear record in which things are set down (36:12), and of the book of Moses as a guide (46:12). Strikingly, it is used for leaders of disbelief who call to the Fire (28:41). An imam, then, is not good by definition. The question is where he leads. Leadership as a test The verse about Abraham is instructive. Leadership came after",
+      "originalDescription": "In a Nutshell : An imam is one who is followed. The word is used for a leader in prayer, a ruler, a great scholar and, among Shi'a Muslims, for particular successors of the Prophet (saw). - The root carries the sense of being in front. - The Qur'an uses it of Abraham, of other leaders and even of leaders in wrongdoing. - In Britain today it usually means the person who serves a mosque. The root meaning The Arabic word imam comes from a root connected with going in front and setting a direction. An imam is someone or something that others follow or take as a model. The plural is a'imma . The sense is wider than any one office, and the meaning in a given sentence depends on the context. The same root gives amam , in front, and imama , the office or quality of leadership. Related words include umma , a community, which shares the letters and is often explained as a body of people with a common aim. Seeing the family of words helps: each has in it something of direction, of people moving towards a goal and looking to what is ahead of them. In the Qur'an God told Abraham (as), after he had passed through trials: 'I have appointed thee a leader for mankind' (Qur'an 2:124) The word translated 'leader' is imam . When Abraham asked about his descendants, the answer was that the covenant does not extend to wrongdoers, so this leadership is not inherited by blood alone. The believers pray to be made patterns for the God-fearing: And who say: Our Lord! Vouchsafe us comfort of our wives and of our offspring, and make us patterns for (all) those who ward off (evil) (Qur'an 25:74) The word is also used of prophets who guided by God's command (21:73), of a clear record in which things are set down (36:12), and of the book of Moses as a guide (46:12). Strikingly, it is used for leaders of disbelief who call to the Fire (28:41). An imam, then, is not good by definition. The question is where he leads. Leadership as a test The verse about Abraham is instructive. Leadership came after ",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
@@ -9817,7 +10146,8 @@
       "category": "Arabic and Hadis",
       "tags": [
         "Arabic and Hadis",
-        "Mosque and Civilization"
+        "Mosque and Civilization",
+        "Charge and Ulama"
       ],
       "source": "Islamiqate",
       "sources": [
@@ -9920,7 +10250,9 @@
       "category": "End times",
       "tags": [
         "End times",
-        "Sharia Economics"
+        "Sharia Economics",
+        "Charge and Ulama",
+        "and Haji with its suburbs, and Umrah with its suburbs,"
       ],
       "source": "Islamiqate",
       "sources": [
@@ -9937,7 +10269,7 @@
       "title": "Answered: What books should every non-Muslim read to become more familiar with Islam?",
       "description": "In a Nutshell : Start with a clear translation of the Qur'an, a life of the Prophet and one good book about what Muslims believe and do. - Add a personal account to see the faith from inside. - Read both Muslim and non-Muslim authors who treat the subject fairly. - Talking to Muslims will teach things that no book can. What a good list should do Nobody can be told what they must read, but a short list can save someone from starting with a polemic or a heavy academic volume and giving up. A useful set covers the scripture, the Prophet (saw), belief and practice, and the experience of living by them. It should be accurate, readable and honest about disagreement. The books below are well established. Each has a point of view, and a reader should expect that. An author writing as a believer will differ from a historian writing from outside, and it is worth meeting both. Length matters too. Someone who has an evening a week will finish a short book and be encouraged to start another, where a large volume may sit unread. Where possible borrow from a library first, so that an unsuitable choice costs nothing. The Qur'an itself Begin here, because other books are commentary. M. A. S. Abdel Haleem's translation in Oxford World's Classics is clear modern English with short introductions to the chapters. Do not expect a story told from beginning to end. The chapters are arranged roughly by length, longest first, after a short opening, and they move between subjects. Many readers find it easier to start with al-Fatiha, then the short chapters at the end, then a narrative chapter such as Joseph (12) or Mary (19), before attempting the long legal chapters. Two guides help with this. Michael Sells's Approaching the Qur'an translates and explains the early Meccan passages and attends to their sound. Ingrid Mattson's The Story of the Qur'an describes how it was revealed, preserved and lived with. The life of the Prophet Martin Lings's Muhammad: His Life Based on the Earliest Sources",
       "originalTitle": "Answered: What books should every non-Muslim read to become more familiar with Islam?",
-      "originalDescription": "In a Nutshell : Start with a clear translation of the Qur'an, a life of the Prophet and one good book about what Muslims believe and do. - Add a personal account to see the faith from inside. - Read both Muslim and non-Muslim authors who treat the subject fairly. - Talking to Muslims will teach things that no book can. What a good list should do Nobody can be told what they must read, but a short list can save someone from starting with a polemic or a heavy academic volume and giving up. A useful set covers the scripture, the Prophet (saw), belief and practice, and the experience of living by them. It should be accurate, readable and honest about disagreement. The books below are well established. Each has a point of view, and a reader should expect that. An author writing as a believer will differ from a historian writing from outside, and it is worth meeting both. Length matters too. Someone who has an evening a week will finish a short book and be encouraged to start another, where a large volume may sit unread. Where possible borrow from a library first, so that an unsuitable choice costs nothing. The Qur'an itself Begin here, because other books are commentary. M. A. S. Abdel Haleem's translation in Oxford World's Classics is clear modern English with short introductions to the chapters. Do not expect a story told from beginning to end. The chapters are arranged roughly by length, longest first, after a short opening, and they move between subjects. Many readers find it easier to start with al-Fatiha, then the short chapters at the end, then a narrative chapter such as Joseph (12) or Mary (19), before attempting the long legal chapters. Two guides help with this. Michael Sells's Approaching the Qur'an translates and explains the early Meccan passages and attends to their sound. Ingrid Mattson's The Story of the Qur'an describes how it was revealed, preserved and lived with. The life of the Prophet Martin Lings's Muhammad: His Life Based on the Earliest Sources",
+      "originalDescription": "In a Nutshell : Start with a clear translation of the Qur'an, a life of the Prophet and one good book about what Muslims believe and do. - Add a personal account to see the faith from inside. - Read both Muslim and non-Muslim authors who treat the subject fairly. - Talking to Muslims will teach things that no book can. What a good list should do Nobody can be told what they must read, but a short list can save someone from starting with a polemic or a heavy academic volume and giving up. A useful set covers the scripture, the Prophet (saw), belief and practice, and the experience of living by them. It should be accurate, readable and honest about disagreement. The books below are well established. Each has a point of view, and a reader should expect that. An author writing as a believer will differ from a historian writing from outside, and it is worth meeting both. Length matters too. Someone who has an evening a week will finish a short book and be encouraged to start another, where a large volume may sit unread. Where possible borrow from a library first, so that an unsuitable choice costs nothing. The Qur'an itself Begin here, because other books are commentary. M. A. S. Abdel Haleem's translation in Oxford World's Classics is clear modern English with short introductions to the chapters. Do not expect a story told from beginning to end. The chapters are arranged roughly by length, longest first, after a short opening, and they move between subjects. Many readers find it easier to start with al-Fatiha, then the short chapters at the end, then a narrative chapter such as Joseph (12) or Mary (19), before attempting the long legal chapters. Two guides help with this. Michael Sells's Approaching the Qur'an translates and explains the early Meccan passages and attends to their sound. Ingrid Mattson's The Story of the Qur'an describes how it was revealed, preserved and lived with. The life of the Prophet Martin Lings's Muhammad: His Life Based on the Earliest Sources ",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
@@ -9947,7 +10279,9 @@
       "tags": [
         "Arabic and Hadis",
         "Saudi Arabia",
-        "Mosque and Civilization"
+        "Mosque and Civilization",
+        "Islamic National",
+        "Keluarga dan Muslim"
       ],
       "source": "Islamiqate",
       "sources": [
@@ -12526,331 +12860,6 @@
       "region": "",
       "publishedAt": "2026-12-24T22:28:57+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5936732/wapres-ucapkan-selamat-natal-ajak-warga-pererat-persaudaraan"
-    },
-    {
-      "id": "6150ab3467ec77b2",
-      "title": "Foreign travelers must complete MDAC 3 days before arriving in Malaysia.",
-      "description": "KUALA LUMPUR: Foreign travelers entering Malaysia are required to complete the Malaysia Digital Arrival Card (MDAC) within three days before arrival, subject to exceptions set to take effect on 1 January 2027.",
-      "originalTitle": "Pengembara asing wajib lengkap MDAC 3 hari sebelum tiba Malaysia",
-      "originalDescription": "KUALA LUMPUR: Pengembara asing yang memasuki Malaysia diwajibkan melengkapkan Kad Ketibaan Digital Malaysia (MDAC) dalam tempoh tiga hari sebelum ketibaan, tertakluk kepada pengecualian yang ditetapkan berkuat kuasa 1 Januari 2027.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH24NISE-O_BHfield_image_listing_featured_v2.var_1798122529.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-24T22:28:50+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1774874/pengembara-asing-wajib-lengkap-mdac-3-hari-sebelum-tiba-malaysia"
-    },
-    {
-      "id": "d230b76a2c282340",
-      "title": "Israeli gunfire injures two Fatah officials in West Bank",
-      "description": "Israeli gunfire injures two Fatah officials in West Bank Two officials of the Palestinian political party Fatah have been injured during an Israeli raid in el-Bireh, north of Ramallah in the occupied West Bank, Palestinian news agency Wafa reported. Palestinian security sources said that Israeli forces opened fire on a vehicle carrying Khaled Zaid, secretary of Fatah’s organisational committee for the nearby Jalazone refugee camp, and Mohammed Abu al-Naj, head of the camp’s popular committee.",
-      "originalTitle": "Israeli gunfire injures two Fatah officials in West Bank",
-      "originalDescription": "Israeli gunfire injures two Fatah officials in West Bank Two officials of the Palestinian political party Fatah have been injured during an Israeli raid in el-Bireh, north of Ramallah in the occupied West Bank, Palestinian news agency Wafa reported. Palestinian security sources said that Israeli forces opened fire on a vehicle carrying Khaled Zaid, secretary of Fatah’s organisational committee for the nearby Jalazone refugee camp, and Mohammed Abu al-Naj, head of the camp’s popular committee.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Palestinian%20mourners%20gather%20by%20the%20bodies%20of%20a%20Palestinian%20couple%20killed%20by%20a%20Israeli%20strike%20on%20a%20house%2C%20during%20their%20funeral%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20December%2024%2C%202026.%20REUTERSJPG.JPG",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T22:28:23+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-gunfire-injures-two-fatah-officials-injured-west-bank"
-    },
-    {
-      "id": "00c6514e30e8caa6",
-      "title": "A coin in Riyadh, a paper knife in London",
-      "description": "More than two decades ago, on a crisp winter afternoon wandering through Haraj bin Gassim, Riyadh’s oldest second-hand flea market, I came across a silver coin lying among a collection of random objects spread over a worn, dusty rug. Markets are full of items that have become detached from their original owners and purposes, and most pass unnoticed. This one did not. On closer inspection, I realized I was holding a Maria Theresa Thaler Austrian coin bearing the date 1780, one of history’s most",
-      "originalTitle": "A coin in Riyadh, a paper knife in London",
-      "originalDescription": "More than two decades ago, on a crisp winter afternoon wandering through Haraj bin Gassim, Riyadh’s oldest second-hand flea market, I came across a silver coin lying among a collection of random objects spread over a worn, dusty rug. Markets are full of items that have become detached from their original owners and purposes, and most pass unnoticed. This one did not. On closer inspection, I realized I was holding a Maria Theresa Thaler Austrian coin bearing the date 1780, one of history’s most",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798140886218-c0004591d8a95d58.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T21:22:24+00:00",
-      "originalUrl": "https://www.arabnews.com/the-space/a-coin-in-riyadh-a-paper-knife-in-london-3017657"
-    },
-    {
-      "id": "b96889cec9367b30",
-      "title": "World : D-8 Seeks Stronger Transport Links To Meet US$500B Trade Target By 2030",
-      "description": "ISTANBUL, Dec 24 (Bernama-Anadolu) -- The Developing-8 Organisation for Economic Cooperation (D-8) has called for stronger transport and logistics links among member states to achieve its target of US$500 billion in intra-bloc trade by 2030, Anadolu Ajansi reported.",
-      "originalTitle": "World : D-8 Seeks Stronger Transport Links To Meet US$500B Trade Target By 2030",
-      "originalDescription": "ISTANBUL, Dec 24 (Bernama-Anadolu) -- The Developing-8 Organisation for Economic Cooperation (D-8) has called for stronger transport and logistics links among member states to achieve its target of US$500 billion in intra-bloc trade by 2030, Anadolu Ajansi reported.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.bernama.com/storage/photos/2c0f178aed871a0ff2dbf752b2efc78d6b2d26755c4d5-medium",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T21:21:06.583481+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2651729"
-    },
-    {
-      "id": "0f2cd87efb89125d",
-      "title": "General : Sultan of Pahang, Tengku Ampuan Extend Merry Christmas Greetings To All Christians",
-      "description": "KUANTAN, Dec 24 (Bernama) -- The Sultan of Pahang, Al-Sultan Abdullah Ri’ayatuddin Al-Mustafa Billah Shah, and the Tengku Ampuan of Pahang, Tunku Azizah Aminah Maimunah Iskandariah, have extended Merry Christmas greetings to all Christians, particularly in the state of Pahang.",
-      "originalTitle": "General : Sultan of Pahang, Tengku Ampuan Extend Merry Christmas Greetings To All Christians",
-      "originalDescription": "KUANTAN, Dec 24 (Bernama) -- The Sultan of Pahang, Al-Sultan Abdullah Ri’ayatuddin Al-Mustafa Billah Shah, and the Tengku Ampuan of Pahang, Tunku Azizah Aminah Maimunah Iskandariah, have extended Merry Christmas greetings to all Christians, particularly in the state of Pahang.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.bernama.com/storage/photos/ab8f70675dedf01579c473bc03d06c3a6b2d26ebd6820-medium",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T21:21:05.455222+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2651732"
-    },
-    {
-      "id": "4b2c819f692cc531",
-      "title": "House of Hype",
-      "description": "Discover the Wonderverse, an immersive experience at the House of Hype where reality meets trippy worlds, outrageous style and wild games. You can find the theme park at Boulevard Riyadh City and learn more at riyadh.platinumlist.net.",
-      "originalTitle": "House of Hype",
-      "originalDescription": "Discover the Wonderverse, an immersive experience at the House of Hype where reality meets trippy worlds, outrageous style and wild games. You can find the theme park at Boulevard Riyadh City and learn more at riyadh.platinumlist.net.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794483790597-b5b3107e07397352.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T21:19:30+00:00",
-      "originalUrl": "https://www.arabnews.com/ksa-today/house-of-hype-3017714"
-    },
-    {
-      "id": "87b6881e105e2005",
-      "title": "Board games",
-      "description": "Level Up social hub invites people every Monday to enjoy a night of board and card games, laughter and fun. Anyone attending alone will be grouped with new people, so there is no need to worry about flying solo. For more information, check out riyadh.platinumlist.net.",
-      "originalTitle": "Board games",
-      "originalDescription": "Level Up social hub invites people every Monday to enjoy a night of board and card games, laughter and fun. Anyone attending alone will be grouped with new people, so there is no need to worry about flying solo. For more information, check out riyadh.platinumlist.net.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794483758650-bfc4b017363acc3c.png",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T21:18:11+00:00",
-      "originalUrl": "https://www.arabnews.com/ksa-today/board-games-3017713"
-    },
-    {
-      "id": "2db513bc06b7836d",
-      "title": "Cowboy Town",
-      "description": "Explore a world of cowboy adventures, lively performances, and Western charm at Cowboy Town. It runs until Jan. 15. Tickets and more information are available on the jeddah.platinumlist.net website.",
-      "originalTitle": "Cowboy Town",
-      "originalDescription": "Explore a world of cowboy adventures, lively performances, and Western charm at Cowboy Town. It runs until Jan. 15. Tickets and more information are available on the jeddah.platinumlist.net website.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/arabnews-import/2026/06/1-_cowboy_town.jpeg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T21:15:46+00:00",
-      "originalUrl": "https://www.arabnews.com/ksa-today/cowboy-town-3017710"
-    },
-    {
-      "id": "2c03e0d5b744e52f",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "originalTitle": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "originalDescription": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T20:54:43+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "19cc526cb1133472",
-      "title": "Israel attacks industrial facility and residential building in Gaza City",
-      "description": "Israel attacks industrial facility and residential building in Gaza City An Israeli strike has targeted an industrial facility in the Zeitoun neighbourhood, in the southeastern part of Gaza City, Al Jazeera reported. In central Gaza City, Israeli shelling struck a residential building in the Daraj neighbourhood, after residents were forced to flee, the network said.",
-      "originalTitle": "Israel attacks industrial facility and residential building in Gaza City",
-      "originalDescription": "Israel attacks industrial facility and residential building in Gaza City An Israeli strike has targeted an industrial facility in the Zeitoun neighbourhood, in the southeastern part of Gaza City, Al Jazeera reported. In central Gaza City, Israeli shelling struck a residential building in the Daraj neighbourhood, after residents were forced to flee, the network said.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Palestinian%20mourners%20gather%20by%20the%20bodies%20of%20a%20Palestinian%20couple%20killed%20by%20a%20Israeli%20strike%20on%20a%20house%2C%20during%20their%20funeral%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20December%2024%2C%202026.%20REUTERSJPG.JPG",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T20:47:44+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-attacks-target-industrial-facility-and-residential-building-gaza"
-    },
-    {
-      "id": "e5963b5611e21794",
-      "title": "Report says strikes target Kataeb Hezbollah stronghold in Iraq",
-      "description": "Report says strikes target Kataeb Hezbollah stronghold in Iraq Drones struck two vehicles belonging to Iraq's Kataeb Hezbollah in their stronghold of Jurf al-Sakhr in central Iraq on Thursday, two sources close to the armed group told AFP. It was not immediately clear whether there were casualties within the group's bastion, which has been repeatedly targeted by US strikes in the past. Iraqi authorities last week announced that Kataeb Hezbollah had pulled out of the area in response to an official order, though the group did not confirm its withdrawal.",
-      "originalTitle": "Report says strikes target Kataeb Hezbollah stronghold in Iraq",
-      "originalDescription": "Report says strikes target Kataeb Hezbollah stronghold in Iraq Drones struck two vehicles belonging to Iraq's Kataeb Hezbollah in their stronghold of Jurf al-Sakhr in central Iraq on Thursday, two sources close to the armed group told AFP. It was not immediately clear whether there were casualties within the group's bastion, which has been repeatedly targeted by US strikes in the past. Iraqi authorities last week announced that Kataeb Hezbollah had pulled out of the area in response to an official order, though the group did not confirm its withdrawal.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Palestinian%20mourners%20gather%20by%20the%20bodies%20of%20a%20Palestinian%20couple%20killed%20by%20a%20Israeli%20strike%20on%20a%20house%2C%20during%20their%20funeral%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20December%2024%2C%202026.%20REUTERSJPG.JPG",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T20:36:55+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/sources-close-kataeb-hezbollah-report-drone-strikes-inside-iraqi"
-    },
-    {
-      "id": "9a2a0449830842cc",
-      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "description": "Palestinians mark a muted Christmas Eve under occupation.",
-      "originalTitle": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "originalDescription": "Palestinians mark a muted Christmas Eve under occupation.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798144218.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T20:30:39+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve"
-    },
-    {
-      "id": "5574b42929725f84",
-      "title": "Penjaga Dua Masjid Suci Kirim Surat kepada Presiden China",
-      "description": "Penjaga Dua Masjid Suci mengirim surat kepada Presiden Republik Rakyat China, yang diserahkan Menteri Pertahanan saat diterima Wakil Presiden China di Beijing, membahas hubungan strategis serta keamanan dan stabilitas kawasan.",
-      "originalTitle": "Penjaga Dua Masjid Suci Kirim Surat kepada Presiden China",
-      "originalDescription": "Penjaga Dua Masjid Suci mengirim surat kepada Presiden Republik Rakyat China, yang diserahkan Menteri Pertahanan saat diterima Wakil Presiden China di Beijing, membahas hubungan strategis serta keamanan dan stabilitas kawasan.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798143510275-gbxX_VNL.jpg",
-      "category": "Mosque and Civilization",
-      "tags": [
-        "Mosque and Civilization"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T20:19:02+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/6vwpp5bt7"
     }
   ]
 }

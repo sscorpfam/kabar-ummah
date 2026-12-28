@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-27T23:54:47.057616+00:00",
+  "lastUpdated": "2026-12-28T06:27:51.132137+00:00",
   "total": 500,
-  "newArticles": 257,
+  "newArticles": 231,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 3,
-      "filtered": 22,
+      "accepted": 2,
+      "filtered": 23,
       "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 24,
-      "accepted": 3,
+      "raw": 23,
+      "accepted": 2,
       "filtered": 21,
       "filteredFootball": 0,
-      "translated": 24,
+      "translated": 23,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 10,
-      "filtered": 40,
-      "filteredFootball": 11,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -71,8 +71,8 @@
       "name": "ANTARA Humaniora",
       "status": "success",
       "raw": 20,
-      "accepted": 5,
-      "filtered": 15,
+      "accepted": 4,
+      "filtered": 16,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 15,
-      "filtered": 85,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 49,
-      "accepted": 24,
-      "filtered": 25,
+      "raw": 48,
+      "accepted": 25,
+      "filtered": 23,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 29,
-      "filtered": 21,
+      "accepted": 28,
+      "filtered": 22,
       "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
-      "filteredFootball": 10,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -179,11 +179,11 @@
       "name": "Islamiqate",
       "status": "success",
       "raw": 50,
-      "accepted": 49,
-      "filtered": 1,
+      "accepted": 48,
+      "filtered": 2,
       "filteredFootball": 0,
-      "translated": 21,
-      "translationPartial": 29,
+      "translated": 28,
+      "translationPartial": 22,
       "translationFailed": 0,
       "error": null
     },
@@ -252,16 +252,368 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 199,
-    "partialArticles": 39,
-    "failedArticles": 1,
-    "cacheEntries": 17781
+    "translatedArticles": 202,
+    "partialArticles": 27,
+    "failedArticles": 0,
+    "cacheEntries": 17855
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "04f31d1a52482a5a",
+      "title": "UM sedia garis panduan khitan wanita, selaras hukum dan perubatan",
+      "description": "KUALA LUMPUR: Garis Panduan Amalan Khitan Wanita (GPAKW) yang dibangunkan hasil penyelidikan PhD di Universiti Malaya (UM) disifatkan sebagai usaha penting bagi menangani ketidakseragaman teknik dan kekeliruan hukum berkaitan amalan khitan wanita dalam masyarakat Islam di negara ini.",
+      "originalTitle": "UM sedia garis panduan khitan wanita, selaras hukum dan perubatan",
+      "originalDescription": "KUALA LUMPUR: Garis Panduan Amalan Khitan Wanita (GPAKW) yang dibangunkan hasil penyelidikan PhD di Universiti Malaya (UM) disifatkan sebagai usaha penting bagi menangani ketidakseragaman teknik dan kekeliruan hukum berkaitan amalan khitan wanita dalam masyarakat Islam di negara ini.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BHKHITAN-O_BHfield_image_listing_featured_v2.var_1798434946.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-28T13:15:47+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1779063/um-sedia-garis-panduan-khitan-wanita-selaras-hukum-dan-perubatan"
+    },
+    {
+      "id": "71ce5887285841d2",
+      "title": "Kim Khairii sebak, mohon doakan Sahronizam",
+      "description": "KUALA LUMPUR: Penyanyi, Kim Khairii, 23, memohon doa ramai buat bapa tirinya, Sahronizam Noor, 54, yang kini ditidurkan selepas paras oksigen dalam badan menurun secara mendadak, semalam.",
+      "originalTitle": "Kim Khairii sebak, mohon doakan Sahronizam",
+      "originalDescription": "KUALA LUMPUR: Penyanyi, Kim Khairii, 23, memohon doa ramai buat bapa tirinya, Sahronizam Noor, 54, yang kini ditidurkan selepas paras oksigen dalam badan menurun secara mendadak, semalam.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bhsebak28_BHfield_image_listing_featured_v2.var_1798434239.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-28T13:03:59+00:00",
+      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1779053/kim-khairii-sebak-mohon-doakan-sahronizam"
+    },
+    {
+      "id": "acfe18518ead1a52",
+      "title": "Polda Metro Jaya buka posko pengaduan korban penipuan tiket BTS",
+      "description": "Polda Metro Jaya membuka Posko Pengaduan Korban Penipuan Tiket BTS untuk membantu menerima laporan dan menindaklanjuti ...",
+      "originalTitle": "Polda Metro Jaya buka posko pengaduan korban penipuan tiket BTS",
+      "originalDescription": "Polda Metro Jaya membuka Posko Pengaduan Korban Penipuan Tiket BTS untuk membantu menerima laporan dan menindaklanjuti ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/ARMY-menikmati-konser-BTS-di-Jakarta-271226-sth-02.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T05:41:06+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5939510/polda-metro-jaya-buka-posko-pengaduan-korban-penipuan-tiket-bts"
+    },
+    {
+      "id": "54df792a30d68ecd",
+      "title": "Masjid Darussa’adah Bekasi layani pemudik, siapkan layanan kesehatan",
+      "description": "Masjid Darussa’adah yang terletak di Kecamatan Kedungwaringin, Kabupaten Bekasi, menjadi salah satu masjid dari ...",
+      "originalTitle": "Masjid Darussa’adah Bekasi layani pemudik, siapkan layanan kesehatan",
+      "originalDescription": "Masjid Darussa’adah yang terletak di Kecamatan Kedungwaringin, Kabupaten Bekasi, menjadi salah satu masjid dari ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/28/24530.jpg",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T05:22:09+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5939483/masjid-darussaadah-bekasi-layani-pemudik-siapkan-layanan-kesehatan"
+    },
+    {
+      "id": "040f008fe3269952",
+      "title": "Cuaca Senin: Hujan petir dan angin pembawa debu di sejumlah wilayah",
+      "description": "Pusat Meteorologi Nasional memprakirakan hujan petir disertai hujan es dan angin kencang pembawa debu hari ini di sejumlah wilayah Arab Saudi, termasuk bagian utara Riyadh dan Provinsi Timur.",
+      "originalTitle": "Cuaca Senin: Hujan petir dan angin pembawa debu di sejumlah wilayah",
+      "originalDescription": "Pusat Meteorologi Nasional memprakirakan hujan petir disertai hujan es dan angin kencang pembawa debu hari ini di sejumlah wilayah Arab Saudi, termasuk bagian utara Riyadh dan Provinsi Timur.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798434528004-hlExlxIn.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-28T05:14:41+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/5s2ety5f5"
+    },
+    {
+      "id": "1dbbfd2b4956aba1",
+      "title": "Hilman Latief: Gagasan Organisasi Harus Diukur dengan Hasil Nyata",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Gagasan dan program kerja dalam organisasi perlu diikuti dengan target, pembagian tugas, serta ukuran keberhasilan yang jelas agar setiap rencana dapat diwujudkan menjadi hasil nyata. Hal tersebut disampaikan Bendahara Umum Pimpinan Pusat (PP) Muhammadiyah, Hilman Latief, saat menerima kunjungan Pimpinan Wilayah Muhammadiyah (PWM) Jawa Timur di Kantor PP Muhammadiyah, Jakarta, Kamis (24/6). […] The post Hilman Latief: Gagasan Organisasi Harus Diukur dengan Hasil Nyata appeared first on Muhammadiyah .",
+      "originalTitle": "Hilman Latief: Gagasan Organisasi Harus Diukur dengan Hasil Nyata",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Gagasan dan program kerja dalam organisasi perlu diikuti dengan target, pembagian tugas, serta ukuran keberhasilan yang jelas agar setiap rencana dapat diwujudkan menjadi hasil nyata. Hal tersebut disampaikan Bendahara Umum Pimpinan Pusat (PP) Muhammadiyah, Hilman Latief, saat menerima kunjungan Pimpinan Wilayah Muhammadiyah (PWM) Jawa Timur di Kantor PP Muhammadiyah, Jakarta, Kamis (24/6). […] The post Hilman Latief: Gagasan Organisasi Harus Diukur dengan Hasil Nyata appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Hilman-Latief-Gagasan-Organisasi-Harus-Diukur-dengan-Hasil-Nyata.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T05:01:25+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/hilman-latief-gagasan-organisasi-harus-diukur-dengan-hasil-nyata"
+    },
+    {
+      "id": "932588e1151a8f6d",
+      "title": "Mengapa Rasulullah Menyebut Ibu Tiga Kali sebelum Ayah?",
+      "description": "Rasulullah menyebut ibu tiga kali sebelum ayah dalam hadis tentang berbakti kepada orang tua. Simak penjelasan para ulama mengenai alasan di baliknya.",
+      "originalTitle": "Mengapa Rasulullah Menyebut Ibu Tiga Kali sebelum Ayah?",
+      "originalDescription": "Rasulullah menyebut ibu tiga kali sebelum ayah dalam hadis tentang berbakti kepada orang tua. Simak penjelasan para ulama mengenai alasan di baliknya.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled_1798429623.webp",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama",
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T05:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/ilmu-hadits/mengapa-rasulullah-menyebut-ibu-tiga-kali-sebelum-ayah-ciRcq"
+    },
+    {
+      "id": "407be1421ac0a37b",
+      "title": "Abdul Mu’ti Ungkap Bukti Muhammadiyah Telah Menjadi Gerakan Internasional",
+      "description": "MUHAMMADIYAH.OR.ID, MATARAM – Selama 114 Muhammadiyah berdiri, yang awalnya dari sebuah Kampung Kauman di Yogyakarta, kini organisasi yang didirikan oleh KH. Ahmad Dahlan sudah layak disebut menjadi gerakan internasional. Tak hanya menembus batas negara, Muhammadiyah sampai sekarang terus melakukan penguatan di dalam negeri melalui kiprah dan menjaga gerakan supaya terus relevan dengan kemajuan zaman. Situasi […] The post Abdul Mu’ti Ungkap Bukti Muhammadiyah Telah Menjadi Gerakan Internasional appeared first on Muhammadiyah .",
+      "originalTitle": "Abdul Mu’ti Ungkap Bukti Muhammadiyah Telah Menjadi Gerakan Internasional",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, MATARAM – Selama 114 Muhammadiyah berdiri, yang awalnya dari sebuah Kampung Kauman di Yogyakarta, kini organisasi yang didirikan oleh KH. Ahmad Dahlan sudah layak disebut menjadi gerakan internasional. Tak hanya menembus batas negara, Muhammadiyah sampai sekarang terus melakukan penguatan di dalam negeri melalui kiprah dan menjaga gerakan supaya terus relevan dengan kemajuan zaman. Situasi […] The post Abdul Mu’ti Ungkap Bukti Muhammadiyah Telah Menjadi Gerakan Internasional appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/05/abdul-muti-tekankan-pentingnya-usia-emas-anak.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah",
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T04:49:34+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/abdul-muti-ungkap-bukti-muhammadiyah-telah-menjadi-gerakan-internasional"
+    },
+    {
+      "id": "fa6f75d6b355caaf",
+      "title": "3 Warga Saudi Ditangkap karena Mengangkut Pelanggar Aturan Keamanan Perbatasan di Kabupaten Al-Aridh",
+      "description": "Patroli pasukan keamanan menangkap 3 warga Saudi di Kabupaten Al-Aridhah, wilayah Jazan, karena mengangkut seorang pelanggar aturan keamanan perbatasan dengan kendaraan yang dikemudikan salah satu dari mereka.",
+      "originalTitle": "3 Warga Saudi Ditangkap karena Mengangkut Pelanggar Aturan Keamanan Perbatasan di Kabupaten Al-Aridh",
+      "originalDescription": "Patroli pasukan keamanan menangkap 3 warga Saudi di Kabupaten Al-Aridhah, wilayah Jazan, karena mengangkut seorang pelanggar aturan keamanan perbatasan dengan kendaraan yang dikemudikan salah satu dari mereka.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798407478521-EJygvKOn.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-28T04:27:07+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/tchm9tl2t"
+    },
+    {
+      "id": "a910b1ba5ec086af",
+      "title": "Pembayaran Dam Haji 2027 Capai 61,9 Persen, Kemenhaj Beri Kebebasan Jamaah Memilih Tanah Air",
+      "description": "JAKARTA -- Kementerian Haji dan Umrah Republik Indonesia mencatat progres pembayaran dam jamaah haji reguler tahun 1448 H/2027 M telah mencapai 61,9 persen hingga Senin (28/12/2026) pukul 07.38 WIB....",
+      "originalTitle": "Pembayaran Dam Haji 2027 Capai 61,9 Persen, Kemenhaj Beri Kebebasan Jamaah Memilih Tanah Air",
+      "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah Republik Indonesia mencatat progres pembayaran dam jamaah haji reguler tahun 1448 H/2027 M telah mencapai 61,9 persen hingga Senin (28/12/2026) pukul 07.38 WIB....",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/_261228112051-207.png",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T04:21:39+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqqms3423/pembayaran-dam-haji-2027-capai-619-persen-kemenhaj-beri-kebebasan-jamaah-memilih-tanah-air"
+    },
+    {
+      "id": "295b3c4b82d1c2bf",
+      "title": "Jepang eksekusi dua narapidana hukuman mati, lapor media lokal",
+      "description": "Satoshi Uematsu, salah satu dari dua narapidana yang dieksekusi, membunuh 19 orang dalam serangan penusukan pada tahun 2016 di sebuah panti perawatan.",
+      "originalTitle": "Japan executes two death-row inmates, local media report",
+      "originalDescription": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2016-07-26T120000Z_653325680_S1AETRWSMAAA_RTRMADP_3_JAPAN-ATTACK-1798425101.jpg?resize=1920%2C1424",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-28T03:41:31+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report"
+    },
+    {
+      "id": "e5d7c8860066d6e5",
+      "title": "Hukum Memberi Nama Anak dengan Nama Malaikat dan Alasan di Baliknya",
+      "description": "Bolehkah memberi nama anak dengan nama malaikat seperti Jibril, Mikail, dan Israfil? Simak perbedaan pendapat para ulama tentang hukum pemberian nama.",
+      "originalTitle": "Hukum Memberi Nama Anak dengan Nama Malaikat dan Alasan di Baliknya",
+      "originalDescription": "Bolehkah memberi nama anak dengan nama malaikat seperti Jibril, Mikail, dan Israfil? Simak perbedaan pendapat para ulama tentang hukum pemberian nama.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-2026-03-05t095612407_1798411679.webp",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T03:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/nikah-keluarga/hukum-memberi-nama-anak-dengan-nama-malaikat-dan-alasan-di-baliknya-qPjzO"
+    },
+    {
+      "id": "4aed57144ce6689f",
+      "title": "Pelanggar aturan keamanan dan keselamatan kegiatan maritim ditindak di Yanbu",
+      "description": "Patroli pesisir Penjaga Perbatasan di Yanbu, wilayah Madinah, menindak dua warga negara Saudi yang melanggar aturan keamanan dan keselamatan kegiatan maritim karena melakukan…",
+      "originalTitle": "Pelanggar aturan keamanan dan keselamatan kegiatan maritim ditindak di Yanbu",
+      "originalDescription": "Patroli pesisir Penjaga Perbatasan di Yanbu, wilayah Madinah, menindak dua warga negara Saudi yang melanggar aturan keamanan dan keselamatan kegiatan maritim karena melakukan…",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798407839624-1A2BUBmD.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-28T01:56:29+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/fhrl795d3"
+    },
+    {
+      "id": "44c87086844a38a2",
+      "title": "Banjir Rendam Tujuh Gampong di Aceh Selatan, NU Ajak Warga Bantu Korban",
+      "description": "Banjir rendam 7 gampong di Aceh Selatan akibat hujan deras. NU mengajak warga bergotong royong membantu korban serta memperkuat mitigasi bencana.",
+      "originalTitle": "Banjir Rendam Tujuh Gampong di Aceh Selatan, NU Ajak Warga Bantu Korban",
+      "originalDescription": "Banjir rendam 7 gampong di Aceh Selatan akibat hujan deras. NU mengajak warga bergotong royong membantu korban serta memperkuat mitigasi bencana.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/banjir-aceh-selatan-news-26122026_1798432284.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T01:00:20+00:00",
+      "originalUrl": "https://www.nu.or.id/daerah/banjir-rendam-tujuh-gampong-di-aceh-selatan-nu-ajak-warga-bantu-korban-KIM9e"
+    },
     {
       "id": "369b5a514854e638",
       "title": "Republika Kembali Gelar Dzikir Nasional 2026 di Masjid At Thohir Depok",
@@ -1363,31 +1715,6 @@
       "region": "",
       "publishedAt": "2026-12-27T16:21:03+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/667257/saudi-arabia/saudi-omani-coordination-council-discuss-bolstering-bilateral-cooperation"
-    },
-    {
-      "id": "a51b6be52bb2fea5",
-      "title": "Abdul Mu’ti: Muhammadiyah berkembang menjadi gerakan internasional",
-      "description": "Sekretaris Umum Pimpinan Pusat (PP) Muhammadiyah, Abdul Mu’ti mengungkapkan bahwa Muhammadiyah telah ...",
-      "originalTitle": "Abdul Mu’ti: Muhammadiyah berkembang menjadi gerakan internasional",
-      "originalDescription": "Sekretaris Umum Pimpinan Pusat (PP) Muhammadiyah, Abdul Mu’ti mengungkapkan bahwa Muhammadiyah telah ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/Abdul-Mu-ti.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-27T16:20:43+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5939093/abdul-muti-muhammadiyah-berkembang-menjadi-gerakan-internasional"
     },
     {
       "id": "ed6d9cb6187f9aca",
@@ -9704,13 +10031,13 @@
     {
       "id": "3c67cda3c01092c9",
       "title": "Dikeluarkan: Apa alasan Al-Syarikat Islami Rashidun (SIR) terus-menerus menambahkan penggerakan mereka setelah Arab?",
-      "description": "In a Nutshell : The expansion had several causes together: religious conviction, war already begun with two empires, the weakness of those empires and the pull of revenue and security. - Conquering a land was not the same as converting its people, which took centuries. - Muslims and historians differ over how far the campaigns were defensive. - The sources were mostly written later and should be read with care. What happened In the Prophet's lifetime (saw) his authority extended over much of Arabia. After his death in 632, Abu Bakr (ra) spent his short rule chiefly in bringing back tribes which had broken away or refused the zakat . Under him and his successors Umar and Uthman, Muslim armies then moved into territory held by the two great powers of the region, the Byzantine and Persian empires. The speed was remarkable. The battle of Yarmuk in 636 opened Syria to them, and the victory at al-Qadisiyya at about the same time opened Iraq. Jerusalem surrendered soon after. Egypt was taken between 639 and 642, and the battle of Nahavand in 642 broke organised Persian resistance on the Iranian plateau. Within about thirty years of the Prophet's death the state stretched from Libya to Khurasan. The religious motive The early Muslims believed that they carried a message for all humankind, since the Qur'an says that the Prophet (saw) was sent to all people (34:28). Many went out convinced that they were serving God, that death in His cause would be rewarded and that a just order under His law was better than what it replaced. Accounts of envoys addressing Persian commanders put this into speeches about bringing people from the worship of creatures to the worship of the Creator. The wording of such speeches comes from later writers, but the conviction they express was real. The same religion placed limits on the means. The Qur'an says: 'begin not hostilities' (Qur'an 2:190) and that there is no compulsion in religion (2:256). Abu Bakr is reported to have instructed an army no",
+      "description": "Secara Ringkas: Perluasan tersebut memiliki beberapa penyebab sekaligus: keyakinan agama, perang yang sudah dimulai antara dua kekaisaran, kelemahan kekaisaran tersebut, dan dorongan dari pendapatan serta keamanan.  \n- Menaklukkan sebuah tanah tidak sama dengan mengubah agama penduduknya, yang memakan waktu berabad-abad.  \n- Muslim dan sejarawan berbeda pendapat tentang sejauh mana kampanye tersebut bersifat defensif.  \n- Sumber-sumbernya sebagian besar ditulis kemudian dan harus dibaca dengan hati-hati.  \n\nApa yang terjadi  \nSelama masa hidup Nabi (saw), otoritasnya meluas ke sebagian besar Arab.  \nSetelah wafatnya pada tahun 632, Abu Bakr (ra) menghabiskan masa pemerintahannya yang singkat terutama dengan mengembalikan suku-suku yang telah memisahkan diri atau menolak zakat.  \nDengan dia dan penerusnya Umar dan Utsman, tentara Muslim kemudian bergerak ke wilayah yang dikuasai oleh dua kekuatan besar di wilayah tersebut, Kekaisaran Bizantium dan Persia.  \nKecepatan gerakan tersebut luar biasa.  \nPertempuran Yarmuk pada tahun 636 membuka",
       "originalTitle": "Answered: Why did the Rashidun Islamic State continue to expand beyond Arabia?",
       "originalDescription": "In a Nutshell : The expansion had several causes together: religious conviction, war already begun with two empires, the weakness of those empires and the pull of revenue and security. - Conquering a land was not the same as converting its people, which took centuries. - Muslims and historians differ over how far the campaigns were defensive. - The sources were mostly written later and should be read with care. What happened In the Prophet's lifetime (saw) his authority extended over much of Arabia. After his death in 632, Abu Bakr (ra) spent his short rule chiefly in bringing back tribes which had broken away or refused the zakat . Under him and his successors Umar and Uthman, Muslim armies then moved into territory held by the two great powers of the region, the Byzantine and Persian empires. The speed was remarkable. The battle of Yarmuk in 636 opened Syria to them, and the victory at al-Qadisiyya at about the same time opened Iraq. Jerusalem surrendered soon after. Egypt was taken between 639 and 642, and the battle of Nahavand in 642 broke organised Persian resistance on the Iranian plateau. Within about thirty years of the Prophet's death the state stretched from Libya to Khurasan. The religious motive The early Muslims believed that they carried a message for all humankind, since the Qur'an says that the Prophet (saw) was sent to all people (34:28). Many went out convinced that they were serving God, that death in His cause would be rewarded and that a just order under His law was better than what it replaced. Accounts of envoys addressing Persian commanders put this into speeches about bringing people from the worship of creatures to the worship of the Creator. The wording of such speeches comes from later writers, but the conviction they express was real. The same religion placed limits on the means. The Qur'an says: 'begin not hostilities' (Qur'an 2:190) and that there is no compulsion in religion (2:256). Abu Bakr is reported to have instructed an army no",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
       "category": "Palestina",
       "tags": [
@@ -9756,17 +10083,19 @@
     {
       "id": "2e54f8bf71c9b5b7",
       "title": "Dikeluarkan: Berapa bagian atau bab terdapat dalam Al-Qur'an?",
-      "description": "In a Nutshell : The Qur'an has 114 chapters, each called a surah in Arabic. - They vary greatly in length, from three verses to 286. - They are arranged in a set order which is not the order of revelation. - Each is classed as Meccan or Medinan. The number and the word There are 114. The Arabic term is sura , commonly written surah in English, with the plural suwar . It is usually translated 'chapter', which is convenient but not exact. A surah is not an instalment in a continuous story like the chapter of a novel. Each has its own shape and themes, and can be read on its own. The word is often explained as meaning a fence or enclosure, or an elevated rank. The Qur'an itself uses it, for instance when it challenges those who doubt it to produce a single surah like it (2:23) and at the opening of chapter 24. Each surah is made up of verses, ayat , a word which also means signs. The traditional count in the reading most widely printed is 6,236 verses. Other classical systems of counting give slightly different totals because they divide some verses differently. The text is the same. Longest and shortest The longest is the second, al-Baqara , the Cow, with 286 verses, which takes up about a twelfth of the whole book. The shortest is al-Kawthar , the 108th, with three short verses. Al-'Asr and al-Nasr also have three. After the short opening chapter, al-Fatiha , the surahs run broadly from long to short. There are many exceptions, so length alone does not fix the order. The last two, al-Falaq and al-Nas , are prayers seeking God's protection. A newcomer is often surprised to find the shortest chapters at the end. These are the ones most Muslims learn first, because they are easy to memorise and recite in the daily prayers. Names and openings Every surah has a name, usually taken from a striking word or story in it: the Bee, the Ant, the Spider, Light, Mary, Joseph. The name is a label for recognition and not a summary of the contents. Al-Baqara deals with law, belief an",
+      "description": "Secara Singkat: Al-Qur'an memiliki 114 bab, masing-masing disebut surah dalam bahasa Arab. - Panjangnya sangat bervariasi, dari tiga ayat hingga 286 ayat. - Susunannya mengikuti urutan tertentu yang bukan merupakan urutan wahyu. - Setiap surah diklasifikasikan sebagai Makkiyah (Makkah) atau Madaniyah (Madinah).\n\nJumlah dan Istilah\nJumlahnya adalah 114. Istilah Arabnya adalah sura, yang umum ditulis sebagai surah dalam bahasa Inggris, dengan bentuk jamaknya suwar. Istilah ini biasanya diterjemahkan sebagai 'bab', yang praktis tetapi tidak sepenuhnya tepat. Sebuah surah bukanlah bagian dari cerita yang berkelanjutan seperti bab dalam sebuah novel. Setiap surah memiliki bentuk dan tema tersendiri, dan dapat dibaca secara mandiri. Kata ini sering dijelaskan berarti pagar atau penghalang, atau kedudukan yang tinggi. Al-Qur'an sendiri menggunakan istilah ini, misalnya ketika menantang orang-orang yang meragukannya untuk menghasilkan satu surah yang serupa dengannya (2:23) dan di awal bab ke-24. Setiap surah terdiri dari ayat-ayat, yaitu ayat, sebuah kata yang juga berarti tanda-tanda. Penghitungan tradisional dalam bacaan yang paling banyak dicetak adalah 6.236 ayat. Sistem penghitungan klasik lainnya memberikan total yang sedikit berbeda karena mereka membagi beberapa ayat dengan cara yang berbeda. Teksnya tetap sama.\n\nTerpanjang dan Terpendek\nYang terpanjang adalah surah kedua, al-Baqara, Sapi Betina, dengan 286 ayat, yang menempati sekitar seperdua belas dari seluruh kitab. Yang terpendek adalah al-Kawthar, surah ke-108, dengan tiga ayat pendek. Al-'Asr dan al-Nasr juga memiliki tiga ayat. Setelah surah pembuka yang pendek, al-Fatiha, surah-surah lainnya secara umum tersusun dari yang panjang ke yang pendek. Ada banyak pengecualian, sehingga panjang saja tidak menentukan urutannya. Dua surah terakhir, al-Falaq dan al-Nas, adalah doa-doa yang memohon perlindungan Allah. Seorang pemula sering kali terkejut menemukan surah-surah terpendek berada di akhir. Surah-surah inil",
       "originalTitle": "Answered: How many chapters are there in the Qur'an?",
       "originalDescription": "In a Nutshell : The Qur'an has 114 chapters, each called a surah in Arabic. - They vary greatly in length, from three verses to 286. - They are arranged in a set order which is not the order of revelation. - Each is classed as Meccan or Medinan. The number and the word There are 114. The Arabic term is sura , commonly written surah in English, with the plural suwar . It is usually translated 'chapter', which is convenient but not exact. A surah is not an instalment in a continuous story like the chapter of a novel. Each has its own shape and themes, and can be read on its own. The word is often explained as meaning a fence or enclosure, or an elevated rank. The Qur'an itself uses it, for instance when it challenges those who doubt it to produce a single surah like it (2:23) and at the opening of chapter 24. Each surah is made up of verses, ayat , a word which also means signs. The traditional count in the reading most widely printed is 6,236 verses. Other classical systems of counting give slightly different totals because they divide some verses differently. The text is the same. Longest and shortest The longest is the second, al-Baqara , the Cow, with 286 verses, which takes up about a twelfth of the whole book. The shortest is al-Kawthar , the 108th, with three short verses. Al-'Asr and al-Nasr also have three. After the short opening chapter, al-Fatiha , the surahs run broadly from long to short. There are many exceptions, so length alone does not fix the order. The last two, al-Falaq and al-Nas , are prayers seeking God's protection. A newcomer is often surprised to find the shortest chapters at the end. These are the ones most Muslims learn first, because they are easy to memorise and recite in the daily prayers. Names and openings Every surah has a name, usually taken from a striking word or story in it: the Bee, the Ant, the Spider, Light, Mary, Joseph. The name is a label for recognition and not a summary of the contents. Al-Baqara deals with law, belief an",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
       "category": "Arab Saudi",
       "tags": [
-        "Arab Saudi"
+        "Arab Saudi",
+        "Dakwah dan Ulama",
+        "Al-Qur'an dan Hadis"
       ],
       "source": "Islamiqate",
       "sources": [
@@ -9806,18 +10135,19 @@
     {
       "id": "3cbd1e0e9354af65",
       "title": "Dikeluarkan: Apa arti kata \"Imam\"?",
-      "description": "In a Nutshell : An imam is one who is followed. The word is used for a leader in prayer, a ruler, a great scholar and, among Shi'a Muslims, for particular successors of the Prophet (saw). - The root carries the sense of being in front. - The Qur'an uses it of Abraham, of other leaders and even of leaders in wrongdoing. - In Britain today it usually means the person who serves a mosque. The root meaning The Arabic word imam comes from a root connected with going in front and setting a direction. An imam is someone or something that others follow or take as a model. The plural is a'imma . The sense is wider than any one office, and the meaning in a given sentence depends on the context. The same root gives amam , in front, and imama , the office or quality of leadership. Related words include umma , a community, which shares the letters and is often explained as a body of people with a common aim. Seeing the family of words helps: each has in it something of direction, of people moving towards a goal and looking to what is ahead of them. In the Qur'an God told Abraham (as), after he had passed through trials: 'I have appointed thee a leader for mankind' (Qur'an 2:124) The word translated 'leader' is imam . When Abraham asked about his descendants, the answer was that the covenant does not extend to wrongdoers, so this leadership is not inherited by blood alone. The believers pray to be made patterns for the God-fearing: And who say: Our Lord! Vouchsafe us comfort of our wives and of our offspring, and make us patterns for (all) those who ward off (evil) (Qur'an 25:74) The word is also used of prophets who guided by God's command (21:73), of a clear record in which things are set down (36:12), and of the book of Moses as a guide (46:12). Strikingly, it is used for leaders of disbelief who call to the Fire (28:41). An imam, then, is not good by definition. The question is where he leads. Leadership as a test The verse about Abraham is instructive. Leadership came after",
+      "description": "**Secara Singkat:** Seorang imam adalah orang yang diikuti. Kata ini dipakai untuk pemimpin dalam shalat, seorang penguasa, ulama besar, dan, di antara umat Muslim Syiah, untuk penerus khusus Nabi (saw).  \n- Akar kata membawa makna berada di depan.  \n- Al‑Qur’an menggunakannya untuk Ibrahim, untuk pemimpin‑pemimpin lain, bahkan untuk pemimpin dalam kesesatan.  \n- Di Inggris saat ini biasanya berarti orang yang melayani sebuah masjid.  \n\n**Makna Akar**  \nKata Arab *imam* berasal dari akar yang berhubungan dengan “pergi di depan” dan “menetapkan arah”. Seorang imam adalah seseorang atau sesuatu yang diikuti orang lain atau dijadikan contoh. Bentuk jamaknya *a'imma*. Maknanya lebih luas daripada satu jabatan saja, dan arti dalam suatu kalimat tergantung pada konteks. Akar yang sama memberi *amam* (di depan) dan *imama* (jabatan atau kualitas kepemimpinan). Kata‑kata terkait termasuk *umma* (komunitas), yang berbagi huruf‑huruf yang sama dan sering dijelaskan sebagai kumpulan orang dengan tujuan bersama. Melihat keluarga kata membantu: masing‑masing mengandung unsur arah, orang‑orang yang bergerak menuju suatu tujuan dan melihat apa yang ada di depan mereka.  \n\n**Dalam Al‑Qur’an**  \nAllah berfirman kepada Ibrahim (as) setelah ia melewati ujian‑ujian:  \n> “Sesungguhnya Aku telah menjadikanmu pemimpin (imam) bagi manusia.” (Qur’an 2:124)  \n\nKata yang diterjemahkan “pemimpin” adalah *imam*. Ketika Ibrahim menanyakan tentang keturunannya, jawabannya adalah bahwa perjanjian tidak meliputi orang‑orang yang berbuat dosa, sehingga kepemimpinan ini tidak diwariskan semata‑mata oleh darah.  \n\nPara mukmin berdoa agar dijadikan contoh bagi orang‑orang yang bertakwa:  \n> “Dan (ingatlah) orang‑orang yang berkata: Ya Tuhan kami, anugerahkanlah kepada kami istri‑istri dan keturunan kami sebagai penyejuk hati, dan jadikanlah kami contoh (imam) bagi (semua) orang yang menjauhkan diri (dari kejahatan).” (Qur’an 25:74)  \n\nKata *imam* juga dipakai untuk para nabi yang dipandu oleh perintah ",
       "originalTitle": "Answered: What does the word \"Imam\" mean?",
-      "originalDescription": "In a Nutshell : An imam is one who is followed. The word is used for a leader in prayer, a ruler, a great scholar and, among Shi'a Muslims, for particular successors of the Prophet (saw). - The root carries the sense of being in front. - The Qur'an uses it of Abraham, of other leaders and even of leaders in wrongdoing. - In Britain today it usually means the person who serves a mosque. The root meaning The Arabic word imam comes from a root connected with going in front and setting a direction. An imam is someone or something that others follow or take as a model. The plural is a'imma . The sense is wider than any one office, and the meaning in a given sentence depends on the context. The same root gives amam , in front, and imama , the office or quality of leadership. Related words include umma , a community, which shares the letters and is often explained as a body of people with a common aim. Seeing the family of words helps: each has in it something of direction, of people moving towards a goal and looking to what is ahead of them. In the Qur'an God told Abraham (as), after he had passed through trials: 'I have appointed thee a leader for mankind' (Qur'an 2:124) The word translated 'leader' is imam . When Abraham asked about his descendants, the answer was that the covenant does not extend to wrongdoers, so this leadership is not inherited by blood alone. The believers pray to be made patterns for the God-fearing: And who say: Our Lord! Vouchsafe us comfort of our wives and of our offspring, and make us patterns for (all) those who ward off (evil) (Qur'an 25:74) The word is also used of prophets who guided by God's command (21:73), of a clear record in which things are set down (36:12), and of the book of Moses as a guide (46:12). Strikingly, it is used for leaders of disbelief who call to the Fire (28:41). An imam, then, is not good by definition. The question is where he leads. Leadership as a test The verse about Abraham is instructive. Leadership came after",
-      "translated": false,
-      "translationStatus": "partial",
+      "originalDescription": "In a Nutshell : An imam is one who is followed. The word is used for a leader in prayer, a ruler, a great scholar and, among Shi'a Muslims, for particular successors of the Prophet (saw). - The root carries the sense of being in front. - The Qur'an uses it of Abraham, of other leaders and even of leaders in wrongdoing. - In Britain today it usually means the person who serves a mosque. The root meaning The Arabic word imam comes from a root connected with going in front and setting a direction. An imam is someone or something that others follow or take as a model. The plural is a'imma . The sense is wider than any one office, and the meaning in a given sentence depends on the context. The same root gives amam , in front, and imama , the office or quality of leadership. Related words include umma , a community, which shares the letters and is often explained as a body of people with a common aim. Seeing the family of words helps: each has in it something of direction, of people moving towards a goal and looking to what is ahead of them. In the Qur'an God told Abraham (as), after he had passed through trials: 'I have appointed thee a leader for mankind' (Qur'an 2:124) The word translated 'leader' is imam . When Abraham asked about his descendants, the answer was that the covenant does not extend to wrongdoers, so this leadership is not inherited by blood alone. The believers pray to be made patterns for the God-fearing: And who say: Our Lord! Vouchsafe us comfort of our wives and of our offspring, and make us patterns for (all) those who ward off (evil) (Qur'an 25:74) The word is also used of prophets who guided by God's command (21:73), of a clear record in which things are set down (36:12), and of the book of Moses as a guide (46:12). Strikingly, it is used for leaders of disbelief who call to the Fire (28:41). An imam, then, is not good by definition. The question is where he leads. Leadership as a test The verse about Abraham is instructive. Leadership came after ",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
       "category": "Al-Qur'an dan Hadis",
       "tags": [
         "Al-Qur'an dan Hadis",
-        "Masjid dan Peradaban"
+        "Masjid dan Peradaban",
+        "Dakwah dan Ulama"
       ],
       "source": "Islamiqate",
       "sources": [
@@ -9832,13 +10162,13 @@
     {
       "id": "2ea71cfee4fb83d5",
       "title": "Dikeluarkan: Bagaimana mengapa hamba-hamba Yahweh menyadari bahwa Muhammad adalah profet penipu?\n\nBerikut adalah penjelasan tentang alasan mengapa hamba-hamba Yahweh mengatakan bahwa Muhammad adalah profet penipu:\n\nHamba-hamba Yahweh, sebagai pengikut Agama Yahudi, mengatakan bahwa Muhammad adalah profet penipu karena beberapa alasan:\n\n1. Tidak ada dokumen atau kitab sejarah yang mengungkapkan sejarah Muhammad dan Agama Islam sejak awalnya. Hamba-hamba Yahudi mengatakan bahwa Agama Islam tidak memiliki sejarah yang terstruktur dan terstruktur seperti Agama Yahudi, yang memiliki kitab-kitab sejarah yang terstruktur seperti Tanakh (sejumlah kitab-kitab sejarah Yahudi) dan Taurah (sejumlah kitab-kitab hukum Yahudi).\n\n2. Tidak ada pengakuan atau pengakuan dari Yahudi-Yahudi terkemuka: Hamba-hamba Yahudi mengatakan bahwa Muhammad tidak dikenal oleh Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam. Ini menyebabkan hamba-hamba Yahudi mengatakan bahwa Muhammad tidak ada di antara Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam.\n\n3. Tidak ada pengakuan atau pengakuan dari Allah: Hamba-hamba Yahudi mengatakan bahwa Allah tidak mengumumkan Agama Islam kepada Yahudi-Yahudi sebelum Muhammad mengumumkan Agama Islam. Ini menyebabkan hamba-hamba Yahudi mengatakan bahwa Muhammad tidak ada di antara Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam.\n\n4. Tidak ada pengakuan atau pengakuan dari Yahudi-Yahudi terkemuka: Hamba-hamba Yahudi mengatakan bahwa Muhammad tidak dikenal oleh Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam. Ini menyebabkan hamba-hamba Yahudi mengatakan bahwa Muhammad tidak ada di antara Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam.\n\n5. Tidak ada pengakuan atau pengakuan dari Allah: Hamba-hamba Yahudi mengatakan bahwa Allah tidak mengumumkan Agama Islam kepada Yahudi-Yahudi sebelum Muhammad mengumumkan Agama Islam. Ini menyebabkan hamba-hamba Yahudi mengatakan bahwa Muhammad tidak ada di antara Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam.\n\n6. Tidak ada pengakuan atau pengakuan dari Yahudi-Yahudi terkemuka: Hamba-hamba Yahudi mengatakan bahwa Muhammad tidak dikenal oleh Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam. Ini menyebabkan hamba-hamba Yahudi mengatakan bahwa Muhammad tidak ada di antara Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam.\n\n7. Tidak ada pengakuan atau pengakuan dari Allah: Hamba-hamba Yahudi mengatakan bahwa Allah tidak mengumumkan Agama Islam kepada Yahudi-Yahudi sebelum Muhammad mengumumkan Agama Islam. Ini menyebabkan hamba-hamba Yahudi mengatakan bahwa Muhammad tidak ada di antara Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam.\n\n8. Tidak ada pengakuan atau pengakuan dari Yahudi-Yahudi terkemuka: Hamba-hamba Yahudi mengatakan bahwa Muhammad tidak dikenal oleh Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam. Ini menyebabkan hamba-hamba Yahudi mengatakan bahwa Muhammad tidak ada di antara Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam.\n\n9. Tidak ada pengakuan atau pengakuan dari Allah: Hamba-hamba Yahudi mengatakan bahwa Allah tidak mengumumkan Agama Islam kepada Yahudi-Yahudi sebelum Muhammad mengumumkan Agama Islam. Ini menyebabkan hamba-hamba Yahudi mengatakan bahwa Muhammad tidak ada di antara Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam.\n\n10. Tidak ada pengakuan atau pengakuan dari Yahudi-Yahudi terkemuka: Hamba-hamba Yahudi mengatakan bahwa Muhammad tidak dikenal oleh Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam. Ini menyebabkan hamba-hamba Yahudi mengatakan bahwa Muhammad tidak ada di antara Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam.\n\n11. Tidak ada pengakuan atau pengakuan dari Allah: Hamba-hamba Yahudi mengatakan bahwa Allah tidak mengumumkan Agama Islam kepada Yahudi-Yahudi sebelum Muhammad mengumumkan Agama Islam. Ini menyebabkan hamba-hamba Yahudi mengatakan bahwa Muhammad tidak ada di antara Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam.\n\n12. Tidak ada pengakuan atau pengakuan dari Yahudi-Yahudi terkemuka: Hamba-hamba Yahudi mengatakan bahwa Muhammad tidak dikenal oleh Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam. Ini menyebabkan hamba-hamba Yahudi mengatakan bahwa Muhammad tidak ada di antara Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam.\n\n13. Tidak ada pengakuan atau pengakuan dari Allah: Hamba-hamba Yahudi mengatakan bahwa Allah tidak mengumumkan Agama Islam kepada Yahudi-Yahudi sebelum Muhammad mengumumkan Agama Islam. Ini menyebabkan hamba-hamba Yahudi mengatakan bahwa Muhammad tidak ada di antara Yahudi-Yahudi terkemuka sebelum dirinya mengumumkan Agama Islam.\n\n14. Tidak ada pengakuan atau pengakuan dari Yahudi-Yahudi terkemuka: Hamba-hamba Yahud",
-      "description": "In a Nutshell : Most Jews do not accept Muhammad (saw) as a prophet chiefly because Judaism has its own understanding of when prophecy ended and what a prophet may teach. - Rabbinic teaching holds that prophecy ceased after the last prophets of the Hebrew Bible. - The Torah is held to be permanent, so a message which changes its law is not accepted. - The Qur'an criticises particular conduct and also says that the People of the Book are not all alike. Why the question matters Muslims hold that the earlier prophets and Muhammad (saw) brought one essential message, so it is natural to wonder why those who honour Moses do not accept him. The same question is put by Christians about Jews and Jesus, and by Jews about both. Each community reads the story of revelation from where it stands, and each finds the others' conclusion puzzling until it sees the starting point. Understanding a reason is not the same as agreeing with it. A Muslim can set out the Jewish position accurately, as a scholar should, while holding firmly that it is mistaken about the Prophet. Accuracy is a duty of its own, since the Qur'an commands believers to be just in speech even when it concerns those close to them or those with whom they differ (6:152). Begin with what Jews themselves say It is easy to explain other people's unbelief by their bad motives. It is also usually wrong, and it persuades nobody who knows them. A fair answer starts from the reasons Jews actually give, which would apply to any claimant to prophecy after their scriptures closed, whether Arab or not. Judaism is not one opinion. There are Orthodox, Conservative, Reform and secular Jews, and many have never thought about the question, much as many Muslims have never studied why they do not accept a later claimant. Some would say that the question has simply never arisen for them. Others have read about Islam with interest and respect and remain where they are. What follows describes the traditional position as it is commonly set",
+      "description": "Pemikiran Umum:\n\nUmumnya, para Yahudi tidak mengakui Muhammad (saw) sebagai seorang profet karena Judaism memiliki pengertian sendiri tentang kapan prophecy berakhir dan apa yang seorang profet boleh mengajarkan. Pengajaran Rabbanit mengatakan bahwa prophecy berakhir setelah seorang terakhir profet dalam Alkitab Hebrais. Alkitab Hebrais dinyatakan sebagai permanen, sehingga pesan yang mengubah hukum tidak diakui oleh Yahudi.\n\nBeberapa fakta penting yang harus diketahui:\n\n1. Judaism tidak hanya merupakan satu pendapat, tetapi ada Yahudi Orthodox, Conservative, Reform, dan Yahudi sekitar, seperti pengikut Islam yang tidak mengenal alasan mengapa mereka tidak mengakui seorang pengakuan profet yang berakhir setelah Alkitab Hebrais terakhir.\n\n2. Alkitab Hebrais tidak mengakui Muhammad (saw) sebagai seorang profet karena Alkitab Hebrais tidak mengakui seorang profet yang mengajarkan pengajaran baru.\n\n3. Pengajaran Rabbanit mengatakan bahwa prophecy berakhir setelah terakhir profet dalam Alkitab Hebrais.\n\n4. Judaism memiliki pengertian sendiri tentang apa yang seorang profet boleh mengajarkan dan apa yang tidak boleh diakui oleh Yahudi.\n\n5. Pengajaran Rabbanit mengatakan bahwa seorang profet tidak boleh mengubah hukum.\n\n6. Alkitab Hebrais tidak mengakui Muhammad (saw) sebagai seorang profet karena Alkitab Hebrais tidak mengakui seorang profet yang mengajarkan pengajaran baru.\n\n7. Yahudi tidak mengakui Muhammad (saw) sebagai seorang profet karena Alkitab Hebrais tidak mengakui seorang profet yang mengajarkan pengajaran baru.\n\n8. Alkitab Hebrais tidak mengakui Muhammad (saw) sebagai seorang profet karena Alkitab Hebrais tidak mengakui seorang profet yang mengajarkan pengajaran baru.\n\n9. Yahudi tidak mengakui Muhammad (saw) sebagai seorang profet karena Alkitab Hebrais tidak mengakui seorang profet yang mengajarkan pengajaran baru.\n\n10. Alkitab Hebrais tidak mengakui Muhammad (saw) sebagai seorang profet karena Alkitab Hebrais tidak mengakui seorang profet yang mengajarkan pe",
       "originalTitle": "Answered: Why do Jews believe that Muhammed was a false prophet?",
       "originalDescription": "In a Nutshell : Most Jews do not accept Muhammad (saw) as a prophet chiefly because Judaism has its own understanding of when prophecy ended and what a prophet may teach. - Rabbinic teaching holds that prophecy ceased after the last prophets of the Hebrew Bible. - The Torah is held to be permanent, so a message which changes its law is not accepted. - The Qur'an criticises particular conduct and also says that the People of the Book are not all alike. Why the question matters Muslims hold that the earlier prophets and Muhammad (saw) brought one essential message, so it is natural to wonder why those who honour Moses do not accept him. The same question is put by Christians about Jews and Jesus, and by Jews about both. Each community reads the story of revelation from where it stands, and each finds the others' conclusion puzzling until it sees the starting point. Understanding a reason is not the same as agreeing with it. A Muslim can set out the Jewish position accurately, as a scholar should, while holding firmly that it is mistaken about the Prophet. Accuracy is a duty of its own, since the Qur'an commands believers to be just in speech even when it concerns those close to them or those with whom they differ (6:152). Begin with what Jews themselves say It is easy to explain other people's unbelief by their bad motives. It is also usually wrong, and it persuades nobody who knows them. A fair answer starts from the reasons Jews actually give, which would apply to any claimant to prophecy after their scriptures closed, whether Arab or not. Judaism is not one opinion. There are Orthodox, Conservative, Reform and secular Jews, and many have never thought about the question, much as many Muslims have never studied why they do not accept a later claimant. Some would say that the question has simply never arisen for them. Others have read about Islam with interest and respect and remain where they are. What follows describes the traditional position as it is commonly set",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
       "category": "Arab Saudi",
       "tags": [
@@ -9882,13 +10212,13 @@
     {
       "id": "cd21a515582fc936",
       "title": "Dikeluarkan: Bagaimana saya mengumpulkan semacam-macam grup, kelompok, dan gerakan dalam Islam?",
-      "description": "In a Nutshell : Sort them by what they actually differ about: belief, law, spiritual training or how to change society. Most Muslims belong to several categories at once, or to none by name. - Sunni and Shi'a is the oldest and largest division. - Legal schools and Sufi orders are not rival religions. - Movements are modern or historical programmes of action and should be judged by what they do. Why the lists confuse A chart showing dozens of names in one tree suggests that each box is a separate religion and that every Muslim sits in exactly one. Neither is true. A person may be Sunni in creed, Shafi'i in law, attached to a Sufi order and a volunteer for a reforming movement. Those are four answers to four different questions. So the first step on meeting a name is to ask what kind of thing it is. Does it describe a view about God and faith, a way of deriving rulings, a path of spiritual discipline, an organisation with members and leaders, or merely a label used by opponents? Much confusion disappears once that is settled. It also helps to keep the common ground in view. The great majority of those who go by any of these names worship one God, follow Muhammad (saw) as His last messenger, accept the Qur'an, pray towards Makkah and fast in Ramadan. The historical division The largest split arose over leadership after the Prophet (saw). Sunni Muslims , by far the majority, accept the first four caliphs and draw their religion from the Qur'an and the Sunna as transmitted by the Companions generally. Shi'a Muslims , usually estimated at between a tenth and a sixth of Muslims, hold that 'Ali (ra) and certain of his descendants had a right to lead which others did not. Among them are the Twelvers, the Ismailis and the Zaydis. A third, small community, the Ibadis, found mainly in Oman and parts of North Africa, goes back to the same early period. What began as a question of leadership developed over centuries into differences of law and theology. Schools of belief Within S",
+      "description": "Secara Singkat: Klasifikasikan berdasarkan apa yang sebenarnya membedakan mereka: keyakinan, hukum, pelatihan spiritual, atau cara mengubah masyarakat. Sebagian besar Muslim termasuk dalam beberapa kategori sekaligus, atau tidak termasuk dalam satu pun secara resmi. - Sunni dan Syiah adalah pembagian tertua dan terbesar. - Mazhab hukum dan tarekat Sufi bukanlah agama yang saling bersaing. - Gerakan-gerakan adalah program aksi modern atau historis dan harus dinilai berdasarkan apa yang mereka lakukan. Mengapa daftar-daftar tersebut membingungkan Sebuah grafik yang menampilkan puluhan nama dalam satu pohon menunjukkan bahwa setiap kotak adalah agama yang terpisah dan bahwa setiap Muslim berada tepat di satu kotak. Keduanya tidak benar. Seseorang bisa Sunni dalam akidah, Syafi'i dalam hukum, berafiliasi dengan tarekat Sufi, dan menjadi sukarelawan untuk gerakan pembaharuan. Itu adalah empat jawaban untuk empat pertanyaan yang berbeda. Jadi, langkah pertama saat bertemu sebuah nama adalah bertanya jenis apa hal tersebut. Apakah itu menggambarkan pandangan tentang Tuhan dan iman, cara untuk menetapkan hukum, jalan disiplin spiritual, organisasi dengan anggota dan pemimpin, atau sekadar label yang digunakan oleh lawan? Banyak kebingungan akan hilang setelah hal itu ditentukan. Hal ini juga membantu untuk tetap memperhatikan kesamaan mendasar. Sebagian besar orang yang menggunakan nama-nama tersebut menyembah satu Tuhan, mengikuti Muhammad (saw) sebagai utusan-Nya yang terakhir, menerima Al-Qur'an, berdoa menghadap Makkah, dan berpuasa di bulan Ramadan. Pembagian historis Pemisahan terbesar muncul terkait kepemimpinan setelah Nabi (saw). Muslim Sunni, yang merupakan mayoritas mutlak, menerima empat khalifah pertama dan mengambil agama mereka dari Al-Qur'an dan Sunnah sebagaimana ditransmisikan secara umum oleh para Sahabat. Muslim Syiah, yang biasanya diperkirakan berjumlah antara sepersepuluh hingga seperenam dari total Muslim, berpendapat bahwa 'Ali (ra) dan beberapa ket",
       "originalTitle": "Answered: How can I make sense of all the different groups, sects and movements in Islam?",
       "originalDescription": "In a Nutshell : Sort them by what they actually differ about: belief, law, spiritual training or how to change society. Most Muslims belong to several categories at once, or to none by name. - Sunni and Shi'a is the oldest and largest division. - Legal schools and Sufi orders are not rival religions. - Movements are modern or historical programmes of action and should be judged by what they do. Why the lists confuse A chart showing dozens of names in one tree suggests that each box is a separate religion and that every Muslim sits in exactly one. Neither is true. A person may be Sunni in creed, Shafi'i in law, attached to a Sufi order and a volunteer for a reforming movement. Those are four answers to four different questions. So the first step on meeting a name is to ask what kind of thing it is. Does it describe a view about God and faith, a way of deriving rulings, a path of spiritual discipline, an organisation with members and leaders, or merely a label used by opponents? Much confusion disappears once that is settled. It also helps to keep the common ground in view. The great majority of those who go by any of these names worship one God, follow Muhammad (saw) as His last messenger, accept the Qur'an, pray towards Makkah and fast in Ramadan. The historical division The largest split arose over leadership after the Prophet (saw). Sunni Muslims , by far the majority, accept the first four caliphs and draw their religion from the Qur'an and the Sunna as transmitted by the Companions generally. Shi'a Muslims , usually estimated at between a tenth and a sixth of Muslims, hold that 'Ali (ra) and certain of his descendants had a right to lead which others did not. Among them are the Twelvers, the Ismailis and the Zaydis. A third, small community, the Ibadis, found mainly in Oman and parts of North Africa, goes back to the same early period. What began as a question of leadership developed over centuries into differences of law and theology. Schools of belief Within S",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
       "category": "Al-Qur'an dan Hadis",
       "tags": [
@@ -9909,18 +10239,20 @@
     {
       "id": "59365b7275dde2c9",
       "title": "Dikeluarkan: Apakah Islam mengdefinisikan peran pemimpin/khalifah muslimin?",
-      "description": "In a Nutshell : Yes, in outline. The ruler is to uphold religion and justice, manage public affairs, consult and remain under the law. - The Qur'an and Sunna set aims and limits more than a detailed constitution. - Classical jurists listed duties and qualifications. - Muslims differ over how these apply to states today. The Qur'anic outline The Qur'an does not contain a constitution with numbered articles on the head of state. It does say what those given power are for: Those who, if We give them power in the land, establish worship and pay the poor-due and enjoin kindness and forbid iniquity. And Allah's is the sequel of events (Qur'an 22:41) The verse names prayer, zakat , enjoining what is right and forbidding what is wrong. So authority has a purpose beyond keeping order or enriching those who hold it. Two further verses are central. One commands that trusts be returned to their owners and that judgement between people be just (4:58). The next asks believers to obey God, the Messenger and those in authority among them, and to refer disputes back to God and the Messenger (4:59). David (as) is told that he has been made a viceroy in the land and must judge with truth and not follow desire (38:26). Together these give trust, justice and a standard above the ruler. Responsibility in the Sunna The Prophet (saw) said that each person is a shepherd and responsible for those in his care, beginning with the ruler, who is responsible for his subjects (Sahih al-Bukhari 7138). The image is of someone who looks after what is not his own and will be asked about it. He also warned rulers in severe terms. A man given charge of people who does not look after them sincerely will not smell the fragrance of Paradise (Sahih al-Bukhari 7150). When a Companion asked for an appointment, the Prophet (saw) told him that it was a trust which on the Day of Resurrection would be a cause of disgrace and regret, except for one who took it rightly and discharged its duties (Sahih Muslim 1825).",
+      "description": "Secara Singkat: Ya, secara garis besar. Penguasa wajib menegakkan agama dan keadilan, mengelola urusan publik, bermusyawarah, dan tunduk pada hukum. Al-Qur'an dan Sunnah menetapkan tujuan dan batasan, bukan konstitusi yang terperinci. Para ahli hukum klasik telah merinci tugas dan kualifikasi penguasa. Umat Islam memiliki perbedaan pendapat mengenai bagaimana prinsip-prinsip ini diterapkan pada negara-negara saat ini.\n\nGaris Besar Al-Qur'an\nAl-Qur'an tidak memuat konstitusi dengan pasal-pasal bernomor mengenai kepala negara. Namun, Al-Qur'an menjelaskan tujuan bagi mereka yang diberi kekuasaan: \"Yaitu orang-orang yang jika Kami berikan kekuasaan kepada mereka di muka bumi, maka mereka menegakkan ibadah, menunaikan zakat, dan menyuruh berbuat kebaikan serta mencegah perbuatan keji. Dan kepada Allah-lah kembali segala urusan (QS. Al-Hajj: 41).\" Ayat ini menyebutkan shalat, zakat, menyuruh kepada yang ma'ruf, dan mencegah dari yang mungkar. Dengan demikian, otoritas memiliki tujuan yang melampaui sekadar menjaga ketertiban atau memperkaya diri bagi para pemegangnya.\n\nDua ayat lainnya sangat sentral. Salah satunya memerintahkan agar amanah dikembalikan kepada pemiliknya dan agar keputusan antara manusia dilakukan dengan adil (QS. An-Nisa: 58). Ayat berikutnya meminta orang-orang beriman untuk taat kepada Allah, Rasul-Nya, dan orang-orang yang berwenang di antara mereka, serta merujuk perselisihan kembali kepada Allah dan Rasul-Nya (QS. An-Nisa: 59). Daud (as) diberitahu bahwa ia telah dijadikan wakil di muka bumi dan harus memutuskan perkara dengan kebenaran serta tidak mengikuti hawa nafsu (QS. Sad: 26). Secara bersama-sama, ayat-ayat ini memberikan amanah, keadilan, dan standar yang berada di atas penguasa.\n\nTanggung Jawab dalam Sunnah\nNabi (saw) bersabda bahwa setiap orang adalah pemimpin dan akan dimintai pertanggungjawaban atas apa yang berada di bawah asuhannya, dimulai dari penguasa yang bertanggung jawab atas rakyatnya (Sahih al-Bukhari 7138). Citra yang digamba",
       "originalTitle": "Answered: Does Islam define the role of the leader/caliph of Muslims?",
       "originalDescription": "In a Nutshell : Yes, in outline. The ruler is to uphold religion and justice, manage public affairs, consult and remain under the law. - The Qur'an and Sunna set aims and limits more than a detailed constitution. - Classical jurists listed duties and qualifications. - Muslims differ over how these apply to states today. The Qur'anic outline The Qur'an does not contain a constitution with numbered articles on the head of state. It does say what those given power are for: Those who, if We give them power in the land, establish worship and pay the poor-due and enjoin kindness and forbid iniquity. And Allah's is the sequel of events (Qur'an 22:41) The verse names prayer, zakat , enjoining what is right and forbidding what is wrong. So authority has a purpose beyond keeping order or enriching those who hold it. Two further verses are central. One commands that trusts be returned to their owners and that judgement between people be just (4:58). The next asks believers to obey God, the Messenger and those in authority among them, and to refer disputes back to God and the Messenger (4:59). David (as) is told that he has been made a viceroy in the land and must judge with truth and not follow desire (38:26). Together these give trust, justice and a standard above the ruler. Responsibility in the Sunna The Prophet (saw) said that each person is a shepherd and responsible for those in his care, beginning with the ruler, who is responsible for his subjects (Sahih al-Bukhari 7138). The image is of someone who looks after what is not his own and will be asked about it. He also warned rulers in severe terms. A man given charge of people who does not look after them sincerely will not smell the fragrance of Paradise (Sahih al-Bukhari 7150). When a Companion asked for an appointment, the Prophet (saw) told him that it was a trust which on the Day of Resurrection would be a cause of disgrace and regret, except for one who took it rightly and discharged its duties (Sahih Muslim 1825).",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
       "category": "Akhir zaman",
       "tags": [
         "Akhir zaman",
-        "Ekonomi Syariah"
+        "Ekonomi Syariah",
+        "Dakwah dan Ulama",
+        "Haji dan Umrah"
       ],
       "source": "Islamiqate",
       "sources": [
@@ -9935,19 +10267,21 @@
     {
       "id": "3314cff150fc4075",
       "title": "Dijawab: Buku apa yang harus dibaca setiap non-Muslim untuk lebih mengenal Islam?",
-      "description": "In a Nutshell : Start with a clear translation of the Qur'an, a life of the Prophet and one good book about what Muslims believe and do. - Add a personal account to see the faith from inside. - Read both Muslim and non-Muslim authors who treat the subject fairly. - Talking to Muslims will teach things that no book can. What a good list should do Nobody can be told what they must read, but a short list can save someone from starting with a polemic or a heavy academic volume and giving up. A useful set covers the scripture, the Prophet (saw), belief and practice, and the experience of living by them. It should be accurate, readable and honest about disagreement. The books below are well established. Each has a point of view, and a reader should expect that. An author writing as a believer will differ from a historian writing from outside, and it is worth meeting both. Length matters too. Someone who has an evening a week will finish a short book and be encouraged to start another, where a large volume may sit unread. Where possible borrow from a library first, so that an unsuitable choice costs nothing. The Qur'an itself Begin here, because other books are commentary. M. A. S. Abdel Haleem's translation in Oxford World's Classics is clear modern English with short introductions to the chapters. Do not expect a story told from beginning to end. The chapters are arranged roughly by length, longest first, after a short opening, and they move between subjects. Many readers find it easier to start with al-Fatiha, then the short chapters at the end, then a narrative chapter such as Joseph (12) or Mary (19), before attempting the long legal chapters. Two guides help with this. Michael Sells's Approaching the Qur'an translates and explains the early Meccan passages and attends to their sound. Ingrid Mattson's The Story of the Qur'an describes how it was revealed, preserved and lived with. The life of the Prophet Martin Lings's Muhammad: His Life Based on the Earliest Sources",
+      "description": "Secara Ringkas: Mulailah dengan terjemahan Al‑Qur’an yang jelas, sebuah kehidupan Nabi dan satu buku bagus tentang apa yang diyakini dan dilakukan Muslim. – Tambahkan catatan pribadi untuk melihat iman dari dalam. – Bacalah penulis Muslim dan non‑Muslim yang memperlakukan subjek secara adil. – Berbicara dengan Muslim akan mengajarkan hal‑hal yang tidak dapat diberikan oleh buku apa pun.  \n\nApa yang Daftar Baik Harus Lakukan  \nTidak ada yang dapat diberitahu apa yang harus mereka baca, tetapi daftar singkat dapat menyelamatkan seseorang dari memulai dengan sebuah polemik atau volume akademik yang berat dan menyerah. Satu set yang berguna mencakup kitab suci, Nabi (saw), kepercayaan dan praktik, serta pengalaman hidup menurutnya. Daftar itu harus akurat, dapat dibaca, dan jujur tentang perbedaan pendapat. Buku‑buku di bawah ini sudah mapan. Masing‑masing memiliki sudut pandang, dan pembaca harus mengharapkannya. Seorang penulis yang menulis sebagai seorang percaya akan berbeda dari seorang sejarawan yang menulis dari luar, dan patut bertemu keduanya. Panjang buku juga penting. Seseorang yang memiliki satu malam seminggu akan menyelesaikan buku pendek dan terdorong untuk memulai yang lain, sementara volume besar mungkin tetap tidak terbaca. Bila memungkinkan, pinjam dulu dari perpustakaan, sehingga pilihan yang tidak cocok tidak menimbulkan biaya.  \n\nAl‑Qur’an itu Sendiri  \nMulailah di sini, karena buku‑buku lain adalah komentar. Terjemahan M. A. S. Abdel Haleem dalam Oxford World’s Classics menggunakan bahasa Inggris modern yang jelas dengan pengantar singkat untuk tiap surah. Jangan mengharapkan sebuah cerita yang diceritakan dari awal sampai akhir. Surah‑surah disusun kira‑kira berdasarkan panjang, yang terpanjang dulu, setelah pembukaan singkat, dan mereka berpindah‑pindah antara subjek. Banyak pembaca merasa lebih mudah memulai dengan al‑Fātiḥah, kemudian surah‑surah pendek di akhir, lalu surah naratif seperti Yusuf (12) atau Maryam (19), sebelum mencoba surah‑sur",
       "originalTitle": "Answered: What books should every non-Muslim read to become more familiar with Islam?",
-      "originalDescription": "In a Nutshell : Start with a clear translation of the Qur'an, a life of the Prophet and one good book about what Muslims believe and do. - Add a personal account to see the faith from inside. - Read both Muslim and non-Muslim authors who treat the subject fairly. - Talking to Muslims will teach things that no book can. What a good list should do Nobody can be told what they must read, but a short list can save someone from starting with a polemic or a heavy academic volume and giving up. A useful set covers the scripture, the Prophet (saw), belief and practice, and the experience of living by them. It should be accurate, readable and honest about disagreement. The books below are well established. Each has a point of view, and a reader should expect that. An author writing as a believer will differ from a historian writing from outside, and it is worth meeting both. Length matters too. Someone who has an evening a week will finish a short book and be encouraged to start another, where a large volume may sit unread. Where possible borrow from a library first, so that an unsuitable choice costs nothing. The Qur'an itself Begin here, because other books are commentary. M. A. S. Abdel Haleem's translation in Oxford World's Classics is clear modern English with short introductions to the chapters. Do not expect a story told from beginning to end. The chapters are arranged roughly by length, longest first, after a short opening, and they move between subjects. Many readers find it easier to start with al-Fatiha, then the short chapters at the end, then a narrative chapter such as Joseph (12) or Mary (19), before attempting the long legal chapters. Two guides help with this. Michael Sells's Approaching the Qur'an translates and explains the early Meccan passages and attends to their sound. Ingrid Mattson's The Story of the Qur'an describes how it was revealed, preserved and lived with. The life of the Prophet Martin Lings's Muhammad: His Life Based on the Earliest Sources",
-      "translated": false,
-      "translationStatus": "partial",
+      "originalDescription": "In a Nutshell : Start with a clear translation of the Qur'an, a life of the Prophet and one good book about what Muslims believe and do. - Add a personal account to see the faith from inside. - Read both Muslim and non-Muslim authors who treat the subject fairly. - Talking to Muslims will teach things that no book can. What a good list should do Nobody can be told what they must read, but a short list can save someone from starting with a polemic or a heavy academic volume and giving up. A useful set covers the scripture, the Prophet (saw), belief and practice, and the experience of living by them. It should be accurate, readable and honest about disagreement. The books below are well established. Each has a point of view, and a reader should expect that. An author writing as a believer will differ from a historian writing from outside, and it is worth meeting both. Length matters too. Someone who has an evening a week will finish a short book and be encouraged to start another, where a large volume may sit unread. Where possible borrow from a library first, so that an unsuitable choice costs nothing. The Qur'an itself Begin here, because other books are commentary. M. A. S. Abdel Haleem's translation in Oxford World's Classics is clear modern English with short introductions to the chapters. Do not expect a story told from beginning to end. The chapters are arranged roughly by length, longest first, after a short opening, and they move between subjects. Many readers find it easier to start with al-Fatiha, then the short chapters at the end, then a narrative chapter such as Joseph (12) or Mary (19), before attempting the long legal chapters. Two guides help with this. Michael Sells's Approaching the Qur'an translates and explains the early Meccan passages and attends to their sound. Ingrid Mattson's The Story of the Qur'an describes how it was revealed, preserved and lived with. The life of the Prophet Martin Lings's Muhammad: His Life Based on the Earliest Sources ",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
       "category": "Al-Qur'an dan Hadis",
       "tags": [
         "Al-Qur'an dan Hadis",
         "Arab Saudi",
-        "Masjid dan Peradaban"
+        "Masjid dan Peradaban",
+        "Nasional Islam",
+        "Keluarga dan Muslim"
       ],
       "source": "Islamiqate",
       "sources": [
@@ -10065,13 +10399,13 @@
     {
       "id": "594963f3e8af2a93",
       "title": "Dikeluarkan: Jika tubuh merupakan kedudukan untuk kepala dan beroperasi sesuai dengan keputusan kepala, maka sebabapa tubuh dipaksa dan tidak kepala secara langsung?",
-      "description": "In a Nutshell : The mainstream Muslim answer is that the person who acts is body and soul together, and so both share in reward and punishment. - The soul does not experience the world or act in it apart from the body during this life. - The body is not an innocent bystander, and it is not judged as a separate person. - What the soul is remains largely hidden, so claims about it should be modest. The assumption in the question The question pictures two parties: a soul that decides and a body that merely carries out orders. If that were right, punishing the body would be like beating a car for the driver's offence. Most Muslim theologians have not seen the human being that way. The one who prays, steals, forgives or strikes is a single person who has a bodily side and a spiritual side. It was not the soul that walked to the mosque and the body that happened to be present; the person walked. When that person is rewarded or punished, it is as the same whole that acted. The body is also not an outsider to the decision. Hunger, fatigue, appetite and habit shape what we choose, and what we repeatedly choose shapes the body in turn. In practice no line can be drawn showing where the soul's responsibility ends and the body's part begins. A further point follows. Pain is something a subject feels. A body with no one in it feels nothing, as with the dead as we see them. So to speak of punishing the body and not the soul would describe no punishment at all. Where there is suffering, there is someone who suffers. What the Qur'an says about the body The Qur'an speaks of the limbs on the Day of Judgement in a striking way: This day We seal up their mouths, and their hands speak out to Us and their feet bear witness as to what they used to earn (Qur'an 36:65) Elsewhere people ask their skins why they testified against them, and the skins reply that God, who gave speech to all things, has given it to them (41:20-22). The picture is not of a mute tool. The body is a witness to what",
+      "description": "Pemikiran Muslim Mainstream:\n\nUmumnya, pemikiran Muslim mengatakan bahwa orang yang berperangakan adalah seorang pribadinya yang memiliki bagian fizikal dan bagian spirituel. Kedua bagian ini merupakan bagian dari seorang individu yang berperangakan.\n\nPenelitian fizikal dan psikologi membuktikan bahwa kedua bagian ini mempengaruhi keputusan dan perilaku individu. Kedua bagian ini bertindak bersama-sama dan merupakan bagian dari seorang pribadinya yang berperangakan.\n\nPenelitian ini menunjukkan bahwa kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan. Kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan.\n\nPenelitian ini menunjukkan bahwa kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan. Kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan.\n\nPenelitian ini menunjukkan bahwa kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan. Kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan.\n\nPenelitian ini menunjukkan bahwa kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan. Kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan.\n\nPenelitian ini menunjukkan bahwa kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan. Kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan.\n\nPenelitian ini menunjukkan bahwa kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan. Kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan.\n\nPenelitian ini menunjukkan bahwa kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan. Kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan.\n\nPenelitian ini menunjukkan bahwa kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan. Kedua bagian ini merupakan bagian dari seorang pribadinya yang berperangakan.\n\nPeneliti",
       "originalTitle": "Answered: If the body is a vessel for the soul and does as the soul orders, why is the body punished and not the soul directly?",
       "originalDescription": "In a Nutshell : The mainstream Muslim answer is that the person who acts is body and soul together, and so both share in reward and punishment. - The soul does not experience the world or act in it apart from the body during this life. - The body is not an innocent bystander, and it is not judged as a separate person. - What the soul is remains largely hidden, so claims about it should be modest. The assumption in the question The question pictures two parties: a soul that decides and a body that merely carries out orders. If that were right, punishing the body would be like beating a car for the driver's offence. Most Muslim theologians have not seen the human being that way. The one who prays, steals, forgives or strikes is a single person who has a bodily side and a spiritual side. It was not the soul that walked to the mosque and the body that happened to be present; the person walked. When that person is rewarded or punished, it is as the same whole that acted. The body is also not an outsider to the decision. Hunger, fatigue, appetite and habit shape what we choose, and what we repeatedly choose shapes the body in turn. In practice no line can be drawn showing where the soul's responsibility ends and the body's part begins. A further point follows. Pain is something a subject feels. A body with no one in it feels nothing, as with the dead as we see them. So to speak of punishing the body and not the soul would describe no punishment at all. Where there is suffering, there is someone who suffers. What the Qur'an says about the body The Qur'an speaks of the limbs on the Day of Judgement in a striking way: This day We seal up their mouths, and their hands speak out to Us and their feet bear witness as to what they used to earn (Qur'an 36:65) Elsewhere people ask their skins why they testified against them, and the skins reply that God, who gave speech to all things, has given it to them (41:20-22). The picture is not of a mute tool. The body is a witness to what",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
       "category": "Al-Qur'an dan Hadis",
       "tags": [
@@ -10191,13 +10525,13 @@
     {
       "id": "7b0b1746a6371ed9",
       "title": "Dikeluarkan: Bagaimana pentingnya keluaran perintah \"iqra\" - baca?",
-      "description": "In a Nutshell : Iqra' , 'read' or 'recite', was the first word of the Qur'an to be revealed. It is a command of great weight. - It joins learning to the name of the Lord who creates. - It points to reading, writing and seeking knowledge as acts with a religious purpose. - It addresses the Prophet (saw) first and, through him, everyone who follows. The first revelation A'isha (ra) described how revelation began. The Prophet (saw) had been spending nights in worship in the cave of Hira when the angel came and said to him, 'Read.' He replied that he could not read. The angel held him tightly and repeated the command three times, then recited the first verses (Sahih al-Bukhari 3). He returned home trembling and was comforted by his wife Khadija (ra). Read: In the name of thy Lord Who createth Createth man from a clot Read: And thy Lord is the Most Bounteous Who teacheth by the pen Teacheth man that which he knew not (Qur'an 96:1-5) These five verses are the opening of the chapter called al-'Alaq . The verb comes from the same root as the word Qur'an and carries both senses, to read what is written and to recite aloud. The Prophet (saw) did not read from a page; the Qur'an calls him the unlettered prophet (7:157). He received the words and recited them. What the command is joined to The command does not stand alone. It is 'Read in the name of thy Lord who createth'. Knowledge is sought with an awareness of who gave the ability to know. The passage then mentions the humble origin of the human being from a clot, and at once the generosity of the Lord who teaches by the pen. The contrast is deliberate: what begins so weakly can be raised by learning. Reading 'in the name of the Lord' also sets limits and aims. Knowledge is to serve what is right. Learning used to deceive, oppress or show off has lost the connection the first verse makes. The rest of the chapter turns at once to the man who considers himself self-sufficient and oversteps (96:6-7), as if to warn that knowledg",
+      "description": "Secara Singkat: Iqra', yang berarti 'bacalah' atau 'bacakanlah', adalah kata pertama dari Al-Qur'an yang diturunkan. Ia merupakan perintah yang sangat berat maknanya. - Perintah ini mengaitkan proses belajar dengan nama Tuhan Yang Maha Pencipta. - Perintah ini menunjuk pada membaca, menulis, dan mencari ilmu sebagai tindakan yang memiliki tujuan keagamaan. - Perintah ini ditujukan pertama kali kepada Nabi (saw) dan, melalui beliau, kepada semua orang yang mengikutinya.\n\nWahyu Pertama\n\nA'isha (ra) menggambarkan bagaimana wahyu dimulai. Nabi (saw) telah menghabiskan malam-malam dalam ibadah di Gua Hira ketika malaikat datang dan berkata kepadanya, 'Bacalah.' Beliau menjawab bahwa beliau tidak bisa membaca. Malaikat itu memeluknya erat dan mengulangi perintah tersebut tiga kali, kemudian membacakan ayat-ayat pertama (Sahih al-Bukhari 3). Beliau pulang dalam keadaan gemetar dan dihibur oleh istrinya, Khadija (ra).\n\nBacalah: Dengan nama Tuhanmu Yang menciptakan. Menciptakan manusia dari segumpal darah. Bacalah: Dan Tuhanmu Yang Maha Pemurah. Yang mengajar dengan perantaraan qalam. Mengajarkan manusia apa yang tidak diketahuinya (Al-Qur'an 96:1-5)\n\nLima ayat ini merupakan pembuka dari surah yang disebut al-'Alaq. Kata kerja ini berasal dari akar kata yang sama dengan kata Al-Qur'an dan mengandung kedua makna, yaitu membaca apa yang tertulis dan melantangkan bacaan. Nabi (saw) tidak membaca dari selembar kertas; Al-Qur'an menyebut beliau sebagai nabi yang tidak bisa membaca (7:157). Beliau menerima kata-kata tersebut dan membacakannya.\n\nApa yang dikaitkan dengan perintah tersebut\n\nPerintah ini tidak berdiri sendiri. Perintahnya adalah 'Bacalah dengan nama Tuhanmu Yang menciptakan'. Ilmu dicari dengan kesadaran akan siapa yang memberikan kemampuan untuk mengetahui. Ayat-ayat tersebut kemudian menyebutkan asal-usul manusia yang rendah dari segumpal darah, dan segera setelah itu menyebutkan kemurahan Tuhan yang mengajar dengan perantaraan qalam. Kontras ini disengaja: apa yan",
       "originalTitle": "Answered: How important is the command \"iqra\" - read?",
       "originalDescription": "In a Nutshell : Iqra' , 'read' or 'recite', was the first word of the Qur'an to be revealed. It is a command of great weight. - It joins learning to the name of the Lord who creates. - It points to reading, writing and seeking knowledge as acts with a religious purpose. - It addresses the Prophet (saw) first and, through him, everyone who follows. The first revelation A'isha (ra) described how revelation began. The Prophet (saw) had been spending nights in worship in the cave of Hira when the angel came and said to him, 'Read.' He replied that he could not read. The angel held him tightly and repeated the command three times, then recited the first verses (Sahih al-Bukhari 3). He returned home trembling and was comforted by his wife Khadija (ra). Read: In the name of thy Lord Who createth Createth man from a clot Read: And thy Lord is the Most Bounteous Who teacheth by the pen Teacheth man that which he knew not (Qur'an 96:1-5) These five verses are the opening of the chapter called al-'Alaq . The verb comes from the same root as the word Qur'an and carries both senses, to read what is written and to recite aloud. The Prophet (saw) did not read from a page; the Qur'an calls him the unlettered prophet (7:157). He received the words and recited them. What the command is joined to The command does not stand alone. It is 'Read in the name of thy Lord who createth'. Knowledge is sought with an awareness of who gave the ability to know. The passage then mentions the humble origin of the human being from a clot, and at once the generosity of the Lord who teaches by the pen. The contrast is deliberate: what begins so weakly can be raised by learning. Reading 'in the name of the Lord' also sets limits and aims. Knowledge is to serve what is right. Learning used to deceive, oppress or show off has lost the connection the first verse makes. The rest of the chapter turns at once to the man who considers himself self-sufficient and oversteps (96:6-7), as if to warn that knowledg",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
       "category": "Internasional Islam",
       "tags": [
@@ -11338,13 +11672,13 @@
     {
       "id": "d5d05c7a61ceb222",
       "title": "Terjawab: Mengapa Ottoman tidak mengadopsi kota ibu kota Arab?",
-      "description": "In a Nutshell : The Ottomans ruled from Bursa, then Edirne, then Istanbul because their state grew up in north-western Anatolia and the Balkans, where its people, revenue and main wars were. By the time they took the Arab lands in 1516 and 1517, Istanbul had been their capital for over sixty years. - Istanbul sat between Europe and Asia and commanded the straits. - Religious standing came from guarding the holy cities, which did not require living near them. - Moving the capital to an Arab city would have taken the government far from its most contested frontier. Where the state began Osman's principality arose around 1300 on the frontier with Byzantium. Bursa, taken in 1326, became its first great capital. As the Ottomans crossed into Europe, Edirne (Adrianople) took over in the later fourteenth century. In 1453 Mehmed II conquered Constantinople and made it the seat of government. Muslims had long hoped to take the city, and it carried the prestige of the Roman imperial capital. By the middle of the fifteenth century, then, the Ottomans had spent a century and a half as a power of north-western Anatolia and south-eastern Europe. Their institutions were shaped there: the land grants that supported cavalry, the levy of Christian boys for the palace and the janissaries and the network of judges and tax registers. The Arab cities that later came under their rule had played no part in forming the state. The Arab lands came later Selim I defeated the Mamluks and took Syria, Egypt and the Hijaz in 1516 and 1517. Iraq followed under Suleyman. The question of an Arab capital therefore only arose when an established empire with its own palace, army corps, archive and ruling class already existed. Conquering dynasties have sometimes moved their seat, but usually for a strong reason, and there was none. The new provinces were rich. Egypt in particular sent large revenue and grain to the centre, and control of the Hijaz brought great prestige. Yet they were governed as importa",
+      "description": "Secara Ringkas: Kesultanan Utsmaniyah memerintah dari Bursa, kemudian Edirne, kemudian Istanbul karena negara mereka tumbuh di Anatolia barat‑laut dan Balkan, tempat rakyatnya, pendapatan, dan perang‑perang utama berada. Pada saat mereka mengambil wilayah Arab pada tahun 1516 dan 1517, Istanbul telah menjadi ibukota mereka selama lebih dari enam puluh tahun. – Istanbul terletak di antara Eropa dan Asia serta menguasai selat‑selat. – Kedudukan religius berasal dari penjagaan kota‑kota suci, yang tidak mengharuskan tinggal di dekatnya. – Memindahkan ibukota ke kota Arab akan menempatkan pemerintahan jauh dari perbatasan yang paling diperebutkan.\n\nDi mana negara itu bermula\nKesultanan Osman muncul sekitar tahun 1300 di perbatasan dengan Bizantium. Bursa, yang direbut pada tahun 1326, menjadi ibukota besar pertamanya. Ketika Utsmaniyah menyeberang ke Eropa, Edirne (Adrianopolis) mengambil alih pada akhir abad keempat belas. Pada tahun 1453 Mehmed II menaklukkan Konstantinopel dan menjadikannya pusat pemerintahan. Muslim telah lama berharap mengambil kota itu, dan kota itu membawa prestise sebagai ibu kota kekaisaran Romawi. Pada pertengahan abad kelima belas, maka, Utsmaniyah telah menghabiskan satu setengah abad sebagai kekuatan di Anatolia barat‑laut dan Eropa tenggara. Institusi‑institusinya terbentuk di sana: pemberian tanah yang mendukung kavaleri, perekrutan anak‑anak laki‑laki Kristen untuk istana dan janissari, serta jaringan hakim dan daftar pajak. Kota‑kota Arab yang kemudian berada di bawah kekuasaan mereka tidak berperan dalam pembentukan negara.\n\nWilayah Arab datang kemudian\nSelim I mengalahkan Mamluk dan merebut Suriah, Mesir, dan Hijaz pada tahun 1516 dan 1517. Irak diikuti di bawah Suleyman. Karena itu pertanyaan tentang ibukota Arab baru muncul ketika sebuah kekaisaran yang sudah mapan dengan istana, korps militer, arsip, dan kelas penguasa sendiri sudah ada. Dinasti‑dinasti penakluk kadang‑kadang memindahkan pusat kekuasaan mereka, tetapi biasanya kare",
       "originalTitle": "Answered: Why did the Ottomans not adopt an Arab capital city?",
       "originalDescription": "In a Nutshell : The Ottomans ruled from Bursa, then Edirne, then Istanbul because their state grew up in north-western Anatolia and the Balkans, where its people, revenue and main wars were. By the time they took the Arab lands in 1516 and 1517, Istanbul had been their capital for over sixty years. - Istanbul sat between Europe and Asia and commanded the straits. - Religious standing came from guarding the holy cities, which did not require living near them. - Moving the capital to an Arab city would have taken the government far from its most contested frontier. Where the state began Osman's principality arose around 1300 on the frontier with Byzantium. Bursa, taken in 1326, became its first great capital. As the Ottomans crossed into Europe, Edirne (Adrianople) took over in the later fourteenth century. In 1453 Mehmed II conquered Constantinople and made it the seat of government. Muslims had long hoped to take the city, and it carried the prestige of the Roman imperial capital. By the middle of the fifteenth century, then, the Ottomans had spent a century and a half as a power of north-western Anatolia and south-eastern Europe. Their institutions were shaped there: the land grants that supported cavalry, the levy of Christian boys for the palace and the janissaries and the network of judges and tax registers. The Arab cities that later came under their rule had played no part in forming the state. The Arab lands came later Selim I defeated the Mamluks and took Syria, Egypt and the Hijaz in 1516 and 1517. Iraq followed under Suleyman. The question of an Arab capital therefore only arose when an established empire with its own palace, army corps, archive and ruling class already existed. Conquering dynasties have sometimes moved their seat, but usually for a strong reason, and there was none. The new provinces were rich. Egypt in particular sent large revenue and grain to the centre, and control of the Hijaz brought great prestige. Yet they were governed as importa",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
       "category": "Arab Saudi",
       "tags": [
@@ -11600,13 +11934,13 @@
     {
       "id": "444b57c338056373",
       "title": "Dijawab: Apakah surga yang dijelaskan dalam Qur'an metafora atau harfiah?",
-      "description": "In a Nutshell : The mainstream position is that Paradise is real and its delights are real, but that the words describing them do not convey what they are like. The names are familiar; what they stand for is beyond present experience. - The Qur'an describes gardens, rivers, fruit, homes and companionship as facts of the next life. - A hadith says God has prepared what no eye has seen and no heart has imagined. - Some philosophers read the physical descriptions as symbols; most scholars rejected reading away the plain meaning. What the text describes The Qur'an speaks of gardens with rivers flowing beneath them, shade, fruit within reach, fine clothing, peace and the company of family who did right. One passage gives this picture: A similitude of the Garden which those who keep their duty (to Allah) are promised: Therein are rivers of water unpolluted, and rivers of milk whereof the flavour changeth not, and rivers of wine delicious to the drinkers, and rivers of clear-run honey; therein for them is every kind of fruit, with pardon from their Lord. (Are those who enjoy all this) like those who are immortal in the Fire and are given boiling water to drink so that it teareth their bowels (Qur'an 47:15) The verse opens by calling this a mathal , a similitude. That word is at the centre of the question. The question is therefore raised by the Qur'an's own wording, and it was discussed by Muslims long before modern doubts about a physical afterlife. It matters for faith, because what a person expects shapes what he hopes and works for. Real, yet unlike what we know Two statements in the sources stand beside the vivid detail. The first is that nobody can grasp the reward in advance: No soul knoweth what is kept hid for them of joy, as a reward for what they used to do (Qur'an 32:17) The second is the hadith in which God says he has prepared for his righteous servants what no eye has seen, no ear has heard and no human heart has conceived (Sahih al-Bukhari 3244). When the p",
+      "description": "Pemikiran Utama: Paradisi adalah sebenarnya dan kelelahan-kelelahannya adalah sebenarnya, tetapi kata-kata yang mengenalkannya tidak mengenalkan apa yang mereka bernyanyi. Nama-nama itu adalah familiar; apa yang mereka repotkan di atas itu adalah bahwa Allah telah mempersiapkan yang tidak dibawa oleh mata, tidak diketahui oleh hati, dan tidak dibawa oleh hati manusia.\n\nDalam Nabih: Al-Qur'an menyatakan tentang sebuah paradi seperti yang dijelaskan dalam Al-Qur'an 47:15, yang menggambarkan sebuah paradi dengan rasa yang sejajar dengan yang kita kenal. Namun, karena itu adalah sebuah paradi, maka kelelahan-kelelahannya tidak seperti yang kita kenal.\n\nDalam Al-Qur'an, Allah menyatakan bahwa tidak ada yang mengenal apa yang Allah telah mempersiapkan untuk mereka yang bersyukur kepada Allah. Namun, karena itu adalah sebuah paradi, maka kita tidak dapat mengenal apa yang akan terjadi di sana.\n\nDalam Al-Qur'an, Allah menyatakan bahwa tidak ada yang mengenal apa yang Allah telah mempersiapkan untuk mereka yang bersyukur kepada Allah. Namun, karena itu adalah sebuah paradi, maka kita tidak dapat mengenal apa yang akan terjadi di sana.\n\nDalam Al-Qur'an, Allah menyatakan bahwa tidak ada yang mengenal apa yang Allah telah mempersiapkan untuk mereka yang bersyukur kepada Allah. Namun, karena itu adalah sebuah paradi, maka kita tidak dapat mengenal apa yang akan terjadi di sana.\n\nDalam Al-Qur'an, Allah menyatakan bahwa tidak ada yang mengenal apa yang Allah telah mempersiapkan untuk mereka yang bersyukur kepada Allah. Namun, karena itu adalah sebuah paradi, maka kita tidak dapat mengenal apa yang akan terjadi di sana.\n\nDalam Al-Qur'an, Allah menyatakan bahwa tidak ada yang mengenal apa yang Allah telah mempersiapkan untuk mereka yang bersyukur kepada Allah. Namun, karena itu adalah sebuah paradi, maka kita tidak dapat mengenal apa yang akan terjadi di sana.\n\nDalam Al-Qur'an, Allah menyatakan bahwa tidak ada yang mengenal apa yang Allah telah mempersiapkan untuk mereka yang bersyu",
       "originalTitle": "Answered: Is the heaven described in Qur'an a metaphor or literal?",
       "originalDescription": "In a Nutshell : The mainstream position is that Paradise is real and its delights are real, but that the words describing them do not convey what they are like. The names are familiar; what they stand for is beyond present experience. - The Qur'an describes gardens, rivers, fruit, homes and companionship as facts of the next life. - A hadith says God has prepared what no eye has seen and no heart has imagined. - Some philosophers read the physical descriptions as symbols; most scholars rejected reading away the plain meaning. What the text describes The Qur'an speaks of gardens with rivers flowing beneath them, shade, fruit within reach, fine clothing, peace and the company of family who did right. One passage gives this picture: A similitude of the Garden which those who keep their duty (to Allah) are promised: Therein are rivers of water unpolluted, and rivers of milk whereof the flavour changeth not, and rivers of wine delicious to the drinkers, and rivers of clear-run honey; therein for them is every kind of fruit, with pardon from their Lord. (Are those who enjoy all this) like those who are immortal in the Fire and are given boiling water to drink so that it teareth their bowels (Qur'an 47:15) The verse opens by calling this a mathal , a similitude. That word is at the centre of the question. The question is therefore raised by the Qur'an's own wording, and it was discussed by Muslims long before modern doubts about a physical afterlife. It matters for faith, because what a person expects shapes what he hopes and works for. Real, yet unlike what we know Two statements in the sources stand beside the vivid detail. The first is that nobody can grasp the reward in advance: No soul knoweth what is kept hid for them of joy, as a reward for what they used to do (Qur'an 32:17) The second is the hadith in which God says he has prepared for his righteous servants what no eye has seen, no ear has heard and no human heart has conceived (Sahih al-Bukhari 3244). When the p",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
       "category": "Al-Qur'an dan Hadis",
       "tags": [
@@ -12253,14 +12587,14 @@
     },
     {
       "id": "c1cf5b3ab612adb1",
-      "title": "Five killed in Iraq militia incident, cause disputed",
+      "title": "Lima orang tewas dalam insiden milisi Irak, penyebab diperdebatkan.",
       "description": "Setidaknya lima orang tewas pada hari Kamis dalam insiden yang melibatkan kendaraan milik milisi Kataib Hezbollah yang didukung Iran di wilayah selatan Baghdad, kata dua sumber keamanan, di tengah dorongan pemerintah untuk menurunkan senjata kelompok tersebut. Sumber-sumber tersebut menggambarkan kejadian tersebut sebagai serangan, namun otoritas Irak mengatakan mereka tidak menemukan bukti serangan udara atau bahwa kendaraan tersebut ditargetkan. Agensi berita negara INA melaporkan bahwa kendaraan tersebut terbakar di dekat pipa minyak, meskipun penyebabnya belum diketahui.",
       "originalTitle": "Five killed in Iraq militia incident, cause disputed",
       "originalDescription": "At least five ​people were killed on Thursday in an incident involving vehicles belonging to Iraq’s Iran-backed Kataib Hezbollah militia south of Baghdad, two security sources said, amid a government push to disarm the group. The sources described the incident as an attack, but Iraqi authorities said ‌they had found ‌no evidence of ​an ‌airstrike ⁠or that the ​vehicles ⁠had been targeted. State news agency INA reported that the vehicles caught fire near an oil pipeline, although the cause was un",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798157401405-2591bb02cfcc81cb.jpg",
       "category": "Internasional Islam",
       "tags": [
@@ -12526,331 +12860,6 @@
       "region": "",
       "publishedAt": "2026-12-24T22:28:57+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5936732/wapres-ucapkan-selamat-natal-ajak-warga-pererat-persaudaraan"
-    },
-    {
-      "id": "6150ab3467ec77b2",
-      "title": "Pengembara asing wajib lengkap MDAC 3 hari sebelum tiba Malaysia",
-      "description": "KUALA LUMPUR: Pengembara asing yang memasuki Malaysia diwajibkan melengkapkan Kad Ketibaan Digital Malaysia (MDAC) dalam tempoh tiga hari sebelum ketibaan, tertakluk kepada pengecualian yang ditetapkan berkuat kuasa 1 Januari 2027.",
-      "originalTitle": "Pengembara asing wajib lengkap MDAC 3 hari sebelum tiba Malaysia",
-      "originalDescription": "KUALA LUMPUR: Pengembara asing yang memasuki Malaysia diwajibkan melengkapkan Kad Ketibaan Digital Malaysia (MDAC) dalam tempoh tiga hari sebelum ketibaan, tertakluk kepada pengecualian yang ditetapkan berkuat kuasa 1 Januari 2027.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/BH24NISE-O_BHfield_image_listing_featured_v2.var_1798122529.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-24T22:28:50+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1774874/pengembara-asing-wajib-lengkap-mdac-3-hari-sebelum-tiba-malaysia"
-    },
-    {
-      "id": "d230b76a2c282340",
-      "title": "Tembakan Israel melukai dua pejabat Fatah di Tepi Barat",
-      "description": "Tembakan senjata Israel menyakiti dua pejabat Fatah di Tepi Barat  \nDua pejabat partai politik Palestina Fatah terluka selama operasi militer Israel di el‑Bireh, utara Ramallah di Tepi Barat yang diduduki, lapor agensi berita Palestina Wafa.  \nSumber keamanan Palestina mengatakan bahwa pasukan Israel menembak kendaraan yang membawa Khaled Zaid, sekretaris komite organisasi Fatah untuk kamp pengungsi Jalazone yang berdekatan, dan Mohammed Abu al‑Naj, kepala komite populer kamp tersebut.",
-      "originalTitle": "Israeli gunfire injures two Fatah officials in West Bank",
-      "originalDescription": "Israeli gunfire injures two Fatah officials in West Bank Two officials of the Palestinian political party Fatah have been injured during an Israeli raid in el-Bireh, north of Ramallah in the occupied West Bank, Palestinian news agency Wafa reported. Palestinian security sources said that Israeli forces opened fire on a vehicle carrying Khaled Zaid, secretary of Fatah’s organisational committee for the nearby Jalazone refugee camp, and Mohammed Abu al-Naj, head of the camp’s popular committee.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Palestinian%20mourners%20gather%20by%20the%20bodies%20of%20a%20Palestinian%20couple%20killed%20by%20a%20Israeli%20strike%20on%20a%20house%2C%20during%20their%20funeral%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20December%2024%2C%202026.%20REUTERSJPG.JPG",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T22:28:23+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-gunfire-injures-two-fatah-officials-injured-west-bank"
-    },
-    {
-      "id": "00c6514e30e8caa6",
-      "title": "A coin in Riyadh, a paper knife in London",
-      "description": "More than two decades ago, on a crisp winter afternoon wandering through Haraj bin Gassim, Riyadh’s oldest second-hand flea market, I came across a silver coin lying among a collection of random objects spread over a worn, dusty rug. Markets are full of items that have become detached from their original owners and purposes, and most pass unnoticed. This one did not. On closer inspection, I realized I was holding a Maria Theresa Thaler Austrian coin bearing the date 1780, one of history’s most",
-      "originalTitle": "A coin in Riyadh, a paper knife in London",
-      "originalDescription": "More than two decades ago, on a crisp winter afternoon wandering through Haraj bin Gassim, Riyadh’s oldest second-hand flea market, I came across a silver coin lying among a collection of random objects spread over a worn, dusty rug. Markets are full of items that have become detached from their original owners and purposes, and most pass unnoticed. This one did not. On closer inspection, I realized I was holding a Maria Theresa Thaler Austrian coin bearing the date 1780, one of history’s most",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798140886218-c0004591d8a95d58.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T21:22:24+00:00",
-      "originalUrl": "https://www.arabnews.com/the-space/a-coin-in-riyadh-a-paper-knife-in-london-3017657"
-    },
-    {
-      "id": "b96889cec9367b30",
-      "title": "Dunia: D-8 Mencari Konektivitas Transportasi yang Lebih Kuat untuk Mencapai Target Perdagangan AS$500 Miliar pada 2030",
-      "description": "ISTANBUL, 24 Dis (Bernama-Anadolu) -- Organisasi Kerja Sama Ekonomi D-8 (D-8) menyerukan penguatan hubungan transportasi dan logistik di antara negara-negara anggota untuk mencapai target perdagangan intra-blok sebesar 500 miliar dolar AS pada tahun 2030, demikian dilaporkan Anadolu Ajansi.",
-      "originalTitle": "World : D-8 Seeks Stronger Transport Links To Meet US$500B Trade Target By 2030",
-      "originalDescription": "ISTANBUL, Dec 24 (Bernama-Anadolu) -- The Developing-8 Organisation for Economic Cooperation (D-8) has called for stronger transport and logistics links among member states to achieve its target of US$500 billion in intra-bloc trade by 2030, Anadolu Ajansi reported.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.bernama.com/storage/photos/2c0f178aed871a0ff2dbf752b2efc78d6b2d26755c4d5-medium",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T21:21:06.583481+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2651729"
-    },
-    {
-      "id": "0f2cd87efb89125d",
-      "title": "Umum: Sultan Pahang dan Tengku Ampuan Mengirimkan Ucapan Selamat Natal kepada Seluruh Umat Kristen",
-      "description": "KUANTAN, Dec 24 (Bernama) -- Sultan Pahang, Al‑Sultan Abdullah Ri’ayatuddin Al‑Mustafa Billah Shah, dan Tengku Ampuan Pahang, Tunku Azizah Aminah Maimunah Iskandariah, telah menyampaikan ucapan Selamat Natal kepada semua umat Kristen, khususnya di negara bagian Pahang.",
-      "originalTitle": "General : Sultan of Pahang, Tengku Ampuan Extend Merry Christmas Greetings To All Christians",
-      "originalDescription": "KUANTAN, Dec 24 (Bernama) -- The Sultan of Pahang, Al-Sultan Abdullah Ri’ayatuddin Al-Mustafa Billah Shah, and the Tengku Ampuan of Pahang, Tunku Azizah Aminah Maimunah Iskandariah, have extended Merry Christmas greetings to all Christians, particularly in the state of Pahang.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.bernama.com/storage/photos/ab8f70675dedf01579c473bc03d06c3a6b2d26ebd6820-medium",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T21:21:05.455222+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2651732"
-    },
-    {
-      "id": "4b2c819f692cc531",
-      "title": "Rumah Hype",
-      "description": "Temukan Wonderverse, pengalaman imersif di House of Hype dimana kereta api antara dunia reality dan dunia trippy, estetika ragu-raguan dan permainan gila. Para pengunjung dapat menemukan park tema di Boulevard Riyadh City dan mengunjungi https://riyadh.platinumlist.net untuk mendapatkan informasi lebih lanjut.",
-      "originalTitle": "House of Hype",
-      "originalDescription": "Discover the Wonderverse, an immersive experience at the House of Hype where reality meets trippy worlds, outrageous style and wild games. You can find the theme park at Boulevard Riyadh City and learn more at riyadh.platinumlist.net.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794483790597-b5b3107e07397352.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T21:19:30+00:00",
-      "originalUrl": "https://www.arabnews.com/ksa-today/house-of-hype-3017714"
-    },
-    {
-      "id": "87b6881e105e2005",
-      "title": "Mainan kartu",
-      "description": "Pusat sosial Level Up memperkenalkan pengunjung setiap Minggu untuk menikmati malam bermain permainan meja dan kartu, kejutan dan keseruan. Setiap orang yang tiba-tiba akan dipersalinan dengan orang-orang baru, sehingga tidak perlu ragu-ragu dengan berlibur sendiri. Untuk informasi lebih lanjut, kunjungi riyadh.platinumlist.net.",
-      "originalTitle": "Board games",
-      "originalDescription": "Level Up social hub invites people every Monday to enjoy a night of board and card games, laughter and fun. Anyone attending alone will be grouped with new people, so there is no need to worry about flying solo. For more information, check out riyadh.platinumlist.net.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794483758650-bfc4b017363acc3c.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T21:18:11+00:00",
-      "originalUrl": "https://www.arabnews.com/ksa-today/board-games-3017713"
-    },
-    {
-      "id": "2db513bc06b7836d",
-      "title": "Kota Cowboy",
-      "description": "Temukan sebuah dunia petualangan cowboy, performa hidup dan keindahan Western di Cowboy Town. Acara ini berakhir pada tanggal 15 Januari. Tiket dan informasi lebih lanjut tersedia di situs jeddah.platinumlist.net.",
-      "originalTitle": "Cowboy Town",
-      "originalDescription": "Explore a world of cowboy adventures, lively performances, and Western charm at Cowboy Town. It runs until Jan. 15. Tickets and more information are available on the jeddah.platinumlist.net website.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/arabnews-import/2026/06/1-_cowboy_town.jpeg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T21:15:46+00:00",
-      "originalUrl": "https://www.arabnews.com/ksa-today/cowboy-town-3017710"
-    },
-    {
-      "id": "2c03e0d5b744e52f",
-      "title": "Jalan luar angkasa pada malam Natal terganggu oleh konektor yang rumit di Stasiun Luar Angkasa Internasional.",
-      "description": "Dua astronot mengapung di luar untuk misi mendesak tetapi tidak dapat memutus salah satu dari empat jalur amonia pada pompa pendingin yang gagal.",
-      "originalTitle": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "originalDescription": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T20:54:43+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "19cc526cb1133472",
-      "title": "Israel menyerang fasilitas industri dan bangunan hunian di Kota Gaza",
-      "description": "Israel menyerang fasilitas industri dan gedung tempat tinggal di Kota Gaza. Serangan Israel menargetkan fasilitas industri di lingkungan Zeitoun, di bagian tenggara Kota Gaza, lapor Al Jazeera. Di pusat Kota Gaza, tembakan artileri Israel menabrak gedung tempat tinggal di lingkungan Darij, setelah penduduk dipaksa melarikan diri, kata jaringan tersebut.",
-      "originalTitle": "Israel attacks industrial facility and residential building in Gaza City",
-      "originalDescription": "Israel attacks industrial facility and residential building in Gaza City An Israeli strike has targeted an industrial facility in the Zeitoun neighbourhood, in the southeastern part of Gaza City, Al Jazeera reported. In central Gaza City, Israeli shelling struck a residential building in the Daraj neighbourhood, after residents were forced to flee, the network said.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Palestinian%20mourners%20gather%20by%20the%20bodies%20of%20a%20Palestinian%20couple%20killed%20by%20a%20Israeli%20strike%20on%20a%20house%2C%20during%20their%20funeral%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20December%2024%2C%202026.%20REUTERSJPG.JPG",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T20:47:44+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-attacks-target-industrial-facility-and-residential-building-gaza"
-    },
-    {
-      "id": "e5963b5611e21794",
-      "title": "Laporan mengatakan serangan menargetkan pangkalan Kataeb Hezbollah di Irak.",
-      "description": "Laporan mengatakan serangan menargetkan benteng Kataeb Hezbollah di Irak  \nDrone menabrak dua kendaraan milik Kataeb Hezbollah Irak di benteng mereka di Jurf al-Sakhr di Irak tengah pada hari Kamis, kata dua sumber dekat kelompok bersenjata tersebut kepada AFP.  \nTidak segera jelas apakah ada korban di benteng kelompok tersebut, yang telah berulang kali menjadi sasaran serangan AS di masa lalu.  \nOtoritas Irak pada minggu lalu mengumumkan bahwa Kataeb Hezbollah telah menarik diri dari wilayah tersebut sebagai tanggapan atas perintah resmi, meskipun kelompok tersebut tidak mengonfirmasi penarikan mereka.",
-      "originalTitle": "Report says strikes target Kataeb Hezbollah stronghold in Iraq",
-      "originalDescription": "Report says strikes target Kataeb Hezbollah stronghold in Iraq Drones struck two vehicles belonging to Iraq's Kataeb Hezbollah in their stronghold of Jurf al-Sakhr in central Iraq on Thursday, two sources close to the armed group told AFP. It was not immediately clear whether there were casualties within the group's bastion, which has been repeatedly targeted by US strikes in the past. Iraqi authorities last week announced that Kataeb Hezbollah had pulled out of the area in response to an official order, though the group did not confirm its withdrawal.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Palestinian%20mourners%20gather%20by%20the%20bodies%20of%20a%20Palestinian%20couple%20killed%20by%20a%20Israeli%20strike%20on%20a%20house%2C%20during%20their%20funeral%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20December%2024%2C%202026.%20REUTERSJPG.JPG",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T20:36:55+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/sources-close-kataeb-hezbollah-report-drone-strikes-inside-iraqi"
-    },
-    {
-      "id": "9a2a0449830842cc",
-      "title": "Jerusalem Daily: Orang Palestina menandai Malam Natal yang hening",
-      "description": "Warga Palestina menandai Malam Natal yang berlangsung sunyi di bawah pendudukan.",
-      "originalTitle": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "originalDescription": "Palestinians mark a muted Christmas Eve under occupation.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798144218.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T20:30:39+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve"
-    },
-    {
-      "id": "5574b42929725f84",
-      "title": "Penjaga Dua Masjid Suci Kirim Surat kepada Presiden China",
-      "description": "Penjaga Dua Masjid Suci mengirim surat kepada Presiden Republik Rakyat China, yang diserahkan Menteri Pertahanan saat diterima Wakil Presiden China di Beijing, membahas hubungan strategis serta keamanan dan stabilitas kawasan.",
-      "originalTitle": "Penjaga Dua Masjid Suci Kirim Surat kepada Presiden China",
-      "originalDescription": "Penjaga Dua Masjid Suci mengirim surat kepada Presiden Republik Rakyat China, yang diserahkan Menteri Pertahanan saat diterima Wakil Presiden China di Beijing, membahas hubungan strategis serta keamanan dan stabilitas kawasan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798143510275-gbxX_VNL.jpg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T20:19:02+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/6vwpp5bt7"
     }
   ]
 }
