@@ -1,34 +1,34 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-30T21:27:13.952465+00:00",
+  "lastUpdated": "2026-12-31T02:44:49.296168+00:00",
   "total": 500,
-  "newArticles": 249,
+  "newArticles": 229,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
+      "accepted": 5,
+      "filtered": 20,
       "filteredFootball": 1,
-      "translated": 23,
-      "translationPartial": 1,
-      "translationFailed": 1,
+      "translated": 25,
+      "translationPartial": 0,
+      "translationFailed": 0,
       "error": null
     },
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 29,
+      "raw": 27,
       "accepted": 2,
-      "filtered": 27,
+      "filtered": 25,
       "filteredFootball": 0,
-      "translated": 17,
-      "translationPartial": 5,
-      "translationFailed": 7,
+      "translated": 27,
+      "translationPartial": 0,
+      "translationFailed": 0,
       "error": null
     },
     {
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 2,
+      "accepted": 0,
+      "filtered": 50,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,25 +83,25 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 15,
-      "filtered": 5,
+      "accepted": 16,
+      "filtered": 4,
       "filteredFootball": 0,
-      "translated": 14,
-      "translationPartial": 5,
-      "translationFailed": 1,
+      "translated": 18,
+      "translationPartial": 2,
+      "translationFailed": 0,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 10,
-      "filtered": 90,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 27,
-      "filtered": 23,
-      "filteredFootball": 7,
+      "accepted": 23,
+      "filtered": 27,
+      "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -158,18 +158,18 @@
       "accepted": 2,
       "filtered": 8,
       "filteredFootball": 0,
-      "translated": 5,
-      "translationPartial": 3,
-      "translationFailed": 2,
+      "translated": 8,
+      "translationPartial": 1,
+      "translationFailed": 1,
       "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 7,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,491 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 181,
-    "partialArticles": 33,
+    "translatedArticles": 182,
+    "partialArticles": 32,
     "failedArticles": 3,
-    "cacheEntries": 18832
+    "cacheEntries": 18912
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "acebe89b7dc08bed",
+      "title": "Presiden Cuba dakwa serangan AS rosakkan kilang dapur, perkakas memasak di Havana",
+      "description": "ISTANBUL: Presiden Cuba, Miguel Diaz-Canel, berkata serangan udara Amerika Syarikat (AS) di Havana pada Isnin merosakkan kilang pemasangan dapur dan perkakas memasak untuk kegunaan awam, sekali gus menolak dakwaan Washington bahawa operasi itu menyasarkan program persenjataan, lapor Anadolu Ajansi (AA).",
+      "originalTitle": "Presiden Cuba dakwa serangan AS rosakkan kilang dapur, perkakas memasak di Havana",
+      "originalDescription": "ISTANBUL: Presiden Cuba, Miguel Diaz-Canel, berkata serangan udara Amerika Syarikat (AS) di Havana pada Isnin merosakkan kilang pemasangan dapur dan perkakas memasak untuk kegunaan awam, sekali gus menolak dakwaan Washington bahawa operasi itu menyasarkan program persenjataan, lapor Anadolu Ajansi (AA).",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bh31cubaamerika-o_BHfield_image_listing_featured_v2.var_1798677744.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-31T08:42:26+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/amerika/2026/12/1783029/presiden-cuba-dakwa-serangan-rosakkan-kilang-dapur-perkakas-memasak-di"
+    },
+    {
+      "id": "ea5fb6248ac3297a",
+      "title": "Musetti tamatkan cabaran Djokovic di Riyadh",
+      "description": "RIYADH: Lorenzo Musetti mencipta kejutan apabila muncul juara kejohanan tenis jemputan Six Kings Slam selepas menewaskan Novak Djokovic pada aksi final di Riyadh, Arab Saudi, awal pagi tadi.",
+      "originalTitle": "Musetti tamatkan cabaran Djokovic di Riyadh",
+      "originalDescription": "RIYADH: Lorenzo Musetti mencipta kejutan apabila muncul juara kejohanan tenis jemputan Six Kings Slam selepas menewaskan Novak Djokovic pada aksi final di Riyadh, Arab Saudi, awal pagi tadi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/mud3112_BHfield_image_listing_featured_v2.var_1798672327.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-31T07:12:07+00:00",
+      "originalUrl": "https://www.bharian.com.my/sukan/raket/2026/12/1782949/musetti-tamatkan-cabaran-djokovic-di-riyadh"
+    },
+    {
+      "id": "f045e4a8cdc4287b",
+      "title": "World : Saudi Arabia Briefly Issues Warning For Riyadh Amid Houthi Threat To Strike Commercial Tower",
+      "description": "ISTANBUL, Dec 31 (Bernama-Anadolu) -- Saudi Arabia issued a warning of a potential threat in the capital Riyadh early Thursday as Houthi group threatened to target a commercial tower in the city, Anadolu Ajansi (AA) reported.",
+      "originalTitle": "World : Saudi Arabia Briefly Issues Warning For Riyadh Amid Houthi Threat To Strike Commercial Tower",
+      "originalDescription": "ISTANBUL, Dec 31 (Bernama-Anadolu) -- Saudi Arabia issued a warning of a potential threat in the capital Riyadh early Thursday as Houthi group threatened to target a commercial tower in the city, Anadolu Ajansi (AA) reported.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/01d800e0f70a28783db6608e5afcce5e6ae3ec117b4be-medium",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-31T02:43:19.599378+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2653462"
+    },
+    {
+      "id": "7cdd9949887ed111",
+      "title": "دنيا : إندونيسيا في عام 2026 : نجاح تاريخي وسط الإصلاحات ومحن الطبيعة",
+      "description": "JAKARTA, 31 Des (BERNAMA) -- Pergerakan kepala bantuan historik menutup tahun 2026 yang menarik bagi Indonesia, salah satu ekonomi utara amerika terbesar di Asia Tenggara yang mengikuti reforma lembaga hukum dan ekonomi besar serta volatilitas pasar keuangan dan kemungkinan bencana alam yang terulang.",
+      "originalTitle": "World : Indonesia In 2026 : Historic Succession Amid Reforms And Nature's Fury",
+      "originalDescription": "JAKARTA, Dec 31 (Bernama) -- A historic vice-presidential transition capped an eventful 2026 for Indonesia, as Southeast Asia's largest economy pursued major legislative and economic reforms amid financial market volatility and recurring natural disasters.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.bernama.com/storage/photos/9d1be5b6b0e3e2533e440e22171e08526af30444b53e0-medium",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-31T02:43:13.006341+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2653480"
+    },
+    {
+      "id": "d70d8de44cef5dcf",
+      "title": "Tim nasional bola tangan junior Arab Saudi tuntaskan partisipasi di Turnamen Internasional Bordils",
+      "description": "Tim nasional bola tangan junior Arab Saudi menuntaskan Turnamen Internasional Bordils U-18 di posisi kelima setelah mengalahkan Granollers dari Spanyol dengan skor (23-21).",
+      "originalTitle": "Tim nasional bola tangan junior Arab Saudi tuntaskan partisipasi di Turnamen Internasional Bordils",
+      "originalDescription": "Tim nasional bola tangan junior Arab Saudi menuntaskan Turnamen Internasional Bordils U-18 di posisi kelima setelah mengalahkan Granollers dari Spanyol dengan skor (23-21).",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798665962664-x6g2OFio.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T01:27:14+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/3umjq9tz2"
+    },
+    {
+      "id": "42f67d5955724967",
+      "title": "Khutbah Jumat: Pergantian Tahun sebagai Momentum Muhasabah dan Tajdid Diri",
+      "description": "Khutbah Pertama إِنَّ الْحَمْدَ لِلَّهِ نَحْمَدُهُ وَنَسْتَعِينُهُ وَنَسْتَغْفِرُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَمِنْ سَيِّئَاتِ أَعْمَالِنَا مَنْ يَهْدِهِ اللَّهُ فَلَا مُضِلَّ لَهُ وَمَنْ يُضْلِلْ فَلَا هَادِيَ لَهُ أَشْهَدُ The post Khutbah Jumat: Pergantian Tahun sebagai Momentum Muhasabah dan Tajdid Diri appeared first on Muhammadiyah .",
+      "originalTitle": "Khutbah Jumat: Pergantian Tahun sebagai Momentum Muhasabah dan Tajdid Diri",
+      "originalDescription": "Khutbah Pertama إِنَّ الْحَمْدَ لِلَّهِ نَحْمَدُهُ وَنَسْتَعِينُهُ وَنَسْتَغْفِرُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَمِنْ سَيِّئَاتِ أَعْمَالِنَا مَنْ يَهْدِهِ اللَّهُ فَلَا مُضِلَّ لَهُ وَمَنْ يُضْلِلْ فَلَا هَادِيَ لَهُ أَشْهَدُ The post Khutbah Jumat: Pergantian Tahun sebagai Momentum Muhasabah dan Tajdid Diri appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2025/10/Doa-Agar-Terhindar-dari-Siksa-Kubur.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T00:46:47+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/khutbah-jumat-pergantian-tahun-sebagai-momentum-muhasabah-dan-tajdid-diri"
+    },
+    {
+      "id": "aefb637c795bbbb0",
+      "title": "Koalisi: Rudal balistik yang diluncurkan milisi teroris Houthi ke arah Riyadh dicegat dan dihancurkan",
+      "description": "Koalisi Pendukung Legitimasi di Yaman menyatakan pertahanan udara mencegat dan menghancurkan rudal balistik yang diluncurkan milisi teroris Houthi ke arah wilayah Riyadh.",
+      "originalTitle": "Koalisi: Rudal balistik yang diluncurkan milisi teroris Houthi ke arah Riyadh dicegat dan dihancurkan",
+      "originalDescription": "Koalisi Pendukung Legitimasi di Yaman menyatakan pertahanan udara mencegat dan menghancurkan rudal balistik yang diluncurkan milisi teroris Houthi ke arah wilayah Riyadh.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798676859433-mNeI4uGt.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T00:27:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/dh6wzxy2z"
+    },
+    {
+      "id": "20798ab36c24debe",
+      "title": "Ledakan terdengar di Riyadh setelah Houthi mengancam akan menargetkan menara komersial",
+      "description": "Ledakan terdengar di Riyadh setelah Houthis mengancam menargetkan menara komersial\n\nSebuah ledakan terdengar di Riyadh pada malam Rabu, AFP melaporkan, setelah Houthis Yaman memperingatkan bahwa sebuah gedung pencakar langit komersial di ibu kota Saudi telah menjadi target. Dalam sebuah pernyataan, kelompok tersebut menyerukan evakuasi segera dari Al Majdoul Tower, sebuah bangunan 54 lantai di Jalan King Fahd. Otoritas Saudi mengeluarkan peringatan singkat tentang potensi bahaya di ibu kota tak lama setelah peringatan Houthis. “Daerah ini berada di bawah ancaman udara yang bermusuhan. Harap tetap tenang, tetap di dalam ruangan atau di tempat yang aman jauh dari jendela dan pintu, dan ikuti instruksi Pertahanan Sipil,” kata sebuah pesan yang dikirim kepada orang-orang yang tinggal di dekat menara tersebut. Tidak segera jelas apa yang memicu peringatan tersebut atau apakah peringatan itu terkait dengan peringatan Houthis.",
+      "originalTitle": "Explosion heard in Riyadh after Houthis threaten to target commercial tower",
+      "originalDescription": "Explosion heard in Riyadh after Houthis threaten to target commercial tower An explosion was heard in Riyadh late on Wednesday, AFP reported, after Yemen's Houthis warned that a commercial skyscraper in the Saudi capital had become a target. In a statement, the group called for the immediate evacuation of Al Majdoul Tower, a 54-storey building on King Fahd Road. Saudi authorities issued a brief alert over a potential danger in the capital shortly after the Houthi warning. \"The area is under a hostile aerial threat. Please remain calm, stay indoors or in a safe place away from windows and doors, and follow the instructions of Civil Defense,\" said a message sent to people living near the tower. It was not immediately clear what prompted the alert or whether it was related to the Houthi warning.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261228__E3HC8UW__v2__HighRes__IranUsIsraelWarBillboard.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-30T23:43:36+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower"
+    },
+    {
+      "id": "644cf9d2767b55f9",
+      "title": "Presiden Israel mengutuk rasisme setelah serangan terhadap warga Palestina.",
+      "description": "Herzog memberi tahu warga Palestina di Israel bahwa tidak ada toleransi terhadap rasisme dalam bentuk apa pun.",
+      "originalTitle": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "originalDescription": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3579f73b3a-1798666743.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-30T23:29:19+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens"
+    },
+    {
+      "id": "499778a7808dd4ee",
+      "title": "Ini Kalimat Pendek yang Paling Dicintai Allah, Ucapkan pada Malam Tahun Baru",
+      "description": "Mengingat Allah SWT atau berzikir merupakan salah satu amalan yang sangat dianjurkan dalam Islam. Di antara sekian banyak bacaan zikir yang diajarkan Rasulullah SAW, terdapat kalimat pendek yang disebut...",
+      "originalTitle": "Ini Kalimat Pendek yang Paling Dicintai Allah, Ucapkan pada Malam Tahun Baru",
+      "originalDescription": "Mengingat Allah SWT atau berzikir merupakan salah satu amalan yang sangat dianjurkan dalam Islam. Di antara sekian banyak bacaan zikir yang diajarkan Rasulullah SAW, terdapat kalimat pendek yang disebut...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/berdzikir_200819235753-198.jpg",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T23:28:27+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqvt7f483/ini-kalimat-pendek-yang-paling-dicintai-allah-ucapkan-pada-malam-tahun-baru"
+    },
+    {
+      "id": "8e974f043b6d7ba3",
+      "title": "Pertahanan Sipil mengumumkan bahaya di Kota Riyadh telah berlalu",
+      "description": "Direktorat Jenderal Pertahanan Sipil mengumumkan bahaya di Kota Riyadh telah berlalu, tak lama setelah mengeluarkan peringatan bahaya, serta meminta masyarakat tetap mengikuti instruksi keselamatan.",
+      "originalTitle": "Pertahanan Sipil mengumumkan bahaya di Kota Riyadh telah berlalu",
+      "originalDescription": "Direktorat Jenderal Pertahanan Sipil mengumumkan bahaya di Kota Riyadh telah berlalu, tak lama setelah mengeluarkan peringatan bahaya, serta meminta masyarakat tetap mengikuti instruksi keselamatan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1798672083198-tiQQ8b7g.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-30T23:19:02+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/qso90nxq5"
+    },
+    {
+      "id": "5e6bb4c8e19abfa0",
+      "title": "Tak Paham Arti Bacaan, Apakah Membaca Alquran dan Shalawat Tetap Berpahala?",
+      "description": "Membaca Alquran dan bershalawat kepada Nabi Muhammad SAW merupakan dua amalan yang sangat dianjurkan dalam Islam. Keduanya memiliki keutamaan besar dan mendatangkan pahala bagi orang yang mengamalkannya. Namun, muncul...",
+      "originalTitle": "Tak Paham Arti Bacaan, Apakah Membaca Alquran dan Shalawat Tetap Berpahala?",
+      "originalDescription": "Membaca Alquran dan bershalawat kepada Nabi Muhammad SAW merupakan dua amalan yang sangat dianjurkan dalam Islam. Keduanya memiliki keutamaan besar dan mendatangkan pahala bagi orang yang mengamalkannya. Namun, muncul...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/073462900-1781897770-830-556.jpg",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T23:07:04+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqvs7s483/tak-paham-arti-bacaan-apakah-membaca-alquran-dan-shalawat-tetap-berpahala"
+    },
+    {
+      "id": "04ec30773e7f227c",
+      "title": "Pertahanan Sipil Peringatkan Ancaman Udara Musuh di Riyadh",
+      "description": "Pertahanan Sipil mengeluarkan peringatan ancaman udara musuh di Riyadh melalui platform nasional peringatan dini keadaan darurat, menyerukan warga tetap tenang dan berada di rumah atau tempat aman.",
+      "originalTitle": "Pertahanan Sipil Peringatkan Ancaman Udara Musuh di Riyadh",
+      "originalDescription": "Pertahanan Sipil mengeluarkan peringatan ancaman udara musuh di Riyadh melalui platform nasional peringatan dini keadaan darurat, menyerukan warga tetap tenang dan berada di rumah atau tempat aman.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1798671811510-_LZNrCSy.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-30T23:03:54+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/buoy3iix8"
+    },
+    {
+      "id": "00af14fe6f1ae688",
+      "title": "Senat AS: Pembela Israel yang keras John Fetterman memperoleh peran kebijakan luar negeri yang penting",
+      "description": "Senat AS: Elang pro-Israel John Fetterman menempati peran kebijakan luar negeri yang penting  \nSenator Demokrat Pennsylvania dan pendukung setia Israel, John Fetterman, telah memperoleh posisi yang sangat diincar di Komite Hubungan Luar Negeri Senat minggu ini, sementara partainya bersiap mengambil alih Kongres pada 3 Januari setelah kemenangan gemilangnya dalam pemilihan tengah-tengah.  \nFetterman adalah pendukung paling vokal terhadap perang Presiden Donald Trump terhadap Iran di antara rekan-rekannya, dan pada awal tahun ini menyatakan bahwa ia akan meninggalkan partai sepenuhnya jika tidak ada figur pro-Israel yang menjadi pemimpin mayoritas Senat.  \nChuck Schumer mempertahankan peran tersebut setelah pemungutan suara rahasia pada awal bulan ini dan mengumumkan penugasan komite untuk semua 100 anggota kamar atas dalam sebuah pernyataan yang dirilis pada hari Selasa.  \nLangkah ini mengejutkan karena Fetterman telah lama tidak selaras dalam kebijakan luar negeri terhadap Timur Tengah, tidak hanya dengan partainya, tetapi juga dengan pemilihnya.  \nSeorang warga Palestina-Amerika sudah menunggu di latar belakang untuk menggantikan Fetterman pada 2028.  \nBaca selengkapnya: Senat AS: Elang pro-Israel John Fetterman menempati peran kebijakan luar negeri yang penting. Ketua Mayoritas Senat Chuck Schumer (D‑NY), di sebelah kanan, dan Senator John Fetterman (D‑PA) terlihat setelah pertemuan di kantor Schumer di Capitol AS di Washington, DC, 18 April 2023 (Mandel Ngan/AFP)",
+      "originalTitle": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role",
+      "originalDescription": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role Pennsylvania Democratic Senator and staunch Israel backer John Fetterman has nabbed a coveted spot on the Senate Foreign Relations Committee this week, as the party prepares to take over Congress on 3 January after its landslide win in the midterm elections. Fetterman is the most vocal supporter of President Donald Trump's war on Iran among his colleagues, and earlier this year indicated he would leave the party altogether if a pro-Israel figure did not become the Senate's majority leader. Chuck Schumer retained that role after a secret ballot earlier this month and announced the committee assignments for all 100 members of the upper chamber in a statement released on Tuesday. The move was surprising in that Fetterman has long been out of step on foreign policy towards the Middle East with not only his party, but its voters as well . A Palestinian American is already waiting in the wings to replace Fetterman in 2028. Read more: US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role Senate Majority Leader Chuck Schumer (D-NY), right, and Senator John Fetterman (D-PA) seen after meeting in Schumer's office at the US Capitol in Washington, DC, 18 April 2023 (Mandel Ngan/AFP)",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/images-story/AFP__20230418__33DF3JL__v1__HighRes__UsPoliticsCongressFettermanSchumer-2.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-30T22:52:56+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/us-senate-pro-israel-hawk-john-fetterman-lands-critical-foreign-policy-0"
+    },
+    {
+      "id": "7ee59c0d74004727",
+      "title": "Syria menerima mayat enam pria yang dibunuh oleh Israel di dekat Golan Heights.",
+      "description": "Syria menerima kembali kembali korban sebesar enam orang yang dihancurkan oleh Israel di sekitar Gunung Golan Syria menerima kembali kembali korban sebesar enam orang yang dihancurkan oleh kepolisian Israel pada bulan November ini, dengan pengungsi armada Israel menyatakan pengungsian. Pada 4 Desember, armada Israel mengumumkan operasi di zona keamanan yang dirampas sendiri di Syrianya selatan telah berakhir setelah kepolisian mereka \"menyelamatkan\" enam \"pelajar teroris\". Pengawas PBB (Badan Pemuda Rakyat) menyatakan bahwa \"enam korban telah dikirimkan oleh PBB (Badan Pemuda Rakyat) di sekitar kota Quneitra di Gunung Golan, yang telah ditahan oleh Israel sejak tahun 1967\", kata sumber keamanan Syariah. Sumber sumbangan Syariah juga mengatakan bahwa \"enam korban telah dikirimkan ke klinik kesehatan di Aleppo di utara Syrianya\".",
+      "originalTitle": "Syria receives bodies of six men killed by Israel near Golan Heights",
+      "originalDescription": "Syria receives bodies of six men killed by Israel near Golan Heights Syria received on Wednesday the bodies of six men killed by Israeli forces earlier this month, with the Israeli army confirming the handover. On 4 December, the Israeli military announced the operation in its self-declared “security zone” in southern Syria had ended after its forces \"eliminated\" six \"armed suspects\". Authorities received the six bodies from United Nations peacekeepers near the city of Quneitra in the Golan Heights, which has been occupied by Israel since 1967, AFP reported, citing a Syrian security source. A Syrian government source also confirmed to AFP that \"the six bodies were transferred to the morgue in a hospital in Aleppo\", in the country's north.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261228__E3HC8UW__v2__HighRes__IranUsIsraelWarBillboard.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-30T22:38:49+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/syria-receives-bodies-six-men-killed-israel-near-golan-heights"
+    },
+    {
+      "id": "90d63da38780d3c3",
+      "title": "Hari Ini Terakhir Pelunasan Biaya Haji Tahap Dua, Ini Ketentuannya",
+      "description": "JAKARTA — Pelunasan biaya perjalanan ibadah haji (Bipih) reguler tahun 1448 Hijriah/2027 Masehi tahap dua tinggal menyisakan satu hari lagi, yakni pada 31 Desember 2026. Jamaah yang namanya masuk dalam...",
+      "originalTitle": "Hari Ini Terakhir Pelunasan Biaya Haji Tahap Dua, Ini Ketentuannya",
+      "originalDescription": "JAKARTA — Pelunasan biaya perjalanan ibadah haji (Bipih) reguler tahun 1448 Hijriah/2027 Masehi tahap dua tinggal menyisakan satu hari lagi, yakni pada 31 Desember 2026. Jamaah yang namanya masuk dalam...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/000685200-1781062284-830-556.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T22:33:56+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqvqok483/hari-ini-terakhir-pelunasan-biaya-haji-tahap-dua-ini-ketentuannya"
+    },
+    {
+      "id": "d122861bc328061a",
+      "title": "Kementerian Kesehatan Saudi raih 3 capaian di Forum Pemerintahan Digital 2026",
+      "description": "Kementerian Kesehatan Saudi meraih tiga capaian di Forum Pemerintahan Digital 2026, berupa medali emas keunggulan digital serta peringkat tinggi dalam indeks transformasi digital dan efisiensi situs.",
+      "originalTitle": "Kementerian Kesehatan Saudi raih 3 capaian di Forum Pemerintahan Digital 2026",
+      "originalDescription": "Kementerian Kesehatan Saudi meraih tiga capaian di Forum Pemerintahan Digital 2026, berupa medali emas keunggulan digital serta peringkat tinggi dalam indeks transformasi digital dan efisiensi situs.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798666155599-ORDGAPc1.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-30T22:32:40+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/yt0jzgjoy"
+    },
+    {
+      "id": "9ef2b9d4910876db",
+      "title": "Investasi tidak kuat?: Texas menginginkan untuk menyewa keluar dari Saham Israel dan menyatakan pembelian baru berhenti",
+      "description": "Investasi Lemah?: Texas Ingin Menjual Obligasi Israel dan Menghentikan Pembelian Baru\n\nDikirim oleh Mounira Elsamra pada Rabu, 30/12/2026 - 21:21\n\nKepala Akuntan Negara (Comptroller) Texas yang akan segera mengakhiri masa jabatannya menyatakan bahwa obligasi tersebut tidak memenuhi ambang batas 'keamanan, likuiditas, dan hasil' dari sebuah investasi yang cerdas.\n\nPeserta memegang bendera Israel pada hari kedua Konvensi Nasional Partai Republik 2026 di American Airlines Center pada 10 September 2026 di Dallas, Texas (Justin Sullivan/Getty Images via AFP).\n\nKepala Akuntan Negara (Comptroller) Texas, Don Huffines, mengumumkan awal pekan ini bahwa Texas akan menghentikan pembelian Obligasi Israel dan menginginkan Israel membeli kembali portofolio obligasi Israel senilai lebih dari $200 juta. Pengumuman ini datang hanya beberapa hari sebelum Huffines, seorang anggota Partai Republik, bersiap untuk meninggalkan jabatannya setelah kurang dari enam bulan di posisi tersebut, menyerahkan kendali kepada Sarah Eckhardt dari Partai Demokrat yang menang dalam pemilihan kursi tersebut pada bulan November.\n\nGubernur Greg Abbott menunjuk Huffines sebagai Kepala Akuntan Negara untuk menyelesaikan sisa masa jabatan setelah kepala akuntan negara sebelumnya mengundurkan diri. Pada bulan Februari, kepala akuntan negara sementara sebelumnya, Kelly Hancock, menggandakan investasi Texas dalam Obligasi Israel dari $140 juta menjadi $280 juta.\n\nDalam surat tertanggal 30 November kepada Development Corporation for Israel (DCI), perusahaan yang menjadi perantara Obligasi Israel, Huffines mengatakan: \"Sebagai Kepala Akuntan Negara, saya tidak mengotorisasi pembelian-pembelian ini, dan saya tidak akan melakukannya.\"\n\nKepala Akuntan Negara Texas, Huffines, mengatakan bahwa ia percaya keputusan dua kepala akuntan negara sebelumnya untuk menginvestasikan dana negara dalam Obligasi Israel \"didorong terutama oleh pertimbangan politik daripada faktor-faktor yang berkaitan dengan investasi\".\n\nGlen Hegar",
+      "originalTitle": "Weak investment?: Texas wants to divest from Israel Bonds and halt new purchases",
+      "originalDescription": "Weak investment?: Texas wants to divest from Israel Bonds and halt new purchases Submitted by Mounira Elsamra on Wed, 12/30/2026 - 21:21 Texas's outgoing comptroller says the bonds don't meet the 'safety, liquidity, and yield' thresholds of a smart investment Attendees hold an Israeli flag on the second day of the 2026 Republican National Convention at the American Airlines Center on 10 September 2026 in Dallas, Texas (Justin Sullivan/Getty Images via AFP) Off Texas Comptroller Don Huffines announced earlier this week that Texas will halt the purchase of Israel Bonds and wants Israel to buy back its over $200m Israel bond portfolio. This announcement comes just days before Republican Comptroller Huffines prepares to transition out of office after less than six months in the role, passing the keys to incoming Democrat Sarah Eckhardt, who won the seat in November. Governor Greg Abbott appointed Comptroller Huffines to finish out the term after the previous comptroller resigned. In February, the previous acting comptroller, Kelly Hancock, doubled Texas’s investments in Israel Bonds from $140 million to $280 million. In a 30 November letter to Development Corporation for Israel (DCI), the company that brokers the Israel Bonds, Huffines said: \"As Comptroller, I did not authorize these purchases, and would not have.\" Texas Comptroller Huffines says he believes the previous two comptrollers' decision to invest state funds in Israel Bonds “was driven primarily by political considerations rather than investment-related factors”. Glen Hegar, who was Texas comptroller in 2023, justified authorising a purchase of $45m worth of Israel Bonds saying, “I am pleased to be able to continue supporting Israel.” He also mentioned in the press release that the purchase would continue to “provide liquidity to Israel as it defends itself against Hamas.” DCI says that Israel Bonds “rank among Israel’s most valued economic and strategic resources” and “are a reliable and independent financia",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20260910__2294576554__v1__HighRes__RepublicansGatherInDallasForInauguralMidterm.jpg.jpg?itok=5oVav5Qt",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-30T22:00:12+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/weak-investment-texas-wants-divest-israel-bonds-and-halt-new-purchases"
+    },
+    {
+      "id": "5fa38765f182d3c6",
+      "title": "Satu orang tewas dan puluhan luka dalam serangan misil Houthi di Taiz, kata otoritas setempat.",
+      "description": "Salah satu orang mati dan puluhan orang terluka dalam pemukulan matahari Houthi pada kawasan residensial di Taiz, kata pihak pemerintah lokal. Di kota terbatas Yemen, pemukulan matahari terbang di kawasan Umm al-Qura di wilayah Wadi al-Qadi, kata pihak pemerintah lokal. Kedua kelompok, Houthi, tidak mengaku mengambil tanggung jawab atas pemukulan matahari terbang ini.\n\nPada hari ini, Yemeni government forces menyatakan bahwa mereka telah melakukan lebih dari 48 pemukulan matahari terbang terhadap posisi Houthi di wilayah Taiz, membantu menghancurkan beberapa mobil militer. Pemukulan matahari terbang ini ditujukan kepada koleksi Houthi, pusat militer dan depot armada, kata mereka. Foto-foto terkait terbang di kota terbatas ini ditunjukkan kepada Al Jazeera, seorang korresponden di kota terbatas ini menyatakan bahwa lebih dari 50 orang terluka atau mati.\n\nPada hari ini, pemukulan matahari terbang Houthi terbang di kawasan Umm al-Qura di wilayah Wadi al-Qadi, kata pihak pemerintah lokal. Kedua kelompok, Houthi, tidak mengaku mengambil tanggung jawab terhadap pemukulan matahari terbang ini.\n\nPada hari ini, pemakai armada pemerintah Yemen menyatakan bahwa mereka telah melakukan lebih dari 48 pemukulan matahari terbang terhadap posisi Houthi di wilayah Taiz, membantu membantahkan beberapa mobil militer. Pemukulan matahari terbang ini ditujukan kepada koleksi Houthi, pusat militer dan depot armada, kata mereka. Foto-foto terkait terbang di kota terbatas ini ditunjukkan kepada Al Jazeera, seorang korresponden di kota terbatas ini menyatakan bahwa lebih dari 50 orang terluka atau mati.\n\nPada hari ini, pemakai armada pemerintah Yemen menyatakan bahwa mereka telah melakukan lebih dari 48 pemukulan matahari terbang terhadap posisi Houthi di wilayah Taiz, membantahkan beberapa mobil militer. Pemukulan matahari terbang ini ditujukan kepada koleksi Houthi, pusat militer dan depot armada, kata mereka. Foto-foto terkait terbang di kota terbatas ini ditunjukkan kepada Al Jazeera, seo",
+      "originalTitle": "One killed and dozens wounded in Houthi missile attack on Taiz, local authorities say",
+      "originalDescription": "One killed and dozens wounded in Houthi missile attack on Taiz, local authorities say Amid the exchange of fire between the Houthis and Yemeni government forces in Yemen's blockaded city of Taiz, a missile hit a residential neighbourhood on Wednesday. At least one person was killed and 52 others wounded in an attack on a residential neighbourhood in the Wadi al-Qadi area, the Taiz governorate's Siege Affairs Office said. The local authority accused the Houthis of firing the missile at the Umm al-Qura neighbourhood in Wadi al-Qadi, while the group has not claimed responsibility. It said the wounded, aged between three and 75 and including women and children, were taken to al-Thawra General Hospital, many with shrapnel injuries. Meanwhile, Yemeni government forces said they had carried out more than 48 air strikes on Houthi positions in Taiz governorate, destroying several military vehicles. The strikes on many fronts targeted Houthi gatherings, military centres and weapons depots, they said. Footage appears to show the aftermath of a ballistic missile strike launched by the Houthis on Taiz in Yemen on Wednesday, killing and injuring civilians. An Aljazeera correspondent in the besieged city confirmed the strike and reported that 50 people have been killed or injured, citing a Yemeni medical source. The group have not confirmed responsibility for the attack — Middle East Eye (@MiddleEastEye) December 30, 2026",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261228__E3HC8UW__v2__HighRes__IranUsIsraelWarBillboard.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-30T21:55:25+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-dozens-wounded-houthi-missile-attack-taiz-local"
+    },
     {
       "id": "b0da5411ced76d67",
       "title": "7,700 rakyat Palestin di Tebing Barat ditahan Israel pada 2026",
@@ -286,6 +761,31 @@
       "region": "",
       "publishedAt": "2026-12-30T21:55:23+00:00",
       "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1782730/7700-rakyat-palestin-di-tebing-barat-ditahan-israel-pada-2026"
+    },
+    {
+      "id": "9296d84307d2d583",
+      "title": "Menteri Luar Negeri Saudi dan Bahrain bersama memimpin Rapat Eksekutif Dewan Koordinasi",
+      "description": "RIYADH — Menteri Luar Negeri Saudi, Pangeran Faisal bin Farhan, dan Menteri Luar Negeri Bahrain, Dr. Abdullatif Al Zayani, bersama‑sama memimpin rapat Komite Eksekutif Dewan Koordinasi Saudi‑Bahrain di kantor kementerian di Riyadh pada hari Rabu. Rapat tersebut dihadiri oleh anggota komite Menteri Negara dan Anggota Kabinet Dr. Essam bin Saeed serta Menteri Keuangan Mohammed Al‑Jadaan dari pihak Saudi, dan Menteri Keuangan dan Ekonomi Nasional Sheikh Salman bin Khalifa Al Khalifa serta Menteri Urusan Kabinet Hamad bin Faisal Al Malki dari pihak Bahrain. **media[2817965]** Rapat tersebut diselenggarakan sebagai bagian dari pekerjaan dewan, yang dipimpin bersama oleh Putra Mahkota dan Perdana Menteri Mohammed bin Salman serta Putra Mahkota dan Perdana Menteri Bahrain, Pangeran Salman bin Hamad Al Khalifa. Komite Eksekutif meninjau kinerja subkomite dewan untuk tahun 2025‑2026 dan melihat presentasi tentang kemajuan inisiatif bersama antara kedua negara serta hasil yang dicapai oleh subkomite dalam memenuhi target mereka dan melaksanakan inisiatif bersama. Komite tersebut menyetujui target untuk tahun 2027‑2028 dan inisiatif subkomite yang baru dibentuk. Komite juga mengarahkan ketua subkomite untuk menyelesaikan pelaksanaan inisiatif yang telah disepakati.",
+      "originalTitle": "Saudi, Bahraini foreign ministers co-chair Coordination Council Executive Meeting",
+      "originalDescription": "RIYADH — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan and Bahraini Minister of Foreign Affairs Dr. Abdullatif Al Zayani co-chaired a meeting of the Executive Committee of the Saudi-Bahraini Coordination Council at the ministry's headquarters in Riyadh on Wednesday.The meeting was attended by committee members Minister of State and Cabinet Member Dr. Essam bin Saeed and Minister of Finance Mohammed Al-Jadaan from the Saudi side, and Minister of Finance and National Economy Sheikh Salman bin Khalifa Al Khalifa and Minister of Cabinet Affairs Hamad bin Faisal Al Malki from the Bahraini side. **media[2817965]**The meeting was held as part of the work of the council, co-chaired by Crown Prince and Prime Minister Mohammed bin Salman and Bahrain's Crown Prince and Prime Minister Prince Salman bin Hamad Al Khalifa.The Executive Committee reviewed the performance of the council's subcommittees for 2025-2026 and viewed a presentation on the progress of joint initiatives between the two countries and the results achieved by the subcommittees in meeting their targets and implementing joint initiatives.The committee approved the targets for 2027-2028 and the initiatives of the newly established subcommittees. It also directed the subcommittee chairs to complete the implementation of the agreed-upon initiatives.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/31/2817966.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-30T21:30:25+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667341/saudi-arabia/saudi-bahraini-foreign-ministers-co-chair-coordination-council-executive-meeting"
     },
     {
       "id": "265aa8fa36628ff3",
@@ -815,13 +1315,13 @@
     {
       "id": "3eaa7cb8ff6be00b",
       "title": "Gerakan al-Nujaba Irak menerima perintah untuk membubarkan brigadenya",
-      "description": "Iraq's al-Nujaba movement accepts order to dismantle brigade Iraq 's Harakat Hezbollah al-Nujaba said on Wednesday that it respected the Iraqi premier's decision to integrate its brigade into government-sanctioned forces, but added it will remain committed to the “axis of resistance”. The group said in a statement that Iraqi Prime Minister Ali al-Zaidi's decision was \"a government matter to be respected... and is considered a natural step\", while adding that it would \"remain an integral part of the axis of resistance\". The “axis of resistance” includes Lebanon ’s Hezbollah, Iran , Yemen ’s Houthis and Iran-aligned Iraqi armed groups. An official document this week said Zaidi had \"ordered the dismantling of the 12th brigade of the Al-Nujaba movement and their integration\" into the Iraqi paramilitary umbrella group Hashd al-Shaabi, also known as the Popular Mobilisation forces. \"As long as the Iraqi government now believes that our mission concerning the Islamic State and confronting it has ended, and that the security forces are capable and self-sufficient, this pleases rather than troubles us, particularly since we have other major tasks to undertake,\" Nujaba said of the premier's order. Earlier this month, Zaidi ordered another group, Kataeb Hezbollah, to dismantle its brigades and for its fighters to be reassigned to other units within the Hashd, which the group resisted . Zaidi's military spokesman Sabah al-Numan said on Wednesday that \"the process of bringing weapons under exclusive state control and regulating them... will be completed before 30 June\".",
+      "description": "Gerakan al‑Nujaba Irak menerima perintah untuk membongkar brigade\n\nHarakat Hezbollah al‑Nujaba mengatakan pada Rabu bahwa mereka menghormati keputusan perdana menteri Irak untuk mengintegrasikan brigade mereka ke dalam pasukan yang disetujui pemerintah, namun menambahkan bahwa mereka akan tetap berkomitmen pada “poros perlawanan”. Kelompok tersebut menyatakan dalam sebuah pernyataan bahwa keputusan Perdana Menteri Irak Ali al‑Zaidi adalah “urusan pemerintah yang harus dihormati… dan dianggap sebagai langkah alami”, sambil menambahkan bahwa mereka akan “tetap menjadi bagian integral dari poros perlawanan”. “Poros perlawanan” mencakup Hezbollah Lebanon, Iran, Houthis Yaman, dan kelompok bersenjata Irak yang bersekutu dengan Iran. Sebuah dokumen resmi minggu ini menyatakan bahwa Zaidi telah “memerintahkan pembongkaran brigade ke‑12 dari gerakan al‑Nujaba dan integrasinya” ke dalam kelompok payung paramiliter Irak Hashd al‑Shaabi, yang juga dikenal sebagai Pasukan Mobilisasi Populer.\n\n“Selama pemerintah Irak kini percaya bahwa misi kami terkait Negara Islam dan penanggulangannya telah berakhir, dan bahwa pasukan keamanan mampu serta mandiri, hal ini menyenangkan kami daripada mengganggu, terutama karena kami memiliki tugas besar lain yang harus dilaksanakan,” kata Nujaba mengenai perintah perdana menteri tersebut.\n\nAwal bulan ini, Zaidi memerintahkan kelompok lain, Kataeb Hezbollah, untuk membongkar brigade mereka dan menugaskan kembali pejuangnya ke unit lain dalam Hashd, yang ditolak oleh kelompok tersebut. Juru bicara militer Zaidi, Sabah al‑Numan, mengatakan pada Rabu bahwa “proses penyerahan senjata di bawah kontrol eksklusif negara dan regulasinya… akan selesai sebelum 30 Juni”.",
       "originalTitle": "Iraq's al-Nujaba movement accepts order to dismantle brigade",
       "originalDescription": "Iraq's al-Nujaba movement accepts order to dismantle brigade Iraq 's Harakat Hezbollah al-Nujaba said on Wednesday that it respected the Iraqi premier's decision to integrate its brigade into government-sanctioned forces, but added it will remain committed to the “axis of resistance”. The group said in a statement that Iraqi Prime Minister Ali al-Zaidi's decision was \"a government matter to be respected... and is considered a natural step\", while adding that it would \"remain an integral part of the axis of resistance\". The “axis of resistance” includes Lebanon ’s Hezbollah, Iran , Yemen ’s Houthis and Iran-aligned Iraqi armed groups. An official document this week said Zaidi had \"ordered the dismantling of the 12th brigade of the Al-Nujaba movement and their integration\" into the Iraqi paramilitary umbrella group Hashd al-Shaabi, also known as the Popular Mobilisation forces. \"As long as the Iraqi government now believes that our mission concerning the Islamic State and confronting it has ended, and that the security forces are capable and self-sufficient, this pleases rather than troubles us, particularly since we have other major tasks to undertake,\" Nujaba said of the premier's order. Earlier this month, Zaidi ordered another group, Kataeb Hezbollah, to dismantle its brigades and for its fighters to be reassigned to other units within the Hashd, which the group resisted . Zaidi's military spokesman Sabah al-Numan said on Wednesday that \"the process of bringing weapons under exclusive state control and regulating them... will be completed before 30 June\".",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261228__E3HC8UW__v2__HighRes__IranUsIsraelWarBillboard.jpg",
       "category": "Internasional Islam",
       "tags": [
@@ -892,13 +1392,13 @@
     {
       "id": "be48a9a7ec177f1c",
       "title": "الحوثيين يدعون أنهم هاجموا أربعة مواقع في أنحاء المملكة العربية السعودية",
-      "description": "Houthis say they attacked four sites across Saudi Arabia Yemen's Houthis said on Wednesday they had carried out four military operations targeting sites across Saudi Arabia, including a power station in Riyadh, Jeddah port, Jazan Economic Port and Abha International Airport. Saudi Arabia did not immediately confirm the Houthi statement.",
+      "description": "الحوثيين يعلنون عن هجوم على أربعة مواقع في المملكة العربية السعودية أعلن الحوثيون اليمنيون يوم الأربعاء أنهم نفذوا أربع عمليات عسكرية استهدفت مواقع في المملكة العربية السعودية، بما في ذلك محطة كهرباء في الرياض وميناء جدة ومنفذ جازان الاقتصادي ومطار أبها الدولي. لم تؤكد المملكة العربية السعودية بيان الحوثيين بشكل فوري.",
       "originalTitle": "Houthis say they attacked four sites across Saudi Arabia",
       "originalDescription": "Houthis say they attacked four sites across Saudi Arabia Yemen's Houthis said on Wednesday they had carried out four military operations targeting sites across Saudi Arabia, including a power station in Riyadh, Jeddah port, Jazan Economic Port and Abha International Airport. Saudi Arabia did not immediately confirm the Houthi statement.",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261228__E3HC8UW__v2__HighRes__IranUsIsraelWarBillboard.jpg",
       "category": "Arab Saudi",
       "tags": [
@@ -913,6 +1413,31 @@
       "region": "",
       "publishedAt": "2026-12-30T17:07:03+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia"
+    },
+    {
+      "id": "6813544a707c903d",
+      "title": "Militer Israel mengatakan mereka menabrak pengiriman senjata di Lebanon yang ditujukan untuk Hezbollah.",
+      "description": "Militer Israel menyatakan telah menyerang pengiriman senjata di Lebanon yang ditujukan untuk Hezbollah. Militer Israel mengatakan pada hari Rabu bahwa mereka telah menyerang sebuah pengiriman senjata di kota Tripoli di Lebanon utara yang ditujukan untuk Hezbollah. Mereka menyatakan bahwa sebuah kendaraan sipil sedang mengangkut kiriman senjata tersebut. Kantor berita negara Lebanon melaporkan tidak ada korban jiwa dalam insiden tersebut, dan menambahkan bahwa sebuah drone Israel menargetkan bus penumpang yang membawa pelat nomor Suriah di jalan raya Tripoli. Menurut media Lebanon, serangan awal nyaris mengenai bus, yang menyebabkan para penumpang melarikan diri sebelum serangan kedua terjadi. Tidak ada komentar segera dari Hezbollah mengenai insiden tersebut. Insiden ini terjadi beberapa hari setelah Israel membunuh kepala staf militer Hezbollah dalam sebuah serangan di selatan Beirut. Prajurit-prajurit tentara Lebanon memeriksa bus yang hangus terbakar setelah serangan Israel, di Tripoli, Lebanon, 30 Desember 2026 (Walid Saleh/Reuters)",
+      "originalTitle": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+      "originalDescription": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah The Israeli military said on Wednesday it had struck a weapons shipment in the northern Lebanese city of Tripoli that was intended for Hezbollah. It said a civilian vehicle had been transporting the arms consignment. Lebanon's state news agency said no casualties were reported in the incident, adding that an Israeli drone had targeted a passenger bus bearing Syrian licence plates on the Tripoli highway. An initial strike narrowly missed the bus, prompting passengers to flee before a second hit, according to Lebanese media. There was no immediate comment from Hezbollah on the incident. It comes days after Israel killed Hezbollah's military chief of staff in a strike south of Beirut. Lebanese army soldiers inspect a burnt-out bus following an Israeli strike, in Tripoli, Lebanon, 30 December 2026 (Walid Saleh/Reuters)",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/tripoli_0.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-30T17:00:08+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended"
     },
     {
       "id": "1d540442a5966ded",
@@ -1142,12 +1667,12 @@
     },
     {
       "id": "fe124c6965cb03cc",
-      "title": "Democrats won Congress in 2026, but do not count on them to end Trump's wars in 2027",
+      "title": "Demokrat memenangkan Kongres pada tahun 2026, tetapi jangan berharap mereka akan mengakhiri perang-perang Trump pada tahun 2027.",
       "description": "Democrats won Congress in 2026, but do not count on them to end Trump's wars in 2027 Submitted by Marco Carnelos on Tue, 12/29/2026 - 08:35 Most of the party's representatives voted to continue funding military operations against Iran, while its leaders push for a harder line on Russia and China US Senate Democratic Leader Chuck Schumer speaks alongside other party leaders on Capitol Hill in Washington on 18 December 2026 (Evelyn Hockstein/Reuters) Off Three main events marked 2026: the US - Israeli war on Iran , the Israeli elections on 27 October and the US midterms on 3 November. The war shaped the outcome of both elections, but the midterms were the most impactful of the three. Democrats won both chambers of Congress by historic margins, securing a 56-44 majority in the Senate and 260 seats in the House. The party's leadership contests were settled in favour of its die-hard traditional wing. Chuck Schumer was confirmed at the helm in the Senate, while Hakeem Jeffries is set to become speaker of the House. Congress will no longer be a spectator to US President Donald Trump's foreign policy. Through committees, budget approvals and hearings, it will shape that policy on four fronts: Iran , Israel- Palestine , Russia-Ukraine and China . December has already shown what that will look like. It was the outgoing, Republican-led Congress that overrode Trump's veto of a second bill on the release of the Epstein files , the first override of his second term. It also unanimously passed a bill that would make chip export controls on China law. The Democratic left lost the leadership fight, but not yet the argument The affair involving Nvidia's co-founder, Jensen Huang, had already made clear in the previous weeks that congressional pressure will be strongest on China policy. The Democratic left, which had a strong role in the victory, lost the leadership fight, but not yet the argument. The Senate contest was about whether the leader answers to insiders, among whom Schumer",
       "originalTitle": "Democrats won Congress in 2026, but do not count on them to end Trump's wars in 2027",
       "originalDescription": "Democrats won Congress in 2026, but do not count on them to end Trump's wars in 2027 Submitted by Marco Carnelos on Tue, 12/29/2026 - 08:35 Most of the party's representatives voted to continue funding military operations against Iran, while its leaders push for a harder line on Russia and China US Senate Democratic Leader Chuck Schumer speaks alongside other party leaders on Capitol Hill in Washington on 18 December 2026 (Evelyn Hockstein/Reuters) Off Three main events marked 2026: the US - Israeli war on Iran , the Israeli elections on 27 October and the US midterms on 3 November. The war shaped the outcome of both elections, but the midterms were the most impactful of the three. Democrats won both chambers of Congress by historic margins, securing a 56-44 majority in the Senate and 260 seats in the House. The party's leadership contests were settled in favour of its die-hard traditional wing. Chuck Schumer was confirmed at the helm in the Senate, while Hakeem Jeffries is set to become speaker of the House. Congress will no longer be a spectator to US President Donald Trump's foreign policy. Through committees, budget approvals and hearings, it will shape that policy on four fronts: Iran , Israel- Palestine , Russia-Ukraine and China . December has already shown what that will look like. It was the outgoing, Republican-led Congress that overrode Trump's veto of a second bill on the release of the Epstein files , the first override of his second term. It also unanimously passed a bill that would make chip export controls on China law. The Democratic left lost the leadership fight, but not yet the argument The affair involving Nvidia's co-founder, Jensen Huang, had already made clear in the previous weeks that congressional pressure will be strongest on China policy. The Democratic left, which had a strong role in the victory, lost the leadership fight, but not yet the argument. The Senate contest was about whether the leader answers to insiders, among whom Schumer",
       "translated": false,
-      "translationStatus": "failed",
+      "translationStatus": "partial",
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/2026-12-18T183819Z_800615512_RC2HAPA05XCD_RTRMADP_3_USA-CONGRESS%281%29.jpg.jpg?itok=p5ChiqMe",
@@ -7809,11 +8334,11 @@
       "originalUrl": "https://www.islamiqate.com/1337/what-are-the-best-documentaries-on-the-sharia?show=12119"
     },
     {
-      "id": "7672e29feb32f28b",
-      "title": "Jawaban: Apa saja film dokumenter terbaik tentang Islam?",
-      "description": "Pada kesimpulan: Sebuah koleksi film yang baik membawa sebuah setiap bagian yang menceritakan kehidupan Muhammad (BBC, 2011) Dalam Mecca, dir. Anisa Mehdi (National Geographic, 2003) Ilmu dan Islam, dir. Jim Al-Khalili (BBC Four, 2009) The Judge, dir. Erika Cohn (2017)\n\nPada kesimpulan:\n\nUntuk mengenal Muhammad, lihat film-film yang menceritakan kehidupan Muhammad (BBC, 2011) Dalam Mecca, dir. Anisa Mehdi (National Geographic, 2003) Ilmu dan Islam, dir. Jim Al-Khalili (BBC Four, 2009) The Judge, dir. Erika Cohn (2017)\n\nUntuk mengenal kehidupan Muhammad, lihat film-film yang menceritakan kehidupan Muhammad (BBC, 2011) Dalam Mecca, dir. Anisa Mehdi (National Geographic, 2003) Ilmu dan Islam, dir. Jim Al-Khalili (BBC Four, 2009) The Judge, dir. Erika Cohn (2017)\n\nUntuk mengenal kehidupan Muhammad, lihat film-film yang menceritakan kehidupan Muhammad (BBC, 2011) Dalam Mecca, dir. Anisa Mehdi (National Geographic, 2003) Ilmu dan Islam, dir. Jim Al-Khalili (BBC Four, 2009) The Judge, dir. Erika Cohn (2017)\n\nUntuk mengenal kehidupan Muhammad, lihat film-film yang menceritakan kehidupan Muhammad (BBC, 2011) Dalam Mecca, dir. Anisa Mehdi (National Geographic, 2003) Ilmu dan Islam, dir. Jim Al-Khalili (BBC Four, 2009) The Judge, dir. Erika Cohn (2017)\n\nUntuk mengenal kehidupan Muhammad, lihat film-film yang menceritakan kehidupan Muhammad (BBC, 2011) Dalam Mecca, dir. Anisa Mehdi (National Geographic, 2003) Ilmu dan Islam, dir. Jim Al-Khalili (BBC Four, 2009) The Judge, dir. Erika Cohn (2017)\n\nUntuk mengenal kehidupan Muhammad, lihat film-film yang menceritakan kehidupan Muhammad (BBC, 2011) Dalam Mecca, dir. Anisa Mehdi (National Geographic, 2003) Ilmu dan Islam, dir. Jim Al-Khalili (BBC Four, 2009) The Judge, dir. Erika Cohn (2017)\n\nUntuk mengenal kehidupan Muhammad, lihat film-film yang menceritakan kehidupan Muhammad (BBC, 2011) Dalam Mecca, dir. Anisa Mehdi (National Geographic, 2003) Ilmu dan Islam, dir. Jim Al-Khalili (BBC Four, 2009) The Judge, dir. Erika Cohn (2017)\n",
-      "originalTitle": "Answered: What are the best documentaries on Islam?",
-      "originalDescription": "In a Nutshell : A good first set is The Life of Muhammad (BBC, 2011), Inside Mecca (National Geographic, 2003), Science and Islam (BBC, 2009) and The Judge (2017). Between them they cover the Prophet, worship, learning and law. - They are introductions, not sources of religious rulings. - Each reflects the choices of its makers. - A teacher and the Qur'an itself should come first. The life of the Prophet The Life of Muhammad is a three-part BBC series presented by the journalist Rageh Omaar and dating from 2011. Its episodes are The Seeker, Holy Wars and Holy Peace. The story is followed from Mecca to Medina and Jerusalem, with contributions from scholars who hold differing views. It is a fair-minded introduction for a general audience. A Muslim will not agree with every commentator, and some are not believers. That is part of its use, since it shows the questions which non-Muslims ask. It should lead on to a reliable sira, where accounts are weighed by scholars of the tradition. Worship Inside Mecca , directed by Anisa Mehdi, follows three pilgrims from different countries and backgrounds through the hajj. It conveys what no explanation on paper quite can: the scale of the gathering, the effort it asks and the equality of people in simple white cloth. It is short and suits families. It is not a manual for pilgrims, and much has changed at the holy sites since 2003. For the meaning of the rites, read the Qur'an (2:196-203 and 22:26-37) and study with a teacher. A film shows what people do; it can only hint at why they weep as they do it. Learning Science and Islam , presented by the physicist Jim Al-Khalili, was broadcast on BBC Four in 2009 in three parts: The Language of Science, The Empire of Reason and The Power of Doubt. He travels through several countries to describe work in mathematics, optics, astronomy and medicine between the eighth and fourteenth centuries. It is excellent on Ibn al-Haytham and al-Biruni and on the translation of earlier learning into Ar",
+      "id": "feb810c34a7d6be7",
+      "title": "Terjawab: Apa saja dokumenter terbaik tentang Irak?",
+      "description": "Pemikiran Umum: \"Sebelum kita mulai, kita harus mengetahui bahwa Once Upon a Time in Iraq (2020) adalah seri episodial yang dipersembahkan oleh James Bluemel, di narasumber oleh Andy Serkis, dan ditayangkan pada BBC Two pada Juli 2020. Seri ini mengambil pandangan dari pengalaman pribadinya orang-orang di Iraq setelah perang 2003 dan bagaimana pengalaman mereka menyebabkan kehidupan di negara itu menjadi tidak stabil. Seri ini menggunakan pengalaman pribadinya penggunaan kasus-kasus yang menyebabkan kehidupan di Iraq menjadi tidak stabil. Seri ini tidak cocok untuk anak-anak dan harus dipertimbangkan dengan seri yang berikutnya yang menyediakan suara yang seringkali hilang dalam seri ini.\n\n\"No End in Sight\" (2007) adalah film yang disajikan oleh Charles Ferguson dan ditayangkan pada PBS. Film ini menceritakan tentang pembuatan keputusan di Amerika Serikat yang mempengaruhi kehidupan di Iraq setelah perang 2003. Film ini menyebabkan penggunaan kasus-kasus yang menyebabkan kehidupan di Iraq menjadi tidak stabil. Film ini tidak cocok untuk anak-anak dan harus dipertimbangkan dengan seri yang berikutnya yang menyediakan suara yang seringkali hilang dalam film ini.\n\n\"Letters from Baghdad\" (2016) adalah film yang disajikan oleh Sabine Krayenbühl dan Zeva Oelbaum. Film ini menceritakan tentang pengembangan negara di Iraq setelah perang 2003 dan bagaimana kehidupan di negara itu menjadi tidak stabil. Film ini tidak cocok untuk anak-anak dan harus dipertimbangkan dengan seri yang berikutnya yang menyediakan suara yang seringkali hilang dalam film ini.\n\n\"No End in Sight\" (2007) adalah film yang disajikan oleh Charles Ferguson dan ditayangkan pada PBS. Film ini menceritakan tentang pembuatan keputusan di Amerika Serikat yang mempengaruhi kehidupan di Irak setelah perang 2003 dan bagaimana kehidupan di negara itu menjadi tidak stabil. Film ini tidak cocok untuk anak-anak dan harus dipertimbangkan dengan seri yang berikutnya yang menyediakan suara yang seringkali hilang dalam fi",
+      "originalTitle": "Answered: What are the best documentaries about Iraq?",
+      "originalDescription": "In a Nutshell : The strongest single choice is Once Upon a Time in Iraq (2020), a five-part series built on the memories of Iraqis and foreigners who lived through the war of 2003 and after. Set beside it a film on the planning of the occupation and one on the making of the state a century ago. - Once Upon a Time in Iraq gives ordinary Iraqis the floor. - No End in Sight examines the decisions taken in Washington. - Letters from Baghdad goes back to the years after the First World War. Where to begin Once Upon a Time in Iraq was directed by James Bluemel, narrated by Andy Serkis and broadcast on BBC Two in July 2020. Its five episodes are entitled War, Insurgency, Fallujah, Saddam and Legacy. A shorter two-hour version was shown in the United States by the programme Frontline . Its method is testimony. Iraqi civilians, soldiers, translators and journalists describe what they saw, with little commentary laid over them. A viewer hears how hope at the fall of a dictator turned to fear, and how families paid for choices made far away. Bluemel also published a companion book of first-hand accounts. The series contains distressing scenes and is not suitable for children. The occupation No End in Sight , directed by Charles Ferguson and released in 2007, concentrates on the first months of the occupation. It draws on interviews with officials and officers who took part and asks how decisions on security, the army and the civil service fed the violence which followed. It is an argued film with a clear case: that the disorder owed much to poor planning and to orders such as the dissolving of the Iraqi army. That case is widely shared, although those criticised have their own account. Its focus is American decision-making, so Iraqi society appears mainly as the place where the consequences fell. Watch it with the first series, which supplies the voices that it lacks. The making of the state Letters from Baghdad , made by Sabine Krayenbühl and Zeva Oelbaum and released in 2016",
       "translated": true,
       "translationStatus": "success",
       "originalLanguage": "en",
@@ -7822,6 +8347,7 @@
       "category": "Arab Saudi",
       "tags": [
         "Arab Saudi",
+        "Al-Qur'an dan Hadis",
         "Haji dan Umrah",
         "Palestina",
         "Masjid dan Peradaban"
@@ -7834,7 +8360,7 @@
       "sourceCountry": "International",
       "region": "",
       "publishedAt": "2026-12-28T19:41:41+00:00",
-      "originalUrl": "https://www.islamiqate.com/1120/what-are-the-best-documentaries-on-saudi-arabia?show=12111"
+      "originalUrl": "https://www.islamiqate.com/1326/what-are-the-best-documentaries-about-iraq?show=12113"
     },
     {
       "id": "ed2cc89ab8fddd8d",
@@ -12366,535 +12892,6 @@
       "region": "",
       "publishedAt": "2026-12-27T16:21:03+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/667257/saudi-arabia/saudi-omani-coordination-council-discuss-bolstering-bilateral-cooperation"
-    },
-    {
-      "id": "ed6d9cb6187f9aca",
-      "title": "Pernyataan Arab Saudi dan 5 negara: Masuknya personel bersenjata Pasukan Dukungan Cepat dari Ethiopia ke Sudan menimbulkan dampak serius",
-      "description": "Arab Saudi, Mesir, Kuwait, Pakistan, Qatar, dan Turki menyatakan keprihatinan mendalam atas masuknya personel bersenjata Pasukan Dukungan Cepat dari wilayah Ethiopia ke Sudan serta potensi eskalasi militer yang ditimbulkannya.",
-      "originalTitle": "Pernyataan Arab Saudi dan 5 negara: Masuknya personel bersenjata Pasukan Dukungan Cepat dari Ethiopia ke Sudan menimbulkan dampak serius",
-      "originalDescription": "Arab Saudi, Mesir, Kuwait, Pakistan, Qatar, dan Turki menyatakan keprihatinan mendalam atas masuknya personel bersenjata Pasukan Dukungan Cepat dari wilayah Ethiopia ke Sudan serta potensi eskalasi militer yang ditimbulkannya.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-generated/2026-12/ajel-tpl-ai-generated-1798388623868-nHhpZdLK.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-27T16:20:34+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/n7befg9l4"
-    },
-    {
-      "id": "78b2dc1bb044c1d3",
-      "title": "Dewan Koordinasi Saudi-Oman Setujui Pembentukan Komite Transportasi dan Layanan Logistik",
-      "description": "Dewan Koordinasi Saudi-Oman dalam pertemuan keempatnya di Riyadh menyetujui pembentukan Komite Transportasi dan Layanan Logistik, sasaran komite-komitenya, serta menetapkan inisiatif prioritas untuk tahap mendatang.",
-      "originalTitle": "Dewan Koordinasi Saudi-Oman Setujui Pembentukan Komite Transportasi dan Layanan Logistik",
-      "originalDescription": "Dewan Koordinasi Saudi-Oman dalam pertemuan keempatnya di Riyadh menyetujui pembentukan Komite Transportasi dan Layanan Logistik, sasaran komite-komitenya, serta menetapkan inisiatif prioritas untuk tahap mendatang.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798383927457-KCAwhaT_.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-27T16:14:25+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/r66glgp67"
-    },
-    {
-      "id": "cb64f930476eaa1b",
-      "title": "Sebelas orang tewas dalam serangan Arab Saudi di Yaman, menurut televisi yang dikelola Houthi",
-      "description": "Dua belas orang mati dan dua puluh dua orang terluka karena pembangkang Saudi Arabian pada pembangkang Houthi di TV Al Masirah pada hari Sabtu. TV Al Masirah tidak menyatakan waktu atau kondisi kejadian tersebut.",
-      "originalTitle": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
-      "originalDescription": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports Eleven people were killed and 21 were wounded in Yemen in what Houthi-run Al Masirah TV said on Sunday was a Saudi strike on a market in the country's Taiz governorate. Al Masirah did not specify when the attack occurred.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261226__E3FH764__v1__MidRes__LebanonIsraelConflictHezbollah.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-27T16:09:40+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports"
-    },
-    {
-      "id": "a50925530bb7beb0",
-      "title": "Kasus Penipuan Tiket BTS dalam Angka: Total Laporan, Kerugian Miliaran",
-      "description": "Kasus penipuan tiket konser BTS di Jakarta mengemuka hingga kerugian korban lebih dari Rp 1,8 miliar. Polisi mendalami modus dan aliran dana pelaku.",
-      "originalTitle": "Kasus Penipuan Tiket BTS dalam Angka: Total Laporan, Kerugian Miliaran",
-      "originalDescription": "Kasus penipuan tiket konser BTS di Jakarta mengemuka hingga kerugian korban lebih dari Rp 1,8 miliar. Polisi mendalami modus dan aliran dana pelaku.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/02/sebanyak-2820-personel-dilibatkan-pengamanan-pertandingan-fifa-asean-cup-2026-antara-vietnam-melawan-pakistan-di-stadion-gbk-d-1790936115266_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-27T16:02:32+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8816079/kasus-penipuan-tiket-bts-dalam-angka-total-laporan-kerugian-miliaran"
-    },
-    {
-      "id": "bb020b4d33ef2c11",
-      "title": "Terutama efek samping obat, Badan Pengawas Obat dan Makanan Saudi sediakan 3 layanan pelaporan produk medis melalui Tawakkalna",
-      "description": "Badan Pengawas Obat dan Makanan Saudi menyediakan 3 layanan digital melalui aplikasi Tawakkalna untuk melaporkan efek samping dan masalah mutu obat, kosmetik, serta alat kesehatan.",
-      "originalTitle": "Terutama efek samping obat, Badan Pengawas Obat dan Makanan Saudi sediakan 3 layanan pelaporan produk medis melalui Tawakkalna",
-      "originalDescription": "Badan Pengawas Obat dan Makanan Saudi menyediakan 3 layanan digital melalui aplikasi Tawakkalna untuk melaporkan efek samping dan masalah mutu obat, kosmetik, serta alat kesehatan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798379127859-h1yyx20t.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-27T15:45:17+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/17y34baah"
-    },
-    {
-      "id": "b0aece5b289a77dc",
-      "title": "“Bus Sesuai Permintaan” di Riyadh Raih Peringkat Kedua Dunia dalam Inovasi Teknologi Kota Cerdas",
-      "description": "Layanan “Bus Sesuai Permintaan”, bagian dari sistem transportasi umum Riyadh, meraih peringkat kedua dunia kategori inovasi teknologi kota cerdas dalam Seoul Smart City Prize.",
-      "originalTitle": "“Bus Sesuai Permintaan” di Riyadh Raih Peringkat Kedua Dunia dalam Inovasi Teknologi Kota Cerdas",
-      "originalDescription": "Layanan “Bus Sesuai Permintaan”, bagian dari sistem transportasi umum Riyadh, meraih peringkat kedua dunia kategori inovasi teknologi kota cerdas dalam Seoul Smart City Prize.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798386194867-J94m18J6.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-27T15:43:38+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1xqw9js75"
-    },
-    {
-      "id": "56c566510c7e6ac0",
-      "title": "Konsultan: Kunjungan ke klinik kejiwaan dirahasiakan berdasarkan hukum, pembocoran rahasia pasien bisa dihukum penjara",
-      "description": "Konsultan psikiatri dan asisten profesor klinis, Dr. Abdulilah Al-Hadithi, menegaskan bahwa kerahasiaan kunjungan ke klinik kejiwaan di Arab Saudi dijamin hukum demi menjaga privasi pasien dan melindungi informasi medis mereka.",
-      "originalTitle": "Konsultan: Kunjungan ke klinik kejiwaan dirahasiakan berdasarkan hukum, pembocoran rahasia pasien bisa dihukum penjara",
-      "originalDescription": "Konsultan psikiatri dan asisten profesor klinis, Dr. Abdulilah Al-Hadithi, menegaskan bahwa kerahasiaan kunjungan ke klinik kejiwaan di Arab Saudi dijamin hukum demi menjaga privasi pasien dan melindungi informasi medis mereka.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798385872505-wcsp8SFi.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-27T15:38:22+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ypcfens25"
-    },
-    {
-      "id": "de91c2cad46c8f15",
-      "title": "Jasa Raharja pastikan layanan santunan korban laka lantas optimal",
-      "description": "Direktur Operasional PT Jasa Raharja (Persero), Ariyandi, mengatakan pihaknya memastikan untuk mengoptimalkan pelayanan ...",
-      "originalTitle": "Jasa Raharja pastikan layanan santunan korban laka lantas optimal",
-      "originalDescription": "Direktur Operasional PT Jasa Raharja (Persero), Ariyandi, mengatakan pihaknya memastikan untuk mengoptimalkan pelayanan ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/WhatsApp-Image-2026-12-27-at-21.32.33.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-27T15:21:11+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5939060/jasa-raharja-pastikan-layanan-santunan-korban-laka-lantas-optimal"
-    },
-    {
-      "id": "938cda6639411471",
-      "title": "Pasukan Israel membunuh gadis muda di Gaza tengah.",
-      "description": "Pasukan Israel membunuh gadis muda di Gaza tengah. Pasukan Israel telah menewaskan seorang gadis Palestina muda di Gaza tengah, menurut agensi berita Palestina Wafa. Gadis itu tewas akibat tembakan Israel di timur Deir el-Balah pada hari Minggu, lapor Wafa. Hal ini meningkatkan jumlah warga Palestina yang tewas oleh Israel sejak gencatan senjata yang disebut pada Oktober 2025 menjadi 6,654.",
-      "originalTitle": "Israeli forces kill young girl in central Gaza",
-      "originalDescription": "Israeli forces kill young girl in central Gaza Israeli forces have killed a young Palestinian girl in central Gaza, according to the Palestinian news agency Wafa. The girl was killed by Israeli gunfire east of Deir el-Balah on Sunday, Wafa reported. This brings the number of Palestinians killed by Israel since the so-called ceasefire in October 2025 to 6,654.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20gather%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%20December%2026%2C%202026%20afp.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-27T15:15:22+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-young-girl-central-gaza"
-    },
-    {
-      "id": "aa8efaf995404dd3",
-      "title": "Wakil Gubernur wilayah Riyadh salatkan dua perempuan yang gugur dalam serangan milisi teroris Houthi terhadap objek sipil",
-      "description": "Wakil Gubernur wilayah Riyadh menyalatkan dua perempuan yang gugur dalam serangan milisi teroris Houthi terhadap objek sipil di Riyadh, di Masjid Al-Rajhi, serta menyampaikan belasungkawa kepemimpinan kepada keluarga mereka.",
-      "originalTitle": "Wakil Gubernur wilayah Riyadh salatkan dua perempuan yang gugur dalam serangan milisi teroris Houthi terhadap objek sipil",
-      "originalDescription": "Wakil Gubernur wilayah Riyadh menyalatkan dua perempuan yang gugur dalam serangan milisi teroris Houthi terhadap objek sipil di Riyadh, di Masjid Al-Rajhi, serta menyampaikan belasungkawa kepemimpinan kepada keluarga mereka.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798383626122-1yNlE43r.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-27T15:14:09+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/bb42arucq"
-    },
-    {
-      "id": "8653083f91ca5687",
-      "title": "Wakil Emir Riyadh Menunaikan Shalat Jenazah untuk Dua Wanita yang Tewas dalam Serangan Teroris Houthi",
-      "description": "Riadh - Pejabat Kepala Mabarat Al-Islam (PKS) Mukhtar Al-Issa mengatakan bahwa pembarisan Houthi militias tersebut merupakan penggangguan terhadap nilai-nilai agama, hukum internasional dan norma manusia. Ia menyatakan bahwa pembarisan militias ini mencoba mencari tujuan milik pengawasan pembarisan militias tersebut.\n\nPKS Mukhtar Al-Issa mengatakan bahwa Houthi militias ini merupakan penggangguan terhadap nilai-nilai agama, hukum internasional dan norma manusia. Ia menyatakan bahwa pembarisan militias ini mencoba mencari tujuan milik pengawasan pembarisan militias tersebut.\n\nPejabat Kepala Mabarat Al-Islam (PKS) Mukhtar Al-Issa mengatakan bahwa pembarisan Houthi militias ini merupakan penggangguan terhadap nilai-nilai agama, hukum internasional dan norma manusia. Ia menyatakan bahwa pembarisan militias ini mencoba mencari tujuan milik pengawasan pembarisan militias tersebut.\n\nPKS Mukhtar Al-Issa mengatakan bahwa pembarisan Houthi militias ini merupakan penggangguan terhadap nilai-nilai agama, hukum internasional dan norma manusia. Ia menyatakan bahwa pembarisan militias ini mencoba mencari tujuan milik pengawasan pembarisan militias tersebut.\n\nPejabat Kepala Mabarat Al-Islam (PKS) Mukhtar Al-Issa mengatakan bahwa pembarisan Houthi militias ini merupakan penggangguan terhadap nilai-nilai agama, hukum internasional dan norma manusia. Ia menyatakan bahwa pembarisan militias ini mencoba mencari tujuan milik pengawasan pembarisan militias tersebut.\n\nPejabat Kepala Mabarat Al-Islam (PKS) Mukhtar Al-Issa mengatakan bahwa pembarisan Houthi militias ini merupakan penggangguan terhadap nilai-nilai agama, hukum internasional dan norma manusia. Ia menyatakan bahwa pembarisan militias ini mencoba mencari tujuan milik pengawasan pembarisan militias tersebut.\n\nPejabat Kepala Mabarat Al-Islam (PKS) Mukhtar Al-Issa mengatakan bahwa pembarisan Houthi militias ini merupakan penggangguan terhadap nilai-nilai agama, hukum internasional dan norma manusia. Ia menyatakan bahwa pembarisan m",
-      "originalTitle": "Riyadh deputy emir performs funeral prayers for two women killed in Houthi terrorist attack",
-      "originalDescription": "RIYADH — Riyadh Deputy Emir Prince Mohammed bin Abdulrahman performed funeral prayers on Sunday for two women killed in the terrorist Houthi militia’s attack targeting civilian facilities in Riyadh.The funeral prayers for Egyptian national Rania Mohammed Gad Abdel Rabbo and Syrian national Fatima Ahmed Tarou were held at Al-Rajhi Mosque in Riyadh following the Asr prayer.Egyptian Ambassador to Saudi Arabia Hatem Abdel Qader, Syrian Consul General Mohammed Nahed Mahayri, relatives of the two victims, officials and a number of citizens joined the deputy emir in performing the prayers.Following the prayers, Prince Mohammed conveyed the condolences and sympathies of Custodian of the Two Holy Mosques King Salman and Crown Prince and Prime Minister Mohammed bin Salman to the families of the two victims.He prayed for Allah to grant the deceased mercy and eternal peace and to preserve the Kingdom’s security and stability under its leadership.The families expressed their gratitude and appreciation to the Saudi leadership for its condolences and the care and support extended to the families of the victims. They also thanked the deputy emir for his condolences and sympathy.The two women were killed and 24 other people were injured by falling debris following the interception and destruction of a Houthi missile targeting the Riyadh region. Widespread condemnation of Houthi attacks Gulf and Arab countries, as well as regional and international organizations, condemned the continued Houthi attacks against Saudi Arabia, calling for decisive international action to halt the attacks and hold those responsible accountable.Kuwait, Qatar, the United Arab Emirates and Bahrain described the attack as a flagrant violation of Saudi Arabia’s sovereignty and a breach of international law and international humanitarian law.They reaffirmed their full solidarity with Saudi Arabia and support for all measures taken by the Kingdom to safeguard its sovereignty, security and stability, stressing th",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/27/2816109.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Internasional Islam",
-        "Haji dan Umrah",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-27T15:13:20+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667255/saudi-arabia/riyadh-deputy-emir-performs-funeral-prayers-for-victims-of-houthi-terrorist-attack"
-    },
-    {
-      "id": "4b36a7496700c57c",
-      "title": "Houthis menyerang stasiun listrik di Jeddah, Arab Saudi.",
-      "description": "Houthis menyerang pabrik listrik di Jeddah, Arab Saudi Mengenai ini, pengungsi pemimpin Saudi Arabian, Major General Turki al-Maliki, menyatakan bahwa salah satu pengumpulan Houthi menghancurkan listrik di Jeddah, salah satu kota terbesar di negara tersebut. Al-Maliki juga menyatakan bahwa dua missil telah diserang dan disalahguna oleh kelompok tersebut pada hari Selasa.",
-      "originalTitle": "Houthis hit power station in Jeddah, Saudi Arabia",
-      "originalDescription": "Houthis hit power station in Jeddah, Saudi Arabia A Houthi missile has hit a transformer at a power station in Saudi Arabia, according to the spokesman for the Saudi-led coalition forces, Major General Turki al-Maliki. Al-Maliki said the missile hit a power station in Jeddah, which is one of the country's largest cities. The coalition said two missiles were intercepted and destroyed earlier on Sunday.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261226__E3FH764__v1__MidRes__LebanonIsraelConflictHezbollah.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-27T15:12:21+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia"
-    },
-    {
-      "id": "811eb5d649522ff7",
-      "title": "Jerusalem Daily: Israel membunuh seorang pemimpin Hezbollah saat protes di Tel Aviv",
-      "description": "Israel telah membunuh seorang komandan Hezbollah di Lebanon dan seorang pejabat Hamas di Gaza.",
-      "originalTitle": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-      "originalDescription": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798383581.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-27T15:00:43+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in"
-    },
-    {
-      "id": "1745caf1a379ab0f",
-      "title": "Keluarga sambut jenazah Prebet Muammar",
-      "description": "KOTA BHARU: “Abang sepatutnya pulang Rabu ini untuk beli kelengkapan sekolah adik-adik, namun hasrat itu tidak kesampaian apabila dia ditemukan lemas ketika bertugas,” kata Nur Faqihah Irdina Mohd Zawawi, 17.",
-      "originalTitle": "Keluarga sambut jenazah Prebet Muammar",
-      "originalDescription": "KOTA BHARU: “Abang sepatutnya pulang Rabu ini untuk beli kelengkapan sekolah adik-adik, namun hasrat itu tidak kesampaian apabila dia ditemukan lemas ketika bertugas,” kata Nur Faqihah Irdina Mohd Zawawi, 17.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/BH27PREBEK-O_BHfield_image_listing_featured_v2.var_1798354976.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-27T14:58:51+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1777790/keluarga-sambut-jenazah-prebet-muammar"
-    },
-    {
-      "id": "273dabb933c77cf5",
-      "title": "'Keinginan pertama adalah merasa aman': Pemuda Gaza menulis harapan mereka untuk 2027.",
-      "description": "Setelah beberapa tahun perang dan penyelesaian, warga Palestina muda sedang memulai untuk memulai kembali rutiner dan ambisi untuk tahun depan.",
-      "originalTitle": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-      "originalDescription": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A3149-copy-1798362947.jpeg?resize=1920%2C1440",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-27T14:54:31+00:00",
-      "originalUrl": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027"
-    },
-    {
-      "id": "a10dd44fb342aa10",
-      "title": "Penjaga Dua Masjid Suci Terbitkan Perintah Kerajaan untuk Menunjuk 5 Anggota Mahkamah Administratif Tertinggi di Diwan al-Mazalim",
-      "description": "Penjaga Dua Masjid Suci Raja Salman bin Abdulaziz Al Saud menerbitkan perintah kerajaan untuk menunjuk 5 hakim Diwan al-Mazalim berpangkat ketua pengadilan banding sebagai anggota Mahkamah Administratif Tertinggi.",
-      "originalTitle": "Penjaga Dua Masjid Suci Terbitkan Perintah Kerajaan untuk Menunjuk 5 Anggota Mahkamah Administratif Tertinggi di Diwan al-Mazalim",
-      "originalDescription": "Penjaga Dua Masjid Suci Raja Salman bin Abdulaziz Al Saud menerbitkan perintah kerajaan untuk menunjuk 5 hakim Diwan al-Mazalim berpangkat ketua pengadilan banding sebagai anggota Mahkamah Administratif Tertinggi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798382090669-AbsEVeU4.jpg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-27T14:35:22+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/rurjjm7ku"
-    },
-    {
-      "id": "e1a3a94aa91b8a67",
-      "title": "Dunia : Hampir 5.000 Mengungsi dari Kota Sudan di Perbatasan Ethiopia dalam 1 Hari: UN",
-      "description": "KHARTOUM/ISTANBUL, Dec 27 (Bernama-Anadolu) -- Hampir 5,000 orang melarikan diri dari Gallabat, sebuah kota di perbatasan Sudan dengan Ethiopia, dalam satu hari karena keamanan memburuk, lapor Anadolu Ajansi, mengutip International Organisation for Migration (IOM) pada hari Sabtu.",
-      "originalTitle": "World : Nearly 5,000 Flee Sudanese Town On Ethiopian Border In 1 Day: UN",
-      "originalDescription": "KHARTOUM/ISTANBUL, Dec 27 (Bernama-Anadolu) -- Nearly 5,000 people fled Gallabat, a town on Sudan’s border with Ethiopia, in a single day as security deteriorated, Anadolu Ajansi reported, quoting the International Organisation for Migration (IOM) on Saturday.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.bernama.com/storage/photos/1c315735e008450d0824aa22f11e79d76af14f665ed3e-medium",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-27T14:34:55.138402+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2652426"
-    },
-    {
-      "id": "95400dfeb282f630",
-      "title": "Umum: Sultan Pahang Kunjungi Korban Banjir di Kuantan",
-      "description": "KUANTAN, Dec 27 (Bernama) -- Sultan Pahang, Al‑Sultan Abdullah Ri'ayatuddin Al‑Mustafa Billah Shah, mengunjungi warga Kuantan yang terdampak banjir di pusat‑pusat bantuan sementara di sini hari ini.",
-      "originalTitle": "General : Sultan Of Pahang Visits Flood Victims In Kuantan",
-      "originalDescription": "KUANTAN, Dec 27 (Bernama) -- The Sultan of Pahang, Al-Sultan Abdullah Ri'ayatuddin Al-Mustafa Billah Shah, visited Kuantan residents affected by floods at temporary relief centres here today.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.bernama.com/storage/photos/499fc282460c3824483a33e1b15f99d36b310d92cbede-medium",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-27T14:34:49.815579+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2652432"
-    },
-    {
-      "id": "5d41a38504e701ec",
-      "title": "Al-Maliki: Houthis menggerakan pembasmi Jeddah terhadap pusat penyampaian listrik",
-      "description": "الرياض - تم مهاجمة محول كهربائي بقوة في محطة نقل الكهرباء في جدة من قبل ميليشيا الحوثي الإرهابية، حسبما صرح به المتحدث باسم التحالف لاستعادة الشرعية في اليمن، الجنرال تركي المالكي. \"الهجمات المنظمة التي تقوم بها ميليشيا الحوثي وتستهدف المدنيين والأعيان المدنية سيتم مواجهتها برد قوي\"، قال في بيان نشرته وكالة الأنباء السعودية. وأضاف المالكي أن الدفاعات الجوية السعودية اعترضت ودمرت طائرتين بدون طيار أطلقتهما ميليشيا الحوثي تجاه المنطقة الغربية في المملكة.",
-      "originalTitle": "Al-Maliki: Houthis attack Jeddah electricity transmission station",
-      "originalDescription": "RIYADH — A power transformer at an electricity transmission station in Jeddah had been attacked by the terrorist Houthi militia, Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, has said. “The systematic Houthi attacks targeting civilians and civilian objects will be met with a firm response,” he said in a statement carried by the Saudi Press Agency. Al-Maliki also stated that the Saudi air defenses intercepted and destroyed two drones launched by the Houthi militia toward western region of Saudi Arabia.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/27/2816045.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-27T14:28:38+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667250/saudi-arabia/al-maliki-houthis-attack-jeddah-electricity-transmission-station"
-    },
-    {
-      "id": "11d051a5697c7b3c",
-      "title": "Alrashed dari Arab Saudi terpilih sebagai ketua Komite Evaluasi IMF",
-      "description": "WASHINGTON — Dewan Eksekutif Dana Moneter Internasional (IMF) telah memilih Direktur Eksekutif Arab Saudi di IMF, Mohamed Alrashed, sebagai ketua Komite Evaluasinya. Ia juga terpilih sebagai anggota Komite Agenda dan Prosedur Dewan di IMF. Pemilihan ini mencerminkan kepercayaan terhadap kapabilitas perwakilan Arab Saudi serta menyoroti kontribusi Kerajaan terhadap pekerjaan lembaga-lembaga keuangan internasional dan perannya dalam mendukung upaya evaluasi serta meningkatkan prosedur kelembagaan di dana tersebut. Komite Evaluasi mengawasi fungsi evaluasi IMF, termasuk pekerjaan Kantor Evaluasi Independen, dan memberikan nasihat kepada Dewan Eksekutif mengenai hal-hal yang berkaitan dengan evaluasi kebijakan dan operasi dana. Komite ini juga mempertimbangkan Laporan Tahunan IMF. Keanggotaannya mencakup Direktur Eksekutif untuk Prancis, Denmark, Malaysia, Jerman, Australia, Meksiko, dan Angola. Komite Agenda dan Prosedur Dewan meninjau prosedur kerja dewan dan merekomendasikan perbaikan. Komite ini juga merekomendasikan cara-cara untuk mendukung pengembangan serta pelaksanaan yang efektif dan tertib dari program kerja dan agenda Dewan, guna membantu memastikan kelancaran jalannya urusan Dewan dan meningkatkan efisiensinya dalam memenuhi tanggung jawab serta mengambil keputusan. Dewan Eksekutif terdiri dari 25 direktur eksekutif yang mewakili 191 negara anggota IMF. Didukung oleh staf IMF, dewan ini mengawasi pekerjaan sehari-hari dana.",
-      "originalTitle": "Saudi Arabia’s Alrashed chosen chair of IMF Evaluation Committee",
-      "originalDescription": "WASHINGTON — The Executive Board of the International Monetary Fund (IMF) has selected the Executive Director for Saudi Arabia at IMF Mohamed Alrashed as chair of its Evaluation Committee. He has also been chosen as member in the IMF Committee on Agenda and Board Procedures. The selection reflects confidence in the capabilities of the Saudi representative and highlights the Kingdom’s contribution to the work of international financial institutions and its role in supporting evaluation efforts and improving institutional procedures at the fund. The Evaluation Committee follows the IMF’s evaluation function, including the work of the Independent Evaluation Office, and advises the Executive Board on matters related to the evaluation of the fund’s policies and operations. The committee also considers the IMF’s Annual Report. Its membership includes the Executive Directors for France, Denmark, Malaysia, Germany, Australia, Mexico, and Angola. The Committee on Agenda and Board Procedures reviews the board’s working procedures and recommends improvements. It also recommends ways to support the development and effective, orderly implementation of the Board’s work program and agenda, helping ensure the smooth conduct of Board business and enhancing its efficiency in fulfilling its responsibilities and making decisions. The Executive Board comprises 25 executive directors representing the IMF’s 191 member countries. Supported by IMF staff, it oversees the fund’s day-to-day work.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/27/2816034.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-27T14:11:16+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667249/saudi-arabia/saudi-arabias-alrashed-chosen-chair-of-imf-evaluation-committee"
-    },
-    {
-      "id": "31d8f4b3f6be4c49",
-      "title": "Koalisi: Milisi teroris Houthi serang transformator listrik di Jeddah",
-      "description": "Juru bicara pasukan koalisi Mayor Jenderal Staf Turki al-Maliki menyatakan milisi teroris Houthi menyerang transformator listrik di Jeddah dan menegaskan serangan akan ditanggapi tegas.",
-      "originalTitle": "Koalisi: Milisi teroris Houthi serang transformator listrik di Jeddah",
-      "originalDescription": "Juru bicara pasukan koalisi Mayor Jenderal Staf Turki al-Maliki menyatakan milisi teroris Houthi menyerang transformator listrik di Jeddah dan menegaskan serangan akan ditanggapi tegas.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798379641928-KGBVpngG.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-27T13:55:23+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/0ve7g5ana"
     }
   ]
 }
