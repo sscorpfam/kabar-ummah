@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2027-01-01T16:47:44.066573+00:00",
+  "lastUpdated": "2027-01-01T22:49:05.148464+00:00",
   "total": 500,
-  "newArticles": 262,
+  "newArticles": 246,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -14,8 +14,8 @@
       "accepted": 4,
       "filtered": 21,
       "filteredFootball": 0,
-      "translated": 24,
-      "translationPartial": 1,
+      "translated": 25,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -26,9 +26,9 @@
       "accepted": 4,
       "filtered": 37,
       "filteredFootball": 0,
-      "translated": 34,
-      "translationPartial": 3,
-      "translationFailed": 4,
+      "translated": 40,
+      "translationPartial": 1,
+      "translationFailed": 0,
       "error": null
     },
     {
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 9,
-      "filtered": 41,
-      "filteredFootball": 3,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,25 +83,25 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 11,
-      "filtered": 9,
-      "filteredFootball": 1,
-      "translated": 10,
-      "translationPartial": 8,
-      "translationFailed": 2,
+      "accepted": 12,
+      "filtered": 8,
+      "filteredFootball": 2,
+      "translated": 13,
+      "translationPartial": 6,
+      "translationFailed": 1,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 13,
-      "filtered": 87,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,8 +118,8 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 39,
-      "accepted": 20,
+      "raw": 40,
+      "accepted": 21,
       "filtered": 19,
       "filteredFootball": 0,
       "translated": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 28,
-      "filtered": 22,
+      "accepted": 26,
+      "filtered": 24,
       "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
@@ -167,8 +167,8 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
+      "accepted": 6,
+      "filtered": 44,
       "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
@@ -179,11 +179,11 @@
       "name": "Islamiqate",
       "status": "success",
       "raw": 50,
-      "accepted": 48,
-      "filtered": 2,
+      "accepted": 47,
+      "filtered": 3,
       "filteredFootball": 1,
-      "translated": 40,
-      "translationPartial": 10,
+      "translated": 47,
+      "translationPartial": 3,
       "translationFailed": 0,
       "error": null
     },
@@ -252,16 +252,217 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 14,
-    "partialArticles": 20,
-    "failedArticles": 287,
-    "cacheEntries": 19484
+    "translatedArticles": 15,
+    "partialArticles": 27,
+    "failedArticles": 271,
+    "cacheEntries": 19575
   },
   "images": {
-    "found": 497,
-    "missing": 3
+    "found": 500,
+    "missing": 0
   },
   "articles": [
+    {
+      "id": "80de2fc94f6a7cd2",
+      "title": "Puluhan ribu berarak ke jambatan Galata di Istanbul",
+      "description": "ISTANBUL: Puluhan ribu orang mula berarak menuju ke Jambatan Galata di Istanbul pada Jumaat selepas menunaikan solat Subuh di beberapa masjid bagi menyertai demonstrasi mendesak pembunuhan beramai-ramai di Palestin dihentikan, lapor Anadolu Ajansi (AA).",
+      "originalTitle": "Puluhan ribu berarak ke jambatan Galata di Istanbul",
+      "originalDescription": "ISTANBUL: Puluhan ribu orang mula berarak menuju ke Jambatan Galata di Istanbul pada Jumaat selepas menunaikan solat Subuh di beberapa masjid bagi menyertai demonstrasi mendesak pembunuhan beramai-ramai di Palestin dihentikan, lapor Anadolu Ajansi (AA).",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bh1arak-o_BHfield_image_listing_featured_v2.var_1798842676.jpg",
+      "category": "Mosque and Civilization",
+      "tags": [
+        "Mosque and Civilization"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2027-01-02T06:31:16+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/asia/2027/01/1785671/puluhan-ribu-berarak-ke-jambatan-galata-di-istanbul"
+    },
+    {
+      "id": "632b2260c79632f2",
+      "title": "PUM ajak rakyat Malaysia hidupkan Minggu Al-Quds Sedunia",
+      "description": "KUALA LUMPUR: Persatuan Ulama Malaysia (PUM) menyeru umat Islam dan seluruh rakyat Malaysia supaya menghidupkan Minggu Al-Quds Sedunia Ketujuh, yang berlangsung mulai hari ini hingga 8 Januari dengan tema ‘Palestin Tanggungjawab Kemanusiaan’.",
+      "originalTitle": "PUM ajak rakyat Malaysia hidupkan Minggu Al-Quds Sedunia",
+      "originalDescription": "KUALA LUMPUR: Persatuan Ulama Malaysia (PUM) menyeru umat Islam dan seluruh rakyat Malaysia supaya menghidupkan Minggu Al-Quds Sedunia Ketujuh, yang berlangsung mulai hari ini hingga 8 Januari dengan tema ‘Palestin Tanggungjawab Kemanusiaan’.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bh1pum-o_BHfield_image_listing_featured_v2.var_1798842675.jpg",
+      "category": "Charge and Ulama",
+      "tags": [
+        "Charge and Ulama"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2027-01-02T06:31:16+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2027/01/1785670/pum-ajak-rakyat-malaysia-hidupkan-minggu-al-quds-sedunia"
+    },
+    {
+      "id": "208e6c19aab94a9a",
+      "title": "World : Pakistan, India Exchange Lists Of Nuclear Installations And Facilities",
+      "description": "ISTANBUL, Jan 1 (Bernama-Anadolu) -- Pakistan and India exchanged lists of their respective nuclear installations and facilities on Friday under a bilateral agreement, Anadolu Ajansi reported, citing the Pakistani Foreign Ministry.",
+      "originalTitle": "World : Pakistan, India Exchange Lists Of Nuclear Installations And Facilities",
+      "originalDescription": "ISTANBUL, Jan 1 (Bernama-Anadolu) -- Pakistan and India exchanged lists of their respective nuclear installations and facilities on Friday under a bilateral agreement, Anadolu Ajansi reported, citing the Pakistani Foreign Ministry.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/93ab3d3a2f397c3c4ed885ae03e908ca63b16871807fd-medium",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T22:47:26.133664+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2654089"
+    },
+    {
+      "id": "15a22b2638a44e58",
+      "title": "World : PUM Calls On Malaysians To Observe World Al-Quds Week",
+      "description": "KUALA LUMPUR, Jan 1 (Bernama) -- The Malaysian Ulama Association (PUM) has called on Muslims and all Malaysians to observe the seventh World Al-Quds Week, which runs from today until Jan 8, under the theme ‘Palestine: A Humanitarian Responsibility’.",
+      "originalTitle": "World : PUM Calls On Malaysians To Observe World Al-Quds Week",
+      "originalDescription": "KUALA LUMPUR, Jan 1 (Bernama) -- The Malaysian Ulama Association (PUM) has called on Muslims and all Malaysians to observe the seventh World Al-Quds Week, which runs from today until Jan 8, under the theme ‘Palestine: A Humanitarian Responsibility’.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/94a473bd7ea8e9ed9354fe9cdc5809f96b37d16d6f97e-medium",
+      "category": "Palestine",
+      "tags": [
+        "Palestine",
+        "Charge and Ulama"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T22:47:21.775642+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2654109"
+    },
+    {
+      "id": "5e8df766d1bb3217",
+      "title": "World : ABIM Calls On ECOSOC To Explain Israel's Election To UNICEF Executive Board",
+      "description": "KUALA LUMPUR, Jan 1 (Bernama) -- The Muslim Youth Movement of Malaysia (ABIM) has called on the United Nations Economic and Social Council (ECOSOC) to explain whether Israel's record of grave violations against children was taken into account when it was elected to the UNICEF Executive Board for 2027.",
+      "originalTitle": "World : ABIM Calls On ECOSOC To Explain Israel's Election To UNICEF Executive Board",
+      "originalDescription": "KUALA LUMPUR, Jan 1 (Bernama) -- The Muslim Youth Movement of Malaysia (ABIM) has called on the United Nations Economic and Social Council (ECOSOC) to explain whether Israel's record of grave violations against children was taken into account when it was elected to the UNICEF Executive Board for 2027.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/47ce9228163cb854e55eda99887dcb416b37d395abf86-medium",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T22:47:19.756203+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2654111"
+    },
+    {
+      "id": "1ff02a10042a4f51",
+      "title": "Turkey condemns Israel attacks on Gaza amid ceasefire",
+      "description": "Turkey condemns Israel attacks on Gaza amid ceasefire Turkey has condemned Israel’s attacks on Gaza in a statement released by the country’s foreign ministry. “It is unacceptable that, despite the ceasefire, our brothers and sisters in Gaza are still compelled to live under the constant threat of death,” the statement said. \"Israel’s escalating indiscriminate attacks undermine international efforts to implement the Gaza Peace Plan in full and deepen instability in the region,\" the statement added. Regarding Israel’s Attacks on Gaza https://t.co/obPXKnj9TQ https://t.co/Y3Sa2Oelrb — Turkish MFA (@MFATurkiye) January 1, 2027",
+      "originalTitle": "Turkey condemns Israel attacks on Gaza amid ceasefire",
+      "originalDescription": "Turkey condemns Israel attacks on Gaza amid ceasefire Turkey has condemned Israel’s attacks on Gaza in a statement released by the country’s foreign ministry. “It is unacceptable that, despite the ceasefire, our brothers and sisters in Gaza are still compelled to live under the constant threat of death,” the statement said. \"Israel’s escalating indiscriminate attacks undermine international efforts to implement the Gaza Peace Plan in full and deepen instability in the region,\" the statement added. Regarding Israel’s Attacks on Gaza https://t.co/obPXKnj9TQ https://t.co/Y3Sa2Oelrb — Turkish MFA (@MFATurkiye) January 1, 2027",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2027-01/AFP__20270101__E3RQ7WE__v1__HighRes__TurkeyIsraelPalestinianConflictDemo.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T22:26:52+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-condemns-israel-attacks-gaza-amid-ceasefire"
+    },
+    {
+      "id": "251c48f72c83f156",
+      "title": "Why is Tattooing Prohibited? Here are 4 Reasons in Islam",
+      "description": "Islam melarang pembuatan tato permanen berdasarkan sejumlah hadits dan pertimbangan para ulama. Berikut empat alasan di balik keharamannya.",
+      "originalTitle": "Mengapa Tato Diharamkan? Ini 4 Alasannya dalam Islam",
+      "originalDescription": "Islam melarang pembuatan tato permanen berdasarkan sejumlah hadits dan pertimbangan para ulama. Berikut empat alasan di balik keharamannya.",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-15_1798703191.webp",
+      "category": "Charge and Ulama",
+      "tags": [
+        "Charge and Ulama"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2027-01-01T22:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/hikmah/mengapa-tato-diharamkan-ini-4-alasannya-dalam-islam-0Vdpa"
+    },
+    {
+      "id": "92fa988f9c734253",
+      "title": "Palestinian dies in Israeli custody after 19 months without charge or trial",
+      "description": "Palestinian dies in Israeli custody after 19 months without charge or trial A 40-year-old Palestinian administrative detainee from al-Ubeidiya, east of Bethlehem in the occupied West Bank, died on Friday after 19 months in detention, according to Sumud Network. Shadi Hasasneh was placed under administrative detention on 28 May 2025 and has been held without charge or trial at the Ofer prison since. The network said Hasasneh was in good health when detained and was diagnosed with cancer while in detention. According to the Palestinian Prisoners Society, he was denied adequate medical care by Israeli prison authorities despite his rapidly deteriorating health, which critically delayed his diagnosis. Hasasna was transferred to the Shaare Zedek Hospital in Jerusalem on 9 December 2026, where he died today after 23 days. Hasasneh, who had been imprisoned before, is survived by his wife and two children (Photo: Sumud Network)",
+      "originalTitle": "Palestinian dies in Israeli custody after 19 months without charge or trial",
+      "originalDescription": "Palestinian dies in Israeli custody after 19 months without charge or trial A 40-year-old Palestinian administrative detainee from al-Ubeidiya, east of Bethlehem in the occupied West Bank, died on Friday after 19 months in detention, according to Sumud Network. Shadi Hasasneh was placed under administrative detention on 28 May 2025 and has been held without charge or trial at the Ofer prison since. The network said Hasasneh was in good health when detained and was diagnosed with cancer while in detention. According to the Palestinian Prisoners Society, he was denied adequate medical care by Israeli prison authorities despite his rapidly deteriorating health, which critically delayed his diagnosis. Hasasna was transferred to the Shaare Zedek Hospital in Jerusalem on 9 December 2026, where he died today after 23 days. Hasasneh, who had been imprisoned before, is survived by his wife and two children (Photo: Sumud Network)",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/Palestinian%20detainee.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T21:43:23+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-dies-israeli-custody-after-19-months-without-charge-or-trial"
+    },
     {
       "id": "1df296514e431822",
       "title": "Meet the floating grave beside the Putrajaya Mosque",
@@ -286,6 +487,106 @@
       "region": "",
       "publishedAt": "2027-01-01T21:17:36+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/kes/2027/01/1785536/jumpa-mayat-terapung-tepi-masjid-putrajaya"
+    },
+    {
+      "id": "3b1d1235b7df1b16",
+      "title": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country",
+      "description": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country Submitted by MEE staff on Fri, 01/01/2027 - 16:19 The US president has been fixated on Somalia and Somalis since his first term Customers in Mogadishu, Somalia wait to be served inside the Premier Bank on 31 December 2026 after US President Donald Trump barred money transfers to Somalia via the United States, as his administration reiterated accusations, without evidence, that such transfers routinely help extremists and criminals (Feisal Omar/Reuters) Off Somalia's embassy in Washington is assuring its nationals that it will \"pursue all appropriate diplomatic avenues\" to rectify what it said was an \"alarming\" executive order signed by President Donald Trump banning US remittances to Somalia. Trump signed the order on Wednesday . It \"effectively deprives Somali families of a vital means of financial support from their relatives in the United States, including American citizens,\" the embassy said in a statement on Thursday. \"These remittances represent lawfully earned private income transferred to support families in meeting essential needs, including food, shelter, healthcare and education. Restricting these legitimate financial flows risks imposing severe and disproportionate hardship on innocent and vulnerable households,\" it added. \"With more than five million Somalis already projected to face crisis levels of food insecurity, international humanitarian assistance declining and the holy month of Ramadan approaching, any disruption to remittance flows risks exacerbating an already precarious humanitarian situation.\" Global remittances are a critical element of Somalia's economy, \"accounting for approximately 46 percent of total inflows\", according to Somalia's Central Bank report from 2025. It showed that more than $3.1bn flowed into the economy last year. This is especially important, as the US, typically the world's largest aid provider, has heavily cut back its projects around t",
+      "originalTitle": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country",
+      "originalDescription": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country Submitted by MEE staff on Fri, 01/01/2027 - 16:19 The US president has been fixated on Somalia and Somalis since his first term Customers in Mogadishu, Somalia wait to be served inside the Premier Bank on 31 December 2026 after US President Donald Trump barred money transfers to Somalia via the United States, as his administration reiterated accusations, without evidence, that such transfers routinely help extremists and criminals (Feisal Omar/Reuters) Off Somalia's embassy in Washington is assuring its nationals that it will \"pursue all appropriate diplomatic avenues\" to rectify what it said was an \"alarming\" executive order signed by President Donald Trump banning US remittances to Somalia. Trump signed the order on Wednesday . It \"effectively deprives Somali families of a vital means of financial support from their relatives in the United States, including American citizens,\" the embassy said in a statement on Thursday. \"These remittances represent lawfully earned private income transferred to support families in meeting essential needs, including food, shelter, healthcare and education. Restricting these legitimate financial flows risks imposing severe and disproportionate hardship on innocent and vulnerable households,\" it added. \"With more than five million Somalis already projected to face crisis levels of food insecurity, international humanitarian assistance declining and the holy month of Ramadan approaching, any disruption to remittance flows risks exacerbating an already precarious humanitarian situation.\" Global remittances are a critical element of Somalia's economy, \"accounting for approximately 46 percent of total inflows\", according to Somalia's Central Bank report from 2025. It showed that more than $3.1bn flowed into the economy last year. This is especially important, as the US, typically the world's largest aid provider, has heavily cut back its projects around t",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/2027-01-01T132023Z_447166001_RC2XIPAK5JQN_RTRMADP_3_USA-TRUMP-SOMALIA-TRANSFER-2.jpg.jpg?itok=TPOPa26f",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T20:39:04+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/somalia-warns-humanitarian-crisis-after-trump-bans-us-remittances-country"
+    },
+    {
+      "id": "72ad926fc9785ccf",
+      "title": "Border Guards showcase armored vehicles and high-tech equipped vehicles at «Oase Keamanan».",
+      "description": "The General Directorate of Border Protection showcased steel vehicles and sophisticated equipped vehicles at the \"Security Oasis\" in Al-Sayahid to protect the borders of the Arab Republic of Saudi Arabia, as well as introducing their characteristics and usage to visitors.",
+      "originalTitle": "Penjaga Perbatasan pamerkan kendaraan lapis baja dan kendaraan berperalatan canggih di «Oase Keamanan»",
+      "originalDescription": "Direktorat Jenderal Penjaga Perbatasan memamerkan kendaraan lapis baja dan kendaraan berperalatan canggih di «Oase Keamanan» di Al-Sayahid untuk melindungi perbatasan Arab Saudi serta mengenalkan karakteristik dan penggunaannya kepada pengunjung.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2027-01/ajel-tpl-person-1-1798823868321-k3US4d5X.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2027-01-01T19:56:01+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/tsahmr6eu"
+    },
+    {
+      "id": "d80f99d79ef2d53f",
+      "title": "Video: The coalition destroys a missile-laden ship belonging to the Houthi militia and foils an immediate terrorist act launched in the Red Sea south.",
+      "description": "Juru bicara Koalisi Pendukung Legitimasi di Yaman pada Jumat malam mengumumkan penghancuran kapal bermuatan peledak milik milisi teroris Houthi dan penggagalan aksi teroris yang segera dilancarkan di selatan Laut Merah.",
+      "originalTitle": "Video: Koalisi hancurkan kapal bermuatan peledak milik Houthi dan gagalkan aksi teroris yang segera dilancarkan di selatan Laut Merah",
+      "originalDescription": "Juru bicara Koalisi Pendukung Legitimasi di Yaman pada Jumat malam mengumumkan penghancuran kapal bermuatan peledak milik milisi teroris Houthi dan penggagalan aksi teroris yang segera dilancarkan di selatan Laut Merah.",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2027-01/ajel-tpl-person-1-1798832469601-5BHa72Lk.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2027-01-01T19:41:23+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/tc091hz9i"
+    },
+    {
+      "id": "e98bf72495b5fb62",
+      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "description": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "originalTitle": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "originalDescription": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798831417.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T19:23:44+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists"
     },
     {
       "id": "a3aac277da6c030d",
@@ -313,15 +614,140 @@
       "originalUrl": "https://www.bharian.com.my/berita/kes/2027/01/1785414/lelaki-ditemukan-lemas-di-tasik-berhampiran-masjid-besi-putrajaya"
     },
     {
+      "id": "731b7aa217d90239",
+      "title": "Iran arrests dozens over alleged links to anti-government protests",
+      "description": "Iran arrests dozens over alleged links to anti-government protests Iranian authorities have arrested 33 people over alleged links to nationwide protests last year, state media reported Friday, as the first anniversary of the peak of the anti-government rallies nears. \"Intelligence forces... identified and arrested 33 mercenaries of the American-Zionist enemy in the city of Saveh,\" in central Markazi province, IRNA state news agency reported, quoting a statement from the intelligence ministry. Iranian authorities have accused the United States and Israel of fomenting unrest in the country, while repeatedly accusing separatist and opposition groups of aligning with them.",
+      "originalTitle": "Iran arrests dozens over alleged links to anti-government protests",
+      "originalDescription": "Iran arrests dozens over alleged links to anti-government protests Iranian authorities have arrested 33 people over alleged links to nationwide protests last year, state media reported Friday, as the first anniversary of the peak of the anti-government rallies nears. \"Intelligence forces... identified and arrested 33 mercenaries of the American-Zionist enemy in the city of Saveh,\" in central Markazi province, IRNA state news agency reported, quoting a statement from the intelligence ministry. Iranian authorities have accused the United States and Israel of fomenting unrest in the country, while repeatedly accusing separatist and opposition groups of aligning with them.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2027-01/AFP__20270101__E3RQ7WE__v1__HighRes__TurkeyIsraelPalestinianConflictDemo.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T19:12:43+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-arrests-dozens-over-alleged-links-anti-government-protests"
+    },
+    {
+      "id": "1978ba6819ac57fb",
+      "title": "Palestinian American held at notorious Ofer prison begins hunger strike",
+      "description": "Palestinian American held at notorious Ofer prison begins hunger strike Submitted by Mounira Elsamra on Fri, 01/01/2027 - 16:23 A growing list of US lawmakers has demanded Hatem Mohtaseb's release, with his family rejecting Israeli claims that he is linked to a Palestinian armed group Hatem Mohtaseb is pictured with his wife Jenna Hassan (Submitted/MEE) Off A Palestinian American held at Israel's notorious Ofer military prison in the occupied West bank has begun a hunger strike after four days in detention without charge, access to a lawyer or contact with his family. Hatem Mohtaseb began refusing food on Thursday after being detained while attempting to return to the US following a short visit to relatives in Jerusalem. Israeli forces stopped Mohtaseb on Sunday at the Allenby Bridge crossing, also known as the King Hussein Bridge, between Jordan and the occupied West Bank. According to his family, Mohtaseb has since been held at Ofer prison, where his family says he is being interrogated for lengthy periods in a small cell under \"horrible conditions\". Located near Ramallah in the occupied West Bank, Ofer has long been the subject of allegations of abuse by Palestinian detainees and human rights groups. Former prisoners have described torture, beatings, inadequate food and the denial of basic hygiene, including being prevented from bathing. Mohtaseb's wife, Jenna Hassan, who is five months pregnant with their second child, said she only learned of his detention because of a 15-second phone call between her husband and his sister shortly before he was taken into custody. Without that call, she said, she might still have no idea what had happened to him. Hassan told Middle East Eye that she had contacted the embassy but was told that it was not going to interfere in Israeli affairs or the country's judicial system. The embassy has since submitted a request for permission to check on Mohtaseb's well-being. 'Baseless accusations' Mohtaseb's family says he has remained c",
+      "originalTitle": "Palestinian American held at notorious Ofer prison begins hunger strike",
+      "originalDescription": "Palestinian American held at notorious Ofer prison begins hunger strike Submitted by Mounira Elsamra on Fri, 01/01/2027 - 16:23 A growing list of US lawmakers has demanded Hatem Mohtaseb's release, with his family rejecting Israeli claims that he is linked to a Palestinian armed group Hatem Mohtaseb is pictured with his wife Jenna Hassan (Submitted/MEE) Off A Palestinian American held at Israel's notorious Ofer military prison in the occupied West bank has begun a hunger strike after four days in detention without charge, access to a lawyer or contact with his family. Hatem Mohtaseb began refusing food on Thursday after being detained while attempting to return to the US following a short visit to relatives in Jerusalem. Israeli forces stopped Mohtaseb on Sunday at the Allenby Bridge crossing, also known as the King Hussein Bridge, between Jordan and the occupied West Bank. According to his family, Mohtaseb has since been held at Ofer prison, where his family says he is being interrogated for lengthy periods in a small cell under \"horrible conditions\". Located near Ramallah in the occupied West Bank, Ofer has long been the subject of allegations of abuse by Palestinian detainees and human rights groups. Former prisoners have described torture, beatings, inadequate food and the denial of basic hygiene, including being prevented from bathing. Mohtaseb's wife, Jenna Hassan, who is five months pregnant with their second child, said she only learned of his detention because of a 15-second phone call between her husband and his sister shortly before he was taken into custody. Without that call, she said, she might still have no idea what had happened to him. Hassan told Middle East Eye that she had contacted the embassy but was told that it was not going to interfere in Israeli affairs or the country's judicial system. The embassy has since submitted a request for permission to check on Mohtaseb's well-being. 'Baseless accusations' Mohtaseb's family says he has remained c",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Hatem_8.jpg.jpg?itok=OZogZ077",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T18:24:17+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/palestinian-american-held-notorious-ofer-prison-begins-hunger-strike"
+    },
+    {
+      "id": "1048512f76792a51",
+      "title": "Israeli drone strike kills Palestinian in Gaza’s Deir al-Balah",
+      "description": "Israeli drone strike kills Palestinian in Gaza’s Deir al-Balah A Palestinian has been killed and several others injured in an Israeli drone strike south of Deir al-Balah in the central Gaza Strip, Al Jazeera reported. Two other people were injured in a separate attack on Khan Younis’s al-Mawasi area, bringing the toll from Israeli attacks across the territory since early this morning to at least 20 dead.",
+      "originalTitle": "Israeli drone strike kills Palestinian in Gaza’s Deir al-Balah",
+      "originalDescription": "Israeli drone strike kills Palestinian in Gaza’s Deir al-Balah A Palestinian has been killed and several others injured in an Israeli drone strike south of Deir al-Balah in the central Gaza Strip, Al Jazeera reported. Two other people were injured in a separate attack on Khan Younis’s al-Mawasi area, bringing the toll from Israeli attacks across the territory since early this morning to at least 20 dead.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2027-01/AFP__20270101__E3RQ7WE__v1__HighRes__TurkeyIsraelPalestinianConflictDemo.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T18:21:27+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strike-kills-palestinian-gazas-deir-al-balah"
+    },
+    {
+      "id": "5a8e53818b9c0aa1",
+      "title": "Pameran Pemerintah Wilayah Qassim Dokumentasikan Kunjungan Raja-Raja Arab Saudi di Festival Unta Raja Abdulaziz",
+      "description": "The Qassim Regional Government Exhibition at the King Abdulaziz Camel Festival showcased the visits of Saudi Arabian kings to the region, along with national events, meetings with residents, and accompanying development projects.",
+      "originalTitle": "Pameran Pemerintah Wilayah Qassim Dokumentasikan Kunjungan Raja-Raja Arab Saudi di Festival Unta Raja Abdulaziz",
+      "originalDescription": "Pameran Pemerintah Wilayah Qassim di Festival Unta Raja Abdulaziz menampilkan kunjungan raja-raja Arab Saudi ke wilayah itu, beserta acara nasional, pertemuan dengan warga, dan proyek pembangunan yang menyertainya.",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2027-01/ajel-tpl-person-1-1798823863921-rBTHxGpa.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2027-01-01T18:21:20+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/39jndalea"
+    },
+    {
+      "id": "544db5f78bb8eb6d",
+      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "description": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+      "originalTitle": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "originalDescription": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b37d09f-1798819999.jpg?resize=1920%2C1440",
+      "category": "Mosque and Civilization",
+      "tags": [
+        "Mosque and Civilization"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T18:19:04+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz"
+    },
+    {
       "id": "b250eb70df349425",
-      "title": "3 mahasiswa UTeM jalani ujian air kencing dipersoal",
+      "title": "Three UiTM students are taking part in the urine tickle test",
       "description": "MELAKA: Arahan tiga daripada lima mahasiswa menjalani ujian air kencing susulan dakwaan penyalahgunaan dadah di Universiti Teknikal Malaysia Melaka (UTeM) dipersoalkan Ahli Parlimen Masjid Tanah, Datuk Mas Ermieyati Samsudin.",
       "originalTitle": "3 mahasiswa UTeM jalani ujian air kencing dipersoal",
       "originalDescription": "MELAKA: Arahan tiga daripada lima mahasiswa menjalani ujian air kencing susulan dakwaan penyalahgunaan dadah di Universiti Teknikal Malaysia Melaka (UTeM) dipersoalkan Ahli Parlimen Masjid Tanah, Datuk Mas Ermieyati Samsudin.",
       "translated": false,
-      "translationStatus": "failed",
+      "translationStatus": "partial",
       "originalLanguage": "ms",
-      "language": "ms",
+      "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/bh1uji-o_BHfield_image_listing_featured_v2.var_1798805823.jpg",
       "category": "Mosque and Civilization",
       "tags": [
@@ -338,13 +764,63 @@
       "originalUrl": "https://www.bharian.com.my/berita/kes/2027/01/1785378/3-mahasiswa-utem-jalani-ujian-air-kencing-dipersoal"
     },
     {
+      "id": "471bf30729de40df",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "originalTitle": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "originalDescription": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+      "category": "Islamic International",
+      "tags": [
+        "Islamic International"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T17:37:50+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "9cc5ab8153ae49dc",
+      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+      "description": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+      "originalTitle": "Two Palestinian children injured during Israeli settler attack in West Bank",
+      "originalDescription": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b37c82fef17-1798817839.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T17:06:40+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank"
+    },
+    {
       "id": "12961cf28f8d187f",
       "title": "Remaja 13 tahun antara dicekup lumba haram ambang Tahun Baharu",
-      "description": "KUANTAN: Remaja seawal usia 13 tahun dikesan antara individu terbabit dalam aktiviti lumba haram menerusi Op Bersepadu Luaran sempena Ambang Tahun Baharu 2027 di sekitar bandar raya ini, awal pagi tadi.",
+      "description": "KUANTAN: Teenagers aged below 13 years old were involved in illegal activities such as robbery through the Joint Outer Perimeter operation during the New Year's Eve 2027 celebrations in this urban area, this morning.",
       "originalTitle": "Remaja 13 tahun antara dicekup lumba haram ambang Tahun Baharu",
       "originalDescription": "KUANTAN: Remaja seawal usia 13 tahun dikesan antara individu terbabit dalam aktiviti lumba haram menerusi Op Bersepadu Luaran sempena Ambang Tahun Baharu 2027 di sekitar bandar raya ini, awal pagi tadi.",
       "translated": false,
-      "translationStatus": "failed",
+      "translationStatus": "partial",
       "originalLanguage": "ms",
       "language": "ms",
       "image": "https://assets.bharian.com.my/images/articles/BH1CEKUPP-O_BHfield_image_listing_featured_v2.var_1798793975.jpg",
@@ -363,80 +839,29 @@
       "originalUrl": "https://www.bharian.com.my/berita/kes/2027/01/1785271/remaja-13-tahun-antara-dicekup-lumba-haram-ambang-tahun-baharu"
     },
     {
-      "id": "208e6c19aab94a9a",
-      "title": "World : Pakistan, India Exchange Lists Of Nuclear Installations And Facilities",
-      "description": "ISTANBUL, Jan 1 (Bernama-Anadolu) -- Pakistan and India exchanged lists of their respective nuclear installations and facilities on Friday under a bilateral agreement, Anadolu Ajansi reported, citing the Pakistani Foreign Ministry.",
-      "originalTitle": "World : Pakistan, India Exchange Lists Of Nuclear Installations And Facilities",
-      "originalDescription": "ISTANBUL, Jan 1 (Bernama-Anadolu) -- Pakistan and India exchanged lists of their respective nuclear installations and facilities on Friday under a bilateral agreement, Anadolu Ajansi reported, citing the Pakistani Foreign Ministry.",
+      "id": "fe6145d05ff20311",
+      "title": "Israeli fire wounds child in southern Gaza Strip",
+      "description": "Israeli fire wounds child in southern Gaza Strip Israeli army fire injured a Palestinian girl in Khan Younis in the southern Gaza Strip, according to the Wafa news agency. The agency said Israeli forces opened fire indiscriminately at Palestinians in the city centre, hitting the child in the abdomen with a live round. She was transferred to hospital for treatment.",
+      "originalTitle": "Israeli fire wounds child in southern Gaza Strip",
+      "originalDescription": "Israeli fire wounds child in southern Gaza Strip Israeli army fire injured a Palestinian girl in Khan Younis in the southern Gaza Strip, according to the Wafa news agency. The agency said Israeli forces opened fire indiscriminately at Palestinians in the city centre, hitting the child in the abdomen with a live round. She was transferred to hospital for treatment.",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
       "language": "en",
-      "image": "",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2027-01-01T16:46:18.348962+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2654089"
-    },
-    {
-      "id": "15a22b2638a44e58",
-      "title": "World : PUM Calls On Malaysians To Observe World Al-Quds Week",
-      "description": "KUALA LUMPUR, Jan 1 (Bernama) -- The Malaysian Ulama Association (PUM) has called on Muslims and all Malaysians to observe the seventh World Al-Quds Week, which runs from today until Jan 8, under the theme ‘Palestine: A Humanitarian Responsibility’.",
-      "originalTitle": "World : PUM Calls On Malaysians To Observe World Al-Quds Week",
-      "originalDescription": "KUALA LUMPUR, Jan 1 (Bernama) -- The Malaysian Ulama Association (PUM) has called on Muslims and all Malaysians to observe the seventh World Al-Quds Week, which runs from today until Jan 8, under the theme ‘Palestine: A Humanitarian Responsibility’.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "",
+      "image": "https://www.middleeasteye.net/sites/default/files/2027-01/AFP__20270101__E3RQ7WE__v1__HighRes__TurkeyIsraelPalestinianConflictDemo.jpg",
       "category": "Palestine",
       "tags": [
-        "Palestine",
-        "Charge and Ulama"
+        "Palestine"
       ],
-      "source": "Bernama",
+      "source": "Middle East Eye",
       "sources": [
-        "Bernama"
+        "Middle East Eye"
       ],
       "country": "International",
       "sourceCountry": "International",
       "region": "",
-      "publishedAt": "2027-01-01T16:46:09.413074+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2654109"
-    },
-    {
-      "id": "5e8df766d1bb3217",
-      "title": "World : ABIM Calls On ECOSOC To Explain Israel's Election To UNICEF Executive Board",
-      "description": "KUALA LUMPUR, Jan 1 (Bernama) -- The Muslim Youth Movement of Malaysia (ABIM) has called on the United Nations Economic and Social Council (ECOSOC) to explain whether Israel's record of grave violations against children was taken into account when it was elected to the UNICEF Executive Board for 2027.",
-      "originalTitle": "World : ABIM Calls On ECOSOC To Explain Israel's Election To UNICEF Executive Board",
-      "originalDescription": "KUALA LUMPUR, Jan 1 (Bernama) -- The Muslim Youth Movement of Malaysia (ABIM) has called on the United Nations Economic and Social Council (ECOSOC) to explain whether Israel's record of grave violations against children was taken into account when it was elected to the UNICEF Executive Board for 2027.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Bernama",
-      "sources": [
-        "Bernama"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2027-01-01T16:46:05.325560+00:00",
-      "originalUrl": "http://www.bernama.com/en/news.php?id=2654111"
+      "publishedAt": "2027-01-01T16:55:03+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-fire-wounds-child-southern-gaza-strip"
     },
     {
       "id": "b98481d4abef58b5",
@@ -9795,14 +10220,14 @@
     },
     {
       "id": "fe9b4c7744da2cd8",
-      "title": "Mobil Boks Pecah Ban hingga Terguling di Tol Jagorawi Arah Bogor",
+      "title": "Box Truck Tire Bursts, Causing Vehicle to Roll Over on Jagorawi Toll Road Toward Bogor",
       "description": "Kecelakaan tunggal mobil boks terjadi di Tol Jagorawi Km 35 akibat pecah ban. Kendaraan terbalik, namun tidak ada korban. Arus lalu lintas tersendat.",
       "originalTitle": "Mobil Boks Pecah Ban hingga Terguling di Tol Jagorawi Arah Bogor",
       "originalDescription": "Kecelakaan tunggal mobil boks terjadi di Tol Jagorawi Km 35 akibat pecah ban. Kendaraan terbalik, namun tidak ada korban. Arus lalu lintas tersendat.",
       "translated": false,
-      "translationStatus": "failed",
+      "translationStatus": "partial",
       "originalLanguage": "id",
-      "language": "id",
+      "language": "en",
       "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/30/mobil-boks-pecah-ban-hingga-terguling-di-tol-jagorwai-1798621437197_11.jpeg?w=360&q=90",
       "category": "Islamic International",
       "tags": [
@@ -9870,14 +10295,14 @@
     },
     {
       "id": "70c3d427594d545f",
-      "title": "Mengajak Anak Berlibur, Bisakah Bernilai Ibadah?",
+      "title": "Taking Children on Vacation: Can It Be Considered an Act of Worship?",
       "description": "Mengajak anak berlibur dapat bernilai ibadah. Namun, Islam juga mengajarkan agar rekreasi tidak berlebihan dan terjebak dalam budaya konsumtif.",
       "originalTitle": "Mengajak Anak Berlibur, Bisakah Bernilai Ibadah?",
       "originalDescription": "Mengajak anak berlibur dapat bernilai ibadah. Namun, Islam juga mengajarkan agar rekreasi tidak berlebihan dan terjebak dalam budaya konsumtif.",
       "translated": false,
-      "translationStatus": "failed",
+      "translationStatus": "partial",
       "originalLanguage": "id",
-      "language": "id",
+      "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/taman-bermain-anak-anak_1798603035.webp",
       "category": "Islamic International",
       "tags": [
@@ -12300,6 +12725,31 @@
       "originalUrl": "https://saudigazette.com.sa/article/667305/saudi-arabia/hrc-president-human-rights-at-the-heart-of-saudi-vision-2030-reforms"
     },
     {
+      "id": "f8812b9c34181ebb",
+      "title": "Saudi FM discusses regional developments with Syrian, Turkish counterparts",
+      "description": "RIYADH — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan made separate phone calls with Syrian Minister of Foreign Affairs and Expatriates Asaad Al-Shaibani and Turkish Minister of Foreign Affairs Hakan Fidan. During the call, they discussed regional developments and their implications for the region’s security and stability. The ministers also underscored the importance of continued diplomatic efforts and joint coordination on current issues.",
+      "originalTitle": "Saudi FM discusses regional developments with Syrian, Turkish counterparts",
+      "originalDescription": "RIYADH — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan made separate phone calls with Syrian Minister of Foreign Affairs and Expatriates Asaad Al-Shaibani and Turkish Minister of Foreign Affairs Hakan Fidan. During the call, they discussed regional developments and their implications for the region’s security and stability. The ministers also underscored the importance of continued diplomatic efforts and joint coordination on current issues.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/29/2817251.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-29T14:39:15+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667304/saudi-arabia/saudi-fm-discusses-regional-developments-with-syrian-turkish-counterparts"
+    },
+    {
       "id": "4779b434fafb5ba6",
       "title": "Otoritas Urusan Dua Masjid Suci Luncurkan Sistem Elektronik Pengajuan Izin Kerja di Masjidil Haram dan Masjid Nabawi",
       "description": "Otoritas Umum Pemeliharaan Urusan Masjidil Haram dan Masjid Nabawi meluncurkan sistem perizinan elektronik bagi instansi internal dan eksternal untuk mengajukan izin kerja di kedua masjid beserta fasilitasnya.",
@@ -12374,463 +12824,6 @@
       "region": "",
       "publishedAt": "2026-12-29T13:04:35+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/l1bj2k5uz"
-    },
-    {
-      "id": "210f98b4f4a30056",
-      "title": "Sejak 7 Oktober 2023, Korban Tewas di Gaza Tembus 75.000 Jiwa",
-      "description": "Korban tewas akibat agresi Israel di Gaza sejak Oktober 2023 menembus 75.000 jiwa, sementara ribuan warga masih hilang tertimbun reruntuhan.",
-      "originalTitle": "Sejak 7 Oktober 2023, Korban Tewas di Gaza Tembus 75.000 Jiwa",
-      "originalDescription": "Korban tewas akibat agresi Israel di Gaza sejak Oktober 2023 menembus 75.000 jiwa, sementara ribuan warga masih hilang tertimbun reruntuhan.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002865370_1798551145.webp",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-29T13:00:52+00:00",
-      "originalUrl": "https://www.nu.or.id/internasional/sejak-7-oktober-2023-korban-tewas-di-gaza-tembus-75-000-jiwa-Uvkcq"
-    },
-    {
-      "id": "1e90cf43a2b3b3f1",
-      "title": "Kementerian Perindustrian Saudi Umumkan Sadara Chemical Company Bergabung dalam Program Mercusuar Industri",
-      "description": "Kementerian Perindustrian dan Sumber Daya Mineral mengumumkan Sadara Chemical Company bergabung dalam Program Mercusuar Industri untuk mendukung adopsi teknologi Revolusi Industri Keempat dan meraih pengakuan…",
-      "originalTitle": "Kementerian Perindustrian Saudi Umumkan Sadara Chemical Company Bergabung dalam Program Mercusuar Industri",
-      "originalDescription": "Kementerian Perindustrian dan Sumber Daya Mineral mengumumkan Sadara Chemical Company bergabung dalam Program Mercusuar Industri untuk mendukung adopsi teknologi Revolusi Industri Keempat dan meraih pengakuan…",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798544993198-yOBLJiN3.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-29T12:58:48+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/o00k3lph1"
-    },
-    {
-      "id": "f5eb4204e8e10a5c",
-      "title": "Al Sheikh arahkan khotbah Jumat mendatang untuk mengungkap kejahatan Houthi dan mendukung rakyat Yaman",
-      "description": "Menteri Urusan Islam, Dakwah, dan Bimbingan Syekh Dr. Abdullatif bin Abdulaziz Al Sheikh mengarahkan para khatib di berbagai wilayah Arab Saudi agar mengkhususkan khotbah Jumat mendatang untuk mendukung rakyat Yaman.",
-      "originalTitle": "Al Sheikh arahkan khotbah Jumat mendatang untuk mengungkap kejahatan Houthi dan mendukung rakyat Yaman",
-      "originalDescription": "Menteri Urusan Islam, Dakwah, dan Bimbingan Syekh Dr. Abdullatif bin Abdulaziz Al Sheikh mengarahkan para khatib di berbagai wilayah Arab Saudi agar mengkhususkan khotbah Jumat mendatang untuk mendukung rakyat Yaman.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798545668713-2tuFwcKV.jpg",
-      "category": "Charge and Ulama",
-      "tags": [
-        "Charge and Ulama",
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-29T12:54:53+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ij6pn5pxc"
-    },
-    {
-      "id": "d211442f81643f26",
-      "title": "Kementerian Urusan Islam: Menargetkan Dua Masjid Suci dan meneror warga yang aman adalah terorisme dalam segala ukuran",
-      "description": "Kementerian Urusan Islam, Dakwah, dan Bimbingan mengecam upaya berulang milisi teroris Houthi menargetkan kota suci Makkah dan Madinah, menegaskan serangan keji itu merupakan terorisme dalam segala ukuran.",
-      "originalTitle": "Kementerian Urusan Islam: Menargetkan Dua Masjid Suci dan meneror warga yang aman adalah terorisme dalam segala ukuran",
-      "originalDescription": "Kementerian Urusan Islam, Dakwah, dan Bimbingan mengecam upaya berulang milisi teroris Houthi menargetkan kota suci Makkah dan Madinah, menegaskan serangan keji itu merupakan terorisme dalam segala ukuran.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798543720055-kYHsirbh.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Charge and Ulama",
-        "Mosque and Civilization"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-29T12:44:10+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/l80vxmi19"
-    },
-    {
-      "id": "b7358db486447767",
-      "title": "Saudi Arabia Opens Hajj 2027 Startup Program Until January 16",
-      "description": "The Islamic Information Saudi Arabia Opens Hajj 2027 Startup Program Until January 16 Saudi startups can apply for the Hajj 1448 innovation program until January 16, 2027. Check the six areas and conditions to qualify. Saudi Arabia Opens Hajj 2027 Startup Program Until January 16 Mohammad bin Abdullah .",
-      "originalTitle": "Saudi Arabia Opens Hajj 2027 Startup Program Until January 16",
-      "originalDescription": "The Islamic Information Saudi Arabia Opens Hajj 2027 Startup Program Until January 16 Saudi startups can apply for the Hajj 1448 innovation program until January 16, 2027. Check the six areas and conditions to qualify. Saudi Arabia Opens Hajj 2027 Startup Program Until January 16 Mohammad bin Abdullah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/English-poster-announcing-Saudi-Arabias-Hajj-1448-AH-innovation-and-entrepreneurship-program.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "and Haji with its suburbs, and Umrah with its suburbs,"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-29T12:41:13+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/saudi-arabia-opens-hajj-2027-startup-program-until-january-16"
-    },
-    {
-      "id": "6cb45e1e1b529746",
-      "title": "Mulai diterapkan 20 Januari 2027, gambaran aturan baru pendidikan umum dan perubahan utamanya",
-      "description": "Aturan baru pendidikan umum berlaku mulai 20 Januari 2027, mewajibkan penyerahan sertifikat kelulusan tanpa syarat, melarang penahanannya karena tunggakan, serta menjamin sekolah negeri gratis dan wajib belajar usia 6–15 tahun.",
-      "originalTitle": "Mulai diterapkan 20 Januari 2027, gambaran aturan baru pendidikan umum dan perubahan utamanya",
-      "originalDescription": "Aturan baru pendidikan umum berlaku mulai 20 Januari 2027, mewajibkan penyerahan sertifikat kelulusan tanpa syarat, melarang penahanannya karena tunggakan, serta menjamin sekolah negeri gratis dan wajib belajar usia 6–15 tahun.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798534823773-ic9Jd5yp.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-29T12:40:12+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/0c2ch566k"
-    },
-    {
-      "id": "2f4e22c9b595a93b",
-      "title": "Kedutaan Besar AS di Riyadh serta Konsulat di Jeddah dan Dhahran Umumkan Jadwal Penutupan untuk Tahun Baru",
-      "description": "Kedutaan Besar AS di Riyadh serta Konsulat Jenderal di Jeddah dan Dhahran mengumumkan penghentian layanan konsuler rutin mulai Rabu 30 Desember 2026 hingga Minggu 3 Januari 2027.",
-      "originalTitle": "Kedutaan Besar AS di Riyadh serta Konsulat di Jeddah dan Dhahran Umumkan Jadwal Penutupan untuk Tahun Baru",
-      "originalDescription": "Kedutaan Besar AS di Riyadh serta Konsulat Jenderal di Jeddah dan Dhahran mengumumkan penghentian layanan konsuler rutin mulai Rabu 30 Desember 2026 hingga Minggu 3 Januari 2027.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/smart-countries-2-plain-1798547169081-PaTNOt-6.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-29T12:36:28+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/fhq4qvp5s"
-    },
-    {
-      "id": "d0b959ba20d0323a",
-      "title": "PBNU-Kemlu Sepakati Pokja Kerja Sama Luar Negeri, Bahas Kerja Sama Palestina hingga Pendidikan",
-      "description": "PBNU dan Kemlu setuju membentuk pokja kerja sama luar negeri. Agenda meliputi Palestina, Islamic Center Kroasia, beasiswa, serta ekonomi syariah.",
-      "originalTitle": "PBNU-Kemlu Sepakati Pokja Kerja Sama Luar Negeri, Bahas Kerja Sama Palestina hingga Pendidikan",
-      "originalDescription": "PBNU dan Kemlu setuju membentuk pokja kerja sama luar negeri. Agenda meliputi Palestina, Islamic Center Kroasia, beasiswa, serta ekonomi syariah.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/pbnu-kemlu_1798552852.webp",
-      "category": "Sharia Economics",
-      "tags": [
-        "Sharia Economics",
-        "Palestine"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-29T12:30:52+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/pbnu-kemlu-sepakati-pokja-kerja-sama-luar-negeri-bahas-kerja-sama-palestina-hingga-pendidikan-cQyCp"
-    },
-    {
-      "id": "b08119cce8a62fc2",
-      "title": "Putri Maha binti Mishari Serukan Pengarahan Investasi Global ke Pencegahan Penyakit",
-      "description": "Putri Dr. Maha binti Mishari bin Abdulaziz, CEO Future Investment Initiative Foundation, menyerukan pengalihan investasi global ke pencegahan penyakit, yang dinilainya sebagai salah satu peluang investasi terbesar yang belum dimanfaatkan optimal.",
-      "originalTitle": "Putri Maha binti Mishari Serukan Pengarahan Investasi Global ke Pencegahan Penyakit",
-      "originalDescription": "Putri Dr. Maha binti Mishari bin Abdulaziz, CEO Future Investment Initiative Foundation, menyerukan pengalihan investasi global ke pencegahan penyakit, yang dinilainya sebagai salah satu peluang investasi terbesar yang belum dimanfaatkan optimal.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1798546139698-DzdOo6e8.jpg",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-29T12:09:48+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/asbq0xsef"
-    },
-    {
-      "id": "43e6a381194ad57e",
-      "title": "Jeddah Gelar Pameran Emas pada 2 hingga 6 Januari 2027",
-      "description": "Jeddah menggelar pameran emas edisi kedua pada 2 hingga 6 Januari 2027 di Jeddah Superdome, diikuti lebih dari 100 peserta dan dibuka pukul 5 sore hingga 11 malam.",
-      "originalTitle": "Jeddah Gelar Pameran Emas pada 2 hingga 6 Januari 2027",
-      "originalDescription": "Jeddah menggelar pameran emas edisi kedua pada 2 hingga 6 Januari 2027 di Jeddah Superdome, diikuti lebih dari 100 peserta dan dibuka pukul 5 sore hingga 11 malam.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798539553868-Fc0-TwdE.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-29T12:00:54+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/wnjg5pzr0"
-    },
-    {
-      "id": "83b10188481153a7",
-      "title": "Kaleidoskop 2026: Keterwakilan Muslim di Pemerintahan AS, dari Wali Kota New York hingga Senator",
-      "description": "Keterwakilan Muslim di pemerintahan AS naik pesat pada 2026. Zohran Mamdani memimpin New York, sementara Abdul El-Sayed terpilih sebagai senator.",
-      "originalTitle": "Kaleidoskop 2026: Keterwakilan Muslim di Pemerintahan AS, dari Wali Kota New York hingga Senator",
-      "originalDescription": "Keterwakilan Muslim di pemerintahan AS naik pesat pada 2026. Zohran Mamdani memimpin New York, sementara Abdul El-Sayed terpilih sebagai senator.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/pemilu-as-cair_1798536622.webp",
-      "category": "Islamic International",
-      "tags": [
-        "Islamic International"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-29T12:00:09+00:00",
-      "originalUrl": "https://www.nu.or.id/internasional/kaleidoskop-2026-keterwakilan-muslim-di-pemerintahan-as-dari-wali-kota-new-york-hingga-senator-IETbo"
-    },
-    {
-      "id": "0242e3c9a57838b8",
-      "title": "Liga Arab: Laporan Kedua Arab Saudi Paparkan Perkembangan Hak Asasi Manusia",
-      "description": "Asisten Sekretaris Jenderal sekaligus Kepala Sektor Palestina dan Wilayah Arab Pendudukan, Duta Besar Dr. Faid Mustafa, mengatakan laporan berkala kedua Arab Saudi memaparkan perkembangan legislasi dan inisiatif hak asasi manusia.",
-      "originalTitle": "Liga Arab: Laporan Kedua Arab Saudi Paparkan Perkembangan Hak Asasi Manusia",
-      "originalDescription": "Asisten Sekretaris Jenderal sekaligus Kepala Sektor Palestina dan Wilayah Arab Pendudukan, Duta Besar Dr. Faid Mustafa, mengatakan laporan berkala kedua Arab Saudi memaparkan perkembangan legislasi dan inisiatif hak asasi manusia.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798539576571-rLznSqIC.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine",
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-29T11:58:22+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/f2z88cc2d"
-    },
-    {
-      "id": "b2ba849e0e4439d7",
-      "title": "Mulai hari ini, Dewan Pengaduan Arab Saudi menyediakan pelatihan kooperatif bagi mahasiswa melalui platform digital Khabeer",
-      "description": "Dewan Pengaduan melalui Direktorat Jenderal Sumber Daya Manusia mengumumkan jadwal pendaftaran program magang semester kedua tahun akademik 2026 - 2027 bagi mahasiswa dan mahasiswi universitas Arab Saudi.",
-      "originalTitle": "Mulai hari ini, Dewan Pengaduan Arab Saudi menyediakan pelatihan kooperatif bagi mahasiswa melalui platform digital Khabeer",
-      "originalDescription": "Dewan Pengaduan melalui Direktorat Jenderal Sumber Daya Manusia mengumumkan jadwal pendaftaran program magang semester kedua tahun akademik 2026 - 2027 bagi mahasiswa dan mahasiswi universitas Arab Saudi.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798540323306-G2Majfst.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-29T11:56:11+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/v42y4vfot"
-    },
-    {
-      "id": "bec5dce77d621659",
-      "title": "Badan Pengawas Obat dan Makanan Saudi hadirkan layanan kesehatan melalui Tawakkalna: rencana makan dan kalkulator kafein",
-      "description": "Layanan kesehatan Badan Pengawas Obat dan Makanan Saudi tersedia melalui Tawakkalna dalam kemitraan teknologi, mencakup rencana makan, kalkulator kafein minuman, dan kalkulator durasi aktivitas fisik untuk membakar kalori makanan.",
-      "originalTitle": "Badan Pengawas Obat dan Makanan Saudi hadirkan layanan kesehatan melalui Tawakkalna: rencana makan dan kalkulator kafein",
-      "originalDescription": "Layanan kesehatan Badan Pengawas Obat dan Makanan Saudi tersedia melalui Tawakkalna dalam kemitraan teknologi, mencakup rencana makan, kalkulator kafein minuman, dan kalkulator durasi aktivitas fisik untuk membakar kalori makanan.",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798538099600-wI1FqGPQ.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-29T11:55:16+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/6hfavdnim"
-    },
-    {
-      "id": "a785dd53d233104b",
-      "title": "From American Doctors to Furies: The seven best Middle Eastern films of 2026",
-      "description": "From American Doctors to Furies: The seven best Middle Eastern films of 2026 Submitted by Joseph Fahim on Tue, 12/29/2026 - 10:09 A documentary following volunteer doctors in Gaza and a Lebanese heist romp inspired by actual events make our film critic's 2026 list Maria Nakouzi (left) and Rym Mroue star in Furies, which premiered at Venice (Smokehouse Pictures) Off If 2025 was a vintage year for Middle Eastern cinema , 2026 has been the great comedown: a transitional year in every sense, bogged down by festival-baiting sombre dramas, weighty documentaries with little artistic merit, and a feeling of creative lethargy. To put it bluntly, 2026 has been the weakest year for Middle Eastern cinema since the pandemic. Palestine continued to lend the region’s cinema relevance and urgency, while Iranian filmmakers scrambled to reckon with a devastating war that bled their country dry. Saudi Arabia , meanwhile, took a devastating tumble in the wake of the war, with austerity measures leading to the cancellation of the Red Sea Film Festival . The reverberations were felt across the region, nowhere more than in Egypt , where a handful of major box-office successes could not cloak an ailing industry whose survival may increasingly hinge on the Saudi market. Yet box-office successes, in Egypt as well as Tunisia , Morocco , and Saudi Arabia, revealed both a hunger for local stories and a growing fatigue with poorly marketed, oppressively formulaic festival fare that offered little artistic value. What 2026 exposed was a cinema in need of radical restructuring. State support remains limited or non-existent; foreign funding remains conditional and is now increasingly imperilled by the ascendancy of the right across Europe; and festivals remain narrow-minded, their selections often bordering on orientalist. The unexpected success of Egyptian comedies such as Bershama and Hadoota at US and European box offices has debunked the long-held assumption that social dramas are the only Midd",
-      "originalTitle": "From American Doctors to Furies: The seven best Middle Eastern films of 2026",
-      "originalDescription": "From American Doctors to Furies: The seven best Middle Eastern films of 2026 Submitted by Joseph Fahim on Tue, 12/29/2026 - 10:09 A documentary following volunteer doctors in Gaza and a Lebanese heist romp inspired by actual events make our film critic's 2026 list Maria Nakouzi (left) and Rym Mroue star in Furies, which premiered at Venice (Smokehouse Pictures) Off If 2025 was a vintage year for Middle Eastern cinema , 2026 has been the great comedown: a transitional year in every sense, bogged down by festival-baiting sombre dramas, weighty documentaries with little artistic merit, and a feeling of creative lethargy. To put it bluntly, 2026 has been the weakest year for Middle Eastern cinema since the pandemic. Palestine continued to lend the region’s cinema relevance and urgency, while Iranian filmmakers scrambled to reckon with a devastating war that bled their country dry. Saudi Arabia , meanwhile, took a devastating tumble in the wake of the war, with austerity measures leading to the cancellation of the Red Sea Film Festival . The reverberations were felt across the region, nowhere more than in Egypt , where a handful of major box-office successes could not cloak an ailing industry whose survival may increasingly hinge on the Saudi market. Yet box-office successes, in Egypt as well as Tunisia , Morocco , and Saudi Arabia, revealed both a hunger for local stories and a growing fatigue with poorly marketed, oppressively formulaic festival fare that offered little artistic value. What 2026 exposed was a cinema in need of radical restructuring. State support remains limited or non-existent; foreign funding remains conditional and is now increasingly imperilled by the ascendancy of the right across Europe; and festivals remain narrow-minded, their selections often bordering on orientalist. The unexpected success of Egyptian comedies such as Bershama and Hadoota at US and European box offices has debunked the long-held assumption that social dramas are the only Midd",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/FURIES_-_Rym_Mroue_and_Maria_Nakouzi%2Bfor%2BENinaRothe.jpg.jpg?itok=3G2RElyk",
-      "category": "Palestine",
-      "tags": [
-        "Palestine",
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-29T11:54:58+00:00",
-      "originalUrl": "https://www.middleeasteye.net/discover/american-doctors-furies-seven-best-middle-eastern-films-2026"
-    },
-    {
-      "id": "589c9a298fc25ba2",
-      "title": "Ben Gvir to head child rights committee after abuse of Palestinian children in prisons he oversaw",
-      "description": "Ben Gvir to head child rights committee after abuse of Palestinian children in prisons he oversaw Israel’s far-right former national security minister Itamar Ben Gvir announced on Monday that he would chair the Knesset’s Committee on the Rights of the Child, Haaretz reported. Under Ben Gvir’s leadership, hunger, severe violence and disease became increasingly widespread in Israeli prisons holding hundreds of children, mostly Palestinians. An Israeli judge found that Waleed Ahmad, a Palestinian teenager who died in Megiddo prison in March 2025, had likely been starved.",
-      "originalTitle": "Ben Gvir to head child rights committee after abuse of Palestinian children in prisons he oversaw",
-      "originalDescription": "Ben Gvir to head child rights committee after abuse of Palestinian children in prisons he oversaw Israel’s far-right former national security minister Itamar Ben Gvir announced on Monday that he would chair the Knesset’s Committee on the Rights of the Child, Haaretz reported. Under Ben Gvir’s leadership, hunger, severe violence and disease became increasingly widespread in Israeli prisons holding hundreds of children, mostly Palestinians. An Israeli judge found that Waleed Ahmad, a Palestinian teenager who died in Megiddo prison in March 2025, had likely been starved.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261228__E3HC8UR__v5__MidRes__TopshotIranUsIsraelWarBillboard.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-29T11:35:04+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-head-child-rights-committee-after-abuse-palestinian-children"
-    },
-    {
-      "id": "f24711bd7b97bd45",
-      "title": "Tukang Sapu yang Dishalati Rasulullah SAW dan Petuah agar Jangan Remehkan Amalan Sekecil Apapun",
-      "description": "JAKARTA— Konon sebagaimana dinukilkan dari kitab-kitab sejarah, terdapat sosok seorang perempuan berkulit hitam. Rambutnya telah dipenuhi uban, wajahnya dipenuhi keriput, dan punggungnya telah membungkuk karena usia. Dialah Ummu Mihjan....",
-      "originalTitle": "Tukang Sapu yang Dishalati Rasulullah SAW dan Petuah agar Jangan Remehkan Amalan Sekecil Apapun",
-      "originalDescription": "JAKARTA— Konon sebagaimana dinukilkan dari kitab-kitab sejarah, terdapat sosok seorang perempuan berkulit hitam. Rambutnya telah dipenuhi uban, wajahnya dipenuhi keriput, dan punggungnya telah membungkuk karena usia. Dialah Ummu Mihjan....",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/073907100-1773158772-830-556.jpg",
-      "category": "Arabic and Hadis",
-      "tags": [
-        "Arabic and Hadis"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-29T11:30:56+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqt1bk320/tukang-sapu-yang-dishalati-rasulullah-saw-dan-petuah-agar-jangan-remehkan-amalan-sekecil-apapun"
-    },
-    {
-      "id": "5032901d2428d2fa",
-      "title": "Israeli forces shoot dead 10-year-old Palestinian girl in northern Gaza",
-      "description": "Israeli forces shoot dead 10-year-old Palestinian girl in northern Gaza A 10-year-old Palestinian girl has been killed after Israeli forces shot her in Beit Lahiya in northern Gaza on Monday afternoon, according to the Palestinian news agency Wafa. The agency identified the girl as Rawan al-Marnakh. Medical staff at al-Shifa Hospital confirmed they had received her body.",
-      "originalTitle": "Israeli forces shoot dead 10-year-old Palestinian girl in northern Gaza",
-      "originalDescription": "Israeli forces shoot dead 10-year-old Palestinian girl in northern Gaza A 10-year-old Palestinian girl has been killed after Israeli forces shot her in Beit Lahiya in northern Gaza on Monday afternoon, according to the Palestinian news agency Wafa. The agency identified the girl as Rawan al-Marnakh. Medical staff at al-Shifa Hospital confirmed they had received her body.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261228__E3HC8UR__v5__MidRes__TopshotIranUsIsraelWarBillboard.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-29T11:26:41+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shoot-dead-10-year-old-palestinian-girl-northern-gaza"
     }
   ]
 }
